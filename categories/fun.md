@@ -4,7 +4,7 @@
 > Games, pets, entertainment, and playful plugins.
 
 
-**40 plugins**
+**41 plugins**
 
 
 ---
@@ -49,8 +49,9 @@
 - [y0n9/dsh-ccgs-studio](https://github.com/y0n9/dsh-ccgs-studio) — Claude Code Game Studios 的DSH移植版本
 - [pykkkkk/EconTone-Studio](https://github.com/pykkkkk/EconTone-Studio) — A DSH game-theoretic workbench for refining economics and management papers.一个基于博弈思想的经管论文精修工作台
 - [tanxiaolong/dsh-battlefield](https://github.com/tanxiaolong/dsh-battlefield) — Floating in-app keyboard battlefield HUD for DSH: every keypress becomes gunfire, graded by how long you hold the key
+- [Yizhack092/dsh-image-type-fix](https://github.com/Yizhack092/dsh-image-type-fix) — DSH plugin: fix image uploads whose extension lies about the real bytes
 
 ---
 
 
-*Generated on 2026-11-29 · 40 plugins in this category*
+*Generated on 2026-11-29 · 41 plugins in this category*

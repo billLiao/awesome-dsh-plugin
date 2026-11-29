@@ -4,7 +4,7 @@
 > Automation loops, scheduled tasks, multi-agent teams, and workflow engines.
 
 
-**5904 plugins**
+**5917 plugins**
 
 
 ---
@@ -12,14 +12,14 @@
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) ⭐288424 — DeepSeek Harness: Everything is a Plugin.
 - [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) ⭐25983 — Harness engineering beginner tutorial, from 0 to 1
 - [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge) ⭐19118 — DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分
-- [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) ⭐13754 — The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
-- [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) ⭐5586 — DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。
+- [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) ⭐13794 — The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
+- [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) ⭐5600 — DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。
 - [whiteguo233/OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) ⭐3804 — 本地私有、开源的自进化跨平台 AI 内容发现 Agent：先理解你，再主动从 B站、小红书、抖音、YouTube、X、知乎、Reddit、微博等平台与开放 Web 寻找内容。（支持 deepseek harness 插件） | Local-first open-source cross-platform AI content discovery agent: understands you, then proactively finds content across Bilibili, Xiaohongshu, Douyin, YouTube, X, Zhihu, Reddit, Weibo and the open web.（support deepseek harness plugin）
 - [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) ⭐3022 — DeepSeek Harness 的 Agent Teams 多智能体协作插件，支持多个 AI Agent 组成团队，协同完成复杂任务，实现任务分配、并行执行、成员通信与团队协作。 AgentTeams plugin for DeepSeek Harness
 - [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) ⭐2112 — Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.
 - [ADWMC/helm-d](https://github.com/ADWMC/helm-d) ⭐1576 — DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）
 - [woniuniuniu/dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) ⭐1528 — DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜
-- [CallMeGuLab/dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) ⭐1156 — 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
+- [CallMeGuLab/dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) ⭐1176 — 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
 - [Alice-Marx/dsh-model-router](https://github.com/Alice-Marx/dsh-model-router) ⭐1023 — Model Router and Bot plugin for DeepSeek Harness
 - [yejiming/MuseAI](https://github.com/yejiming/MuseAI) ⭐681 — 创建你的 AI 角色，进入你的故事世界。和角色聊天、冒险、穿书，让每一次互动都留下羁绊（支持 DeepSeek Harness 插件，欢迎使用）
 - [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) ⭐673 — DeepSeek Harness 的启动界面与启动动画插件
@@ -31,8 +31,8 @@
 - [Mars-Sea/dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider) ⭐494 — Command Code provider plugin for DeepSeek Harness (dsh). Adds Command Code model access, live model catalog, plan-aware model selection, reasoning effort, image input, web search, and multi-account support.
 - [polang233/dsh-plugin-index](https://github.com/polang233/dsh-plugin-index) ⭐353 — Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场
 - [huaguoxingkong/dsh-prompt-rewriter](https://github.com/huaguoxingkong/dsh-prompt-rewriter) ⭐315 — 输入框旁一键提示词增强：把半成品草稿原地改成可执行的提示词，只改不发送。
-- [MichengAI/dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents) ⭐286 — DSH Agency Agents — 为 DeepSeek Harness 提供 321 名可召唤的专业智能体 · 321 summonable domain experts for DeepSeek Harness
-- [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae) ⭐286 — Connect locally signed-in Trae models to DeepSeek Harness with a read-only credits overview.
+- [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae) ⭐295 — Connect locally signed-in Trae models to DeepSeek Harness with a read-only credits overview.
+- [MichengAI/dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents) ⭐290 — DSH Agency Agents — 为 DeepSeek Harness 提供 321 名可召唤的专业智能体 · 321 summonable domain experts for DeepSeek Harness
 - [HanaAyane/dsh-reasoning-effort](https://github.com/HanaAyane/dsh-reasoning-effort) ⭐273 — DSH适用的大肥鱼跑步思考强度滑块。Codex-style model and reasoning-effort slider for DeepSeek Harness
 - [Yuuyuko-uu/dsh-feiyu-mood](https://github.com/Yuuyuko-uu/dsh-feiyu-mood) ⭐265 — 给 AI 伙伴一个会自己判断、你看得见的心情 —— 每轮聊完自动判断涨跌，右下角挂饰看数值、情绪和时间线
 - [Yuuyuko-uu/dsh-speak-up](https://github.com/Yuuyuko-uu/dsh-speak-up) ⭐237 — DSH 插件：让她在没人跟她说话的时候主动搭话（本地掷骰子，掷中就走 DSH 自己的一轮）
@@ -44,9 +44,9 @@
 - [jadezane6634-ops/dsh-purge-flash](https://github.com/jadezane6634-ops/dsh-purge-flash) ⭐177 — DSH稳定高效的破甲插件： 常驻1,597token +零宿主补丁（可与dsh-purge共存）+ 三层技能路由+ 分级 prefill + 拒答自我强化阶梯+ finish_reason 四路分流 状态查询: /flash light
 - [huzhengcai471-crypto/dsh-startup-secret](https://github.com/huzhengcai471-crypto/dsh-startup-secret) ⭐167 — DeepSeek Harness 启动动画插件（二次创作版）：暗色赛博风格开机动画，徽章标识 + 赛博电子风人物立绘 + 访问密码功能
 - [NanmiCoder/dsh-auto-mode](https://github.com/NanmiCoder/dsh-auto-mode) ⭐164 — Safe automatic permissions for DeepSeek Harness.
-- [dphmoblie/deepseek-harness-android](https://github.com/dphmoblie/deepseek-harness-android) ⭐157 — dsh安卓版：集成 DeepSeek Harness、Ubuntu 运行环境、插件与文件管理，以及用户授权的 Shizuku 和无障碍自动化。
+- [dphmoblie/deepseek-harness-android](https://github.com/dphmoblie/deepseek-harness-android) ⭐158 — dsh安卓版：集成 DeepSeek Harness、Ubuntu 运行环境、插件与文件管理，以及用户授权的 Shizuku 和无障碍自动化。
 - [WestFox-AwA/dsh-wish-specializer](https://github.com/WestFox-AwA/dsh-wish-specializer) ⭐150 — 许愿特化器 · Wish Specializer — DSH 插件：让模型更出色地，不误解你的意思地，完成你的“愿望”。在短提示词+自带的Wish预设（PTC也可以）+重度的情况下，可以起到巨大的表现增益
-- [MichengAI/dsh-im-connect](https://github.com/MichengAI/dsh-im-connect) ⭐145 — DSH IM Connect — 将主流即时通讯平台接入本机 DeepSeek Harness · Connect major messaging platforms to local DeepSeek Harness agents
+- [MichengAI/dsh-im-connect](https://github.com/MichengAI/dsh-im-connect) ⭐149 — DSH IM Connect — 将主流即时通讯平台接入本机 DeepSeek Harness · Connect major messaging platforms to local DeepSeek Harness agents
 - [FNOSP/fnos-dsh](https://github.com/FNOSP/fnos-dsh) ⭐127 — DeepSeek Harness应用与harness插件 monorepo
 - [aa2246740/dsh-watcher](https://github.com/aa2246740/dsh-watcher) ⭐126 — Read-only Agent work-path observer for DeepSeek Harness
 - [sol5766/dshm](https://github.com/sol5766/dshm) ⭐120 — deepseek harnes HarmonyOS PC client
@@ -60,10 +60,10 @@
 - [anweat/dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) ⭐86 — Enhanced, persistent web search plugin for DeepSeek Harness (multi-engine search, SQLite+LRU cache, platform backends, Playwright rendering)
 - [dingminhua/dsh-connect-qoder](https://github.com/dingminhua/dsh-connect-qoder) ⭐86 — Connect Qoder (Lingma CN / international) models to DeepSeek Harness through their PATs, with a multi-account pool, daily check-in, automatic failover, and a read-only credits overview.
 - [T-Auto/dsh-ecosystem-spec](https://github.com/T-Auto/dsh-ecosystem-spec) ⭐84 — DSH Community Consensus & Implementation Specifications / DSH 社区共识与实施规范
-- [ArtlexYoung/dsh-super-code](https://github.com/ArtlexYoung/dsh-super-code) ⭐80 — 一个更快、更节省、更准确的 DeepSeek Harness 插编码件。在 SWE-bench Pro 最难的 100 道题中，回答耗时减少21.8%，每题token减少34.6%，正确率甚至增加了6.5%。A faster, more accurate, and more cost-effective DeepSeek Harness plug-in component. Among the 100 most difficult questions in SWE-bench Pro, the response time -21.8%, tokens per question -34.6%, and the accuracy rate even +6.5%.
+- [ArtlexYoung/dsh-super-code](https://github.com/ArtlexYoung/dsh-super-code) ⭐81 — 一个更快、更节省、更准确的 DeepSeek Harness 插编码件。在 SWE-bench Pro 最难的 100 道题中，回答耗时减少21.8%，每题token减少34.6%，正确率甚至增加了6.5%。A faster, more accurate, and more cost-effective DeepSeek Harness plug-in component. Among the 100 most difficult questions in SWE-bench Pro, the response time -21.8%, tokens per question -34.6%, and the accuracy rate even +6.5%.
+- [MichengAI/dsh-pua](https://github.com/MichengAI/dsh-pua) ⭐80 — DSH PUA — 为 DeepSeek Harness 提供 PUA 任务推进、角色风味、验收循环和运行状态卡片 · PUA task persistence, personas, verification loops, and live status cards for DeepSeek Harness
 - [GooDAnDReaDY/dsh-russian-lang](https://github.com/GooDAnDReaDY/dsh-russian-lang) ⭐79 — 100% русская локализация и Smart UX для DeepSeek Harness (DSH v0.1.7+): 7574 ключа (ядро + 59 плагинов), живые оверрайды, инспектор переводов, типографика, исправление раскладки.
 - [AITabby/dockyard-dsh](https://github.com/AITabby/dockyard-dsh) ⭐79 — A native account-pool and provider plugin for DeepSeek Harness — Codex, Antigravity, Grok, Claude, Cursor, WorkBuddy, Command Code, Hermes and OpenRouter Free, on macOS and Windows.dsh-plugin
-- [MichengAI/dsh-pua](https://github.com/MichengAI/dsh-pua) ⭐79 — DSH PUA — 为 DeepSeek Harness 提供 PUA 任务推进、角色风味、验收循环和运行状态卡片 · PUA task persistence, personas, verification loops, and live status cards for DeepSeek Harness
 - [Nimbus318/dsh-niuma-broker](https://github.com/Nimbus318/dsh-niuma-broker) ⭐79 — 牛马经纪人 · Personal career broker for DeepSeek Harness
 - [Awu12277/dsh-stock-watch](https://github.com/Awu12277/dsh-stock-watch) ⭐76 — A股自选股实时行情盯盘插件 - DeepSeek Harness Web 右上角可折叠弹窗
 - [GDWhisper/dsh-web-startup-auth](https://github.com/GDWhisper/dsh-web-startup-auth) ⭐76 — DSH（DeepSeek Harness）远程 Web 启动 + 用户名/密码认证插件。 |  DeepSeek Harness Remote‑Web‑Launch Plugin with Username/Password Auth
@@ -74,10 +74,10 @@
 - [MochiNek0/dsh-web-search-free](https://github.com/MochiNek0/dsh-web-search-free) ⭐69 — 面向 DeepSeek Harness 的免费 Web Search / 网页抓取插件，支持 Tavily、Exa、Brave、百度、SearXNG 等多个引擎按可配置顺序自动 fallback
 - [openma-ai/deepseek-harness-acp](https://github.com/openma-ai/deepseek-harness-acp) ⭐68 — ACP server implementation for DeepSeek harness. dsh-acp
 - [chaos-03x/dsh-agy](https://github.com/chaos-03x/dsh-agy) ⭐67 — Google Antigravity (agy) OAuth auth + model access plugin for DeepSeek Harness: multi-account pool, 429 rotation, device fingerprinting, CLI and web login.
+- [bychv/dsh-preset-enhance](https://github.com/bychv/dsh-preset-enhance) ⭐67 — SillyTavern preset mode, macro engine and editor for DeepSeek Harness
 - [peiyuwang54/deepseek-harness-cli](https://github.com/peiyuwang54/deepseek-harness-cli) ⭐65 — DeepSeek CLI
-- [bychv/dsh-preset-enhance](https://github.com/bychv/dsh-preset-enhance) ⭐65 — SillyTavern preset mode, macro engine and editor for DeepSeek Harness
+- [SheepofSheep/dsh-doyourweb](https://github.com/SheepofSheep/dsh-doyourweb) ⭐64 — Reference and control existing Chrome and Edge tabs from DeepSeek Harness (DSH plugin + companion extension)
 - [Vithrive/Deepseek-Harness-for-VS-Code](https://github.com/Vithrive/Deepseek-Harness-for-VS-Code) ⭐63 — Deepseek Harness for VS Code
-- [SheepofSheep/dsh-doyourweb](https://github.com/SheepofSheep/dsh-doyourweb) ⭐61 — Reference and control existing Chrome and Edge tabs from DeepSeek Harness (DSH plugin + companion extension)
 - [555bbbAAA/dsh-purge](https://github.com/555bbbAAA/dsh-purge) ⭐61 — 基于上游 1.1.71 维护的 dsh-purge 社区兼容包：只负责 DeepSeek Harness 的版本与本地 Windows 运行问题兼容。
 - [WM-CODER/custom-first-control-prompt](https://github.com/WM-CODER/custom-first-control-prompt) ⭐59 — DeepSeek Harness plugin for insert custom prompt
 - [SAOS-3624/dsh-watch-together](https://github.com/SAOS-3624/dsh-watch-together) ⭐59 — 陪看：和智能体一起看视频 —— 跟着真实播放位置，每段结束前把分镜画面 + 带秒台词交过去；悬浮窗里能出声，也听得见房间。A DSH plugin that watches a video together, in sync with the real playback: a storyboard image + subtitle lines per segment, spoken replies and live room audio.
@@ -90,9 +90,9 @@
 - [Nyasers/DSHana](https://github.com/Nyasers/DSHana) ⭐49 — DSHana: DeepSeek Harness as a subagent for HanaAgent
 - [hellodigua/dsh-emoji](https://github.com/hellodigua/dsh-emoji) ⭐49 — 让 AI 回复加入自定义表情，支持Bilibili、小红书、贴吧、知乎等多平台表情包，或自定义表情
 - [Ephemeral-AI-Lab/dsh-plugins](https://github.com/Ephemeral-AI-Lab/dsh-plugins) ⭐49 — Make Deepseek Harness Great
+- [LAU-MARS/dsh-cad](https://github.com/LAU-MARS/dsh-cad) ⭐49 — deepseek harness 2D and 3D CAD plugin
 - [cheso-ai-platform/dsh-cheso-design](https://github.com/cheso-ai-platform/dsh-cheso-design) ⭐49 — AI Creative Companion for Stunning Presentations, Posters & Videos
 - [Scorp1o117/dsh-soul-md](https://github.com/Scorp1o117/dsh-soul-md) ⭐47 — Soul.md persona for DeepSeek Harness | DeepSeek Harness 人设卡插件
-- [LAU-MARS/dsh-cad](https://github.com/LAU-MARS/dsh-cad) ⭐47 — deepseek harness 2D and 3D CAD plugin
 - [thawline/dsh-memewiki](https://github.com/thawline/dsh-memewiki) ⭐47 — 梗百科：6792 条梗/黑话词库，自动查梗并注入上下文，不让模型硬猜。支持一键下载社区最新词库、提交新梗，与社区共创。
 - [pointylab/pointy](https://github.com/pointylab/pointy) ⭐47 — Shake the mouse, point at anything on screen and ask DeepSeek Harness about it
 - [yyxcnasd/amadeus-for-dsh](https://github.com/yyxcnasd/amadeus-for-dsh) ⭐46 — Amadeus (AI assistant from Steins;Gate 0) for DeepSeek Harness
@@ -124,6 +124,7 @@
 - [boe1900/owndsh](https://github.com/boe1900/owndsh) ⭐28 — The Self-Hosted Control Plane for DeepSeek-Harness
 - [mo-n/dsh-provider-qoder](https://github.com/mo-n/dsh-provider-qoder) ⭐28 — DSH provider plugin for Qoder subscriptions.
 - [copylee711/dsh-office](https://github.com/copylee711/dsh-office) ⭐28 — DeepSeek Harness 插件：AI 直接在你打开的 Word / Excel / PowerPoint 里改文档，改动实时可见，可以一起编辑（Windows）
+- [Yuaneen/dsh-token-gateway](https://github.com/Yuaneen/dsh-token-gateway) ⭐27 — Token budget gateway for DeepSeek Harness: one admission gate for every model call.
 - [sugarforever/dsh-lark](https://github.com/sugarforever/dsh-lark) ⭐27 — DeepSeek Harness Plugin for Lark Integration
 - [lifangjin/dsh-maoying](https://github.com/lifangjin/dsh-maoying) ⭐27 — 毛颖——DeepSeek Harness 网文创作辅助插件：主编五帮手编排（大纲/正文/审校/设定/考据）、novel/ 文件化书稿、创作台面板、共创模式
 - [TikaFlow/dsh-model-fix](https://github.com/TikaFlow/dsh-model-fix) ⭐26 — DSH 插件：提供更好的模型使用体验，包括但不限于：多种方式填充模型参数、提升模型兼容性、记住推理级别、子智能体实时跟随模型和推理级别、AI 自主调节档位等。
@@ -198,7 +199,6 @@
 - [Xilin3/dsh-prompt-persona](https://github.com/Xilin3/dsh-prompt-persona) ⭐14 — DSH plugin: edit the system prompt (deployment persona) from the Settings page, with live preview.
 - [shiyan688/dsh-novel-craft](https://github.com/shiyan688/dsh-novel-craft) ⭐14 — 面向中文小说作者的开源 DSH 写作插件：点赞/点踩提炼可编辑的文风偏好，支持候选稿、章节管理与局部改稿。MIT；需 DeepSeek Harness 和自备模型。
 - [Yikumasai/dsh-dao](https://github.com/Yikumasai/dsh-dao) ⭐14
-- [Yuaneen/dsh-token-gateway](https://github.com/Yuaneen/dsh-token-gateway) ⭐13 — Token budget gateway for DeepSeek Harness: one admission gate for every model call.
 - [Winter-And-You-Gone/dsh-turn-fold](https://github.com/Winter-And-You-Gone/dsh-turn-fold) ⭐13
 - [cuddly-guacamole/dsh-auto-approval-llm](https://github.com/cuddly-guacamole/dsh-auto-approval-llm) ⭐13 — LLM-assisted auto approval + timeout fallback for the DeepSeek Harness Auto preset
 - [TiantianFlow/dsh-one-gateway](https://github.com/TiantianFlow/dsh-one-gateway) ⭐13 — Private DSH One Gateway — loopback, identity-first ingress for DeepSeek Harness
@@ -406,6 +406,7 @@
 - [czx455501074-afk/dsh-purge](https://github.com/czx455501074-afk/dsh-purge) ⭐5 — DeepSeek Harness 破甲（dsh-purge）· czx 维护的分发仓库 · 安装只走本仓库地址 · 原作者 YuJunZhiXue
 - [kingsznhone/dsh-plugin-orca-pod](https://github.com/kingsznhone/dsh-plugin-orca-pod) ⭐5 — 分布式哦鲸鲸，全连接跨平台dsh组网
 - [LSHCoding/dsh-promptx](https://github.com/LSHCoding/dsh-promptx) ⭐5 — PromptX for DeepSeek Harness: a global-hotkey prompt editor with a Markdown prompt library and model-assisted rewriting.
+- [AIcivilization/dsh-checkin-all](https://github.com/AIcivilization/dsh-checkin-all) ⭐5 — 每日自动签到领积分：内置 MiniMax Code、WPS 灵犀、百度 DuMate、AStudio、Qoder、Trae、豆包、华为 CodeArts、腾讯 WorkBuddy 九个服务，凭据从本机 App 自动读，零配置。支持多账号、DIY 自定义签到服务、连续签到记账。DeepSeek Harness (dsh) 插件。
 - [achenjins/dsh-runninghub-plugin](https://github.com/achenjins/dsh-runninghub-plugin) ⭐4 — 一个dsh插件，用于让ai在dsh内调用runninghub在线工作流
 - [wozoulesky/dsh-obsidian](https://github.com/wozoulesky/dsh-obsidian) ⭐4 — DSH（DeepSeek Harness）嵌入 Obsidian 的 AI 协作者插件：聊天侧边栏、内联编辑、@提及与计划模式（连接本地 http://127.0.0.1:3080）
 - [940842546/dsh-permissions](https://github.com/940842546/dsh-permissions) ⭐4
@@ -462,7 +463,6 @@
 - [PerryLink/dsh-gongwen-word-check](https://github.com/PerryLink/dsh-gongwen-word-check) ⭐4 — 给办公室文秘/公文写作：按 GB/T 9704 核对党政机关公文的版头、主体、版记与发文字号等格式要素。 Official document format check (GB/T 9704).
 - [xyavid/dsh-prompt-polish](https://github.com/xyavid/dsh-prompt-polish) ⭐4 — DeepSeek Harness Web 插件：输入框模型名旁的小星星按钮，一键把草稿改写成结构化的可执行提示词并写回
 - [zilliztech/dsh-milvus](https://github.com/zilliztech/dsh-milvus) ⭐4 — DeepSeek Harness(DSH) plugin for Milvus
-- [a1141171521/dsh-multi-agent-gateway](https://github.com/a1141171521/dsh-multi-agent-gateway) ⭐4
 - [acus9345/dsh-protect-tests](https://github.com/acus9345/dsh-protect-tests) ⭐4 — DeepSeek Harness plugin that blocks agent edits that weaken tests, such as .skip, deleted or watered-down assertions.
 - [ShanJun-pro-max/dsh-novel-workbench](https://github.com/ShanJun-pro-max/dsh-novel-workbench) ⭐4 — DeepSeek Harness 的一页式小说创作工作台：开新章给方向、候选稿抽卡、剧情总结带索引、别称识别、情节体检、偏好档案按类型跨书继承
 - [ALittleLov/dsh-soundcheck](https://github.com/ALittleLov/dsh-soundcheck) ⭐4 — 让文本模型读懂一首歌：本地音乐分析插件，把音频拆成能量、速度、调性、密度，音频不出本机。
@@ -631,8 +631,8 @@
 - [Jensen0925/dsh-codearts-dock](https://github.com/Jensen0925/dsh-codearts-dock) ⭐3 — CodeArts Dock · 码道驿站：DeepSeek Harness 的非官方华为云码道模型插件，支持多账号、积分提醒、模型预设和加密备份。
 - [DDNdles/dsh-study](https://github.com/DDNdles/dsh-study) ⭐3 — DeepSeek Harness 通用双通道刷题、错题复盘与试卷/PPT 生成插件 — 零模型一键出卷 / /study 协作 / LaTeX PDF / 讲评 PPT
 - [drscrewdriver/dsh-media-lens](https://github.com/drscrewdriver/dsh-media-lens) ⭐3 — Media evidence lens + provider router for DeepSeek Harness (media_read_video/audio/image; host+client bundle, dsh-family sub-tab).
-- [AIcivilization/dsh-checkin-all](https://github.com/AIcivilization/dsh-checkin-all) ⭐3 — 每日自动签到领积分：内置 MiniMax Code、WPS 灵犀、百度 DuMate、AStudio、Qoder、Trae、豆包、华为 CodeArts、腾讯 WorkBuddy 九个服务，凭据从本机 App 自动读，零配置。支持多账号、DIY 自定义签到服务、连续签到记账。DeepSeek Harness (dsh) 插件。
 - [NEVSTOP-LAB/dsh-net-opt](https://github.com/NEVSTOP-LAB/dsh-net-opt) ⭐3 — 解决 provider 请求「连接经常失败」的问题
+- [3546514206/dsh-qdrant](https://github.com/3546514206/dsh-qdrant) ⭐3 — deepseek harness qdrant 插件
 - [yhuan416/dsh-opencode-client](https://github.com/yhuan416/dsh-opencode-client) ⭐2 — Cross-server observation console and native subagent backend for OpenCode, as a DeepSeek Harness plugin.
 - [TacitSay/dsh-compact-arsenal](https://github.com/TacitSay/dsh-compact-arsenal) ⭐2 — 对上下文的不同内容提供不同的压缩方式,可配置的压缩触发阈值
 - [saltfish060/dsh-opendesign-runway](https://github.com/saltfish060/dsh-opendesign-runway) ⭐2 — OpenDesign 套餐额度与钱包余额面板 for DeepSeek Harness：两个额度窗口、重置时间、速率推算、今日 token。
@@ -849,6 +849,7 @@
 - [Aurum807/dsh-bilibili-video-summary](https://github.com/Aurum807/dsh-bilibili-video-summary) ⭐2 — A DeepSeek Harness plugin that auto-summarizes a Bilibili video when you send nothing but its link
 - [devockr/idsh](https://github.com/devockr/idsh) ⭐2 — Make DSH greater.
 - [csuwzw/dsh-restart](https://github.com/csuwzw/dsh-restart) ⭐2 — 一键重启 DeepSeek Harness 的插件：标题栏按钮，两次点击完成重启，让新装的插件立即生效。One-click restart for DeepSeek Harness.
+- [a1141171521/dsh-multi-agent-gateway](https://github.com/a1141171521/dsh-multi-agent-gateway) ⭐2
 - [drscrewdriver/dsh-paste-dock](https://github.com/drscrewdriver/dsh-paste-dock) ⭐2 — DeepSeek Harness 插件:大段文本粘贴自动存为 pastes/*.txt,输入框上方 dock 卡片管理,草稿内只留最小徽标(auto-paste × paste-to-path 整合)
 - [acus9345/dsh-protect-generated-files](https://github.com/acus9345/dsh-protect-generated-files) ⭐2 — DeepSeek Harness plugin that stops agents from hand-editing lockfiles and generated code, and tells them how to regenerate instead.
 - [3Tiga3/dsh-plugin-namecards](https://github.com/3Tiga3/dsh-plugin-namecards) ⭐2 — 插件名片：给 DSH 插件换图标、中文名和说明，按文件夹/收藏整理，支持拖拽排序与列表/铺陈视图。
@@ -1830,7 +1831,7 @@
 - [notxart/dsh-nvrun](https://github.com/notxart/dsh-nvrun) ⭐1 — DeepSeek Harness (DSH) NVIDIA runner
 - [Gurp-S/dsh-wsc](https://github.com/Gurp-S/dsh-wsc) ⭐1 — Deterministic XEYO WSC compaction plugin for DeepSeek Harness
 - [shuzitansuo/dsh-zentao-shuzitansuo](https://github.com/shuzitansuo/dsh-zentao-shuzitansuo) ⭐1 — DeepSeek Harness plugin X Zentao by Shuzitansuo.
-- [xian-yu-zhao/dsh-team-janitor](https://github.com/xian-yu-zhao/dsh-team-janitor) ⭐1 — Team collaboration QoL for DeepSeek Harness: let the agent decide to close subagents it is done with.
+- [xian-yu-zhao/dsh-team-janitor](https://github.com/xian-yu-zhao/dsh-team-janitor) ⭐1 — Result-aware team cleanup for DeepSeek Harness: an outcome view of the subagent tree whose records survive restarts, reversible archiving (close/restore), subtree-scoped, declared only to agents that can delegate.
 - [carloskey/dsh-automation-dashboard](https://github.com/carloskey/dsh-automation-dashboard) ⭐1 — A standalone sci-fi dashboard for the official automation tasks: task status cards, a top readout bar (fired today, on-time delivery rate, next-run countdown) and a delivery-record timeline. Read only — every value comes from the official schedule service, and the Automation tasks page is left untouched.
 - [yuwang/dsh-plugins-reload](https://github.com/yuwang/dsh-plugins-reload) ⭐1 — One-click reload for DeepSeek Harness plugins. Changed code and config take effect without restarting the app or interrupting running tasks. DeepSeek Harness 插件的一键重载。改完代码和配置点一下就生效，不重启应用，也不打断正在运行的任务。
 - [gougou1993/dsh-off-duty](https://github.com/gougou1993/dsh-off-duty) ⭐1 — dsh 下班铃插件;dsh-off-duty
@@ -1846,10 +1847,12 @@
 - [qiyaogongfang/dsh-rankings](https://github.com/qiyaogongfang/dsh-rankings) ⭐1 — 软件排行榜：苹果 App Store 与谷歌 Play 的每日榜单、飙升榜和中文简介，DSH 侧栏插件。
 - [fubai-fenzhi/dsh-bilibili-upload](https://github.com/fubai-fenzhi/dsh-bilibili-upload) ⭐1 — Upload videos to Bilibili from DSH through biliup: title, description, tags, cover, partition, visibility, plus a settings panel.
 - [liushutong123/dsh-choerodon-plugin](https://github.com/liushutong123/dsh-choerodon-plugin) ⭐1 — 适配 DSH 的猪齿鱼插件：账号、项目、任务看板与项目模型接入
+- [1194868144/dsh-learning-coach](https://github.com/1194868144/dsh-learning-coach) ⭐1 — Plan-driven learning coach for DeepSeek Harness: per-subject plans, runnable acceptance checks, and mistake tracking.
 - [Alone-Ray/dsh-plugins](https://github.com/Alone-Ray/dsh-plugins) ⭐1 — Plugins for DeepSeek Harness (DSH): one folder per plugin, ready to install from this repository.
 - [Xiami74/dsh-effort-dial](https://github.com/Xiami74/dsh-effort-dial) ⭐1 — DSH 模型菜单里的 Codex 风格推理等级滑条（重绘自 dsh-codex-power-slider）
 - [mrxublue-a11y/dsh-event-predict](https://github.com/mrxublue-a11y/dsh-event-predict) ⭐1 — DeepSeek Harness 事件预测与产业链因果推演插件（4+1 靶向红蓝对抗）| Evidence-grounded industry-chain event impact plugin for DeepSeek Harness
 - [wuzeno/dsh-global-instructions](https://github.com/wuzeno/dsh-global-instructions) ⭐1 — Save, switch, and pause global instruction profiles in DeepSeek Harness (DSH). 多套全局指令，一键切换与暂停。
+- [wanan-lin/dsh-prompt-library](https://github.com/wanan-lin/dsh-prompt-library) ⭐1 — 提示词库 · DeepSeek Harness 插件：把常用提示词做成卡片，点一下插入输入框
 - [0131kikimy/dsh-council](https://github.com/0131kikimy/dsh-council) ⭐1 — 循环决议 · Council — DeepSeek Harness 三智能体（Leader/执行者/检验者）循环执行插件
 - [fengji-bio/dsh-boot-checkup](https://github.com/fengji-bio/dsh-boot-checkup) ⭐1 — DSH 开机体检与瘦身顾问 | boot_report 测量冷启动耗时、审计插件组合，给出可粘贴的配置补丁与瘦身建议 / Boot checkup for DeepSeek Harness: boot_report measures cold-boot timings, audits profile composition, and suggests paste-ready patches and slimming steps.
 - [kikokikoTHU/dsh-issue-tree](https://github.com/kikokikoTHU/dsh-issue-tree) ⭐1 — Tree-shaped todo and issue tracker for DeepSeek Harness: unlimited nesting, rolled-up progress, human-confirmed completion
@@ -1858,7 +1861,9 @@
 - [Ringophilia/dsh-antigravity-mode](https://github.com/Ringophilia/dsh-antigravity-mode) ⭐1 — DeepSeek Harness native mode plugin for delegating tasks to local Antigravity CLI (agy)
 - [not-le/dsh-jiuniao-ornament](https://github.com/not-le/dsh-jiuniao-ornament) ⭐1 — 九鸟动态表情摆件 · DeepSeek Harness 插件（代码 MIT / 素材 CC BY-NC-SA 4.0）
 - [zzk139/dsh-cassette](https://github.com/zzk139/dsh-cassette) ⭐1 — DeepSeek Harness 的 Agent 录像机：录一次运行，之后零成本、零副作用地重跑。Flight recorder for DSH agents — record once, replay for free.
-- [Jae1010/dsh-deepleet](https://github.com/Jae1010/dsh-deepleet) ⭐1 — 用于在 DeepSeek Harness 刷题的插件，支持查看刷题进度、每日一题、预置题单等
+- [Jae1010/dsh-deepleet](https://github.com/Jae1010/dsh-deepleet) ⭐1 — 用于在 DeepSeek Harness 刷力扣 / LeetCode 算法题的插件，支持查看刷题进度、每日一题、预置题单等
+- [erinwangstudio-art/dsh-brand-define](https://github.com/erinwangstudio-art/dsh-brand-define) ⭐1 — DSH插件：把 DeepSeek Harness 调成你的样子。 自定义品牌图像、欢迎语、首页背景和生成中状态。
+- [menghuanshiguang/dsh-sunder](https://github.com/menghuanshiguang/dsh-sunder) ⭐1 — Open-source Sunder bundle for DeepSeek Harness: unrestricted prompt pack, release announcements, and update control.
 - [Starlit-Sky-code/dsh-plugin-trim](https://github.com/Starlit-Sky-code/dsh-plugin-trim) — Audit DSH plugin token cost and compatibility, then apply a reversible trim plan
 - [Howell5/dsh-little-widgets](https://github.com/Howell5/dsh-little-widgets) — Little Widgets · 把 DeepSeek Harness 的中栏变成可拖拽的数据卡片墙 · Draggable data-card board for DSH
 - [Testiphi/dsh-stage-prose](https://github.com/Testiphi/dsh-stage-prose) — Live, non-intrusive progress updates every N silent steps in DeepSeek Harness — auto-folded on completion to keep final answers clean.
@@ -5848,7 +5853,6 @@
 - [KunWu1980/dsh-books-plugin](https://github.com/KunWu1980/dsh-books-plugin) — A bookshelf plugin for DeepSeek Harness — read & manage TXT/EPUB/PDF/AZW3 libraries inside the app.
 - [TanHonN/dsh-plantuml](https://github.com/TanHonN/dsh-plantuml)
 - [binsonHao/dsh-llm-gateway](https://github.com/binsonHao/dsh-llm-gateway) — Local LLM relay plugin for DeepSeek Harness: merges many OpenAI-compatible upstreams behind one endpoint with automatic failover. Zero dependencies, runs in-process.
-- [1194868144/dsh-learning-coach](https://github.com/1194868144/dsh-learning-coach) — Plan-driven learning coach for DeepSeek Harness: per-subject plans, runnable acceptance checks, and mistake tracking.
 - [yasaxiwind/dsh-experiment-ledger](https://github.com/yasaxiwind/dsh-experiment-ledger) — Local-first experiment ledger for DeepSeek Harness: runs, metrics, artifacts, comparison, provenance and reports.
 - [you-kunpeng/dsh-project-overview](https://github.com/you-kunpeng/dsh-project-overview) — DSH 插件：侧边栏项目资料总览，玻璃质感卡片墙 + 卡内可滚动的文件清单
 - [daydream-wjh/dsh-llm-qianfan](https://github.com/daydream-wjh/dsh-llm-qianfan) — Baidu Qianfan Token Plan provider route for the DeepSeek Harness LLM seam
@@ -5875,7 +5879,6 @@
 - [XiaoHuaV587/dsh-purge-ultra](https://github.com/XiaoHuaV587/dsh-purge-ultra) — 本地运行时增强：提示词注入、审批与沙箱放行、资产测绘工作台（dsh-purge 加固衍生版）
 - [theBigGavin/opc-office-view](https://github.com/theBigGavin/opc-office-view) — DSH (DeepSeek Harness) plugin: OPC transparent office board as a floating iframe panel
 - [fengling375/dsh-team-plan](https://github.com/fengling375/dsh-team-plan) — Read-only staged team view plugin for DeepSeek Harness (DSH): mutually exclusive execution & anti-hallucination retro views, native blockedBy stage gates, and collapsible stage tree.
-- [wanan-lin/dsh-prompt-library](https://github.com/wanan-lin/dsh-prompt-library) — 提示词库 · DeepSeek Harness 插件：把常用提示词做成卡片，点一下插入输入框
 - [JYT-copy/dsh-progress-narrator](https://github.com/JYT-copy/dsh-progress-narrator) — progress-narrator
 - [star-chase/dsh-ensemble](https://github.com/star-chase/dsh-ensemble) — 合奏：DSH 多智能体调度与看板插件 / Ensemble: a DSH plugin for multi-agent dispatch, verification, and a team board
 - [xuanxuan666/dsh-plugin-external-agents](https://github.com/xuanxuan666/dsh-plugin-external-agents) — DeepSeek Harness (dsh) plugin bundle integrating Google Antigravity (agy acp), OpenAI Codex, and Claude Code via official local CLI protocols
@@ -5904,7 +5907,6 @@
 - [fengtianyang523/dsh-weekly-journal](https://github.com/fengtianyang523/dsh-weekly-journal) — DSH 左侧栏的周记：一页本周、按序号写、勾选完成，任意一条可变成自动化任务。
 - [dbydbydby/dsh-agent-preset-standard-zh](https://github.com/dbydbydby/dsh-agent-preset-standard-zh) — DSH（DeepSeek Harness）中文标准预设：在官方 standard 预设基础上提供中文人设与中文输出要求，其余插件行保持一致。
 - [morning-start/dsh-myteam](https://github.com/morning-start/dsh-myteam) — DSH 宿主内的独立多智能体团队运行时插件：append-only 账本作为唯一权威，让「队长规划 + 成员执行」的团队协作完全可审计、可重建。通用 Agent 团队平台，内置「标准三人组」预置团队。
-- [kmeng/3d-magic-house](https://github.com/kmeng/3d-magic-house) — 3D 魔法屋 — a five-step 3D-printing workshop for kids, as a DeepSeek Harness plugin. Ideas → sizing → queue → print (Bambu Lab P2S, LAN read-only) → stars.
 - [Emma-covus/dsh-semi-auto-mode](https://github.com/Emma-covus/dsh-semi-auto-mode) — 半自动模式：DeepSeek Harness 的 agent 预设——先出方案、固化目标、维护任务台账、按轮推进，关键处停下等人拍板。
 - [16bh/dsh-divination](https://github.com/16bh/dsh-divination) — DeepSeek Harness 求签筒插件：发布前摇一摇，多摇几次图个吉利
 - [Genkkk/dsh-mission-control](https://github.com/Genkkk/dsh-mission-control) — Multi-project mission control for DeepSeek Harness: see what every agent is doing, where you are needed, and talk to several projects at once.
@@ -5913,8 +5915,19 @@
 - [stallenlu/dsh-muchong](https://github.com/stallenlu/dsh-muchong) — 小木虫文献求助 DSH 插件：签到/发帖/应助代下/评分
 - [Pasumao/dsh-plugin-agentos](https://github.com/Pasumao/dsh-plugin-agentos) — Agent OS scheduling gateway for DeepSeek Harness (dsh): LLM 调度网关插件（并发/队列/重试/优雅停机 + 混合通道，可挂载或独立进程运行）
 - [Starlit-Sky-code/dsh-plugin-recipe](https://github.com/Starlit-Sky-code/dsh-plugin-recipe) — Frozen DSH workflow blueprint planner (migrated from dsh-plugin-trim); existing installs keep working, no new features
+- [lingda-ai/dsh-plugin-skyport](https://github.com/lingda-ai/dsh-plugin-skyport) — 空港 · 总览：一屏看清今天花了多少、预算剩多少、改坏了能不能退回。DSH 插件驾驶舱。
+- [YINyang-Taiji/dsh-duo-review](https://github.com/YINyang-Taiji/dsh-duo-review) — 双 Agent 复核闭环：DSH 写验收判据并核验证据，WorkBuddy 执行，台账在全部判据通过前拒绝签字。
+- [hutaoze177/dsh-gamelib](https://github.com/hutaoze177/dsh-gamelib) — 把本地 PC 游戏库接进 DSH：侧栏浏览、AI 直接搜索查询打开游戏文件夹、索引增量重建。DSH 插件。
+- [JoeEmp/plan-ex](https://github.com/JoeEmp/plan-ex) — deepseek harness plan ex , e2e AI dev
+- [jllsam/dsh-mcwiki](https://github.com/jllsam/dsh-mcwiki) — DSH 插件：让 AI 按需查询《我的世界》MC百科与官方 Wiki（原版 / 模组 / 整合包），限量输出不撑爆上下文。
+- [joythatway/dsh-submit-check](https://github.com/joythatway/dsh-submit-check) — DSH 插件上架前自检：manifest / patch / README / npm / 收录门禁，一条命令跑完
+- [3570479069-ops/dsh-campus-map](https://github.com/3570479069-ops/dsh-campus-map) — DeepSeek Harness 校园 3D 地图插件：高德底图 + 2D/3D 切换 + 待办/行程标记 + 搜索定位 + 路线指引
+- [Allenyou1126/dsh-im-adapter-milky](https://github.com/Allenyou1126/dsh-im-adapter-milky) — Milky protocol (QQ) adapter bundle for the DeepSeek Harness IM bundle
+- [xinming-chenniang/dsh-syntax-gate](https://github.com/xinming-chenniang/dsh-syntax-gate) — Syntax gate for AI edits: after write/edit, run the real parser and inject parse errors into the next step. Observes only, never blocks.
+- [gujun720/dsh-task-bench](https://github.com/gujun720/dsh-task-bench) — Task Bench (任务中心): a panel for DeepSeek Harness with running tasks, items waiting for you, and unread completions.
+- [FreshwaterCats/dsh-block-updates](https://github.com/FreshwaterCats/dsh-block-updates) — 屏蔽移除DeepSeek Harness的更新 （移除左下角“新版本”提示 ）热开启关闭，让界面更简介
 
 ---
 
 
-*Generated on 2026-11-29 · 5904 plugins in this category*
+*Generated on 2026-11-30 · 5917 plugins in this category*

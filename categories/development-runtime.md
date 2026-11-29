@@ -4,12 +4,12 @@
 > Plugin managers, SDKs, CLIs, desktop wrappers, and developer tooling.
 
 
-**96 plugins**
+**98 plugins**
 
 
 ---
 
-- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) ⭐365 — SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.
+- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) ⭐370 — SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.
 - [lxj5820/dsh-boot-animation](https://github.com/lxj5820/dsh-boot-animation) ⭐339 — DSH plugin: replaces the kernel boot page with a full-window video clip, then dissolves into the app. 中文说明见 MANUAL.md
 - [multica-ai/dsh-multica-runtime](https://github.com/multica-ai/dsh-multica-runtime) ⭐71 — Support dsh runtime on Multica.
 - [wzxaaaa/dsh-w-plugin-ecosystem](https://github.com/wzxaaaa/dsh-w-plugin-ecosystem) ⭐21 — 为dsh专属打造的贴近原生的自定义插件生态，支持插件可配置，独立协议，热拔插
@@ -30,6 +30,7 @@
 - [liyuhan7/dsh-phone-mirror](https://github.com/liyuhan7/dsh-phone-mirror) ⭐3 — 把安卓设备与 iPhone 投到 DSH 右侧栏并反控：scrcpy + CoreDevice
 - [omdsh-dev/dsh-sandbox-micro](https://github.com/omdsh-dev/dsh-sandbox-micro) ⭐2
 - [AtWhuhu/dsh-devin-cli](https://github.com/AtWhuhu/dsh-devin-cli) ⭐2 — dsh devin cli插件
+- [Ying-Kong/dsh-clinode](https://github.com/Ying-Kong/dsh-clinode) ⭐2
 - [2128627267/dsh-qbetter-config](https://github.com/2128627267/dsh-qbetter-config) ⭐1
 - [showlibia/dsh-plugin-installer](https://github.com/showlibia/dsh-plugin-installer) ⭐1
 - [q2316367743/dsh-plugin-manager](https://github.com/q2316367743/dsh-plugin-manager) ⭐1 — dsh 插件管理器
@@ -105,8 +106,9 @@
 - [voidwrathhh/dsh-tao-prompt](https://github.com/voidwrathhh/dsh-tao-prompt) — DSH prompt library: tag your prompts, insert them at the caret with one click, and let an agent grow the library through a JSON file.
 - [morning-start/dsh-plugin-creator](https://github.com/morning-start/dsh-plugin-creator) — DSH 插件开发增强：只扩展创造模式，覆盖从起模板到发版的全周期
 - [tunaflsh/dsh-safe-plugin-manager](https://github.com/tunaflsh/dsh-safe-plugin-manager) — dsh-plugin-manager wrapper to install host-changing plugins async-safe
+- [Jinliyun-Hub/dsh-zh-server](https://github.com/Jinliyun-Hub/dsh-zh-server) — Minecraft modpack → server: detects version and loader, classifies mods, manages a removal library, installs the server core and writes launch scripts, server configuration and a report. Pure Node.js, no executable.
 
 ---
 
 
-*Generated on 2026-11-29 · 96 plugins in this category*
+*Generated on 2026-11-30 · 98 plugins in this category*

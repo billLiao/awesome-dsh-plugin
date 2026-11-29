@@ -172,4 +172,4 @@
 ---
 
 
-*Generated on 2026-11-29 · 159 plugins in this category*
+*Generated on 2026-11-30 · 159 plugins in this category*

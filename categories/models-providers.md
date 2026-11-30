@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**162 plugins**
+**163 plugins**
 
 
 ---
@@ -65,6 +65,7 @@
 - [znshmily/dsh-model-value](https://github.com/znshmily/dsh-model-value) ⭐1 — Provide a cost-performance ranking of the models already integrated in DSH.
 - [lsit27/dsh-ad-manage](https://github.com/lsit27/dsh-ad-manage) ⭐1 — DSH 插件：可视化配置 AD/OpenLDAP 域连接，集中管理域用户、计算机、安全组/分发组、组织单元（OU）与组策略（GPO）。
 - [avlcode/avl-delta-dsh](https://github.com/avlcode/avl-delta-dsh) ⭐1 — avl-delta-dsh 是一个基于 AVL Delta 协议的 DSH 插件，支持澜砥模型接入 DSH 并提供统一模型服务；通过 Delta 增量传输减少重复数据传输，有效降低带宽压力，提升模型接入与调用效率。
+- [jj55582498-ship-it/dsh-qwenlike](https://github.com/jj55582498-ship-it/dsh-qwenlike) ⭐1
 - [HB00/dsh-llm-failover](https://github.com/HB00/dsh-llm-failover) — dsh-llm-failover
 - [kingsunb/dsh-model-plus](https://github.com/kingsunb/dsh-model-plus)
 - [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) — Multi-level provider fallback for same-named models (dsh plugin)
@@ -175,4 +176,4 @@
 ---
 
 
-*Generated on 2026-11-30 · 162 plugins in this category*
+*Generated on 2026-12-01 · 163 plugins in this category*

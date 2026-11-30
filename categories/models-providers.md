@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**159 plugins**
+**162 plugins**
 
 
 ---
@@ -64,6 +64,7 @@
 - [AmazarashiEnduerRain/dsh-unread](https://github.com/AmazarashiEnduerRain/dsh-unread) ⭐1 — A DSH plugin, enabling unread signal of Codex style.
 - [znshmily/dsh-model-value](https://github.com/znshmily/dsh-model-value) ⭐1 — Provide a cost-performance ranking of the models already integrated in DSH.
 - [lsit27/dsh-ad-manage](https://github.com/lsit27/dsh-ad-manage) ⭐1 — DSH 插件：可视化配置 AD/OpenLDAP 域连接，集中管理域用户、计算机、安全组/分发组、组织单元（OU）与组策略（GPO）。
+- [avlcode/avl-delta-dsh](https://github.com/avlcode/avl-delta-dsh) ⭐1 — avl-delta-dsh 是一个基于 AVL Delta 协议的 DSH 插件，支持澜砥模型接入 DSH 并提供统一模型服务；通过 Delta 增量传输减少重复数据传输，有效降低带宽压力，提升模型接入与调用效率。
 - [HB00/dsh-llm-failover](https://github.com/HB00/dsh-llm-failover) — dsh-llm-failover
 - [kingsunb/dsh-model-plus](https://github.com/kingsunb/dsh-model-plus)
 - [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) — Multi-level provider fallback for same-named models (dsh plugin)
@@ -168,8 +169,10 @@
 - [wsdzwx2001/dshgo-connect-madao](https://github.com/wsdzwx2001/dshgo-connect-madao) — 把华为云码道（CodeArts Agent）接入 dsh-go：本机 OpenAI 兼容桥 + 原生状态条与面板
 - [Haaland-a/dsh-process-lens](https://github.com/Haaland-a/dsh-process-lens) — 把 AI 每一步干了什么、结果如何，用三行大白话摆在你面前；讲解用插件自己选的模型，只在你要的时候才花调用。
 - [Junfei-Z/dsh-provider-gmi](https://github.com/Junfei-Z/dsh-provider-gmi)
+- [wkylnj/dsh-channel-health](https://github.com/wkylnj/dsh-channel-health) — DSH 原生渠道测活：批量检测存活、首响应、速度、模型指纹与鹈鹕 SVG 动画，支持定期检测。
+- [zhiyecao20070301-netizen/dsh-model-health](https://github.com/zhiyecao20070301-netizen/dsh-model-health) — 模型红绿灯：DSH 侧栏模型健康灯，一眼看清哪些模型能用、哪些在限流倒计时、哪些已经废了。
 
 ---
 
 
-*Generated on 2026-11-30 · 159 plugins in this category*
+*Generated on 2026-11-30 · 162 plugins in this category*

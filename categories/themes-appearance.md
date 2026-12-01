@@ -4,7 +4,7 @@
 > Skins, themes, and appearance customization for DSH.
 
 
-**814 plugins**
+**816 plugins**
 
 
 ---
@@ -823,8 +823,10 @@
 - [feely0208/dsh-image-gallery](https://github.com/feely0208/dsh-image-gallery) — 深鲸图寻：在当前会话里集中看图片（缩略图墙、大图、下载、定位原消息）+ 会话内搜索。只读本机，不联网。
 - [0825bingo-glitch/dsh-hello-pcr](https://github.com/0825bingo-glitch/dsh-hello-pcr) — 「Hello~PCR~」给Deepseek HARNESS 加上公主连结Re!Dive的对话角色、界面主题、会记账的看板娘
 - [qiumingzhi2006-web/dsh-preset-dafeiyu](https://github.com/qiumingzhi2006-web/dsh-preset-dafeiyu) — 大肥鱼 Agent 预设：蓝色鲸鱼娘人设，不对外泄露模型与配置
+- [shkelqiusa-hub/dsh-protocol-theme](https://github.com/shkelqiusa-hub/dsh-protocol-theme)
+- [say007go/dsh-palette](https://github.com/say007go/dsh-palette) — DeepSeek Harness 的轻量配色插件。没有花哨的主题特效，只提供多种多样的界面配色：105 款主题（57 款深色 + 48 款浅色），按经典、高饱和、柔和、复古与暖色分组；在设置页一行切换，自动跟随深色/浅色外观。配色持续更新中。
 
 ---
 
 
-*Generated on 2026-12-01 · 814 plugins in this category*
+*Generated on 2026-12-01 · 816 plugins in this category*

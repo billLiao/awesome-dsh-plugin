@@ -8294,4 +8294,4 @@
 
 
 *Generated on 2026-12-03 · 8280 plugins in this category*
-- [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — Create styled motion videos in DeepSeek Harness from one prompt: 117+ free platform styles, local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline/cloud TTS & music, style distillation, and MP4/Jianying export.
+- [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — Create styled motion videos in DeepSeek Harness from one prompt: 117+ free platform styles ([lovideo.ai](https://lovideo.ai)), local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline/cloud TTS & music, style distillation, and MP4/Jianying export.

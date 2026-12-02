@@ -4,7 +4,7 @@
 > Skins, themes, and appearance customization for DSH.
 
 
-**822 plugins**
+**823 plugins**
 
 
 ---
@@ -831,8 +831,9 @@
 - [shanzhubibi/Dairy-dsh-theme](https://github.com/shanzhubibi/Dairy-dsh-theme) — 一本有小狗陪伴的 DeepSeek Harness 手绘本主题，右侧三枚书签可查找会话、挑贴纸和写便签。
 - [WuCheng-cn/dsh-theme-rhine-lab](https://github.com/WuCheng-cn/dsh-theme-rhine-lab) — 莱茵生命风格的非官方 DSH 主题，带动态 3D ∞ 纸带、磨砂玻璃界面和明暗模式。
 - [xgame1024/dsh-my-whale-ai](https://github.com/xgame1024/dsh-my-whale-ai) — Whale persona preset for DeepSeek Harness — persona library plus persona switching and management tools.
+- [yyywaiwaiwia/dsh-whale-notifier](https://github.com/yyywaiwaiwia/dsh-whale-notifier) — DeepSeek Harness 任务完成提醒插件：鲸娘贴纸 WPF 卡片、任务名滚动、多卡叠放、点击跳回会话（仅 Windows 桌面版）。
 
 ---
 
 
-*Generated on 2026-12-02 · 822 plugins in this category*
+*Generated on 2026-12-03 · 823 plugins in this category*

@@ -79,7 +79,7 @@
 - [1095314734/dsh-qq-notice](https://github.com/1095314734/dsh-qq-notice) — DSH基于QQ机器人的通知插件
 - [G33s3Fr13s/dsh-weread-free-library](https://github.com/G33s3Fr13s/dsh-weread-free-library) — 微信读书「免费图书馆」每周书币价格排行 — DSH 技能插件（官方接口抓取，含评分，可排序 HTML/CSV/Markdown）
 - [youkucola/dsh-aurabot-private-notice](https://github.com/youkucola/dsh-aurabot-private-notice) — Aurabot 模块：主人私聊时注入通知，并附带距上次说话的间隔
-- [thelou1s/dsh-doing](https://github.com/thelou1s/dsh-doing)
+- [thelou1s/dsh-doing-alert](https://github.com/thelou1s/dsh-doing-alert)
 - [Butcher-hub/dsh-im-wecom](https://github.com/Butcher-hub/dsh-im-wecom)
 - [eyeofflame/dsh-integration](https://github.com/eyeofflame/dsh-integration)
 - [Elegy17/dsh-root-bridge](https://github.com/Elegy17/dsh-root-bridge) — DSH Go 引擎的本地 root 执行通道（KSU/Magisk 模块 + dsh-go 原生插件），不开端口、不走网络。

@@ -4,7 +4,7 @@
 > Skins, themes, and appearance customization for DSH.
 
 
-**823 plugins**
+**828 plugins**
 
 
 ---
@@ -13,7 +13,7 @@
 - [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) ⭐3163 — Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。
 - [Yuuyuko-uu/dsh-fish-memory](https://github.com/Yuuyuko-uu/dsh-fish-memory) ⭐551 — 🐋 DSH 鱼的记忆：给会话一份会淡忘的长期记忆，每条都带时间。名字里的「鱼」来自 DeepSeek 的鲸鱼。
 - [kingOfSoySauce/dsh-liang-skin](https://github.com/kingOfSoySauce/dsh-liang-skin) ⭐411 — DeepSeek Harness 滑动变阻器皮肤
-- [kingOfSoySauce/dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) ⭐348 — 浏览、搜索、安装并管理 DSH 皮肤
+- [kingOfSoySauce/dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) ⭐349 — 浏览、搜索、安装并管理 DSH 皮肤
 - [webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) ⭐330 — DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA.
 - [ChisaAlter/Wisle](https://github.com/ChisaAlter/Wisle) ⭐211 — Wisle — Open-source community desktop client for DeepSeek Harness: code workbench, Project collaboration, Whale Bots, native acrylic glass & mobile remote. 基于 DeepSeek Harness 的开源社区桌面客户端。
 - [ymh0000123/dsh-theme-endfield](https://github.com/ymh0000123/dsh-theme-endfield) ⭐180 — 终末地官网风格的 DSH Web 主题：奶油纸底、墨黑文字、信号黄强调、全直角工业编辑风。
@@ -98,6 +98,7 @@
 - [juliiiiiiiu/my-cozy-dsh](https://github.com/juliiiiiiiu/my-cozy-dsh) ⭐5 — My Cozy DSH: an illustrated theme for DeepSeek Harness
 - [echoVic/dsh-workspace-ide](https://github.com/echoVic/dsh-workspace-ide) ⭐5 — VS Code-like workspace IDE panel for DeepSeek Harness: file tree + syntax-highlighted editor, full-text search, git status/diff/history, VSCode themes
 - [ChisaAlter/dsh-acp-agents](https://github.com/ChisaAlter/dsh-acp-agents) ⭐5 — Independent ACP coding-agent plugin for DeepSeek Harness and WhaleIsle Desktop: agent switching, authentication, and managed delegation.
+- [Geekhyt/dsh-markdown-studio](https://github.com/Geekhyt/dsh-markdown-studio) ⭐5 — 专注 Markdown 写作，公众号精美版式一键直出 —— DeepSeek Harness 本地优先写作与微信公众号排版插件（8 套主题 · 自定义 CSS · 自定义写作 Skill）
 - [yushi-xxh/dsh-homepage-skin](https://github.com/yushi-xxh/dsh-homepage-skin) ⭐4 — 给 dsh web 换上 DeepSeek Harness 首页同款背景:深海流体、点线网格、数字鲸鱼,深浅双主题
 - [anneheartrecord/dsh-desk-pet](https://github.com/anneheartrecord/dsh-desk-pet) ⭐4 — macOS desk pet for DeepSeek Harness: a real always-on-top window that clears fullscreen Spaces, six states driven by your agent, and a bundled skill that turns one photo into a whole skin. System Python, zero dependencies.
 - [Ricketts-Guo/dsh-off-peak-message](https://github.com/Ricketts-Guo/dsh-off-peak-message) ⭐4 — DSH 谷时发送插件：开启后消息排队至谷时窗口自动发送，谷时价仅为峰时 50%，省一半 API 费用。原生外观输入条、快捷键、跨重启持久化。
@@ -109,7 +110,6 @@
 - [wuxiaosong10/dsh-lotm-sequence-atlas](https://github.com/wuxiaosong10/dsh-lotm-sequence-atlas) ⭐4 — 诡秘十序列：DSH 桌面主题插件，十套独立场景、静音动态背景与可读内容面板
 - [AbiTssE6/dsh-theme-zzz](https://github.com/AbiTssE6/dsh-theme-zzz) ⭐4
 - [Yuanawaqwq/dsh-columbina-pet](https://github.com/Yuanawaqwq/dsh-columbina-pet) ⭐4 — Columbina (Genshin Impact) 2D live desktop pet for DeepSeek Harness — 4 skins, 76 voiced lines in Chinese, Japanese & English, weather briefings, real physics.
-- [Geekhyt/dsh-markdown-studio](https://github.com/Geekhyt/dsh-markdown-studio) ⭐4 — 专注 Markdown 写作，公众号精美版式一键直出 —— DeepSeek Harness 本地优先写作与微信公众号排版插件（8 套主题 · 自定义 CSS · 自定义写作 Skill）
 - [z1223473749/dsh-QiuYaTools](https://github.com/z1223473749/dsh-QiuYaTools) ⭐3 — 为 DeepSeek Harness 提供 Git 分支、改动对比与 PR 管理，会话和计划批注、长文本附件、独立窗口、批量归档、提示词建议与 Q 主题，并支持 Mac/Windows 电脑操控和实时预览。
 - [zhxqc/dsh-oh-my-theme](https://github.com/zhxqc/dsh-oh-my-theme) ⭐3 — DeepSeek Harness (dsh) web plugin with themes, global typography, @file mentions, project file tree, and Markdown preview.
 - [DocJlm/dsh-arknights](https://github.com/DocJlm/dsh-arknights) ⭐3 — DSH Web 明日方舟主题皮肤合集，支持社区创作者提交 PR
@@ -720,7 +720,7 @@
 - [qihao1123/dsh-whale-pal](https://github.com/qihao1123/dsh-whale-pal) — DSH 插件：跨会话记忆、上下文压缩档案、人格内核。让同一场对话能一直聊下去。
 - [Imccark/dsh-mc-valley](https://github.com/Imccark/dsh-mc-valley) — A pixel-art valley theme for the DeepSeek Harness Web client.
 - [JokesLin/dsh-moonstyle](https://github.com/JokesLin/dsh-moonstyle) — 轻量月光配色主题：冷白偏蓝内容区 + 深海军蓝深色模式 + 圆润字体；零 DOM 监听、零毛玻璃、零定时器。
-- [595708049/dsh-warm-charcoal-theme](https://github.com/595708049/dsh-warm-charcoal-theme) — Warm Beige light palette and Dark Charcoal dark palette for DeepSeek Harness.
+- [595708049/dsh-warm-charcoal-theme](https://github.com/595708049/dsh-warm-charcoal-theme) — Comfort Light low-saturation light palette and Deep Forest dark palette for DeepSeek Harness, including code syntax colours.
 - [Hazen223/dsh-pocket-h5](https://github.com/Hazen223/dsh-pocket-h5) — DeepSeek Harness 插件面板：把 Pocket · H5 预览工作台复用到 DSH（iPhone 17 尺寸/外观预览、真机物理尺寸、手机扫码）。
 - [feely0208/dsh-mcp-tools](https://github.com/feely0208/dsh-mcp-tools)
 - [EdgarSantiago/dsh-theme-studio](https://github.com/EdgarSantiago/dsh-theme-studio) — Custom HEX palettes and a theme editor for DeepSeek Harness.
@@ -783,7 +783,7 @@
 - [carreyda/dsh-kairosoft-theme](https://github.com/carreyda/dsh-kairosoft-theme)
 - [brody715/dsh-skincare](https://github.com/brody715/dsh-skincare) — DSH 护肤插件 @brody715/dsh-skincare：有出处的护肤知识库 + 分诊助手，知识底座为 AAD 公众科普
 - [xinagcai/hachiware-pet](https://github.com/xinagcai/hachiware-pet) — Desktop pet for DeepSeek Harness: an always-on-top window with session moods, pending-approval alerts and swappable skins (macOS + Windows).
-- [xkshct198570/dsh-whale-memory](https://github.com/xkshct198570/dsh-whale-memory) — Whale Memory: local long-term memory and rule source for DeepSeek Harness
+- [xkshct198570/dsh-tied-memory](https://github.com/xkshct198570/dsh-tied-memory) — Whale Memory: local long-term memory and rule source for DeepSeek Harness
 - [silverglowGalike/dsh-whale-middleman](https://github.com/silverglowGalike/dsh-whale-middleman) — dsh中台：通过中台来实现半自动化工作流
 - [Flinn-X/dsh-plugins](https://github.com/Flinn-X/dsh-plugins) — Two DeepSeek Harness (DSH) web client plugins: five light/dark palettes, and collapsible long user messages.
 - [eastyy/dsh-git](https://github.com/eastyy/dsh-git) — Two DeepSeek Harness (dsh) plugins: a visual HTML editor for workspace pages, and a floating whale that snapshots a project into git.
@@ -832,8 +832,13 @@
 - [WuCheng-cn/dsh-theme-rhine-lab](https://github.com/WuCheng-cn/dsh-theme-rhine-lab) — 莱茵生命风格的非官方 DSH 主题，带动态 3D ∞ 纸带、磨砂玻璃界面和明暗模式。
 - [xgame1024/dsh-my-whale-ai](https://github.com/xgame1024/dsh-my-whale-ai) — Whale persona preset for DeepSeek Harness — persona library plus persona switching and management tools.
 - [yyywaiwaiwia/dsh-whale-notifier](https://github.com/yyywaiwaiwia/dsh-whale-notifier) — DeepSeek Harness 任务完成提醒插件：鲸娘贴纸 WPF 卡片、任务名滚动、多卡叠放、点击跳回会话（仅 Windows 桌面版）。
+- [HometownVoyager/dsh-preset-menu-compress](https://github.com/HometownVoyager/dsh-preset-menu-compress) — Compact preset menu for DeepSeek Harness (DSH): hides long preset descriptions in the new-session menu and reveals the full text in a theme-aware side card on hover or keyboard focus. DSH 新会话预设菜单紧凑化
+- [xiaotuzi66/dsh-theme-pink-minimal](https://github.com/xiaotuzi66/dsh-theme-pink-minimal)
+- [FukeWang/dsh-xp-pixel-font](https://github.com/FukeWang/dsh-xp-pixel-font) — Bundles a 12px pixel font for the XP Luna theme so the XP text look is consistent across platforms.
+- [ArifKemal/dsh-palettes](https://github.com/ArifKemal/dsh-palettes) — Sky and texture palettes for DeepSeek Harness
+- [baracamera/dsh-theme-brutal-garden](https://github.com/baracamera/dsh-theme-brutal-garden) — Neo-brutalist theme for DeepSeek Harness: warm stone, lime accent, sharp corners, hard offset shadows. Port of obsidian-brutalgarden (MIT).
 
 ---
 
 
-*Generated on 2026-12-03 · 823 plugins in this category*
+*Generated on 2026-12-03 · 828 plugins in this category*

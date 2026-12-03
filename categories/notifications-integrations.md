@@ -4,7 +4,7 @@
 > WeChat, Telegram, IM bridges, desktop notifications, and external integrations.
 
 
-**74 plugins**
+**75 plugins**
 
 
 ---
@@ -83,8 +83,9 @@
 - [Butcher-hub/dsh-im-wecom](https://github.com/Butcher-hub/dsh-im-wecom)
 - [eyeofflame/dsh-integration](https://github.com/eyeofflame/dsh-integration)
 - [Elegy17/dsh-root-bridge](https://github.com/Elegy17/dsh-root-bridge) — DSH Go 引擎的本地 root 执行通道（KSU/Magisk 模块 + dsh-go 原生插件），不开端口、不走网络。
+- [fsyyft-ai/dsh-feishu-bridge](https://github.com/fsyyft-ai/dsh-feishu-bridge) — DSH 的飞书桥接插件。
 
 ---
 
 
-*Generated on 2026-12-03 · 74 plugins in this category*
+*Generated on 2026-12-03 · 75 plugins in this category*

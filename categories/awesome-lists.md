@@ -4,7 +4,7 @@
 > Curated collections and awesome lists of DSH plugins.
 
 
-**678 plugins**
+**679 plugins**
 
 
 ---
@@ -687,8 +687,9 @@
 - [somebody-else-again/multicrawl-plugin](https://github.com/somebody-else-again/multicrawl-plugin) — DeepSeek Harness plugin for multi-platform content collection (Bilibili/Zhihu/Weibo/Douyin/Xiaohongshu/Kuaishou)
 - [chenlihao19950428/dsh-qwen-catalog-sync](https://github.com/chenlihao19950428/dsh-qwen-catalog-sync) — 一键刷新 DSH 的模型目录：从 provider 的 /models 拉取清单，把本地还不认识的模型写进 profile 配置并热生效，不用重启。附 Web 面板与 sync_model_catalog 工具，内置 Qwen Token Plan。
 - [ufoyangyang/dsh-cli-anything](https://github.com/ufoyangyang/dsh-cli-anything) — CLI-Hub tools and skill for DeepSeek Harness: find, install and run agent-native CLIs and drive curated CLI workflow matrices.
+- [KostyaLin514/dsh-requirement-panel](https://github.com/KostyaLin514/dsh-requirement-panel) — 需求面板 + Git 状态标签：把每个 DSH 对话绑定到它的云效需求目录
 
 ---
 
 
-*Generated on 2026-12-04 · 678 plugins in this category*
+*Generated on 2026-12-05 · 679 plugins in this category*

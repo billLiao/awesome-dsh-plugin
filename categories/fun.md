@@ -4,7 +4,7 @@
 > Games, pets, entertainment, and playful plugins.
 
 
-**41 plugins**
+**42 plugins**
 
 
 ---
@@ -50,8 +50,9 @@
 - [pykkkkk/EconTone-Studio](https://github.com/pykkkkk/EconTone-Studio) — A DSH game-theoretic workbench for refining economics and management papers.一个基于博弈思想的经管论文精修工作台
 - [tanxiaolong/dsh-battlefield](https://github.com/tanxiaolong/dsh-battlefield) — Floating in-app keyboard battlefield HUD for DSH: every keypress becomes gunfire, graded by how long you hold the key
 - [Yizhack092/dsh-image-type-fix](https://github.com/Yizhack092/dsh-image-type-fix) — DSH plugin: fix image uploads whose extension lies about the real bytes
+- [yubboo/dsh-ai-game-server](https://github.com/yubboo/dsh-ai-game-server)
 
 ---
 
 
-*Generated on 2026-12-05 · 41 plugins in this category*
+*Generated on 2026-12-05 · 42 plugins in this category*

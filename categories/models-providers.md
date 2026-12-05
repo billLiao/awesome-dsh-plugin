@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**163 plugins**
+**165 plugins**
 
 
 ---
@@ -41,6 +41,7 @@
 - [2404723600/dsh-router-loomy](https://github.com/2404723600/dsh-router-loomy) ⭐2 — DSH plugin: Loomy (iFlyTek) OpenAI-compatible supplier for dsh-router
 - [lakeofsky347/dsh-oauth](https://github.com/lakeofsky347/dsh-oauth) ⭐2 — 一个适用于dsh的通过oauth认证实现模型注入的插件
 - [HuoGu-Hub/dsh-sense-img](https://github.com/HuoGu-Hub/dsh-sense-img) ⭐2 — DSH插件：商汤生图模型调用插件
+- [jclikegoodtea/dsh-agent-preset-codex](https://github.com/jclikegoodtea/dsh-agent-preset-codex) ⭐2
 - [clarkzhao/dsh-llm-grok](https://github.com/clarkzhao/dsh-llm-grok) ⭐1 — dsh plugin for grok
 - [Xpectuer/dsh-llm-approver](https://github.com/Xpectuer/dsh-llm-approver) ⭐1
 - [lakabuji-arch/dsh-model-accordion](https://github.com/lakabuji-arch/dsh-model-accordion) ⭐1
@@ -172,8 +173,9 @@
 - [Junfei-Z/dsh-provider-gmi](https://github.com/Junfei-Z/dsh-provider-gmi)
 - [wkylnj/dsh-channel-health](https://github.com/wkylnj/dsh-channel-health) — DSH 原生渠道测活：批量检测存活、首响应、速度、模型指纹与鹈鹕 SVG 动画，支持定期检测。
 - [zhiyecao20070301-netizen/dsh-model-health](https://github.com/zhiyecao20070301-netizen/dsh-model-health) — 模型红绿灯：DSH 侧栏模型健康灯，一眼看清哪些模型能用、哪些在限流倒计时、哪些已经废了。
+- [szye2005/dsh-image-studio](https://github.com/szye2005/dsh-image-studio) — DSH 生图插件：GPT-image / Gemini Nano Banana 出图与改图，可视化面板、中转站与模型热切换、历史记录、省钱参数
 
 ---
 
 
-*Generated on 2026-12-05 · 163 plugins in this category*
+*Generated on 2026-12-05 · 165 plugins in this category*

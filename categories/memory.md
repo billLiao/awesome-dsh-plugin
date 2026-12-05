@@ -4,7 +4,7 @@
 > Persistent memory, knowledge bases, and context retention plugins.
 
 
-**1029 plugins**
+**1030 plugins**
 
 
 ---
@@ -109,7 +109,7 @@
 - [light-cheng/DSH-Mem0](https://github.com/light-cheng/DSH-Mem0) ⭐5 — Mem0 long-term memory for DeepSeek Harness: Platform, self-hosted server or local OSS, automatic recall/capture, compact profile, token budgets, weekly hygiene and a visual settings page.
 - [liangdabiao/dsh-ecom-agent](https://github.com/liangdabiao/dsh-ecom-agent) ⭐5 — dsh-ecom-agent · 亚马逊运营 Agent 工具箱 DeepSeek Harness（dsh）插件：15 个实战运营工具（市场调研/商品采集/广告报表确定性诊断/AI 生图/领星 ERP 只读/知识库检索）+ 86 篇运营知识库 + 11 套方法论技能 + 硬规则系统提示注入。Amazon ecom agent dsh plugin: 15 tools + knowledge base + playbooks
 - [hanhan9999999999999999999/dsh-memory-nebula](https://github.com/hanhan9999999999999999999/dsh-memory-nebula) ⭐5 — Local-first memory nebula for DeepSeek Harness: graph, recall, paths, hygiene, snapshots.
-- [susu-the-heroine/dsh-consciousness](https://github.com/susu-the-heroine/dsh-consciousness) ⭐5 — Offline long-term memory for AI clients. MCP + OpenAI-compatible, own int8 embedding model, zero deps. 给 AI 的离线长期记忆。
+- [susu-the-heroine/dsh-consciousness](https://github.com/susu-the-heroine/dsh-consciousness) ⭐5 — Offline long-term memory for AI clients. Self-trained int8 embedding, local-first, no Python, MCP + OpenAI-compatible. 给 AI 的离线长期记忆 / 语义检索 / 本地记忆插件。
 - [harryzhz/dsh-lark-bridge](https://github.com/harryzhz/dsh-lark-bridge) ⭐5 — Turn Claude Code, Codex, TRAE & DeepSeek Harness into a 24/7 Feishu/Lark team member — zero public server, smart triage, auto-memory & proactive follow-up.
 - [feiyang-dev/dsh-vault](https://github.com/feiyang-dev/dsh-vault) ⭐4 — DeepSeek Harness 数据保险箱插件（dsh-vault）—— 自动备份、清空检测、一键恢复，保护聊天记录与工作区数据；可经桌面端一键安装或命令行 dsh plugin add 安装。
 - [iamzcr/dsh-obsidian-assistant](https://github.com/iamzcr/dsh-obsidian-assistant) ⭐4 — DeepSeek Harness 插件（Cordis toolset）：操作本地 Obsidian 知识库（vault），提供搜索、读写笔记、双向链接 / 关系图谱、批量整理，并通过 Obsidian 的 "Local REST API" 社区插件调用高级能力（高速全文搜索、触发命令 / 模板）。
@@ -1038,8 +1038,9 @@
 - [sssdex/dsh-zcode-memory](https://github.com/sssdex/dsh-zcode-memory) — ZCode/WorkBuddy file-memory bridge for DeepSeek Harness: index injection, memory_read/recall, save/update/delete, reindex (zero-dependency DSH plugin)
 - [Potato-AI0815/dsh-living-memory-mcp](https://github.com/Potato-AI0815/dsh-living-memory-mcp) — Zero-dependency SQLite Living Memory MCP bridge for DeepSeek Harness (DSH), Mistral Vibe CLI, Claude Code, Codex & Cursor
 - [mazhenyu666888/dsh-xiaoyu-memory](https://github.com/mazhenyu666888/dsh-xiaoyu-memory)
+- [Peanut-Rice/dsh-knowledge-space](https://github.com/Peanut-Rice/dsh-knowledge-space) — DSH 插件：我的资料空间 — 把资料整理成可追溯的知识 Wiki，支持实体关联、带出处的研究问答与 Agent 工具 / Personal AI research spaces for DeepSeek Harness
 
 ---
 
 
-*Generated on 2026-12-05 · 1029 plugins in this category*
+*Generated on 2026-12-05 · 1030 plugins in this category*

@@ -4,7 +4,7 @@
 > Curated collections and awesome lists of DSH plugins.
 
 
-**681 plugins**
+**682 plugins**
 
 
 ---
@@ -690,8 +690,9 @@
 - [KostyaLin514/dsh-requirement-panel](https://github.com/KostyaLin514/dsh-requirement-panel) — 需求面板 + Git 状态标签：把每个 DSH 对话绑定到它的云效需求目录
 - [monta-6969/dsh-native-pack](https://github.com/monta-6969/dsh-native-pack) — DeepSeek Harness (dsh) bundle: 会话导出为目录并复制路径、上下文压缩面板与轮末自动压缩、跨模式续接、空消息守卫。
 - [jiaosenvip/dsh-menu](https://github.com/jiaosenvip/dsh-menu) — DSH 侧边栏菜单：一键重启/更新 DSH、批量更新插件、可编辑的自定义菜单（网址、程序、目录）。
+- [ETC-yekong/dsh-shared-sessions](https://github.com/ETC-yekong/dsh-shared-sessions) — DeepSeek Harness (DSH) 双系统共享工作区插件：Windows + Linux 共享同一份会话数据，自动翻译两种系统的工作目录路径写法。Dual-boot shared-data plugin for DeepSeek Harness (DSH): one set of sessions across Windows and Linux shared volumes, with automatic path translation between the two OSes.
 
 ---
 
 
-*Generated on 2026-12-05 · 681 plugins in this category*
+*Generated on 2026-12-05 · 682 plugins in this category*

@@ -4,7 +4,7 @@
 > Automation loops, scheduled tasks, multi-agent teams, and workflow engines.
 
 
-**6076 plugins**
+**6080 plugins**
 
 
 ---
@@ -6085,8 +6085,12 @@
 - [zjukop3/dsh-plugin-log-doctor](https://github.com/zjukop3/dsh-plugin-log-doctor) — DeepSeek Harness 插件安装与更新错误诊断｜本地解析 pnpm 日志，支持离线试用
 - [zzAbel/dsh-lighthouse-expert](https://github.com/zzAbel/dsh-lighthouse-expert) — 🚀体验轻量云插件 — 腾讯云轻量应用服务器（Lighthouse）连接器 for DeepSeek Harness
 - [ZSj925/dsh-plugin-memo-calendar](https://github.com/ZSj925/dsh-plugin-memo-calendar) — DeepSeek Harness 日历备忘录插件：把月历变成每日备忘录，每条独立保存在本机，另带独立长期清单。Calendar memo plugin for DSH.
+- [simonartt/dsh-provider-icon](https://github.com/simonartt/dsh-provider-icon) — DeepSeek Harness 插件：在聊天窗口的模型名前面显示模型提供商图标，可按提供商改成字母图标（自定义字母与配色）或上传自己的 PNG / SVG。
+- [YimingLUVICK/dsh-subagent-search](https://github.com/YimingLUVICK/dsh-subagent-search)
+- [YimingLUVICK/dsh-provider-concurrency](https://github.com/YimingLUVICK/dsh-provider-concurrency)
+- [YttriumWillow/dsh-seasonal-animation](https://github.com/YttriumWillow/dsh-seasonal-animation) — 给 DeepSeek Harness 的输入框加上四季特效！
 
 ---
 
 
-*Generated on 2026-12-05 · 6076 plugins in this category*
+*Generated on 2026-12-05 · 6080 plugins in this category*

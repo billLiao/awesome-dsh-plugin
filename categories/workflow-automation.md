@@ -4,7 +4,7 @@
 > Automation loops, scheduled tasks, multi-agent teams, and workflow engines.
 
 
-**6080 plugins**
+**6084 plugins**
 
 
 ---
@@ -13,10 +13,10 @@
 - [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) ⭐25983 — Harness engineering beginner tutorial, from 0 to 1
 - [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge) ⭐19118 — DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分
 - [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) ⭐14163 — The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
-- [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) ⭐5648 — DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。
+- [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) ⭐5663 — DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。
 - [whiteguo233/OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) ⭐3874 — 你的全网内容推荐 Personal Agent：开源、跑在你自己电脑上，持续理解你，替你从 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台和任意网站找值得看的内容（支持 DeepSeek Harness 插件）。| Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms.
 - [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) ⭐3157 — DeepSeek Harness 的 Agent Teams 多智能体协作插件，支持多个 AI Agent 组成团队，协同完成复杂任务，实现任务分配、并行执行、成员通信与团队协作。 AgentTeams plugin for DeepSeek Harness
-- [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) ⭐2262 — Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.
+- [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) ⭐2289 — Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.
 - [ADWMC/helm-d](https://github.com/ADWMC/helm-d) ⭐1576 — DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）
 - [woniuniuniu/dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) ⭐1528 — DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜
 - [CallMeGuLab/dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) ⭐1187 — 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
@@ -417,6 +417,7 @@
 - [LSHCoding/dsh-promptx](https://github.com/LSHCoding/dsh-promptx) ⭐5 — PromptX for DeepSeek Harness: a global-hotkey prompt editor with a Markdown prompt library and model-assisted rewriting.
 - [AIcivilization/dsh-checkin-all](https://github.com/AIcivilization/dsh-checkin-all) ⭐5 — 每日自动签到领积分：内置 MiniMax Code、WPS 灵犀、百度 DuMate、AStudio、Qoder、Trae、豆包、华为 CodeArts、腾讯 WorkBuddy 九个服务，凭据从本机 App 自动读，零配置。支持多账号、DIY 自定义签到服务、连续签到记账。DeepSeek Harness (dsh) 插件。
 - [winston003/dsh-plugin-still-in-business](https://github.com/winston003/dsh-plugin-still-in-business) ⭐5 — 活过第一年（Still in Business）— 装上即玩的单机经营模拟 DSH 插件：随包前端 + 本地引擎 + 部署裁剪。 Standalone-playable business simulation as a DSH plugin.
+- [Laurent928/dsh-thinking-guard](https://github.com/Laurent928/dsh-thinking-guard) ⭐5 — Reasoning-loop guard for DeepSeek Harness: detect and cut the placeholder loop that models fall into inside the thinking channel.
 - [uluckystar/dsh-plugin-market](https://github.com/uluckystar/dsh-plugin-market) ⭐4 — 非官方 DeepSeek Harness 插件市场：4 万+ 插件候选、3.3 万+ 声明核验通过，含分类/AI 搜索、安装与生命周期管理。https://mydsh.dev
 - [achenjins/dsh-runninghub-plugin](https://github.com/achenjins/dsh-runninghub-plugin) ⭐4 — 一个dsh插件，用于让ai在dsh内调用runninghub在线工作流
 - [wozoulesky/dsh-obsidian](https://github.com/wozoulesky/dsh-obsidian) ⭐4 — DSH（DeepSeek Harness）嵌入 Obsidian 的 AI 协作者插件：聊天侧边栏、内联编辑、@提及与计划模式（连接本地 http://127.0.0.1:3080）
@@ -1934,6 +1935,7 @@
 - [QIAOYU-kyo/dsh-cothink-kusmio](https://github.com/QIAOYU-kyo/dsh-cothink-kusmio) ⭐1 — 辅助思辨-你的点子放大器：面向复杂争议的严格审议模式——论证地图、证据权重、竞争假设、对抗复核；迭代到能有相对成熟的结论。
 - [efef3/dsh-echo-guard](https://github.com/efef3/dsh-echo-guard) ⭐1 — Strips filler-word flooding from model-visible reasoning history (DSH plugin).
 - [liqihaoshuai/dsh-relay](https://github.com/liqihaoshuai/dsh-relay) ⭐1 — DSH 审核返修环插件：派活给子代理执行，另一个厂商的模型独立审核，不通过带驳回意见打回重做。
+- [debug-zhang/dsh-ethos](https://github.com/debug-zhang/dsh-ethos) ⭐1 — Multi-agent orchestration for DeepSeek Harness: roles, gates, evidence.
 - [aleksandr-ermakov/dsh-yandex-wiki](https://github.com/aleksandr-ermakov/dsh-yandex-wiki) — Коннектор Яндекс Вики для DeepSeek Harness: поиск, чтение, правка и удаление страниц, комментарии, вложенные файлы, мастер авторизации OAuth. Yandex Wiki connector for DeepSeek Harness: search, read, edit and delete pages, comments, attachments, OAuth setup wizard.
 - [Aily-DSH/dsh-test-window](https://github.com/Aily-DSH/dsh-test-window) — 让 Agent 拉起的测试窗口开在你指定的显示器上，不再盖住 DSH 窗口（Windows）。
 - [REDSTONE440/dsh-exp-report-prompt](https://github.com/REDSTONE440/dsh-exp-report-prompt) — 为 DeepSeek Harness（DSH）写的一个会生成"实验报告提示词"的小插件：把文件夹、科目、参考资料、过程记录及数据、模板和备注拼成一段完整提示词，你确认后再交给模型。 "老实写实验报告，很无趣吧。"
@@ -6089,8 +6091,10 @@
 - [YimingLUVICK/dsh-subagent-search](https://github.com/YimingLUVICK/dsh-subagent-search)
 - [YimingLUVICK/dsh-provider-concurrency](https://github.com/YimingLUVICK/dsh-provider-concurrency)
 - [YttriumWillow/dsh-seasonal-animation](https://github.com/YttriumWillow/dsh-seasonal-animation) — 给 DeepSeek Harness 的输入框加上四季特效！
+- [sincos45/dsh-tjusai](https://github.com/sincos45/dsh-tjusai) — DeepSeek Harness 插件：天大算力平台每日自动签到、额度刷新、用量面板与子代理模型徽标
+- [souvc/dsh-check](https://github.com/souvc/dsh-check) — 内容合规检测：七类词库本机跑，标位置给替换建议；内置 5 套可交付报告模板，导出 HTML/Word/Markdown。
 
 ---
 
 
-*Generated on 2026-12-05 · 6080 plugins in this category*
+*Generated on 2026-12-06 · 6084 plugins in this category*

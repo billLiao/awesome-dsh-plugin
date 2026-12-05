@@ -4,7 +4,7 @@
 > Skins, themes, and appearance customization for DSH.
 
 
-**839 plugins**
+**840 plugins**
 
 
 ---
@@ -848,8 +848,9 @@
 - [Aoligei43211/dsh-bilibili-noter](https://github.com/Aoligei43211/dsh-bilibili-noter)
 - [canik11/dsh-client-violet-grid](https://github.com/canik11/dsh-client-violet-grid) — dsh数码风格主题插件
 - [zjking/dsh-model-picker](https://github.com/zjking/dsh-model-picker) — Model picker window for DeepSeek Harness: two-level provider navigation, reasoning-effort slider, 6 switchable color themes
+- [MEALSEA/prompt-enhance](https://github.com/MEALSEA/prompt-enhance) — DeepSeek Harness plugin: one-click prompt improvement with preview-and-apply, model selection, theme and language aware.
 
 ---
 
 
-*Generated on 2026-12-05 · 839 plugins in this category*
+*Generated on 2026-12-06 · 840 plugins in this category*

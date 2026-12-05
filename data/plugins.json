@@ -1,8 +1,8 @@
 {
   "meta": {
-    "total_repos": 36864,
-    "total_plugins": 36768,
-    "generated_at": "2026-12-05"
+    "total_repos": 36893,
+    "total_plugins": 36797,
+    "generated_at": "2026-12-06"
   },
   "categories": {
     "ui-enhancements": [
@@ -29,7 +29,7 @@
         "full_name": "ccch1mneyyy/dsh-Go",
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
         "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-        "stars": 38433,
+        "stars": 38757,
         "topics": [
           "ai-agent",
           "android",
@@ -43,13 +43,13 @@
           "flutter",
           "llm"
         ],
-        "updated_at": "2026-12-05T07:59:14Z"
+        "updated_at": "2026-12-05T15:59:23Z"
       },
       {
         "full_name": "zhu1090093659/dsh-web",
         "url": "https://github.com/zhu1090093659/dsh-web",
         "description": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
-        "stars": 10737,
+        "stars": 10746,
         "topics": [
           "cordis",
           "deepseek-harness",
@@ -58,7 +58,7 @@
           "dsh-web",
           "dsh-web-ui"
         ],
-        "updated_at": "2026-12-04T07:04:08Z"
+        "updated_at": "2026-12-05T15:37:10Z"
       },
       {
         "full_name": "elysia395/dsh-wallpaper-engine",
@@ -82,7 +82,7 @@
         "full_name": "ccch1mneyyy/dsh-TUI",
         "url": "https://github.com/ccch1mneyyy/dsh-TUI",
         "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-        "stars": 8691,
+        "stars": 8721,
         "topics": [
           "claude-code",
           "coding-agent",
@@ -94,7 +94,7 @@
           "terminal",
           "tui"
         ],
-        "updated_at": "2026-12-04T22:28:36Z"
+        "updated_at": "2026-12-05T15:41:01Z"
       },
       {
         "full_name": "Devin-AXIS/iPolloWork",
@@ -255,7 +255,7 @@
         "full_name": "flizzywine/dsh-tavern",
         "url": "https://github.com/flizzywine/dsh-tavern",
         "description": "基于DSH的Agent酒馆。类酒馆文字游戏Agent。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile.",
-        "stars": 1861,
+        "stars": 1867,
         "topics": [
           "agent",
           "dsh-plugin",
@@ -263,7 +263,7 @@
           "role-play",
           "sillytavern"
         ],
-        "updated_at": "2026-12-04T23:02:17Z"
+        "updated_at": "2026-12-05T14:29:33Z"
       },
       {
         "full_name": "EthanYoQ/AI-Novel-Writer",
@@ -3394,6 +3394,23 @@
         "updated_at": "2026-11-30T04:32:14Z"
       },
       {
+        "full_name": "Anlerway/dsh-session-navigator",
+        "url": "https://github.com/Anlerway/dsh-session-navigator",
+        "description": "像 Windows 资源管理器那样管理 DSH 的会话：分类，标签，备注，AI总结，移动，删除，归档，待办，收藏，搜索| Manage DSH sessions like Windows File Explorer: categories, tags, notes, AI summaries, move, delete, archive, to-do, favorites, and search.",
+        "stars": 49,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "dsh-plugin-desktop",
+          "dsh-plugins",
+          "dsh-session",
+          "dsh-session-delete",
+          "dsh-session-manager"
+        ],
+        "updated_at": "2026-12-05T15:22:10Z"
+      },
+      {
         "full_name": "PolinniZhong/dsh-knit",
         "url": "https://github.com/PolinniZhong/dsh-knit",
         "description": "面向 AI Coding Agent 的任务感知工作区上下文检索与生命周期追踪：按当前任务找到、组织并持续追踪最相关的文档、代码与媒体。纯本地、零模型调用、零网络。  Task-aware workspace context retrieval and lifecycle tracking for AI coding agents. Find, organize, and track the workspace context most relevant to the task at hand — locally, deterministically, zero model calls, zero network.",
@@ -3969,23 +3986,6 @@
           "web-ui"
         ],
         "updated_at": "2026-11-18T09:59:09Z"
-      },
-      {
-        "full_name": "Anlerway/dsh-session-navigator",
-        "url": "https://github.com/Anlerway/dsh-session-navigator",
-        "description": "像 Windows 资源管理器那样管理 DSH 的会话：分类，标签，备注，AI总结，移动，删除，归档，待办，收藏，搜索| Manage DSH sessions like Windows File Explorer: categories, tags, notes, AI summaries, move, delete, archive, to-do, favorites, and search.",
-        "stars": 39,
-        "topics": [
-          "deepseek-harness",
-          "dsh",
-          "dsh-plugin",
-          "dsh-plugin-desktop",
-          "dsh-plugins",
-          "dsh-session",
-          "dsh-session-delete",
-          "dsh-session-manager"
-        ],
-        "updated_at": "2026-11-24T17:55:34Z"
       },
       {
         "full_name": "Lxiayu/DshCockpit",
@@ -22791,7 +22791,7 @@
           "html",
           "ui"
         ],
-        "updated_at": "2026-12-04T22:10:12Z"
+        "updated_at": "2026-12-05T14:20:14Z"
       },
       {
         "full_name": "ZZR-rui-997/dsh-academic-figure-ops",
@@ -62776,6 +62776,39 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-04T13:49:25Z"
+      },
+      {
+        "full_name": "Quan-Robin/dsh-fish-core",
+        "url": "https://github.com/Quan-Robin/dsh-fish-core",
+        "description": "🐋 面向 DeepSeek Harness (DSH) 的零依赖伴侣人格与三层记忆核心插件｜Zero-dep, local-first SQLite, 1★–5★ memory & 4-graph recall, KV-cache lossless, DeepSeek peak/off-peak billing, Persona Studio & QQ OneBot v11 anti-pollution shield (Win/Linux/macOS/Android).",
+        "stars": 1,
+        "topics": [
+          "agent",
+          "deepseek-harness",
+          "dsh-plugin",
+          "feiyu",
+          "pet",
+          "qq-bot",
+          "qq-bridge"
+        ],
+        "updated_at": "2026-12-05T15:35:40Z"
+      },
+      {
+        "full_name": "Sumtudou/dsh-touchbar",
+        "url": "https://github.com/Sumtudou/dsh-touchbar",
+        "description": "Put DeepSeek Harness session status, tokens, live spend and balance on the MacBook Pro Touch Bar. Universal macOS app + DSH plugin.",
+        "stars": 1,
+        "topics": [
+          "appkit",
+          "deepseek",
+          "deepseek-harness",
+          "dsh-plugin",
+          "macos",
+          "menubar",
+          "swift",
+          "touchbar"
+        ],
+        "updated_at": "2026-12-05T15:18:12Z"
       },
       {
         "full_name": "d-mails/dsh-chat-export",
@@ -148092,22 +148125,6 @@
         "updated_at": "2026-11-29T15:38:00Z"
       },
       {
-        "full_name": "MacilyDots/dsh-hanlin",
-        "url": "https://github.com/MacilyDots/dsh-hanlin",
-        "description": "面向 DeepSeek Harness（DSH）的独立人审记忆插件：M0–M4 分层档案、双时态检索、按需召回、零后台模型费用。Independent, human-governed memory plugin for DSH: M0–M4 archive, bitemporal retrieval, on-demand recall, zero background LLM cost.",
-        "stars": 0,
-        "topics": [
-          "ai-memory",
-          "bitemporal",
-          "cordis-plugin",
-          "deepseek-harness",
-          "dsh-plugin",
-          "knowledge-management",
-          "local-first"
-        ],
-        "updated_at": "2026-12-01T00:20:37Z"
-      },
-      {
         "full_name": "lingda-ai/dsh-plugin-quota",
         "url": "https://github.com/lingda-ai/dsh-plugin-quota",
         "description": "航油 · 周期预算与熔断：按日/周/月给 Agent 花费设额度，到线通知或降级模型。DSH 插件。",
@@ -152789,6 +152806,73 @@
           "plugin"
         ],
         "updated_at": "2026-12-05T07:07:28Z"
+      },
+      {
+        "full_name": "CilaWaller/dsh-workspace-archive-age",
+        "url": "https://github.com/CilaWaller/dsh-workspace-archive-age",
+        "description": "DeepSeek Harness plugin: one-click archive/restore for workspace conversations, with an idle-age threshold set per workspace.",
+        "stars": 0,
+        "topics": [
+          "dsh-plugin"
+        ],
+        "updated_at": "2026-12-05T09:24:52Z"
+      },
+      {
+        "full_name": "bigfatdsh/dsh-task-progress",
+        "url": "https://github.com/bigfatdsh/dsh-task-progress",
+        "description": "在 DeepSeek Harness 网页端显示单次请求的完成度估计（输入框上方的进度条）",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "progress-bar",
+          "web-ui"
+        ],
+        "updated_at": "2026-12-05T15:35:33Z"
+      },
+      {
+        "full_name": "gif156359098/dsh-plugins",
+        "url": "https://github.com/gif156359098/dsh-plugins",
+        "description": "DSH plugin monorepo: input history, model seat, quick phrases, session navigation, subagent info, subagent models, turn status",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "pnpm-workspace",
+          "typescript"
+        ],
+        "updated_at": "2026-12-05T15:27:09Z"
+      },
+      {
+        "full_name": "flyer103/dsh-cost-view",
+        "url": "https://github.com/flyer103/dsh-cost-view",
+        "description": "Cost view for the DeepSeek Harness Web GUI: prices the session's four token buckets with a model price table and compares routes on the same usage.",
+        "stars": 0,
+        "topics": [
+          "ai-coding",
+          "cost",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "prompt-cache",
+          "token-usage"
+        ],
+        "updated_at": "2026-12-05T14:01:57Z"
+      },
+      {
+        "full_name": "Aaronlan2/dsh-image-merge",
+        "url": "https://github.com/Aaronlan2/dsh-image-merge",
+        "description": "Collage control for the DeepSeek Harness composer: arrange, caption, and merge images, then download, copy, or insert the result.",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "image-editor"
+        ],
+        "updated_at": "2026-12-05T14:05:56Z"
       }
     ],
     "themes-appearance": [
@@ -164595,6 +164679,19 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-04T20:21:45Z"
+      },
+      {
+        "full_name": "MEALSEA/prompt-enhance",
+        "url": "https://github.com/MEALSEA/prompt-enhance",
+        "description": "DeepSeek Harness plugin: one-click prompt improvement with preview-and-apply, model selection, theme and language aware.",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "llm",
+          "prompt-engineering"
+        ],
+        "updated_at": "2026-12-05T13:52:30Z"
       }
     ],
     "sessions-messages": [
@@ -164650,14 +164747,14 @@
         "full_name": "Fei-Craft/DS-Bot",
         "url": "https://github.com/Fei-Craft/DS-Bot",
         "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
-        "stars": 9828,
+        "stars": 9854,
         "topics": [
           "bot",
           "deepseek-harness",
           "dsh-plugin",
           "multi-agent"
         ],
-        "updated_at": "2026-12-05T07:30:53Z"
+        "updated_at": "2026-12-05T15:44:49Z"
       },
       {
         "full_name": "liangmianya/dsh-synapse",
@@ -164717,7 +164814,7 @@
         "full_name": "WNLUO/dsh-mobile-plugin",
         "url": "https://github.com/WNLUO/dsh-mobile-plugin",
         "description": "AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。",
-        "stars": 662,
+        "stars": 698,
         "topics": [
           "ai-agent",
           "android",
@@ -164732,7 +164829,7 @@
           "remote-control",
           "self-hosted"
         ],
-        "updated_at": "2026-12-04T20:43:15Z"
+        "updated_at": "2026-12-05T15:57:58Z"
       },
       {
         "full_name": "adoresever/graph-memory",
@@ -165171,7 +165268,7 @@
         "full_name": "mochi-fish/dsh-fish",
         "url": "https://github.com/mochi-fish/dsh-fish",
         "description": "DSH插件：养一个会自己刷b站会成长的agent：不通过面板配置，通过学习诞生人格。",
-        "stars": 227,
+        "stars": 228,
         "topics": [
           "agent",
           "deepseek-harness",
@@ -165179,7 +165276,7 @@
           "pet",
           "typescript"
         ],
-        "updated_at": "2026-12-04T14:48:29Z"
+        "updated_at": "2026-12-05T11:20:02Z"
       },
       {
         "full_name": "wqty123/dsh-browser",
@@ -167451,6 +167548,35 @@
         "updated_at": "2026-11-25T00:16:31Z"
       },
       {
+        "full_name": "ltmroberthk915/markpilot",
+        "url": "https://github.com/ltmroberthk915/markpilot",
+        "description": "Free Markdown editor for Windows, VS Code & Trae, plus an IDE-style Markdown × AI workspace in DeepSeek Harness. Edit beside AI, send selected source to chat, resume notes per project, and write with live math, tables & diagrams.",
+        "stars": 21,
+        "topics": [
+          "ai-completion",
+          "ai-writing",
+          "autocomplete",
+          "chinese-typography",
+          "dsh-plugin",
+          "electron",
+          "katex",
+          "latex",
+          "markdown",
+          "markdown-editor",
+          "math",
+          "mermaid",
+          "productivity",
+          "trae",
+          "typography",
+          "typora",
+          "typora-alternative",
+          "vscode-extension",
+          "writing",
+          "wysiwyg"
+        ],
+        "updated_at": "2026-11-30T15:03:57Z"
+      },
+      {
         "full_name": "liangdabiao/dsh-resume-matcher",
         "url": "https://github.com/liangdabiao/dsh-resume-matcher",
         "description": "dsh-resume-matcher · 简历诊所  DeepSeek Harness（dsh）插件：HR 视角的中文简历深度优化工作台。上传简历（PDF/DOCX）+ 目标岗位 JD，会话模型按「五步审计」方法论产出完整报告，报告与优化后简历自动归档；**优化简历一键进入 a4cv 可视化编辑器微调排版、导出 PDF**，侧栏「简历诊所」面板随时回看。",
@@ -167773,35 +167899,6 @@
           "workflow"
         ],
         "updated_at": "2026-11-28T12:15:16Z"
-      },
-      {
-        "full_name": "ltmroberthk915/markpilot",
-        "url": "https://github.com/ltmroberthk915/markpilot",
-        "description": "Free Markdown editor for Windows, VS Code & Trae, plus an IDE-style Markdown × AI workspace in DeepSeek Harness. Edit beside AI, send selected source to chat, resume notes per project, and write with live math, tables & diagrams.",
-        "stars": 17,
-        "topics": [
-          "ai-completion",
-          "ai-writing",
-          "autocomplete",
-          "chinese-typography",
-          "dsh-plugin",
-          "electron",
-          "katex",
-          "latex",
-          "markdown",
-          "markdown-editor",
-          "math",
-          "mermaid",
-          "productivity",
-          "trae",
-          "typography",
-          "typora",
-          "typora-alternative",
-          "vscode-extension",
-          "writing",
-          "wysiwyg"
-        ],
-        "updated_at": "2026-11-26T16:47:54Z"
       },
       {
         "full_name": "dsh-plugins/dsh-auxiliary",
@@ -181928,6 +182025,26 @@
         "updated_at": "2026-12-01T20:47:02Z"
       },
       {
+        "full_name": "Iwen-source/dsh-agent-behavior-analyst",
+        "url": "https://github.com/Iwen-source/dsh-agent-behavior-analyst",
+        "description": "A skill to diagnose AI agent session logs (DSH v4 / generic JSONL): goal drift, wasted retries, tool inefficiency, context decay, constraint loss - evidence-anchored fixes (R01-R20).",
+        "stars": 2,
+        "topics": [
+          "agent-skills",
+          "antigravity",
+          "claude-code",
+          "claude-plugin",
+          "codex",
+          "deepseek-harness",
+          "dsh-plugin",
+          "llm-observability",
+          "prompt-engineering",
+          "session-log",
+          "workbuddy"
+        ],
+        "updated_at": "2026-12-05T09:42:01Z"
+      },
+      {
         "full_name": "DataLakeAI/dsh-cache-monitor",
         "url": "https://github.com/DataLakeAI/dsh-cache-monitor",
         "description": "DSH plugin: cache expiry reminder with compact / new-chat actions",
@@ -181999,6 +182116,18 @@
           "mcp"
         ],
         "updated_at": "2026-12-05T02:56:42Z"
+      },
+      {
+        "full_name": "PersistentJZH/dsh-memory-bond",
+        "url": "https://github.com/PersistentJZH/dsh-memory-bond",
+        "description": "A local-first, layered memory plugin for DeepSeek Harness with cross-session recall, versioned memories, and source tracking — helping your agent remember what matters, understand you better, and work smarter.",
+        "stars": 2,
+        "topics": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "memory"
+        ],
+        "updated_at": "2026-12-05T15:27:34Z"
       },
       {
         "full_name": "l956615272-hub/dsh-weekly-report",
@@ -197798,26 +197927,6 @@
         "updated_at": "2026-12-02T10:39:06Z"
       },
       {
-        "full_name": "Iwen-source/dsh-agent-behavior-analyst",
-        "url": "https://github.com/Iwen-source/dsh-agent-behavior-analyst",
-        "description": "A skill to diagnose AI agent session logs (DSH v4 / generic JSONL): goal drift, wasted retries, tool inefficiency, context decay, constraint loss - evidence-anchored fixes (R01-R20).",
-        "stars": 1,
-        "topics": [
-          "agent-skills",
-          "antigravity",
-          "claude-code",
-          "claude-plugin",
-          "codex",
-          "deepseek-harness",
-          "dsh-plugin",
-          "llm-observability",
-          "prompt-engineering",
-          "session-log",
-          "workbuddy"
-        ],
-        "updated_at": "2026-12-02T10:43:10Z"
-      },
-      {
         "full_name": "TwinsEarth/TimeMachine-dsh-plugin",
         "url": "https://github.com/TwinsEarth/TimeMachine-dsh-plugin",
         "description": "DSH 一键还原点（Time Machine）。它把 DSH 客户端的会话、工作区、配置与插件清单打包成一个可迁移的还原点，并在需要时把整台机器上的 DSH 恢复成还原点里的样子。",
@@ -197950,6 +198059,25 @@
         "updated_at": "2026-12-04T10:34:39Z"
       },
       {
+        "full_name": "Sauomore/dsh-hsh64",
+        "url": "https://github.com/Sauomore/dsh-hsh64",
+        "description": "本地上下文索引：接管上下文压缩，把原文编码进本机索引，可按词检索、定位并取回原句。 / Local context index for DeepSeek Harness — keep compacted history searchable; the index never enters the conversation.",
+        "stars": 1,
+        "topics": [
+          "compaction",
+          "context",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "local-first",
+          "long-context",
+          "memory",
+          "retrieval",
+          "semantic-search"
+        ],
+        "updated_at": "2026-12-05T05:14:46Z"
+      },
+      {
         "full_name": "Carvyo/dsh-group-mode",
         "url": "https://github.com/Carvyo/dsh-group-mode",
         "description": "在 DSH 中用群聊式频道和任务单组织多会话协作。",
@@ -198057,6 +198185,21 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-04T12:06:37Z"
+      },
+      {
+        "full_name": "LanBR-DG/dsh-peak-price",
+        "url": "https://github.com/LanBR-DG/dsh-peak-price",
+        "description": "DSH 插件：会话标题栏右上角显示 DeepSeek 高峰价 / 低谷价与切换倒计时",
+        "stars": 1,
+        "topics": [
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "off-peak",
+          "pricing"
+        ],
+        "updated_at": "2026-12-05T15:43:03Z"
       },
       {
         "full_name": "scottzhb-hue/dsh-ai-translation",
@@ -247478,25 +247621,6 @@
         "updated_at": "2026-12-04T02:33:20Z"
       },
       {
-        "full_name": "Sauomore/dsh-hsh64",
-        "url": "https://github.com/Sauomore/dsh-hsh64",
-        "description": "本地上下文索引：接管上下文压缩，把原文编码进本机索引，可按词检索、定位并取回原句。 / Local context index for DeepSeek Harness — keep compacted history searchable; the index never enters the conversation.",
-        "stars": 0,
-        "topics": [
-          "compaction",
-          "context",
-          "deepseek-harness",
-          "dsh",
-          "dsh-plugin",
-          "local-first",
-          "long-context",
-          "memory",
-          "retrieval",
-          "semantic-search"
-        ],
-        "updated_at": "2026-12-04T05:23:13Z"
-      },
-      {
         "full_name": "kcn771105/dsh-cachehit",
         "url": "https://github.com/kcn771105/dsh-cachehit",
         "description": "DeepSeek Harness prompt cache 命中率插件：会话日志逐帧解码，miss 八类归因、目标倒推（99% 预算）、按路由命中率、折叠盈亏线。零依赖、只读、不发网络请求。",
@@ -247614,18 +247738,6 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-04T14:29:20Z"
-      },
-      {
-        "full_name": "PersistentJZH/dsh-memory-bond",
-        "url": "https://github.com/PersistentJZH/dsh-memory-bond",
-        "description": "A local-first, layered memory plugin for DeepSeek Harness with cross-session recall, versioned memories, and source tracking — helping your agent remember what matters, understand you better, and work smarter.",
-        "stars": 0,
-        "topics": [
-          "deepseek-harness",
-          "dsh-plugin",
-          "memory"
-        ],
-        "updated_at": "2026-12-04T14:35:52Z"
       },
       {
         "full_name": "XLOB/dsh-conversation-pack",
@@ -247894,6 +248006,107 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-05T06:54:04Z"
+      },
+      {
+        "full_name": "MacilyDots/dsh-hanlin",
+        "url": "https://github.com/MacilyDots/dsh-hanlin",
+        "description": "给 DeepSeek Harness 用的本地记忆插件。换个对话，接着做事；记忆按需查，改不改由你定。",
+        "stars": 0,
+        "topics": [
+          "ai-memory",
+          "bitemporal",
+          "cordis-plugin",
+          "deepseek-harness",
+          "dsh-plugin",
+          "knowledge-management",
+          "local-first"
+        ],
+        "updated_at": "2026-12-05T12:12:21Z"
+      },
+      {
+        "full_name": "frederico-kluser/dsh-plugin-btw",
+        "url": "https://github.com/frederico-kluser/dsh-plugin-btw",
+        "description": "Ask a side question with /btw: it sees the whole conversation, uses no tools, writes nothing to the session and never interrupts the agent.",
+        "stars": 0,
+        "topics": [
+          "btw",
+          "cordis",
+          "deepseek-harness",
+          "dsh-plugin"
+        ],
+        "updated_at": "2026-12-05T15:56:26Z"
+      },
+      {
+        "full_name": "FuLuTang/dsh-task-discovery",
+        "url": "https://github.com/FuLuTang/dsh-task-discovery",
+        "description": "DeepSeek Harness plugin: proactive next-step suggestions above the chat input, discovered from your channels (mail, GitHub, CLIs, unfinished conversations).",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "suggestions"
+        ],
+        "updated_at": "2026-12-05T03:59:37Z"
+      },
+      {
+        "full_name": "Lantean270/dsh-mindmap",
+        "url": "https://github.com/Lantean270/dsh-mindmap",
+        "description": "DSH plugin: a live, draggable node map of every step the agent takes in a session — with jump-back-to-that-turn.",
+        "stars": 0,
+        "topics": [
+          "deepseek",
+          "deepseek-harness",
+          "dsh-plugin",
+          "mindmap",
+          "visualization"
+        ],
+        "updated_at": "2026-12-05T15:40:27Z"
+      },
+      {
+        "full_name": "M1ser1es/dsh-recyclebin",
+        "url": "https://github.com/M1ser1es/dsh-recyclebin",
+        "description": "DSH 插件：把会话删进 Windows 回收站，7 天内可一键恢复",
+        "stars": 0,
+        "topics": [
+          "cordis",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "recycle-bin",
+          "session-management",
+          "windows"
+        ],
+        "updated_at": "2026-12-05T15:45:17Z"
+      },
+      {
+        "full_name": "TIGA-DYNA-GAIA/dsh-tree-talk",
+        "url": "https://github.com/TIGA-DYNA-GAIA/dsh-tree-talk",
+        "description": "Tree-shaped thinking paths for DeepSeek Harness conversations, with one-click export to an Obsidian vault.",
+        "stars": 0,
+        "topics": [
+          "cordis",
+          "deepseek-harness",
+          "dsh-plugin",
+          "notes",
+          "obsidian",
+          "tree"
+        ],
+        "updated_at": "2026-12-05T15:09:33Z"
+      },
+      {
+        "full_name": "Ambulr/dsh-soda-restore",
+        "url": "https://github.com/Ambulr/dsh-soda-restore",
+        "description": "给 DSH 用的记忆与工作区自检工具箱：记忆体检、会话归档与总结命名、硬编码路径检查、版本对账、社区市场 PR 跟进 —— 一条 selfcheck 跑全套。",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "maintenance",
+          "memory",
+          "selfcheck"
+        ],
+        "updated_at": "2026-12-05T15:19:37Z"
       }
     ],
     "memory": [
@@ -263755,6 +263968,20 @@
           "research-agent"
         ],
         "updated_at": "2026-12-05T07:22:49Z"
+      },
+      {
+        "full_name": "Venpor/dsh-memory-metabolism",
+        "url": "https://github.com/Venpor/dsh-memory-metabolism",
+        "description": "Local-first Markdown memory for DeepSeek Harness with a full-page workbench and a restricted memory assistant.",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "local-first",
+          "markdown",
+          "memory"
+        ],
+        "updated_at": "2026-12-05T11:10:09Z"
       }
     ],
     "tools-capabilities": [
@@ -264066,7 +264293,7 @@
         "full_name": "saya-ch/dsh-mobile",
         "url": "https://github.com/saya-ch/dsh-mobile",
         "description": "DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。",
-        "stars": 1053,
+        "stars": 1058,
         "topics": [
           "ai-agent",
           "android",
@@ -264085,7 +264312,7 @@
           "tailscale",
           "webview"
         ],
-        "updated_at": "2026-12-05T00:27:02Z"
+        "updated_at": "2026-12-05T15:40:15Z"
       },
       {
         "full_name": "liustack/modsearch",
@@ -264745,7 +264972,7 @@
         "full_name": "LarryE135/dsh-flash-presets",
         "url": "https://github.com/LarryE135/dsh-flash-presets",
         "description": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
-        "stars": 265,
+        "stars": 272,
         "topics": [
           "deepseek-harness",
           "deepseek-harness-plugin",
@@ -264753,7 +264980,7 @@
           "dsh-plugin",
           "token-efficiency"
         ],
-        "updated_at": "2026-12-04T17:00:47Z"
+        "updated_at": "2026-12-05T12:42:17Z"
       },
       {
         "full_name": "2BingLing/dsh-market",
@@ -265592,7 +265819,7 @@
         "full_name": "jingyi0605/Codingns4DSH",
         "url": "https://github.com/jingyi0605/Codingns4DSH",
         "description": "把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。",
-        "stars": 87,
+        "stars": 88,
         "topics": [
           "coding-agent",
           "deepseek-harness",
@@ -265600,7 +265827,7 @@
           "dsh-plugin",
           "terminal"
         ],
-        "updated_at": "2026-12-04T01:51:25Z"
+        "updated_at": "2026-12-05T00:44:25Z"
       },
       {
         "full_name": "czcdr/dsh-plugin-rea",
@@ -270432,6 +270659,30 @@
         "updated_at": "2026-08-19T14:39:10Z"
       },
       {
+        "full_name": "HorusJiang/dsh-map-tools",
+        "url": "https://github.com/HorusJiang/dsh-map-tools",
+        "description": "给 DeepSeek Harness 的原生地图工具：驾车/公交/步行/骑行路线、地理编码、逆地理编码、POI 搜索。 Map & routing tools for DeepSeek Harness — native tools (no MCP) with a real map card in every answer, via Amap (高德) or free OSM/OSRM.",
+        "stars": 10,
+        "topics": [
+          "agent-tools",
+          "ai-agents",
+          "amap",
+          "coding-agents",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "geocoding",
+          "map",
+          "maps",
+          "osm",
+          "osrm",
+          "routing",
+          "typescript"
+        ],
+        "updated_at": "2026-12-01T07:27:07Z"
+      },
+      {
         "full_name": "HuanLinOTO/dsh-plugin-interpreters",
         "url": "https://github.com/HuanLinOTO/dsh-plugin-interpreters",
         "description": "暴露 run_python/run_node 工具，通过 stdin 执行代码返回 stdout/stderr/exit，含解释器路径配置卡 | Exposes run_python/run_node tools that execute code via stdin and return stdout/stderr/exit, with interpreter-path config card",
@@ -274592,30 +274843,6 @@
           "stdio"
         ],
         "updated_at": "2026-11-08T13:36:57Z"
-      },
-      {
-        "full_name": "HorusJiang/dsh-map-tools",
-        "url": "https://github.com/HorusJiang/dsh-map-tools",
-        "description": "给 DeepSeek Harness 的原生地图工具：驾车/公交/步行/骑行路线、地理编码、逆地理编码、POI 搜索。 Map & routing tools for DeepSeek Harness — native tools (no MCP) with a real map card in every answer, via Amap (高德) or free OSM/OSRM.",
-        "stars": 5,
-        "topics": [
-          "agent-tools",
-          "ai-agents",
-          "amap",
-          "coding-agents",
-          "deepseek",
-          "deepseek-harness",
-          "dsh",
-          "dsh-plugin",
-          "geocoding",
-          "map",
-          "maps",
-          "osm",
-          "osrm",
-          "routing",
-          "typescript"
-        ],
-        "updated_at": "2026-10-22T03:49:22Z"
       },
       {
         "full_name": "mjylfz/dsh-subagent-codex",
@@ -313790,6 +314017,28 @@
           "russian"
         ],
         "updated_at": "2026-12-05T06:50:31Z"
+      },
+      {
+        "full_name": "Fanqi89/dsh-safe-anything",
+        "url": "https://github.com/Fanqi89/dsh-safe-anything",
+        "description": "safe-anything for DeepSeek Harness: scan code, secrets, mobile/cloud config, vulnerable dependencies and unsafe AI agent setups through MCP tools (mcp__safe-anything__scan), with a bilingual panel, verified one-click install, tool on/off switches and plugin self-update.",
+        "stars": 1,
+        "topics": [
+          "ai-agents",
+          "deepseek-ai",
+          "deepseek-harness",
+          "dsh",
+          "dsh-pack",
+          "dsh-plugin",
+          "mcp",
+          "safe-anything",
+          "sast",
+          "secrets",
+          "security",
+          "security-scanner",
+          "vulnerability-scanner"
+        ],
+        "updated_at": "2026-12-05T15:03:52Z"
       },
       {
         "full_name": "LXMH1982/dsh-windows-agents",
@@ -371824,7 +372073,7 @@
           "jira",
           "missions"
         ],
-        "updated_at": "2026-11-16T09:23:56Z"
+        "updated_at": "2026-12-05T08:09:35Z"
       },
       {
         "full_name": "happyde2b/dsh-win-notify",
@@ -382856,7 +383105,6 @@
         "description": "用 SolidWorks API 静默读取 .SLDDRW 的结构化数据，先计算确定性预标记，再交给 DSH 当前选择的模型逐项判定 GB/T 制图规范与车间可读性。",
         "stars": 0,
         "topics": [
-          "cad",
           "deepseek-harness",
           "deepseek-harness-plugin",
           "drawing-checker",
@@ -382867,7 +383115,7 @@
           "solidworks",
           "windows"
         ],
-        "updated_at": "2026-11-28T08:30:14Z"
+        "updated_at": "2026-12-05T15:59:21Z"
       },
       {
         "full_name": "Rwanbt/dsh-local-voice",
@@ -386644,14 +386892,14 @@
       {
         "full_name": "artknghts/dsh-restart",
         "url": "https://github.com/artknghts/dsh-restart",
-        "description": "让 AI 自己重启自DSH：注册 restart_dsh 工具，命令行卡死时或插件安装后不必手动重启DSH。",
+        "description": "让 AI 自己重启 DSH：注册 restart_dsh 工具，命令行卡死或插件装好后不必手动重启。",
         "stars": 0,
         "topics": [
           "dsh",
           "dsh-plugin",
           "restart"
         ],
-        "updated_at": "2026-12-04T17:08:53Z"
+        "updated_at": "2026-12-05T14:30:49Z"
       },
       {
         "full_name": "KINGs74/dsh-pet",
@@ -386962,6 +387210,80 @@
           "teleprompter"
         ],
         "updated_at": "2026-12-05T06:43:16Z"
+      },
+      {
+        "full_name": "RegularsYr7/dsh-vision-relay",
+        "url": "https://github.com/RegularsYr7/dsh-vision-relay",
+        "description": "Let a text-only DSH main model see images: an admission bridge plus runtime-discovered vision transcription.",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "image",
+          "multimodal",
+          "vision"
+        ],
+        "updated_at": "2026-12-05T14:58:03Z"
+      },
+      {
+        "full_name": "Ambulr/dsh-soda-github-upload",
+        "url": "https://github.com/Ambulr/dsh-soda-github-upload",
+        "description": "给 DeepSeek Harness 用的 GitHub 上传 skill：PAT 认证、API 建仓、推前查密钥 / 隐私 / 大文件，附中文经 API 变问号、中文文件名被 ls-files 转义静默漏扫这些坑。",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "git",
+          "github",
+          "skill"
+        ],
+        "updated_at": "2026-12-05T15:16:28Z"
+      },
+      {
+        "full_name": "yonho01-collab/dsh-tts-reader",
+        "url": "https://github.com/yonho01-collab/dsh-tts-reader",
+        "description": "DeepSeek Harness 语音朗读插件：火山引擎 Seed TTS 3.0，聊天卡片内播放",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "seed-tts",
+          "tts",
+          "volcengine"
+        ],
+        "updated_at": "2026-12-05T15:07:46Z"
+      },
+      {
+        "full_name": "XunBai/dsh-skill-manager",
+        "url": "https://github.com/XunBai/dsh-skill-manager",
+        "description": "Every DSH skill lives in one store and is enabled by junction links — no copies, no moves. 技能真身集中 + 链接启用的 DSH 技能管理器（面板 + Agent 工具）。",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "junction",
+          "skill-manager",
+          "skills",
+          "windows"
+        ],
+        "updated_at": "2026-12-05T14:58:32Z"
+      },
+      {
+        "full_name": "xingzhen199186/dsh-everywhere",
+        "url": "https://github.com/xingzhen199186/dsh-everywhere",
+        "description": "将dsh能力从核心PC设备延伸到移动端、其他电脑等多场景，并匹配远程操控、跨机协作等功能。",
+        "stars": 0,
+        "topics": [
+          "cordis-plugin",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "mobile",
+          "remote"
+        ],
+        "updated_at": "2026-12-05T15:22:47Z"
       }
     ],
     "workflow-automation": [
@@ -387031,7 +387353,7 @@
         "full_name": "bowenliang123/dsh-context",
         "url": "https://github.com/bowenliang123/dsh-context",
         "description": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。",
-        "stars": 5648,
+        "stars": 5663,
         "topics": [
           "cordis-plugin",
           "deepseek-harness",
@@ -387040,7 +387362,7 @@
           "dsh-plugin",
           "dsh-plugins"
         ],
-        "updated_at": "2026-12-04T22:03:14Z"
+        "updated_at": "2026-12-05T12:46:31Z"
       },
       {
         "full_name": "whiteguo233/OpenBiliClaw",
@@ -387089,13 +387411,13 @@
         "full_name": "dingminhua/dsh-connect-workbuddy",
         "url": "https://github.com/dingminhua/dsh-connect-workbuddy",
         "description": "Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.",
-        "stars": 2262,
+        "stars": 2289,
         "topics": [
           "dsh-plugin",
           "dsh-plugin-market",
           "dsh-plugins"
         ],
-        "updated_at": "2026-12-04T23:56:27Z"
+        "updated_at": "2026-12-05T16:00:15Z"
       },
       {
         "full_name": "ADWMC/helm-d",
@@ -392757,6 +393079,24 @@
           "serious-game"
         ],
         "updated_at": "2026-12-03T13:32:32Z"
+      },
+      {
+        "full_name": "Laurent928/dsh-thinking-guard",
+        "url": "https://github.com/Laurent928/dsh-thinking-guard",
+        "description": "Reasoning-loop guard for DeepSeek Harness: detect and cut the placeholder loop that models fall into inside the thinking channel.",
+        "stars": 5,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "guard",
+          "llm",
+          "plugin",
+          "reasoning",
+          "repetition",
+          "thinking-loop"
+        ],
+        "updated_at": "2026-12-05T14:32:24Z"
       },
       {
         "full_name": "uluckystar/dsh-plugin-market",
@@ -413685,10 +414025,12 @@
         "topics": [
           "deepseek-harness",
           "dsh-plugin",
+          "dsh-plugin-market",
           "llm",
+          "npm",
           "reasoning"
         ],
-        "updated_at": "2026-12-04T19:12:59Z"
+        "updated_at": "2026-12-05T13:35:55Z"
       },
       {
         "full_name": "liqihaoshuai/dsh-relay",
@@ -413706,6 +414048,21 @@
           "subagent"
         ],
         "updated_at": "2026-12-04T09:40:24Z"
+      },
+      {
+        "full_name": "debug-zhang/dsh-ethos",
+        "url": "https://github.com/debug-zhang/dsh-ethos",
+        "description": "Multi-agent orchestration for DeepSeek Harness: roles, gates, evidence.",
+        "stars": 1,
+        "topics": [
+          "agent-preset",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "multi-agent",
+          "orchestration"
+        ],
+        "updated_at": "2026-12-05T15:56:37Z"
       },
       {
         "full_name": "aleksandr-ermakov/dsh-yandex-wiki",
@@ -466594,6 +466951,35 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-05T07:26:32Z"
+      },
+      {
+        "full_name": "sincos45/dsh-tjusai",
+        "url": "https://github.com/sincos45/dsh-tjusai",
+        "description": "DeepSeek Harness 插件：天大算力平台每日自动签到、额度刷新、用量面板与子代理模型徽标",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "tjusai"
+        ],
+        "updated_at": "2026-12-05T15:06:52Z"
+      },
+      {
+        "full_name": "souvc/dsh-check",
+        "url": "https://github.com/souvc/dsh-check",
+        "description": "内容合规检测：七类词库本机跑，标位置给替换建议；内置 5 套可交付报告模板，导出 HTML/Word/Markdown。",
+        "stars": 0,
+        "topics": [
+          "advertising-law",
+          "content-compliance",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "sensitive-words",
+          "xiaohongshu"
+        ],
+        "updated_at": "2026-12-05T15:23:38Z"
       }
     ],
     "notifications-integrations": [
@@ -493524,6 +493910,18 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-04T10:30:15Z"
+      },
+      {
+        "full_name": "dong-victor/dsh-subagent-readonly",
+        "url": "https://github.com/dong-victor/dsh-subagent-readonly",
+        "description": "dsh 子代理只读",
+        "stars": 0,
+        "topics": [
+          "dsh-plugin",
+          "dsh-plugin-market",
+          "dsh-plugins"
+        ],
+        "updated_at": "2026-12-04T02:32:33Z"
       }
     ],
     "weakly-related": [
@@ -494287,7 +494685,7 @@
         "full_name": "EternalNight996/memory-eternal",
         "url": "https://github.com/EternalNight996/memory-eternal",
         "description": "🧠 给 AI 一个可信的第二大脑：本地 SQLite · 先审核再入库 · 不可篡改审计 · 记忆账本。🕷 蜘蛛侠皮肤 · 🔍 自建集 R@5 99.1% / LongMemEval-S 97.2% · 🧩 一个库接入 DSH / Claude Code / Codex / Cursor / 任意 MCP · ⭐ MIT 开源 · 🚀 零依赖开箱即用",
-        "stars": 241,
+        "stars": 243,
         "topics": [
           "agent-memory",
           "ai-memory",
@@ -494310,7 +494708,7 @@
           "self-hosted",
           "sqlite"
         ],
-        "updated_at": "2026-12-04T12:59:28Z"
+        "updated_at": "2026-12-05T13:59:49Z"
       },
       {
         "full_name": "necigit/Coral-Memory",
@@ -494575,7 +494973,7 @@
         "full_name": "xing-shuyin/keel",
         "url": "https://github.com/xing-shuyin/keel",
         "description": "Just open your browser — get all your work done.",
-        "stars": 415,
+        "stars": 416,
         "topics": [
           "dsh",
           "dsh-desktop",
@@ -494584,7 +494982,7 @@
           "pi-web",
           "pi-web-ui"
         ],
-        "updated_at": "2026-12-02T17:24:40Z"
+        "updated_at": "2026-12-05T10:07:02Z"
       },
       {
         "full_name": "openma-ai/open-managed-agents",
@@ -496034,7 +496432,7 @@
         "full_name": "volcengine/OpenViking",
         "url": "https://github.com/volcengine/OpenViking",
         "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-        "stars": 43220,
+        "stars": 43232,
         "topics": [
           "agent-context",
           "agent-memory",
@@ -496048,7 +496446,7 @@
           "self-evolving",
           "vector-database"
         ],
-        "updated_at": "2026-12-05T06:56:03Z"
+        "updated_at": "2026-12-05T16:00:17Z"
       },
       {
         "full_name": "GOU-GEE/deepseek-vision",
@@ -496277,7 +496675,7 @@
         "full_name": "superdesigndev/treg",
         "url": "https://github.com/superdesigndev/treg",
         "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-        "stars": 10296,
+        "stars": 10385,
         "topics": [
           "agents",
           "api-keys",
@@ -496291,7 +496689,7 @@
           "registry",
           "secrets"
         ],
-        "updated_at": "2026-12-04T23:59:39Z"
+        "updated_at": "2026-12-05T15:57:15Z"
       },
       {
         "full_name": "Leslie-SSS/seeWxapkg",
@@ -500138,7 +500536,7 @@
         "full_name": "MiaoQichuan/new-litigation-visualization",
         "url": "https://github.com/MiaoQichuan/new-litigation-visualization",
         "description": "把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图、不联网。Litigation visualization skills for lawyers · Claude Code / DeepSeek Harness",
-        "stars": 146,
+        "stars": 182,
         "topics": [
           "agent-skills",
           "chronicle",
@@ -500159,7 +500557,7 @@
           "timeline",
           "visualization"
         ],
-        "updated_at": "2026-11-10T07:41:15Z"
+        "updated_at": "2026-12-04T07:06:33Z"
       },
       {
         "full_name": "luoxunhao/deepseek-harness-plugins",
@@ -505449,7 +505847,7 @@
         "full_name": "morluto/rea",
         "url": "https://github.com/morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
-        "stars": 489838,
+        "stars": 490216,
         "topics": [
           "agent-skills",
           "ai",
@@ -505472,7 +505870,7 @@
           "touhou",
           "typescript"
         ],
-        "updated_at": "2026-12-05T07:59:07Z"
+        "updated_at": "2026-12-05T15:59:51Z"
       },
       {
         "full_name": "saqie803/ponytail",
@@ -507916,7 +508314,7 @@
         "full_name": "nocobase/nocobase",
         "url": "https://github.com/nocobase/nocobase",
         "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
-        "stars": 25135,
+        "stars": 25140,
         "topics": [
           "admin-dashboard",
           "agent-harness",
@@ -507939,7 +508337,7 @@
           "workflow-engine",
           "workflows"
         ],
-        "updated_at": "2026-12-04T21:44:10Z"
+        "updated_at": "2026-12-05T15:47:33Z"
       },
       {
         "full_name": "Co-Engram/Co-Engram",
@@ -521615,7 +522013,7 @@
         "full_name": "nexu-io/openmotion",
         "url": "https://github.com/nexu-io/openmotion",
         "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
-        "stars": 18788,
+        "stars": 18843,
         "topics": [
           "agent-skills",
           "ai",
@@ -521638,7 +522036,7 @@
           "video-editing",
           "video-generation"
         ],
-        "updated_at": "2026-12-05T07:36:33Z"
+        "updated_at": "2026-12-05T15:55:45Z"
       },
       {
         "full_name": "HudsonHuang/agent-ear",
@@ -522264,7 +522662,7 @@
         "full_name": "kunkundi/crossdesk",
         "url": "https://github.com/kunkundi/crossdesk",
         "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-        "stars": 11662,
+        "stars": 11805,
         "topics": [
           "cli",
           "cplusplus",
@@ -522281,7 +522679,7 @@
           "webrtc",
           "xmake"
         ],
-        "updated_at": "2026-12-04T23:56:53Z"
+        "updated_at": "2026-12-05T15:50:09Z"
       },
       {
         "full_name": "finogeeks/finsafe",
@@ -522387,7 +522785,7 @@
         "full_name": "nia-teams/agent-bridge",
         "url": "https://github.com/nia-teams/agent-bridge",
         "description": "Connect external AI coding Agents (Claude Code, Codex, WorkBuddy, Doubao, DSH, Antigravity, Factory Droid) to Nia Teams as two-way group chat participants with signed TaskBar approvals.",
-        "stars": 4,
+        "stars": 6,
         "topics": [
           "acp",
           "agent-client-protocol",
@@ -522407,7 +522805,7 @@
           "nodejs",
           "typescript"
         ],
-        "updated_at": "2026-11-26T04:07:20Z"
+        "updated_at": "2026-12-05T13:35:45Z"
       },
       {
         "full_name": "StellarDX/DetailedInfoGen-AI-Ready",
@@ -526997,6 +527395,39 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-05T07:22:51Z"
+      },
+      {
+        "full_name": "Cyclotrimethylenetrinitramine054/Parley",
+        "url": "https://github.com/Cyclotrimethylenetrinitramine054/Parley",
+        "description": "",
+        "stars": 0,
+        "topics": [
+          "ai-agent",
+          "approval",
+          "cordis",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin"
+        ],
+        "updated_at": "2026-12-05T15:58:29Z"
+      },
+      {
+        "full_name": "Casperpor/caldav-calendar",
+        "url": "https://github.com/Casperpor/caldav-calendar",
+        "description": "Android CalDAV calendar client (Kotlin + Jetpack Compose)",
+        "stars": 0,
+        "topics": [
+          "android",
+          "caldav",
+          "calendar",
+          "compose",
+          "deepseek-harness",
+          "dsh-plugin",
+          "icalendar",
+          "kotlin",
+          "webdav"
+        ],
+        "updated_at": "2026-12-05T15:41:16Z"
       }
     ]
   }

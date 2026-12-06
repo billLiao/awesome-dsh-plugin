@@ -10,6 +10,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -53,11 +54,26 @@ while True:
     req.add_header("Authorization", f"token {TOKEN}")
     req.add_header("Accept", "application/vnd.github+json")
 
-    try:
-        with urllib.request.urlopen(req) as resp:
-            data = json.loads(resp.read().decode())
-    except Exception as e:
-        print(f"Error on page {page}: {e}")
+    data = None
+    last_err = None
+    for attempt in range(1, 6):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                data = json.loads(resp.read().decode())
+            break
+        except Exception as e:
+            last_err = e
+            # page 11 of the topic search always returns 422 (GitHub search cap);
+            # other 4xx errors are not transient either — stop retrying
+            if isinstance(e, urllib.error.HTTPError) and 400 <= e.code < 500:
+                print(f"Error on page {page}: HTTP {e.code} (no retry)")
+                break
+            # transient IncompleteRead / connection resets are common on this
+            # endpoint (~500KB page-1 payload); retry before giving up
+            print(f"Retry page {page} (attempt {attempt}/5): {type(e).__name__}: {e}")
+            time.sleep(3 * attempt)
+    if data is None:
+        print(f"Error on page {page} (giving up): {last_err}")
         break
 
     items = data.get('items', [])

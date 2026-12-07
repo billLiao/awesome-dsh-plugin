@@ -4,13 +4,13 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**166 plugins**
+**165 plugins**
 
 
 ---
 
 - [guohwa/dsh-plugin-image-workbench](https://github.com/guohwa/dsh-plugin-image-workbench) ⭐41 — Bluxe 手绘工坊 · 生图工作台：装在 DSH 侧栏的 AI 生图工作台插件，内置账号池装好即用，输入提示词一键生成图文 / 摄影配图，也能接你自己的 OpenAI 兼容接口。
-- [CM-Silence/dsh-mo-image](https://github.com/CM-Silence/dsh-mo-image) ⭐23 — 让DSH能够接入生图模型并像GPT一样生成图片
+- [CM-Silence/dsh-mo-image](https://github.com/CM-Silence/dsh-mo-image) ⭐25 — 让DSH能够接入生图模型并像GPT一样生成图片
 - [dingminhua/dsh-subagent-default-model](https://github.com/dingminhua/dsh-subagent-default-model) ⭐17 — Configurable default model for subagent delegations via settings.yaml, with single-model and multi-model round-robin/random strategies.
 - [qikairo7/dsh-gemini-pool](https://github.com/qikairo7/dsh-gemini-pool) ⭐14 — 多账号 Google Gemini 提供商（DSH 插件）：订阅额度即用即扣，账号池自动调度；主模型没有视觉也能贴图看图（池内 Gemini 自动转述），另有生图工具与中英双语设置页
 - [licyer/dsh-token-monitor](https://github.com/licyer/dsh-token-monitor) ⭐12 — DSH Web 模型余量与用量监控插件
@@ -41,7 +41,6 @@
 - [2404723600/dsh-router-loomy](https://github.com/2404723600/dsh-router-loomy) ⭐2 — DSH plugin: Loomy (iFlyTek) OpenAI-compatible supplier for dsh-router
 - [lakeofsky347/dsh-oauth](https://github.com/lakeofsky347/dsh-oauth) ⭐2 — 一个适用于dsh的通过oauth认证实现模型注入的插件
 - [HuoGu-Hub/dsh-sense-img](https://github.com/HuoGu-Hub/dsh-sense-img) ⭐2 — DSH插件：商汤生图模型调用插件
-- [jclikegoodtea/dsh-agent-preset-codex](https://github.com/jclikegoodtea/dsh-agent-preset-codex) ⭐2
 - [clarkzhao/dsh-llm-grok](https://github.com/clarkzhao/dsh-llm-grok) ⭐1 — dsh plugin for grok
 - [Xpectuer/dsh-llm-approver](https://github.com/Xpectuer/dsh-llm-approver) ⭐1
 - [lakabuji-arch/dsh-model-accordion](https://github.com/lakabuji-arch/dsh-model-accordion) ⭐1
@@ -179,4 +178,4 @@
 ---
 
 
-*Generated on 2026-12-07 · 166 plugins in this category*
+*Generated on 2026-12-08 · 165 plugins in this category*

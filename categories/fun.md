@@ -9,7 +9,7 @@
 
 ---
 
-- [Gin-7/dsh-pet-remielle](https://github.com/Gin-7/dsh-pet-remielle) ⭐60
+- [Gin-7/dsh-pet-remielle](https://github.com/Gin-7/dsh-pet-remielle) ⭐66
 - [Lanxing6480/dsh-galgame](https://github.com/Lanxing6480/dsh-galgame) ⭐21 — 我要成为Galgame高手！！将你的Vibe coding界面修改成为Galgame的样子，在不影响工作的情况下和赏心悦目的DeepSeek娘进行友好互动
 - [HuanLinOTO/dsh-plugin-anti-ads](https://github.com/HuanLinOTO/dsh-plugin-anti-ads) ⭐11 — DSH Web 广告拦截器，四层独立防御拦截 dsh-ads 插件的所有广告位 | DSH Web ad blocker with four independent defense layers targeting the dsh-ads plugin
 - [haaahhhis/MultiGameAssistant](https://github.com/haaahhhis/MultiGameAssistant) ⭐6 — 基于dsh核心搭建的多游戏脚本综合管理Agent，长期使用容易目光呆滞。
@@ -55,4 +55,4 @@
 ---
 
 
-*Generated on 2026-12-07 · 42 plugins in this category*
+*Generated on 2026-12-08 · 42 plugins in this category*

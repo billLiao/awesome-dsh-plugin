@@ -87,4 +87,4 @@
 ---
 
 
-*Generated on 2026-12-07 · 74 plugins in this category*
+*Generated on 2026-12-08 · 74 plugins in this category*

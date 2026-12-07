@@ -209,7 +209,7 @@ def step_push(sha):
                     log(f"推送成功（force-with-lease，远端 {rsha[:7]}）")
                     return "ok"
                 if "stale info" in out2:
-                    log("客户端 lease 过期，等 150s 后原样重推 …")
+                    log("客户端 lease 过期（stale info），等 150s 后原样重推 …")
                     time.sleep(150)
                     ok, rc, out3 = try_push()
                     if ok:
@@ -217,6 +217,19 @@ def step_push(sha):
                         return "ok"
         else:
             log("无法读取远端 head，跳过 force-with-lease")
+
+    # 4) 镜像 ref 广告缓存持续陈旧（plain push 仍报 cannot lock ref）→ 校验祖先关系后 force push
+    rsha = head_remote()
+    if rsha:
+        a_rc, _ = git("merge-base", "--is-ancestor", rsha, sha, timeout=30)
+        if a_rc == 0:
+            rc, out4 = git("push", "--force", url, "main", timeout=150)
+            if _landed(sha):
+                log(f"推送成功（force push，远端基点 {rsha[:7]} 已验证为祖先）")
+                return "ok"
+            log(f"force push 失败: {out4.strip()[-200:]}")
+        else:
+            log(f"远端 {rsha[:7]} 不是本地祖先，禁止 force push")
     raise RuntimeError(f"推送失败（已走完重试阶梯）: {out.strip()[-300:]}")
 
 

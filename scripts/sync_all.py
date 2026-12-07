@@ -1,0 +1,348 @@
+#!/usr/bin/env python3
+"""sync_all.py — awesome-dsh-plugin 一键同步编排。
+
+fetch → 分类生成 → git 提交 → 推送（ghfast 镜像重试阶梯）→ 核对远端 head
+→ 核对 Pages 部署 → 飞书通知 → 末行/文件输出 JSON 摘要。
+
+用法（通常经 scripts/sync-plugins.sh 调用）：
+  python3 scripts/sync_all.py --push --verify --notify
+  python3 scripts/sync_all.py                     # 只抓取+生成，不提交不推送
+  python3 scripts/sync_all.py --token <TOKEN> …   # 显式 token（否则从 env 文件取）
+
+退出码：0 成功（含无变更）、1 失败。
+摘要：/tmp/dsh_sync_summary.json；日志：/tmp/dsh_sync_run.log。
+"""
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone, timedelta
+
+REPO_DIR = "/root/.nanobot/workspace/awesome-dsh-plugin"
+SLUG = "billLiao/awesome-dsh-plugin"
+MIRROR_HOST = "ghfast.top"
+MIRROR_PREFIX = "https://" + MIRROR_HOST
+ENV_FILE = "/root/.config/env/github.sh"
+NOTIFY = "/root/.nanobot/workspace/skills/pig-price-cards/notify_dual.py"
+SUMMARY = "/tmp/dsh_sync_summary.json"
+RUNLOG = "/tmp/dsh_sync_run.log"
+TZ = timezone(timedelta(hours=8))
+
+TOKEN = ""
+LOG_LINES = []
+
+
+def log(msg):
+    line = f"[{datetime.now(TZ).strftime('%H:%M:%S')}] {msg}"
+    print(line, flush=True)
+    LOG_LINES.append(msg)
+
+
+def run(cmd, timeout=600, cwd=REPO_DIR):
+    try:
+        r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True,
+                           timeout=timeout, shell=isinstance(cmd, str))
+        return r.returncode, (r.stdout or "") + "\n" + (r.stderr or "")
+    except subprocess.TimeoutExpired:
+        return 124, "TIMEOUT"
+    except Exception as e:
+        return 125, f"EXEC ERROR: {e}"
+
+
+def get_token(explicit=""):
+    if explicit:
+        return explicit
+    if os.environ.get("GITHUB_TOKEN"):
+        return os.environ["GITHUB_TOKEN"]
+    rc, out = run(["bash", "-lc", f"source {ENV_FILE} >/dev/null 2>&1; printf %s \"$GITHUB_TOKEN\""], timeout=30)
+    return out.strip() if rc == 0 else ""
+
+
+def api(path, method="GET", data=None, timeout=30):
+    url = f"https://api.github.com{path}"
+    cmd = ["curl", "-s", "--max-time", str(timeout),
+           "-H", f"Authorization: Bearer {TOKEN}",
+           "-H", "Accept: application/vnd.github+json"]
+    if method != "GET":
+        cmd += ["-X", method]
+    if data is not None:
+        cmd += ["-H", "Content-Type: application/json", "-d", json.dumps(data)]
+    cmd.append(url)
+    rc, out = run(cmd, timeout=timeout + 5, cwd="/tmp")
+    try:
+        return json.loads(out)
+    except Exception:
+        return None
+
+
+def git(*args, timeout=180, extra=None):
+    cmd = ["git"]
+    if extra:
+        cmd += extra
+    cmd += list(args)
+    return run(cmd, timeout=timeout)
+
+
+def head_local():
+    rc, out = git("rev-parse", "HEAD", timeout=30)
+    return out.strip().splitlines()[-1] if rc == 0 else ""
+
+
+def head_remote(retries=2):
+    for _ in range(retries):
+        d = api(f"/repos/{SLUG}/commits/main")
+        if d and d.get("sha"):
+            return d["sha"]
+        time.sleep(3)
+    return ""
+
+
+# ------------------------------------------------------------------ steps
+
+def step_fetch():
+    log("抓取 dsh-plugin 仓库 …")
+    rc, out = run([sys.executable or "python3", "-u", "scripts/fetch_plugins.py"], timeout=900)
+    m = re.search(r"Fetched: (\d+) repos from API", out)
+    fetched = int(m.group(1)) if m else -1
+    total = -1
+    m2 = re.search(r"Total in persistent store: (\d+)", out)
+    if m2:
+        total = int(m2.group(1))
+    if rc != 0 or fetched <= 0:
+        raise RuntimeError(f"抓取失败 rc={rc} fetched={fetched}: {out.strip()[-400:]}")
+    log(f"抓取 OK：{fetched} 条，持久库 {total} 条")
+    return {"fetched": fetched, "store": total}
+
+
+def step_generate():
+    log("分类 + 生成文件 …")
+    for script in ("scripts/categorize_and_generate.py", "scripts/generate_project.py", "scripts/generate_site.py"):
+        rc, out = run([sys.executable or "python3", "-u", script], timeout=600)
+        if rc != 0:
+            raise RuntimeError(f"{script} 失败 rc={rc}: {out.strip()[-400:]}")
+    display = cats = weak = -1
+    for line in out.splitlines():
+        m = re.search(r"site data written: (\d+) plugins across (\d+) categories", line)
+        if m:
+            display, cats = int(m.group(1)), int(m.group(2))
+    log(f"生成 OK：展示 {display} 条 / {cats} 分类")
+    return {"display": display, "categories": cats, "weak": weak}
+
+
+def step_commit():
+    rc, out = git("status", "--porcelain", timeout=60)
+    if rc != 0:
+        raise RuntimeError(f"git status 失败: {out[-300:]}")
+    if not out.strip():
+        log("无文件变更，跳过提交")
+        return None
+    rc, out = git("add", "-A", timeout=120)
+    if rc != 0:
+        raise RuntimeError(f"git add 失败: {out[-300:]}")
+    ts = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M")
+    rc, out = git("commit", "-m", f"Sync {ts}", timeout=120,
+                  extra=["-c", "user.name=nanobot", "-c", "user.email=nanobot@local"])
+    if rc != 0:
+        raise RuntimeError(f"git commit 失败: {out[-300:]}")
+    sha = head_local()
+    log(f"已提交 {sha[:7]}（Sync {ts}）")
+    return sha
+
+
+def _landed(sha):
+    return head_remote(retries=2) == sha
+
+
+def step_push(sha):
+    """推送重试阶梯：userinfo → extraheader(401) → force-with-lease(陈旧 ref) → 等 150s 重推。"""
+    if not sha:
+        return "no_changes"
+    remote = head_remote()
+    if remote == sha:
+        log("远端已是本地 head，无需推送")
+        return "already"
+    base = f"{MIRROR_PREFIX}/https://github.com/{SLUG}.git"
+    url = f"https://x-access-token:{TOKEN}@{MIRROR_HOST}/https://github.com/{SLUG}.git"
+
+    def try_push(extra_args=(), use_extraheader=False, timeout=150):
+        extra = None
+        if use_extraheader:
+            import base64
+            b64 = base64.b64encode(f"x-access-token:{TOKEN}".encode()).decode()
+            extra = ["-c", f"http.extraheader=Authorization: Basic {b64}"]
+        rc, out = git("push", *extra_args, base if use_extraheader else url, "main",
+                      timeout=timeout, extra=extra)
+        if _landed(sha):
+            return True, rc, out
+        return False, rc, out
+
+    # 1) userinfo 形式，最多 2 次（超时/瞬时认证错误复推即可）
+    for i in (1, 2):
+        ok, rc, out = try_push()
+        if ok:
+            log(f"推送成功（userinfo 第 {i} 次）")
+            return "ok"
+        log(f"推送失败（userinfo 第 {i} 次）rc={rc}: {out.strip()[-200:]}")
+        if "401" in out or "Invalid username or token" in out:
+            break
+
+    # 2) 持续 401 → extraheader 形式
+    if "401" in out or "Invalid username or token" in out:
+        ok, rc, out = try_push(use_extraheader=True)
+        if ok:
+            log("推送成功（extraheader 形式）")
+            return "ok"
+        log(f"extraheader 推送失败: {out.strip()[-200:]}")
+
+    # 3) 陈旧 ref 拒绝 → 确认祖先关系后 force-with-lease
+    if "cannot lock ref" in out or "remote rejected" in out:
+        rsha = head_remote()
+        if rsha:
+            a_rc, _ = git("merge-base", "--is-ancestor", rsha, sha, timeout=30)
+            if a_rc == 0:
+                ok, rc, out2 = try_push(extra_args=(f"--force-with-lease=refs/heads/main:{rsha}",))
+                if ok:
+                    log(f"推送成功（force-with-lease，远端 {rsha[:7]}）")
+                    return "ok"
+                if "stale info" in out2:
+                    log("客户端 lease 过期，等 150s 后原样重推 …")
+                    time.sleep(150)
+                    ok, rc, out3 = try_push()
+                    if ok:
+                        log("推送成功（缓存过期后 plain push）")
+                        return "ok"
+        else:
+            log("无法读取远端 head，跳过 force-with-lease")
+    raise RuntimeError(f"推送失败（已走完重试阶梯）: {out.strip()[-300:]}")
+
+
+def step_pages(sha, waited=300):
+    """核对推送后触发的 Pages 部署 run。返回 success/failed/pending/none。"""
+    if not sha:
+        return "none"
+    log("核对 Pages 部署 run …")
+    run_id, state = None, "pending"
+    deadline = time.time() + waited
+    while time.time() < deadline:
+        d = api(f"/repos/{SLUG}/actions/runs?head_sha={sha}&per_page=10")
+        runs = (d or {}).get("workflow_runs") or []
+        pages_runs = [r for r in runs if "pages" in (r.get("path") or "") or "Pages" in (r.get("name") or "")]
+        if pages_runs:
+            r = pages_runs[0]
+            run_id, state = r.get("id"), r.get("status")
+            if state == "completed":
+                conc = r.get("conclusion")
+                log(f"Pages run #{run_id}: {conc}")
+                if conc == "success":
+                    return "success"
+                # 502 类瞬时失败：重跑一次
+                api(f"/repos/{SLUG}/actions/runs/{run_id}/rerun-failed-jobs", method="POST")
+                log(f"Pages 失败（{conc}），已触发重跑，等待 120s …")
+                time.sleep(120)
+                d2 = api(f"/repos/{SLUG}/actions/runs/{run_id}")
+                if (d2 or {}).get("conclusion") == "success":
+                    return "success"
+                return "failed"
+        time.sleep(15)
+    log(f"Pages 未在 {waited}s 内完成（run={run_id} status={state}），留给下一轮同步自愈")
+    return "pending"
+
+
+def step_prs():
+    prs = [p for p in (api(f"/repos/{SLUG}/pulls?state=open&per_page=20") or []) if p.get("number")]
+    issues = [i for i in (api(f"/repos/{SLUG}/issues?state=open&per_page=20") or [])
+              if i.get("number") and "pull_request" not in i]
+    log(f"开放 PR {len(prs)} / Issue {len(issues)}")
+    return {"prs": len(prs), "issues": len(issues),
+            "pr_titles": [f"#{p['number']} {p.get('title','')}" for p in prs],
+            "issue_titles": [f"#{i['number']} {i.get('title','')}" for i in issues]}
+
+
+def notify(text):
+    rc, out = run([sys.executable or "python3", NOTIFY, "--text", text], timeout=120, cwd="/tmp")
+    ok = "notify[feishu]: OK" in out
+    log(f"飞书通知：{'OK' if ok else out.strip()[:200]}")
+    return ok
+
+
+# ------------------------------------------------------------------ main
+
+def main():
+    global TOKEN
+    ap = argparse.ArgumentParser(description="awesome-dsh-plugin 一键同步")
+    ap.add_argument("--token", default="", help="GitHub token（缺省读 env 文件）")
+    ap.add_argument("--push", action="store_true", help="提交并推送")
+    ap.add_argument("--verify", action="store_true", help="核对远端 head + Pages 部署")
+    ap.add_argument("--notify", action="store_true", help="飞书通知")
+    ap.add_argument("pos_token", nargs="?", default="", help="兼容旧用法：首个位置参数为 token")
+    args = ap.parse_args()
+
+    TOKEN = get_token(args.token or args.pos_token)
+    started = datetime.now(TZ)
+    summary = {"ok": False, "window": started.strftime("%Y-%m-%dT%H:%M"),
+               "push": "skipped", "pages": "none", "notified": False}
+
+    try:
+        if not TOKEN:
+            raise RuntimeError("缺少 GITHUB_TOKEN（source /root/.config/env/github.sh 或传 --token）")
+        if args.push or args.verify or args.notify:
+            pass
+        summary.update(step_fetch())
+        summary.update(step_generate())
+
+        sha = step_commit() if args.push else None
+        if not args.push:
+            rc, out = git("status", "--porcelain", timeout=60)
+            summary["dirty"] = bool(out.strip())
+        else:
+            cur = sha or head_local()
+            summary["commit"] = cur
+            summary["push"] = step_push(cur)
+            summary["remote_head"] = head_remote()
+
+        if args.verify:
+            if summary.get("push") in ("ok", "already"):
+                summary["pages"] = step_pages(summary.get("commit") or head_local())
+            else:
+                summary["pages"] = "none"
+        if args.push or args.verify:
+            summary.update(step_prs())
+
+        summary["ok"] = True
+        summary["duration_s"] = round((datetime.now(TZ) - started).total_seconds(), 1)
+        if args.notify:
+            lines = [f"🔄 awesome-dsh-plugin 同步完成 {started.month}月{started.day}日"
+                     f" {started.hour}:{started.minute:02d}",
+                     f"插件 {summary.get('store')}（展示 {summary.get('display')}/{summary.get('categories')} 分类）",
+                     f"提交 {str(summary.get('commit') or '无')[:7]} ｜ 推送 {summary.get('push')}"
+                     f" ｜ Pages {summary.get('pages')}"]
+            if "prs" in summary:
+                lines.append(f"开放 PR {summary.get('prs')} / Issue {summary.get('issues')}")
+                for t in (summary.get("pr_titles") or [])[:5]:
+                    lines.append(f"　{t}")
+            summary["notified"] = notify("\n".join(lines))
+    except Exception as e:
+        summary["ok"] = False
+        summary["error"] = f"{type(e).__name__}: {e}"
+        summary["duration_s"] = round((datetime.now(TZ) - started).total_seconds(), 1)
+        log(f"失败: {summary['error']}")
+        if args.notify:
+            summary["notified"] = notify(f"❌ awesome-dsh-plugin 同步失败：{summary['error']}")
+
+    try:
+        with open(SUMMARY, "w", encoding="utf-8") as f:
+            json.dump(summary, f, ensure_ascii=False, indent=2)
+        with open(RUNLOG, "w", encoding="utf-8") as f:
+            f.write("\n".join(LOG_LINES) + "\n")
+    except Exception as e:
+        log(f"写摘要失败: {e}")
+    print(json.dumps(summary, ensure_ascii=False))
+    return 0 if summary.get("ok") else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

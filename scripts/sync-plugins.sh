@@ -1,26 +1,29 @@
 #!/usr/bin/env bash
-# sync-plugins.sh — Fetch latest dsh-plugin repos and regenerate files
-# Usage: ./scripts/sync-plugins.sh [GITHUB_TOKEN]
+# sync-plugins.sh — dsh-plugin 同步入口（编排逻辑全部在 scripts/sync_all.py）
+# 用法: ./scripts/sync-plugins.sh [--push] [--verify] [--notify] [GITHUB_TOKEN]
+#   --push    提交并推送 main（含镜像重试阶梯 + 远端 head 核对）
+#   --verify  核对远端 head 与 Pages 部署 run
+#   --notify  飞书通知同步结果
+#   无 flag 时只抓取+生成，不提交不推送。末行输出 JSON 摘要。
 
-set -euo pipefail
-
-TOKEN="${1:-${GITHUB_TOKEN:-}}"
-if [ -z "$TOKEN" ]; then
-  echo "Error: GITHUB_TOKEN required"
-  echo "Usage: $0 <github_token>"
-  exit 1
-fi
+set -uo pipefail
 
 DIR="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$DIR"
 
-echo "=== Fetching dsh-plugin repos ==="
-python3 scripts/fetch_plugins.py
+TOKEN=""
+ARGS=()
+for a in "$@"; do
+  case "$a" in
+    --push|--verify|--notify) ARGS+=("$a") ;;
+    *) TOKEN="$a" ;;
+  esac
+done
 
-echo "=== Categorizing and generating files ==="
-python3 scripts/categorize_and_generate.py
-python3 scripts/generate_project.py
-python3 scripts/generate_site.py
+if [ -z "$TOKEN" ]; then TOKEN="${GITHUB_TOKEN:-}"; fi
+if [ -z "$TOKEN" ]; then
+  echo "Error: GITHUB_TOKEN required (source /root/.config/env/github.sh or pass as arg)"
+  exit 1
+fi
 
-echo "=== Done ==="
-echo "Review changes with: git diff"
+exec python3 -u scripts/sync_all.py --token "$TOKEN" ${ARGS[@]+"${ARGS[@]}"}

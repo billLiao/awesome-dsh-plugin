@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**165 plugins**
+**166 plugins**
 
 
 ---
@@ -174,8 +174,9 @@
 - [wkylnj/dsh-channel-health](https://github.com/wkylnj/dsh-channel-health) — DSH 原生渠道测活：批量检测存活、首响应、速度、模型指纹与鹈鹕 SVG 动画，支持定期检测。
 - [zhiyecao20070301-netizen/dsh-model-health](https://github.com/zhiyecao20070301-netizen/dsh-model-health) — 模型红绿灯：DSH 侧栏模型健康灯，一眼看清哪些模型能用、哪些在限流倒计时、哪些已经废了。
 - [szye2005/dsh-image-studio](https://github.com/szye2005/dsh-image-studio) — DSH 生图插件：GPT-image / Gemini Nano Banana 出图与改图，可视化面板、中转站与模型热切换、历史记录、省钱参数
+- [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) — DSH plugin: MiniMax Code models with unattended daily check-in (fork of dsh-connect-minimaxcode)
 
 ---
 
 
-*Generated on 2026-12-07 · 165 plugins in this category*
+*Generated on 2026-12-07 · 166 plugins in this category*

@@ -234,9 +234,19 @@ def step_push(sha):
 
 
 def step_pages(sha, waited=300):
-    """核对推送后触发的 Pages 部署 run。返回 success/failed/pending/none。"""
+    """核对推送后触发的 Pages 部署 run。返回 success/failed/pending/none/no_trigger。"""
     if not sha:
         return "none"
+    # 工作流带 paths 过滤：未触及 site/**、data/plugins.json、scripts/generate_site.py、
+    # 工作流文件本身的提交不会触发 Pages，直接报 no_trigger 免得误判 pending。
+    rc, out = git("diff", "--name-only", f"{sha}^", sha, timeout=30)
+    trigger_paths = ("site/", "data/plugins.json", "scripts/generate_site.py",
+                     ".github/workflows/deploy-pages.yml")
+    if rc == 0:
+        files = [f for f in out.strip().splitlines() if f.strip()]
+        if files and not any(any(f.startswith(p) or f == p for p in trigger_paths) for f in files):
+            log("本次提交未触及 Pages 触发路径，跳过部署核对")
+            return "no_trigger"
     log("核对 Pages 部署 run …")
     run_id, state = None, "pending"
     deadline = time.time() + waited

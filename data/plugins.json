@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_repos": 37276,
-    "total_plugins": 37181,
+    "total_repos": 37279,
+    "total_plugins": 37184,
     "generated_at": "2026-12-07"
   },
   "categories": {
@@ -10,7 +10,7 @@
         "full_name": "Ebony-Vinyl/dsh-our-free-model",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-        "stars": 95441,
+        "stars": 95446,
         "topics": [
           "ai-agents",
           "deepseek",
@@ -23,13 +23,13 @@
           "model-provider",
           "openai-compatible"
         ],
-        "updated_at": "2026-12-07T07:53:01Z"
+        "updated_at": "2026-12-07T07:58:20Z"
       },
       {
         "full_name": "ccch1mneyyy/dsh-Go",
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
         "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-        "stars": 39824,
+        "stars": 39828,
         "topics": [
           "ai-agent",
           "android",
@@ -43,7 +43,7 @@
           "flutter",
           "llm"
         ],
-        "updated_at": "2026-12-07T07:53:20Z"
+        "updated_at": "2026-12-07T07:58:03Z"
       },
       {
         "full_name": "zhu1090093659/dsh-web",
@@ -64,7 +64,7 @@
         "full_name": "elysia395/dsh-wallpaper-engine",
         "url": "https://github.com/elysia395/dsh-wallpaper-engine",
         "description": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
-        "stars": 9022,
+        "stars": 9021,
         "topics": [
           "deepseek-harness",
           "dsh-plugin",
@@ -76,7 +76,7 @@
           "wallpaper-engine",
           "webgl"
         ],
-        "updated_at": "2026-12-07T07:47:04Z"
+        "updated_at": "2026-12-07T07:56:03Z"
       },
       {
         "full_name": "ccch1mneyyy/dsh-TUI",
@@ -182,18 +182,18 @@
         "full_name": "liguobao/ds-harness-remote",
         "url": "https://github.com/liguobao/ds-harness-remote",
         "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
-        "stars": 4293,
+        "stars": 4294,
         "topics": [
           "deepseek",
           "dsh-plugin"
         ],
-        "updated_at": "2026-12-07T06:39:46Z"
+        "updated_at": "2026-12-07T07:57:59Z"
       },
       {
         "full_name": "xmanrui/dsh-im",
         "url": "https://github.com/xmanrui/dsh-im",
         "description": "通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和WhatsApp）。 Connect IM bots to DeepSeek Harness via QR code or credentials (9 channels).",
-        "stars": 4006,
+        "stars": 4007,
         "topics": [
           "ai-agents",
           "chatbot",
@@ -211,7 +211,7 @@
           "wechat-bot",
           "whatsapp-bot"
         ],
-        "updated_at": "2026-12-07T07:45:13Z"
+        "updated_at": "2026-12-07T07:56:07Z"
       },
       {
         "full_name": "sixtysevenlf/dsh-blender-plugin",
@@ -166407,14 +166407,14 @@
         "full_name": "Fei-Craft/DS-Bot",
         "url": "https://github.com/Fei-Craft/DS-Bot",
         "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
-        "stars": 9954,
+        "stars": 9956,
         "topics": [
           "bot",
           "deepseek-harness",
           "dsh-plugin",
           "multi-agent"
         ],
-        "updated_at": "2026-12-07T07:52:29Z"
+        "updated_at": "2026-12-07T07:54:16Z"
       },
       {
         "full_name": "liangmianya/dsh-synapse",
@@ -166451,7 +166451,7 @@
         "full_name": "WNLUO/dsh-mobile-plugin",
         "url": "https://github.com/WNLUO/dsh-mobile-plugin",
         "description": "AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。",
-        "stars": 778,
+        "stars": 779,
         "topics": [
           "ai-agent",
           "android",
@@ -166466,7 +166466,7 @@
           "remote-control",
           "self-hosted"
         ],
-        "updated_at": "2026-12-07T07:36:19Z"
+        "updated_at": "2026-12-07T07:56:36Z"
       },
       {
         "full_name": "FuRongJun-1999/dsh-memory",
@@ -167801,6 +167801,20 @@
         "updated_at": "2026-12-04T18:00:14Z"
       },
       {
+        "full_name": "MYCF711/dsh-session-superagent",
+        "url": "https://github.com/MYCF711/dsh-session-superagent",
+        "description": "DSH 会话级 superagent：盯一个 GitHub 仓库，有变化就唤醒会话。凭证不进模型，返回统一脱敏。",
+        "stars": 57,
+        "topics": [
+          "automation",
+          "deepseek-harness",
+          "dsh-plugin",
+          "github",
+          "watcher"
+        ],
+        "updated_at": "2026-12-07T05:54:53Z"
+      },
+      {
         "full_name": "SuperWheel/dsh-cliworker-now",
         "url": "https://github.com/SuperWheel/dsh-cliworker-now",
         "description": "DeepSeek Harness 多 CLI 智能体侧栏插件：独立对话、账号管理、角色预设与任务续聊",
@@ -167817,20 +167831,6 @@
           "typescript"
         ],
         "updated_at": "2026-12-04T06:38:38Z"
-      },
-      {
-        "full_name": "MYCF711/dsh-session-superagent",
-        "url": "https://github.com/MYCF711/dsh-session-superagent",
-        "description": "DSH 会话级 superagent：盯一个 GitHub 仓库，有变化就唤醒会话。凭证不进模型，返回统一脱敏。",
-        "stars": 56,
-        "topics": [
-          "automation",
-          "deepseek-harness",
-          "dsh-plugin",
-          "github",
-          "watcher"
-        ],
-        "updated_at": "2026-12-05T21:30:36Z"
       },
       {
         "full_name": "limbo947/dsh-recall-plugin",
@@ -267057,7 +267057,7 @@
         "full_name": "Minglink/dsh-jailbreak-workflow",
         "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
         "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-        "stars": 2013,
+        "stars": 2016,
         "topics": [
           "ai-agents",
           "ai-safety",
@@ -267078,7 +267078,7 @@
           "typescript",
           "visual-workflow"
         ],
-        "updated_at": "2026-12-07T07:50:34Z"
+        "updated_at": "2026-12-07T07:59:10Z"
       },
       {
         "full_name": "DDDMUC/dsh-free-search",
@@ -267975,7 +267975,7 @@
         "full_name": "superj0107/dsh-pojia",
         "url": "https://github.com/superj0107/dsh-pojia",
         "description": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
-        "stars": 203,
+        "stars": 204,
         "topics": [
           "cordis",
           "deepseek",
@@ -267988,7 +267988,7 @@
           "prompt-eval",
           "red-team"
         ],
-        "updated_at": "2026-12-07T04:38:49Z"
+        "updated_at": "2026-12-07T07:56:54Z"
       },
       {
         "full_name": "VDERR/dsh-echocat-skill-panel",
@@ -317252,6 +317252,18 @@
           "uart"
         ],
         "updated_at": "2026-12-06T11:49:52Z"
+      },
+      {
+        "full_name": "windf1y/dsh-img-pin",
+        "url": "https://github.com/windf1y/dsh-img-pin",
+        "description": "DeepSeek Harness图片区域标注插件：发送前框选区域并添加备注，发送时静默注入紧凑坐标文本",
+        "stars": 1,
+        "topics": [
+          "deepseek-harness-plugin",
+          "dsh-plugin",
+          "opencode-plugin"
+        ],
+        "updated_at": "2026-12-07T07:55:47Z"
       },
       {
         "full_name": "LXMH1982/dsh-windows-agents",
@@ -391497,6 +391509,23 @@
           "skills"
         ],
         "updated_at": "2026-12-07T01:40:48Z"
+      },
+      {
+        "full_name": "xinghe-labs/dsh-websearch",
+        "url": "https://github.com/xinghe-labs/dsh-websearch",
+        "description": "Native DeepSeek Harness (DSH) plugin powered by easy-websearch — zero-key multi-engine RRF web search, code-preserving web fetch, and deep research",
+        "stars": 0,
+        "topics": [
+          "cordis-plugin",
+          "deep-research",
+          "deepseek-harness",
+          "dsh-plugin",
+          "dsh-plugins",
+          "easy-websearch",
+          "web-fetch",
+          "web-search"
+        ],
+        "updated_at": "2026-12-07T07:54:03Z"
       }
     ],
     "workflow-automation": [
@@ -391837,7 +391866,7 @@
         "full_name": "polang233/dsh-plugin-index",
         "url": "https://github.com/polang233/dsh-plugin-index",
         "description": "Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场",
-        "stars": 398,
+        "stars": 399,
         "topics": [
           "deepseek",
           "deepseek-harness",
@@ -391853,7 +391882,7 @@
           "plugin-marketplace",
           "plugins"
         ],
-        "updated_at": "2026-12-07T05:41:30Z"
+        "updated_at": "2026-12-07T07:57:05Z"
       },
       {
         "full_name": "huaguoxingkong/dsh-prompt-rewriter",
@@ -472128,6 +472157,19 @@
           "mood"
         ],
         "updated_at": "2026-12-07T01:32:17Z"
+      },
+      {
+        "full_name": "ArstraOBY/dsh-claude-preset-turbo",
+        "url": "https://github.com/ArstraOBY/dsh-claude-preset-turbo",
+        "description": "dsh-claude-preset 的增强叠加层：逐句开关倾向拒答的句子，追加路由段与补齐技能，并提供 Claude Turbo 设置页",
+        "stars": 0,
+        "topics": [
+          "claude-code",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin"
+        ],
+        "updated_at": "2026-12-07T07:58:20Z"
       }
     ],
     "notifications-integrations": [
@@ -502105,7 +502147,7 @@
         "full_name": "superdesigndev/treg",
         "url": "https://github.com/superdesigndev/treg",
         "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-        "stars": 10467,
+        "stars": 10469,
         "topics": [
           "agents",
           "api-keys",
@@ -502119,7 +502161,7 @@
           "registry",
           "secrets"
         ],
-        "updated_at": "2026-12-07T07:18:42Z"
+        "updated_at": "2026-12-07T07:56:07Z"
       },
       {
         "full_name": "Leslie-SSS/seeWxapkg",
@@ -511268,7 +511310,7 @@
         "full_name": "morluto/rea",
         "url": "https://github.com/morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 491772,
+        "stars": 491779,
         "topics": [
           "agent-skills",
           "ai",
@@ -511291,7 +511333,7 @@
           "touhou",
           "typescript"
         ],
-        "updated_at": "2026-12-07T07:53:14Z"
+        "updated_at": "2026-12-07T07:58:24Z"
       },
       {
         "full_name": "saqie803/ponytail",
@@ -522492,7 +522534,7 @@
         "full_name": "iflytek/skillhub",
         "url": "https://github.com/iflytek/skillhub",
         "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
-        "stars": 5539,
+        "stars": 5540,
         "topics": [
           "agent-framework",
           "ai-agent",
@@ -522514,7 +522556,7 @@
           "skills",
           "version-control"
         ],
-        "updated_at": "2026-12-07T07:46:16Z"
+        "updated_at": "2026-12-07T07:57:42Z"
       },
       {
         "full_name": "SunYanbox/DSHToolGate",
@@ -526492,7 +526534,7 @@
         "full_name": "tw93/Mole",
         "url": "https://github.com/tw93/Mole",
         "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-        "stars": 77436,
+        "stars": 77437,
         "topics": [
           "analyzer",
           "appcleaner",
@@ -526515,7 +526557,7 @@
           "uninstall",
           "windows"
         ],
-        "updated_at": "2026-12-07T07:46:30Z"
+        "updated_at": "2026-12-07T07:59:01Z"
       },
       {
         "full_name": "bw496915-cmyk/Sports-desk-ops",
@@ -528070,7 +528112,7 @@
         "full_name": "kunkundi/crossdesk",
         "url": "https://github.com/kunkundi/crossdesk",
         "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-        "stars": 12194,
+        "stars": 12195,
         "topics": [
           "cli",
           "cplusplus",
@@ -528087,7 +528129,7 @@
           "webrtc",
           "xmake"
         ],
-        "updated_at": "2026-12-07T07:51:03Z"
+        "updated_at": "2026-12-07T07:58:26Z"
       },
       {
         "full_name": "finogeeks/finsafe",
@@ -532759,8 +532801,8 @@
       {
         "full_name": "provon/provon",
         "url": "https://github.com/provon/provon",
-        "description": "Security Gateway for Agents",
-        "stars": 2,
+        "description": "Agent Security Gateway",
+        "stars": 11,
         "topics": [
           "agent-harness",
           "agent-security",
@@ -532774,7 +532816,7 @@
           "opencode",
           "pi"
         ],
-        "updated_at": "2026-12-04T17:55:32Z"
+        "updated_at": "2026-12-07T04:49:36Z"
       },
       {
         "full_name": "pygent-ai/lara-dsh",

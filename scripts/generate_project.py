@@ -344,6 +344,10 @@ for a in "$@"; do
 done
 
 if [ -z "$TOKEN" ]; then TOKEN="${GITHUB_TOKEN:-}"; fi
+if [ -z "$TOKEN" ] && [ -f /root/.config/env/github.sh ]; then
+  source /root/.config/env/github.sh >/dev/null 2>&1 || true
+  TOKEN="${GITHUB_TOKEN:-}"
+fi
 if [ -z "$TOKEN" ]; then
   echo "Error: GITHUB_TOKEN required (source /root/.config/env/github.sh or pass as arg)"
   exit 1

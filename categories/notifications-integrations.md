@@ -4,7 +4,7 @@
 > WeChat, Telegram, IM bridges, desktop notifications, and external integrations.
 
 
-**74 plugins**
+**75 plugins**
 
 
 ---
@@ -83,8 +83,9 @@
 - [eyeofflame/dsh-integration](https://github.com/eyeofflame/dsh-integration)
 - [Elegy17/dsh-root-bridge](https://github.com/Elegy17/dsh-root-bridge) — DSH Go 引擎的本地 root 执行通道（KSU/Magisk 模块 + dsh-go 原生插件），不开端口、不走网络。
 - [fsyyft-ai/dsh-feishu-bridge](https://github.com/fsyyft-ai/dsh-feishu-bridge) — DSH 的飞书桥接插件。
+- [liuhange789/dsh-employment-ledger](https://github.com/liuhange789/dsh-employment-ledger) — 用工台账与仲裁证据包 — 把劳动合同扫描件、考勤、工资、社保按员工姓名归集成本地台账，检查合同到期、社保断缴、连续缺勤，并按时间线导出带来源页码的用工证据包。输出为参考建议，不构成专业意见，最终决策由企业主/财务/法务确认。
 
 ---
 
 
-*Generated on 2026-12-08 · 74 plugins in this category*
+*Generated on 2026-12-08 · 75 plugins in this category*

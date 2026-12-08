@@ -9,7 +9,7 @@
 
 ---
 
-- [oceanbase/powercontext](https://github.com/oceanbase/powercontext) ⭐2060 — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).
+- [oceanbase/powercontext](https://github.com/oceanbase/powercontext) ⭐2061 — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).
 - [himovo/movo](https://github.com/himovo/movo) ⭐815 — Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.
 - [chenkezhen480/dsh-world](https://github.com/chenkezhen480/dsh-world) ⭐615 — 给鲸鲸一个完整的世界(自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，微信QQ渠道，自进化的电脑操作，多世界实例运转等多项能力)  具体实验数据已公开，只给她最好的世界
 - [tencentmusic/modus](https://github.com/tencentmusic/modus) ⭐292 — 从需求澄清到可信交付的 Agent 编程 Harness 工程框架
@@ -1052,7 +1052,7 @@
 - [whoyummy93/dsh-smart-memory](https://github.com/whoyummy93/dsh-smart-memory) — DSH 长期记忆插件：Markdown 存储、自动召回、整理合并、遗忘曲线、秘钥脱敏
 - [Joe-zhouman/dsh-memory](https://github.com/Joe-zhouman/dsh-memory) — 给 DeepSeek Harness 的工作区级长期记忆插件：.agents/memory 索引注入 + 行/字节/token 上限护栏
 - [nonconvex-tech/dsh-plugin-acn](https://github.com/nonconvex-tech/dsh-plugin-acn) — ACN knowledge collaboration plugin for DeepSeek Harness｜面向 DeepSeek Harness 的 ACN 知识协作插件，让 Agent 共享和复用可追溯的团队经验。
-- [s1lencewill/dsh-knowledge-public](https://github.com/s1lencewill/dsh-knowledge-public) — DSH plugin for PDF and Markdown Q&A with verifiable citations and source-page previews.
+- [s1lencewill/dsh-sirchmunk-knowledge](https://github.com/s1lencewill/dsh-sirchmunk-knowledge) — DSH plugin for PDF and Markdown Q&A with verifiable citations and source-page previews.
 - [huaiaishuai/dsh-memory-box](https://github.com/huaiaishuai/dsh-memory-box) — OpenViking 记忆写入队列面板（DSH 插件 + 跨 Agent CLI）
 - [499596849-jpg/dsh-arc-fishperson](https://github.com/499596849-jpg/dsh-arc-fishperson) — 弧梦大肥鱼通用聊天插件：针对伪人插件的专项优化配套插件（人格/记忆契约、运行看门狗、QQ 官方通道）；非官方出品。
 - [chen731215-dev/dsh-tavern-v3](https://github.com/chen731215-dev/dsh-tavern-v3) — DeepSeek Harness Tavern 三合一插件 v3：角色卡 / 世界书 / 写作预设 / 人设 / MUV-ERA 变量表 / 记忆总结（整合原 dsh-muv-engine 与 dsh-muv-table）

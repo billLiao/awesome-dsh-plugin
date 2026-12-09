@@ -4,7 +4,7 @@
 > Plugin managers, SDKs, CLIs, desktop wrappers, and developer tooling.
 
 
-**99 plugins**
+**100 plugins**
 
 
 ---
@@ -49,6 +49,7 @@
 - [ccl4-56-23-5/DSH-Plugins](https://github.com/ccl4-56-23-5/DSH-Plugins) ⭐1 — DSH 宿主插件合集。提供插件源码、使用说明与安装包。
 - [Daaaaavid-zhou/dsh-camera](https://github.com/Daaaaavid-zhou/dsh-camera) ⭐1 — Lets DeepSeek access the camera directly, supports one-click photo capture into the input box, and bundles a Mac camera app.
 - [high-landway/dsh-clear-debug](https://github.com/high-landway/dsh-clear-debug) ⭐1 — 我真是受够了dsh修bug的时候一个劲的通过打补丁和修改期望效果表述来假装自己修好了问题，所以我让打补丁变得代价高昂并冻结期望值以防止篡改，至少让dsh不再一个劲的使用补丁和欺骗性表述。基于这个目的我开发了我的第一个插件
+- [fubai-fenzhi/dsh-gate](https://github.com/fubai-fenzhi/dsh-gate) ⭐1 — 确定性门禁：gates.json 配置驱动，PASS/FAIL + 失败码；随包带 grill-me 与 gate 两个技能。
 - [zdjmrq/dsh-restart-plugin](https://github.com/zdjmrq/dsh-restart-plugin) — DSH web plugin: one-click backend shutdown & frontend refresh that keeps creation-mode hot plugins
 - [GoGoGoDoge/dsh-plugin-installer](https://github.com/GoGoGoDoge/dsh-plugin-installer)
 - [jiay98528-dev/dsh-plugin-weaknet-adaptor](https://github.com/jiay98528-dev/dsh-plugin-weaknet-adaptor)
@@ -112,4 +113,4 @@
 ---
 
 
-*Generated on 2026-12-08 · 99 plugins in this category*
+*Generated on 2026-12-09 · 100 plugins in this category*

@@ -4,7 +4,7 @@
 > Games, pets, entertainment, and playful plugins.
 
 
-**42 plugins**
+**43 plugins**
 
 
 ---
@@ -21,6 +21,7 @@
 - [xuexiaolei1997/dsh-plugin-stock-x](https://github.com/xuexiaolei1997/dsh-plugin-stock-x) ⭐1
 - [l359199387/dsh-pet-enhance](https://github.com/l359199387/dsh-pet-enhance) ⭐1 — 给 dsh-pet 的增强插件：能闲聊、能看屏干活、能口述带教并写入本机技能。
 - [qiumingzhi2006-web/shua-douyin](https://github.com/qiumingzhi2006-web/shua-douyin) ⭐1 — A DSH bundle that reads the Douyin For-You feed with a secondaryaccount, writes a one-line reaction, and records theresult.
+- [NIDEqt/dsh-diy-deskpet](https://github.com/NIDEqt/dsh-diy-deskpet) ⭐1
 - [zixing2333/dsh-gmk-game](https://github.com/zixing2333/dsh-gmk-game)
 - [zixing2333/dsh-gmk-game](https://github.com/zixing2333/dsh-gmk-game)
 - [Helly0000/dsh-life-game](https://github.com/Helly0000/dsh-life-game)
@@ -55,4 +56,4 @@
 ---
 
 
-*Generated on 2026-12-08 · 42 plugins in this category*
+*Generated on 2026-12-09 · 43 plugins in this category*

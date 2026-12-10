@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**166 plugins**
+**167 plugins**
 
 
 ---
@@ -174,9 +174,10 @@
 - [zhiyecao20070301-netizen/dsh-model-health](https://github.com/zhiyecao20070301-netizen/dsh-model-health) — 模型红绿灯：DSH 侧栏模型健康灯，一眼看清哪些模型能用、哪些在限流倒计时、哪些已经废了。
 - [szye2005/dsh-image-studio](https://github.com/szye2005/dsh-image-studio) — DSH 生图插件：GPT-image / Gemini Nano Banana 出图与改图，可视化面板、中转站与模型热切换、历史记录、省钱参数
 - [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) — DSH plugin: MiniMax Code models with unattended daily check-in (fork of dsh-connect-minimaxcode)
-- [constare/dsh-model-deck](https://github.com/constare/dsh-model-deck) — DSH 模型选择插件：模型分组 / 界面美化 / 进度条（开发中）
+- [constare/dsh-model-deck](https://github.com/constare/dsh-model-deck) — DSH 模型选择插件：模型分组 / 界面美化 / 进度条
+- [zswx-1/decision-playground](https://github.com/zswx-1/decision-playground) — 决策台（Decision Playground）· DSH 插件：System One 决策模型提供商管理
 
 ---
 
 
-*Generated on 2026-12-09 · 166 plugins in this category*
+*Generated on 2026-12-10 · 167 plugins in this category*

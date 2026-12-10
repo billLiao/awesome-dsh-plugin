@@ -4,7 +4,7 @@
 > Games, pets, entertainment, and playful plugins.
 
 
-**43 plugins**
+**44 plugins**
 
 
 ---
@@ -52,8 +52,9 @@
 - [tanxiaolong/dsh-battlefield](https://github.com/tanxiaolong/dsh-battlefield) — Floating in-app keyboard battlefield HUD for DSH: every keypress becomes gunfire, graded by how long you hold the key
 - [Yizhack092/dsh-image-type-fix](https://github.com/Yizhack092/dsh-image-type-fix) — DSH plugin: fix image uploads whose extension lies about the real bytes
 - [yubboo/dsh-ai-game-server](https://github.com/yubboo/dsh-ai-game-server)
+- [alei37/dsh-english-coach](https://github.com/alei37/dsh-english-coach) — CET-6 English coach plugin for DSH: real exam listening & reading, sentence shadowing, ECDICT + FSRS vocabulary, AI reading coach.
 
 ---
 
 
-*Generated on 2026-12-09 · 43 plugins in this category*
+*Generated on 2026-12-10 · 44 plugins in this category*

@@ -10730,6 +10730,7 @@
 - [Slammingbang/dsh-sundry](https://github.com/Slammingbang/dsh-sundry) — Small everyday DeepSeek Harness fixes collected in one bundle. Ships the built-in terminal tab keepalive.
 - [nuoyis/dsh-context-reset](https://github.com/nuoyis/dsh-context-reset) — All-in-one context management for DeepSeek Harness: handoff brief, early + chunked compaction, provider-quota watchdog, model-free reset.
 - [liuyonghao156/dsh-typst-composer](https://github.com/liuyonghao156/dsh-typst-composer) — DeepSeek Harness plugin for composing Typst slide decks: rearrange pages from multiple decks, add text slides, and let an agent build a verified, editable presentation.
+- [Aeroflot2021/dsh-market-ru](https://github.com/Aeroflot2021/dsh-market-ru) — Russian localization of the DSH Plugin Market: translates plugin descriptions, categories and installed-plugin list, and switches the UI to Russian. 15k-phrase dictionary included; new plugins translated on the fly. DSH 插件市场俄语本地化：插件描述、分类、已安装插件列表与界面语言俄化。
 
 ---
 

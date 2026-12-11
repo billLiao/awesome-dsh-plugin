@@ -5549,27 +5549,6 @@
         "updated_at": "2026-10-06T05:53:54Z"
       },
       {
-        "full_name": "pscly/dsh-sub2api",
-        "url": "https://github.com/pscly/dsh-sub2api",
-        "description": "Sub2API gateway for DeepSeek Harness (DSH): email sign-in, automatic key and model sync, balance and recharge in one panel. Hosted or self-hosted.",
-        "stars": 21,
-        "topics": [
-          "context-window",
-          "deepseek",
-          "deepseek-harness",
-          "dsh",
-          "dsh-plugin",
-          "llm-gateway",
-          "model-router",
-          "openai-compatible",
-          "psapi",
-          "self-hosted",
-          "sub2api",
-          "token-usage"
-        ],
-        "updated_at": "2026-12-11T06:54:27Z"
-      },
-      {
         "full_name": "bill9109/dsh-drag-and-drop",
         "url": "https://github.com/bill9109/dsh-drag-and-drop",
         "description": "为 DSH Web UI 增加跨平台文件拖拽与原始路径插入能力，无需复制文件",
@@ -483768,6 +483747,27 @@
           "dsh-plugin"
         ],
         "updated_at": "2026-12-10T01:44:59Z"
+      },
+      {
+        "full_name": "pscly/dsh-sub2api",
+        "url": "https://github.com/pscly/dsh-sub2api",
+        "description": "Sub2API gateway for DeepSeek Harness (DSH): email sign-in, automatic key and model sync, balance and recharge in one panel. Hosted or self-hosted.",
+        "stars": 21,
+        "topics": [
+          "context-window",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "llm-gateway",
+          "model-router",
+          "openai-compatible",
+          "psapi",
+          "self-hosted",
+          "sub2api",
+          "token-usage"
+        ],
+        "updated_at": "2026-12-11T06:54:27Z"
       },
       {
         "full_name": "dingminhua/dsh-subagent-default-model",

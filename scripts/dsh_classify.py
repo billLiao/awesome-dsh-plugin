@@ -183,6 +183,15 @@ def categorize(repo):
     if 'ackniuw/dsh-image-drag-fix' in name:
         return 'development-runtime'
 
+    # Issue #43 (2026-12-11): pscly/dsh-sub2api is a Sub2API gateway *provider*
+    # (email/password login to a Sub2API gateway, auto-provisions a `dsh` API
+    # key, syncs upstream /v1/models into the model picker). Its description's
+    # account-panel words 「余额 / 用量 / 充值」 and 'usage' / 'quota' hit the UI
+    # keyword list before the models list is reached. Owner-prefixed name token
+    # → Models & Providers (submitted via issue).
+    if 'pscly/dsh-sub2api' in name:
+        return 'models-providers'
+
     # Cross-session inbox / session dashboards → Sessions & Messages
     # (must run before the UI keyword list, whose bare 'ui' token occurs inside
     # owner slugs like Lingrui98 — issue #22, 2026-10-23)

@@ -90,4 +90,4 @@
 ---
 
 
-*Generated on 2026-12-10 · 77 plugins in this category*
+*Generated on 2026-12-11 · 77 plugins in this category*

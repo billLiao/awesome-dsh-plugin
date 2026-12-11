@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**167 plugins**
+**168 plugins**
 
 
 ---
@@ -176,8 +176,9 @@
 - [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) — DSH plugin: MiniMax Code models with unattended daily check-in (fork of dsh-connect-minimaxcode)
 - [constare/dsh-model-deck](https://github.com/constare/dsh-model-deck) — DSH 模型选择插件：模型分组 / 界面美化 / 进度条
 - [zswx-1/decision-playground](https://github.com/zswx-1/decision-playground) — 决策台（Decision Playground）· DSH 插件：System One 决策模型提供商管理
+- [a1398394385/dsh-active-compression](https://github.com/a1398394385/dsh-active-compression) — Model-driven active context compression for DSH: prefix-stable summary nodes, tiered notices, per-preset takeover.
 
 ---
 
 
-*Generated on 2026-12-10 · 167 plugins in this category*
+*Generated on 2026-12-11 · 168 plugins in this category*

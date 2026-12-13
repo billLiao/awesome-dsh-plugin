@@ -4,7 +4,7 @@
 > WeChat, Telegram, IM bridges, desktop notifications, and external integrations.
 
 
-**77 plugins**
+**78 plugins**
 
 
 ---
@@ -19,6 +19,7 @@
 - [lovedheart/dsh-plugin-telegram](https://github.com/lovedheart/dsh-plugin-telegram) ⭐2 — DSH plugin for Telegram bot integration
 - [AIcivilization/dsh-mishu](https://github.com/AIcivilization/dsh-mishu) ⭐2 — DSH 小秘书：替你盯着 GitHub 通知（按当前状态分诊，已解决的替你关掉）并记住你交代的到期事项（账单、续费、证件、生日），密码只进系统钥匙串。中英双语，macOS/Windows/Linux | DSH secretary: triages GitHub notifications by real state, tracks dated reminders, keychain-only secrets.
 - [thuang3316/dsh-live-notify](https://github.com/thuang3316/dsh-live-notify) ⭐1 — DSH plugin for live notification
+- [zbxzbx98/dsh-peak-alert](https://github.com/zbxzbx98/dsh-peak-alert) ⭐1 — DeepSeek 峰谷定价提示插件（DSH Web 客户端插件，纯前端，无后端依赖）
 - [ljnljn2005/dsh-clawbot-notify](https://github.com/ljnljn2005/dsh-clawbot-notify) ⭐1
 - [sryimnoob123/dsh-global-prompt](https://github.com/sryimnoob123/dsh-global-prompt) ⭐1 — DSH settings plugin for global and project AGENTS.md, identity/persona injection, and result notifications.
 - [aa2246740/dsh-gateway](https://github.com/aa2246740/dsh-gateway) ⭐1 — One DSH Host, one messaging Gateway. Bring your own Slack and Feishu apps.
@@ -32,7 +33,6 @@
 - [NEVSTOP-LAB/dsh-bridge-tunnel-hub](https://github.com/NEVSTOP-LAB/dsh-bridge-tunnel-hub) ⭐1 — dsh-bridge 公网隧道地址登记：把每台机器的隧道地址汇总到一个 Gist，随时查得到
 - [Num86/dsh-functions](https://github.com/Num86/dsh-functions) — 一级菜单旁添加可供插件接入的“功能”菜单栏，可以快捷添加插件功能，也可以自定义插件功能置入。v0.4.0 现已集成“重启dsh”功能
 - [67-68/dsh-music-alert](https://github.com/67-68/dsh-music-alert)
-- [zbxzbx98/dsh-peak-alert](https://github.com/zbxzbx98/dsh-peak-alert) — DeepSeek 峰谷定价提示插件（DSH Web 客户端插件，纯前端，无后端依赖）
 - [jeffcwj/dsh-sounds](https://github.com/jeffcwj/dsh-sounds) — 给dsh添加opencode同款提示音和通知
 - [wumu-366/dsh-notify](https://github.com/wumu-366/dsh-notify)
 - [linz919/dsh-web-pass](https://github.com/linz919/dsh-web-pass) — DSH Web 密码门禁 – Cookie 认证 + 首次强制设密 + 登录失败锁定60s + 内置访问日志查看器。零依赖，原生集成设置页。
@@ -86,8 +86,9 @@
 - [liuhange789/dsh-employment-ledger](https://github.com/liuhange789/dsh-employment-ledger) — 用工台账与仲裁证据包 — 把劳动合同扫描件、考勤、工资、社保按员工姓名归集成本地台账，检查合同到期、社保断缴、连续缺勤，并按时间线导出带来源页码的用工证据包。输出为参考建议，不构成专业意见，最终决策由企业主/财务/法务确认。
 - [ilharp/dsh-im-more](https://github.com/ilharp/dsh-im-more) — More adapters for official dsh-im, including OneBot, Milky, Telegram, Slack, Discord, DingTalk, KOOK, Zulip, Mail, Matrix, LINE, WhatsApp, WeCom
 - [vansonffff/dsh-runtime-bridge](https://github.com/vansonffff/dsh-runtime-bridge) — 在 dsh 中 runtime 本地其他 cli
+- [ZhangEnlin/dsh-turn-notify](https://github.com/ZhangEnlin/dsh-turn-notify) — dsh platform native notifications / dsh 平台原生通知
 
 ---
 
 
-*Generated on 2026-12-13 · 77 plugins in this category*
+*Generated on 2026-12-13 · 78 plugins in this category*

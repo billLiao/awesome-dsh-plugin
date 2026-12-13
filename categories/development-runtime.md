@@ -4,7 +4,7 @@
 > Plugin managers, SDKs, CLIs, desktop wrappers, and developer tooling.
 
 
-**99 plugins**
+**100 plugins**
 
 
 ---
@@ -108,8 +108,9 @@
 - [tunaflsh/dsh-safe-plugin-manager](https://github.com/tunaflsh/dsh-safe-plugin-manager) — dsh-plugin-manager wrapper to install host-changing plugins async-safe
 - [Jinliyun-Hub/dsh-zh-server](https://github.com/Jinliyun-Hub/dsh-zh-server) — Minecraft modpack → server: detects version and loader, classifies mods, manages a removal library, installs the server core and writes launch scripts, server configuration and a report. Pure Node.js, no executable.
 - [leecyno1/newma-portfolio-center-dsh](https://github.com/leecyno1/newma-portfolio-center-dsh) — Newma 组合配置与风控 DSH plugin releases
+- [Qthinoyy/dsh-market-board](https://github.com/Qthinoyy/dsh-market-board) — Read-only dashboard for DSH plugin listings: npm version, engines compatibility, audit result and PR gate status.
 
 ---
 
 
-*Generated on 2026-12-13 · 99 plugins in this category*
+*Generated on 2026-12-13 · 100 plugins in this category*

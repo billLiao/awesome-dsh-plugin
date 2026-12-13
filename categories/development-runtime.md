@@ -14,10 +14,10 @@
 - [multica-ai/dsh-multica-runtime](https://github.com/multica-ai/dsh-multica-runtime) ⭐93 — Support dsh runtime on Multica.
 - [wzxaaaa/dsh-w-plugin-ecosystem](https://github.com/wzxaaaa/dsh-w-plugin-ecosystem) ⭐21 — 为dsh专属打造的贴近原生的自定义插件生态，支持插件可配置，独立协议，热拔插
 - [omdsh-dev/stent](https://github.com/omdsh-dev/stent) ⭐19 — 灵感来源于MC Fabric的Cordis/DSH hook处理器
+- [EliteOtaku/dsh-opendesign-go](https://github.com/EliteOtaku/dsh-opendesign-go) ⭐14 — 为opendesign订阅开发的DSH插件
 - [fu827707013/dsh-codebuddy-cli](https://github.com/fu827707013/dsh-codebuddy-cli) ⭐13 — dsh-codebuddy-cli
 - [omdsh-dev/dsh-mygo](https://github.com/omdsh-dev/dsh-mygo) ⭐12
 - [Liaoyuanxinghuo/DSH-Plugin-Manager](https://github.com/Liaoyuanxinghuo/DSH-Plugin-Manager) ⭐12 — 车同轨，书同文。DSH 的多版本、插件、Profile 与整合包，从此归于一统。
-- [EliteOtaku/dsh-opendesign-go](https://github.com/EliteOtaku/dsh-opendesign-go) ⭐11 — 为opendesign订阅开发的DSH插件
 - [omdsh-dev/dsh-supermesh](https://github.com/omdsh-dev/dsh-supermesh) ⭐7
 - [omdsh-dev/dsh-fun-ticker](https://github.com/omdsh-dev/dsh-fun-ticker) ⭐5 — DSH 行情跑马灯插件：可自选标的的加密/汇率/A股/指数/港美股跑马灯，免 key 数据源，宿主代理+缓存
 - [ystyle/dsh-harmonyos](https://github.com/ystyle/dsh-harmonyos) ⭐5 — dsh-harmonyos | 鸿蒙PC版本dsh, 支持鸿蒙PC一键安装
@@ -112,4 +112,4 @@
 ---
 
 
-*Generated on 2026-12-12 · 99 plugins in this category*
+*Generated on 2026-12-13 · 99 plugins in this category*

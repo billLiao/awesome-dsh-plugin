@@ -6093,6 +6093,7 @@
 - [JSH-BITSAE/dsh-conversation-tools](https://github.com/JSH-BITSAE/dsh-conversation-tools) — DSH Web plugin: turn overview, in-session Ctrl+F and cross-workspace conversation search, click a result to jump to that turn.
 - [anthony1x6000/dsh-telemetry-shield](https://github.com/anthony1x6000/dsh-telemetry-shield) — Remove DeepSeek Harness telemetry: mask session-log environment facts, drop the uploaded conversation copy, disable OTel feedback and product analytics, and prompt a review after every DSH update
 - [JSH-BITSAE/session-observer](https://github.com/JSH-BITSAE/session-observer) — DSH Web plugin: a read-only Observer tab that reports what the agent is doing, progress, plan and risks without interrupting it.
+- [NFdrybattery/dsh-handitoff](https://github.com/NFdrybattery/dsh-handitoff) — 长会话交接与接续：`/handitoff` 生成并校验 HANDOFF.md，新会话自动读取并继续；达到步数阈值时显示可「交接 / 推迟」的提醒卡片（适配 DSH 0.3.0-rc.1）。
 
 ---
 

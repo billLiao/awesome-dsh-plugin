@@ -91,4 +91,4 @@
 ---
 
 
-*Generated on 2026-12-13 · 78 plugins in this category*
+*Generated on 2026-12-14 · 78 plugins in this category*

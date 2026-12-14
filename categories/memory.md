@@ -6,6 +6,7 @@
 
 **1088 plugins**
 
+- [HANPU5838/recallnest](https://github.com/HANPU5838/recallnest) — 拾忆 · RecallNest: local long-term memory for DSH — 16 tools, 4 bundled skills, 4 recall channels, explicit relation graph, audit chain and at-rest encryption, real replay evaluation; JSONL + local bge-m3, data never leaves the machine.
 
 ---
 

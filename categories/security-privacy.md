@@ -4,7 +4,7 @@
 > Credential management, encryption, audit, and security tooling.
 
 
-**23 plugins**
+**24 plugins**
 
 
 ---
@@ -32,8 +32,9 @@
 - [Lqba-dx/dsh-egress-audit](https://github.com/Lqba-dx/dsh-egress-audit)
 - [Lee2277-t/dsh-repo-audit](https://github.com/Lee2277-t/dsh-repo-audit) — 项目公开前的机器体检：凭据特征、泄漏的本机路径、缺失文档、过大文件，逐条给出文件与行号。
 - [anyeduke11/dsh-seckanban](https://github.com/anyeduke11/dsh-seckanban) — 安全从业者资讯看板dsh插件
+- [liangz-liangy/dsh-expert-enterprise-oss](https://github.com/liangz-liangy/dsh-expert-enterprise-oss) — 面向企业的 DSH 开源治理专家定义包：OSPO 制度、许可与供应链合规、安全基线、Open Core 商业边界。
 
 ---
 
 
-*Generated on 2026-12-14 · 23 plugins in this category*
+*Generated on 2026-12-14 · 24 plugins in this category*

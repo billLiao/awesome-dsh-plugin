@@ -1103,6 +1103,7 @@
 - [AlbertZJ/dsh-knowledge-work](https://github.com/AlbertZJ/dsh-knowledge-work) — Knowledge-work role skills for DeepSeek Harness, ported from anthropics/knowledge-work-plugins (22 role plugins, 225 skills).
 - [fuqiang-lab/dsh-local-memory](https://github.com/fuqiang-lab/dsh-local-memory) — DSH bundle: zero-dependency project memory in .agents/memory with a settings page for memory files, the user profile, and model selection.
 - [Real-WangLe/dsh-WikiBrain](https://github.com/Real-WangLe/dsh-WikiBrain) — DeepSeek Harness插件。把资料编译成互链、可审计的 Markdown 知识库（LLM Wiki / OKF）：3D 知识星图、三套配色与调色盘、带引用的 AI 问答、人工复核与冲突标记。
+- [a786143342-eng/affinity-memory-plugin](https://github.com/a786143342-eng/affinity-memory-plugin) — 好感度驱动的记忆层：记的是哪句话让关系变了（离散事件值、饱和、衰减、top-k 回忆），不是抄聊天记录；带设置面板。Affinity-driven memory layer for DeepSeek Harness — discrete event scores, saturation, decay and top-k recall, plus a settings panel.
 
 ---
 

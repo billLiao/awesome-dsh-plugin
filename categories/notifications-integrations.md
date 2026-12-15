@@ -14,6 +14,7 @@
 - [bill9109/dsh-webbridge](https://github.com/bill9109/dsh-webbridge) ⭐4 — DSH 结合 Kimi WebBridge
 - [lsq-dsh-plugins/dsh-windows-notifications](https://github.com/lsq-dsh-plugins/dsh-windows-notifications) ⭐3
 - [qzy033/dsh-astrbot-gateway](https://github.com/qzy033/dsh-astrbot-gateway) ⭐3 — 大肥鱼桥：DSH 与 AstrBot 之间的桥接插件，指令下行、结果只走文件交付，不直发用户
+- [Elegy17/dsh-root-bridge](https://github.com/Elegy17/dsh-root-bridge) ⭐3 — DSH Go 引擎的本地 root 执行通道（KSU/Magisk 模块 + dsh-go 原生插件），不开端口、不走网络。
 - [asakumizy/dsh-trae-bridge](https://github.com/asakumizy/dsh-trae-bridge) ⭐2 — DSH和trae连接
 - [0QwQ0/dsh-discord-richpresence](https://github.com/0QwQ0/dsh-discord-richpresence) ⭐2 — dsh-plugin: push vague, user-configurable DSH interaction states to local Discord as Rich Presence
 - [lovedheart/dsh-plugin-telegram](https://github.com/lovedheart/dsh-plugin-telegram) ⭐2 — DSH plugin for Telegram bot integration
@@ -81,7 +82,6 @@
 - [thelou1s/dsh-doing-alert](https://github.com/thelou1s/dsh-doing-alert)
 - [Butcher-hub/dsh-im-wecom](https://github.com/Butcher-hub/dsh-im-wecom)
 - [eyeofflame/dsh-integration](https://github.com/eyeofflame/dsh-integration)
-- [Elegy17/dsh-root-bridge](https://github.com/Elegy17/dsh-root-bridge) — DSH Go 引擎的本地 root 执行通道（KSU/Magisk 模块 + dsh-go 原生插件），不开端口、不走网络。
 - [fsyyft-ai/dsh-feishu-bridge](https://github.com/fsyyft-ai/dsh-feishu-bridge) — DSH 的飞书桥接插件。
 - [liuhange789/dsh-employment-ledger](https://github.com/liuhange789/dsh-employment-ledger) — 用工台账与仲裁证据包 — 把劳动合同扫描件、考勤、工资、社保按员工姓名归集成本地台账，检查合同到期、社保断缴、连续缺勤，并按时间线导出带来源页码的用工证据包。输出为参考建议，不构成专业意见，最终决策由企业主/财务/法务确认。
 - [ilharp/dsh-im-more](https://github.com/ilharp/dsh-im-more) — More adapters for official dsh-im, including OneBot, Milky, Telegram, Slack, Discord, DingTalk, KOOK, Zulip, Mail, Matrix, LINE, WhatsApp, WeCom
@@ -91,4 +91,4 @@
 ---
 
 
-*Generated on 2026-12-14 · 78 plugins in this category*
+*Generated on 2026-12-15 · 78 plugins in this category*

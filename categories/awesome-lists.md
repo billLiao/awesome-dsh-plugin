@@ -4,7 +4,7 @@
 > Curated collections and awesome lists of DSH plugins.
 
 
-**718 plugins**
+**721 plugins**
 
 
 ---
@@ -26,7 +26,7 @@
 - [Tabbit-Browser/dsh-tabbit](https://github.com/Tabbit-Browser/dsh-tabbit) ⭐137 — Tabbit Browser plugins for Deepseek Harness
 - [like-study1/Oh-My-DSH](https://github.com/like-study1/Oh-My-DSH) ⭐104 — 🐳 DeepSeek Harness 插件聚合社区 — 自动同步 dsh-plugin 生态 · 精选目录 · 每 4 小时自动维护 | Oh-My-DSH: a community-maintained catalog of DeepSeek Harness plugins, auto-synced from the dsh-plugin topic
 - [Sanqi-normal/dsh-webui-market-plugin](https://github.com/Sanqi-normal/dsh-webui-market-plugin) ⭐99 — dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (dsh) web GUI: browse, install and uninstall plugins into a profile.
-- [kejixiaoliang/awesome-dsh-plugins](https://github.com/kejixiaoliang/awesome-dsh-plugins) ⭐93 — DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness.
+- [kejixiaoliang/awesome-dsh-plugins](https://github.com/kejixiaoliang/awesome-dsh-plugins) ⭐94 — DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness.
 - [kenz1117/dsh-engram](https://github.com/kenz1117/dsh-engram) ⭐86 — Local-first cross-session long-term memory for DeepSeek Harness — 22 narrow tools, hybrid FTS5 + local-vector retrieval, evidence gate, provenance audit, SM-2 review. Zero external services, zero API keys.
 - [suifei/dsh-ai-team](https://github.com/suifei/dsh-ai-team) ⭐83 — 文渊阁 — 把工作交给一支 AI 团队：有 owner 的 Task、独立验收、append-only 账本，与 DSH 原生模型目录联动。
 - [dream12347/dsh-session-manager](https://github.com/dream12347/dsh-session-manager) ⭐77 — DSH 会话管理插件：删除（回收站恢复/彻底清除）、统计、继续/暂停、打开日志目录、对话顶部抽屉、工作区分组与排序、上下文压缩阈值设置。DSH session manager: delete with trash/restore/purge, stats, continue/pause, log folder, header drawer, workspace grouping, context compaction threshold.
@@ -53,6 +53,7 @@
 - [YunzhouLi-hub/dsh-overall-mcp](https://github.com/YunzhouLi-hub/dsh-overall-mcp) ⭐28 — DeepSeek Harness 面板「全局 MCP & Skill」：宿主机 MCP 配置扫描与自动接入、六个 MCP 目录 + 四个 skill 市场、本机收录索引、调用记录
 - [billLiao/awesome-dsh-plugin](https://github.com/billLiao/awesome-dsh-plugin) ⭐27 — A curated list of plugins for DeepSeek Harness (dsh) — 精选 DeepSeek Harness 插件列表
 - [cyanfish-x/dsh-live2d-pets](https://github.com/cyanfish-x/dsh-live2d-pets) ⭐26 — Live2D 桌宠插件 for DeepSeek Harness：Agent 状态镜像 + 互动陪伴，内置宽松许可预设模型 / Live2D pet plugin: agent state mirror + interactive companion with curated permissive-license presets
+- [Eray114514/dsh-find-plugins](https://github.com/Eray114514/dsh-find-plugins) ⭐26 — Find DSH plugins across five community catalogs plus live GitHub and npm search, ranked by relevance × trust × freshness × popularity — not stars alone. 跨五个社区目录并叠加 GitHub 与 npm 实时搜索来找 DSH 插件，按相关度 × 可信度 × 新鲜度 × 热度排序，而不是只看 star。
 - [Jaylor-Wang/dsh-awesome-preset](https://github.com/Jaylor-Wang/dsh-awesome-preset) ⭐26 — Ultra-lean daily coding agent preset for DeepSeek Harness (dsh)
 - [Ericwong5021/deepseek-plugin-store](https://github.com/Ericwong5021/deepseek-plugin-store) ⭐25 — DeepSeek Harness 独立社区插件商店：发现、安装并提交经过验证的插件、工具与扩展。 | Independent community plugin directory.
 - [yingjian666/dsh-zh-thinking](https://github.com/yingjian666/dsh-zh-thinking) ⭐23 — DeepSeek Harness (dsh) 插件：注入系统提示词，强制 Agent 的思维链 / 规划 / 工具推理全程使用简体中文，防止中文思考漂移为英文。零外部依赖，任意本地目录 link 即装。
@@ -69,7 +70,6 @@
 - [KingsleyAsher/Personal-Knowledge-Base](https://github.com/KingsleyAsher/Personal-Knowledge-Base) ⭐15 — DSH knowledge-base plugin and Windows desktop client sharing original-file indexing, classification, retrieval and compatible library services. 插件 2.5.5 / 客户端 1.1.2。
 - [heartmove/dsh-side-chat](https://github.com/heartmove/dsh-side-chat) ⭐14 — 一个 DSH 网页插件，Codex 式侧边聊天的强化版本： 在右侧面板提供按主会话隔离的独立聊天，具备 Codex 式的智能体能力——继承主会话的 工具集、模型、思考难度与权限预设，能感知所在工作目录；选中对话内容即可提问，AI 回复 也能带回主会话（直接带回或摘要后带回，写入草稿或注入为折叠提示行）。  在 Codex 式能力之上，它额外支持：当主会话的智能体弹出问题弹框向你提问时，可以 把问题与各个选项带入侧边聊天、让 AI 帮你分析，不必打断当前流程——想清楚后把答案 带回，再回答弹框即可。
 - [jiji262/awesome-deepseek-harness](https://github.com/jiji262/awesome-deepseek-harness) ⭐14 — A curated list of DeepSeek Harness (DSH) plugins, desktop clients, marketplaces & tutorials · DeepSeek Harness 开源项目与教程精选（中英双语）
-- [Eray114514/dsh-find-plugins](https://github.com/Eray114514/dsh-find-plugins) ⭐14 — Find DSH plugins across five community catalogs plus live GitHub and npm search, ranked by relevance × trust × freshness × popularity — not stars alone. 跨五个社区目录并叠加 GitHub 与 npm 实时搜索来找 DSH 插件，按相关度 × 可信度 × 新鲜度 × 热度排序，而不是只看 star。
 - [gongyijie85/dsh-ecc](https://github.com/gongyijie85/dsh-ecc) ⭐13 — ECC (227k-star operator system) skills for DeepSeek Harness — progressive port, v0.1.0 ships 20 curated skills; adapted from affaan-m/ECC (MIT)
 - [white0dew/awesome-dsh-plugins](https://github.com/white0dew/awesome-dsh-plugins) ⭐13 — Awesome DSH Plugins: a public GitHub directory for DeepSeek Harness plugins, DSH plugins, install commands, and ecosystem discovery.
 - [HaoyanZhang123/dsh-plugin-control-your-development](https://github.com/HaoyanZhang123/dsh-plugin-control-your-development) ⭐13 — Threadline（脉络）—— 通过交互式关系图与时间轴，直观呈现工作区文件之间的关联及其修改历史 | Threadline for DSH — Visualize workspace file relationships and modification history through interactive graphs and timelines.
@@ -350,7 +350,9 @@
 - [Zmang-Tech/dsh-mcp-store](https://github.com/Zmang-Tech/dsh-mcp-store) ⭐1 — MCP Store for DeepSeek Harness: a sidebar console to manage MCP servers, test connections, browse tools, inspect plugins, and install from the ModelScope MCP plaza (with a local index and curated fallback).
 - [JackLiKa/jacklika-agent-plugins-repo](https://github.com/JackLiKa/jacklika-agent-plugins-repo) ⭐1 — DeepSeek Harness memory plugin suite: an Obsidian-compatible Markdown vault with curated capture, tag-driven categories, grouped index, link graph, per-agent namespaces, and cross-process write safety. Verified on DSH 0.2.2-rc.5.
 - [Octopustank/dsh-scratch-space](https://github.com/Octopustank/dsh-scratch-space) ⭐1 — 为 DeepSeek Harness 的每个会话提供专属临时工作目录，Agent 的中间文件不再散落各处，并由插件按空闲时间自动清理。Gives every DeepSeek Harness session a dedicated scratch directory so intermediate files stay in one place and are auto-cleaned when idle, instead of being scattered across the system.
-- [mymofo/dsh-github-desk](https://github.com/mymofo/dsh-github-desk) ⭐1 — GitHub 药丸：一枚头像把本地目录通过 api.github.com 上传到仓库，不用装 Git；支持深色模式。
+- [mymofo/dsh-github-desk](https://github.com/mymofo/dsh-github-desk) ⭐1 — GitHub 药丸：一枚头像把本地目录通过 api.github.com 上传到仓库，不用装 Git；支持深色模式。 | Pushes a local folder to a GitHub repository through api.github.com from an avatar button in the DSH composer — no local Git required; dark-mode ready.
+- [77qizexin777/dsh-auto-zh-labels](https://github.com/77qizexin777/dsh-auto-zh-labels) ⭐1 — DSH 自动中文标签：给新装的插件和技能自动起简短中文名，显示在能力目录与插件列表。基于 dsh-zh-layer（作者 Lin-AxiomSight）改写。
+- [SimpleAI2026/SimpleDSHPlugins](https://github.com/SimpleAI2026/SimpleDSHPlugins) ⭐1 — DeepSeek Harness (DSH) plugin collection · DSH 插件集合：MyCreator 创作工作台（图片、视频、灵感、游戏、小说）与 Star500 精选插件市场（GitHub Stars > 500）
 - [zzh799/dsh-mobile-adaptive](https://github.com/zzh799/dsh-mobile-adaptive) — dsh web 移动端适配插件：侧边栏抽屉 + 设置页单列布局；目录浏览移动端化 + 本地上传到工作区 ./上传/
 - [LeeKai233/dsh-whale-picks](https://github.com/LeeKai233/dsh-whale-picks) — 🐳 鲸选 dsh-whale-picks — 敢装，值得装：有品味的 DeepSeek Harness 插件精品商店（创始人亲测 + 安全体检 + 四维评分）
 - [futongxu9-maker/dsh-path-reveal](https://github.com/futongxu9-maker/dsh-path-reveal) — 点击消息里的 Windows 绝对路径在资源管理器中打开所在文件夹（文件定位选中/目录直接打开），纯插件实现
@@ -727,8 +729,9 @@
 - [wellsoren/dsh-skill-lazy](https://github.com/wellsoren/dsh-skill-lazy) — 让 skill 按需加载，而不是在会话启动时注入目录，减少上下文消耗
 - [skillre/dsh-plugin-media-collection-board](https://github.com/skillre/dsh-plugin-media-collection-board) — 自媒体收藏看板：把社媒收藏变成 DSH 里可阅读、可检索、可归类的个人资料库
 - [kiive357q/dsh-power-suite](https://github.com/kiive357q/dsh-power-suite) — 24-in-1 curated offline-first developer, DevOps, AI & research plugin suite for DeepSeek Harness (0.2.2-rc.5+)
+- [phoenixlucky/dsh-skills-wj](https://github.com/phoenixlucky/dsh-skills-wj) — WJ 武库：21 个版本化 DeepSeek Harness skill（official 目录 14 + skills 7：zuowang / chrome-extensions / modern-web-guidance / mcp-builder / webapp-testing / frontend-design / pdf）。整仓即一个 DSH bundle，可 npm 安装。
 
 ---
 
 
-*Generated on 2026-12-15 · 718 plugins in this category*
+*Generated on 2026-12-15 · 721 plugins in this category*

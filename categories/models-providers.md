@@ -72,7 +72,6 @@
 - [jj55582498-ship-it/dsh-qwenlike](https://github.com/jj55582498-ship-it/dsh-qwenlike) ⭐1
 - [szye2005/dsh-image-studio](https://github.com/szye2005/dsh-image-studio) ⭐1 — DSH 生图插件：GPT-image / Gemini Nano Banana 出图与改图，可视化面板、中转站与模型热切换、历史记录、省钱参数
 - [taoziliyouchong/dsh-pdf-jump](https://github.com/taoziliyouchong/dsh-pdf-jump) ⭐1 — 在 DSH 侧栏里看本地 PDF：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内问答，回答基于整本手册，可以接着追问；模型也能直接搜全书、按页取原文。
-- [undsh/dsh-unified-model](https://github.com/undsh/dsh-unified-model) ⭐1 — 兼顾插件开发者通用的「模型优先」选择器 | A universal 「Model First」 selector for plugin developers
 - [HB00/dsh-llm-failover](https://github.com/HB00/dsh-llm-failover) — dsh-llm-failover
 - [kingsunb/dsh-model-plus](https://github.com/kingsunb/dsh-model-plus)
 - [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) — Multi-level provider fallback for same-named models (dsh plugin)
@@ -182,6 +181,7 @@
 - [a1398394385/dsh-active-compression](https://github.com/a1398394385/dsh-active-compression) — Model-driven active context compression for DSH: prefix-stable summary nodes, tiered notices, per-preset takeover.
 - [Crsuh2er0/dsh-subagent-model-policy](https://github.com/Crsuh2er0/dsh-subagent-model-policy)
 - [zyggood/dsh-step-meter](https://github.com/zyggood/dsh-step-meter) — DSH plugin: one [meter] line per model step — context occupancy, cumulative tokens, elapsed time.
+- [gqjason/dsh-model-hub](https://github.com/gqjason/dsh-model-hub)
 
 ---
 

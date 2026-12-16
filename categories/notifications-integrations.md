@@ -76,7 +76,7 @@
 - [CarbeneLee/dsh-mac-notify](https://github.com/CarbeneLee/dsh-mac-notify)
 - [LeeRolling/dsh-notify-context](https://github.com/LeeRolling/dsh-notify-context)
 - [FanetheDivine/dsh-plugin-lark-bridge](https://github.com/FanetheDivine/dsh-plugin-lark-bridge) — 借助 lark-cli，让 Agent 和你通信
-- [1095314734/dsh-qq-notice](https://github.com/1095314734/dsh-qq-notice) — DSH基于QQ机器人的通知插件
+- [Qian0318/dsh-qq-notice](https://github.com/Qian0318/dsh-qq-notice) — DSH基于QQ机器人的通知插件
 - [G33s3Fr13s/dsh-weread-free-library](https://github.com/G33s3Fr13s/dsh-weread-free-library) — 微信读书「免费图书馆」每周书币价格排行 — DSH 技能插件（官方接口抓取，含评分，可排序 HTML/CSV/Markdown）
 - [youkucola/dsh-aurabot-private-notice](https://github.com/youkucola/dsh-aurabot-private-notice) — Aurabot 模块：主人私聊时注入通知，并附带距上次说话的间隔
 - [thelou1s/dsh-doing-alert](https://github.com/thelou1s/dsh-doing-alert)

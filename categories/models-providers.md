@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**174 plugins**
+**175 plugins**
 
 
 ---
@@ -183,8 +183,9 @@
 - [zyggood/dsh-step-meter](https://github.com/zyggood/dsh-step-meter) — DSH plugin: one [meter] line per model step — context occupancy, cumulative tokens, elapsed time.
 - [gqjason/dsh-model-hub](https://github.com/gqjason/dsh-model-hub)
 - [LycorisRadiataX/dsh-model-tabs](https://github.com/LycorisRadiataX/dsh-model-tabs)
+- [Tandre-Z/dsh-provider-model-list](https://github.com/Tandre-Z/dsh-provider-model-list)
 
 ---
 
 
-*Generated on 2026-12-16 · 174 plugins in this category*
+*Generated on 2026-12-16 · 175 plugins in this category*

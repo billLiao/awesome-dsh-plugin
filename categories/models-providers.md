@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**173 plugins**
+**174 plugins**
 
 
 ---
@@ -43,6 +43,7 @@
 - [2404723600/dsh-router-loomy](https://github.com/2404723600/dsh-router-loomy) ⭐2 — DSH plugin: Loomy (iFlyTek) OpenAI-compatible supplier for dsh-router
 - [lakeofsky347/dsh-oauth](https://github.com/lakeofsky347/dsh-oauth) ⭐2 — 一个适用于dsh的通过oauth认证实现模型注入的插件
 - [HuoGu-Hub/dsh-sense-img](https://github.com/HuoGu-Hub/dsh-sense-img) ⭐2 — DSH插件：商汤生图模型调用插件
+- [a1398394385/dsh-active-compression](https://github.com/a1398394385/dsh-active-compression) ⭐2 — Model-driven active context compression for DSH: prefix-stable summary nodes, tiered notices, per-preset takeover.
 - [clarkzhao/dsh-llm-grok](https://github.com/clarkzhao/dsh-llm-grok) ⭐1 — dsh plugin for grok
 - [Xpectuer/dsh-llm-approver](https://github.com/Xpectuer/dsh-llm-approver) ⭐1
 - [lakabuji-arch/dsh-model-accordion](https://github.com/lakabuji-arch/dsh-model-accordion) ⭐1
@@ -178,12 +179,12 @@
 - [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) — DSH plugin: MiniMax Code models with unattended daily check-in (fork of dsh-connect-minimaxcode)
 - [constare/dsh-model-deck](https://github.com/constare/dsh-model-deck) — DSH 模型选择插件：模型分组 / 界面美化 / 进度条
 - [zswx-1/decision-playground](https://github.com/zswx-1/decision-playground) — 决策台（Decision Playground）· DSH 插件：System One 决策模型提供商管理
-- [a1398394385/dsh-active-compression](https://github.com/a1398394385/dsh-active-compression) — Model-driven active context compression for DSH: prefix-stable summary nodes, tiered notices, per-preset takeover.
 - [Crsuh2er0/dsh-subagent-model-policy](https://github.com/Crsuh2er0/dsh-subagent-model-policy)
 - [zyggood/dsh-step-meter](https://github.com/zyggood/dsh-step-meter) — DSH plugin: one [meter] line per model step — context occupancy, cumulative tokens, elapsed time.
 - [gqjason/dsh-model-hub](https://github.com/gqjason/dsh-model-hub)
+- [LycorisRadiataX/dsh-model-tabs](https://github.com/LycorisRadiataX/dsh-model-tabs)
 
 ---
 
 
-*Generated on 2026-12-15 · 173 plugins in this category*
+*Generated on 2026-12-16 · 174 plugins in this category*

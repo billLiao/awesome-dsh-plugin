@@ -9011,6 +9011,7 @@
 - [phpvery/dsh-install-root](https://github.com/phpvery/dsh-install-root) — Unified install root for software DSH downloads, unpacks or installs on its own: system-prompt policy, DSH_INSTALL_ROOT, package-manager env, install_root tool and settings page.
 - [yubowang-universe/dsh-boot-animation](https://github.com/yubowang-universe/dsh-boot-animation) — Dual boot animations for DeepSeek Harness: the Contact cinematic and the pixel universe.
 - [dongasai/dsh-git-task](https://github.com/dongasai/dsh-git-task) — Gitea / GitHub / GitLab issues + PR for DeepSeek Harness (planning)
+- [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) — DSH 博途插件：装完即连本机正在运行的博途工程（V17–V21），48 项工具读写块、编译、下载并读回；未授权只读，不用自己搭 Openness 服务
 
 ---
 

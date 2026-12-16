@@ -25,6 +25,9 @@ from datetime import datetime, timezone, timedelta
 REPO_DIR = "/root/.nanobot/workspace/awesome-dsh-plugin"
 SLUG = "billLiao/awesome-dsh-plugin"
 MIRROR_HOST = "ghfast.top"
+# 主镜像 DNS 挂掉（2026-12-16 ghfast.top 解析 NXDOMAIN）时按序切换的备用镜像
+MIRROR_FALLBACK_HOSTS = ["gh-proxy.com", "ghfast.xyz", "ghproxy.net"]
+MIRROR_HOSTS = [MIRROR_HOST] + MIRROR_FALLBACK_HOSTS
 MIRROR_PREFIX = "https://" + MIRROR_HOST
 ENV_FILE = "/root/.config/env/github.sh"
 NOTIFY = "/root/.nanobot/workspace/skills/pig-price-cards/notify_dual.py"
@@ -157,16 +160,42 @@ def _landed(sha):
     return head_remote(retries=2) == sha
 
 
+def _host_resolvable(host):
+    rc, _ = run(["getent", "hosts", host], timeout=10)
+    return rc == 0
+
+
 def step_push(sha):
-    """推送重试阶梯：userinfo → extraheader(401) → force-with-lease(陈旧 ref) → 等 150s 重推。"""
+    """推送：主镜像走完整阶梯，镜像 DNS 挂掉/阶梯走完仍失败则切备用镜像。"""
     if not sha:
         return "no_changes"
     remote = head_remote()
     if remote == sha:
         log("远端已是本地 head，无需推送")
         return "already"
-    base = f"{MIRROR_PREFIX}/https://github.com/{SLUG}.git"
-    url = f"https://x-access-token:{TOKEN}@{MIRROR_HOST}/https://github.com/{SLUG}.git"
+
+    last_err = ""
+    for host in MIRROR_HOSTS:
+        if not _host_resolvable(host):
+            log(f"镜像 {host} DNS 不可解析，跳过")
+            last_err = f"镜像 {host} 无法解析"
+            continue
+        try:
+            res = _push_ladder(host, sha)
+        except RuntimeError as e:
+            last_err = str(e)
+            log(f"镜像 {host} 推送失败：{last_err[-160:]}")
+            continue
+        if res:
+            return res
+    raise RuntimeError(f"推送失败（所有镜像已试完）: {last_err[-300:]}")
+
+
+def _push_ladder(host, sha):
+    """单个镜像的推送阶梯：userinfo → extraheader(401) → force-with-lease(陈旧 ref) → 等 150s 重推。"""
+    base = f"https://{host}/https://github.com/{SLUG}.git"
+    url = f"https://x-access-token:{TOKEN}@{host}/https://github.com/{SLUG}.git"
+    out = ""
 
     def try_push(extra_args=(), use_extraheader=False, timeout=150):
         extra = None
@@ -230,7 +259,8 @@ def step_push(sha):
             log(f"force push 失败: {out4.strip()[-200:]}")
         else:
             log(f"远端 {rsha[:7]} 不是本地祖先，禁止 force push")
-    raise RuntimeError(f"推送失败（已走完重试阶梯）: {out.strip()[-300:]}")
+    log(f"镜像 {host} 重试阶梯已走完: {out.strip()[-200:]}")
+    return None
 
 
 def step_pages(sha, waited=300):

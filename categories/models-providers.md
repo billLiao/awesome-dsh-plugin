@@ -4,14 +4,13 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**175 plugins**
+**174 plugins**
 
 
 ---
 
 - [guohwa/dsh-plugin-image-workbench](https://github.com/guohwa/dsh-plugin-image-workbench) ⭐41 — Bluxe 手绘工坊 · 生图工作台：装在 DSH 侧栏的 AI 生图工作台插件，内置账号池装好即用，输入提示词一键生成图文 / 摄影配图，也能接你自己的 OpenAI 兼容接口。
 - [CM-Silence/dsh-mo-image](https://github.com/CM-Silence/dsh-mo-image) ⭐26 — 让DSH能够接入生图模型并像GPT一样生成图片
-- [pscly/dsh-sub2api](https://github.com/pscly/dsh-sub2api) ⭐23 — Sub2API gateway for DeepSeek Harness (DSH): email sign-in, automatic key and model sync, balance and recharge in one panel. Hosted or self-hosted.
 - [dingminhua/dsh-subagent-default-model](https://github.com/dingminhua/dsh-subagent-default-model) ⭐20 — Configurable default model for subagent delegations via settings.yaml, with single-model and multi-model round-robin/random strategies.
 - [licyer/dsh-token-monitor](https://github.com/licyer/dsh-token-monitor) ⭐16 — DSH Web 模型余量与用量监控插件
 - [qikairo7/dsh-gemini-pool](https://github.com/qikairo7/dsh-gemini-pool) ⭐14 — 多账号 Google Gemini 提供商（DSH 插件）：订阅额度即用即扣，账号池自动调度；主模型没有视觉也能贴图看图（池内 Gemini 自动转述），另有生图工具与中英双语设置页
@@ -72,7 +71,7 @@
 - [avlcode/avl-delta-dsh](https://github.com/avlcode/avl-delta-dsh) ⭐1 — avl-delta-dsh 是一个基于 AVL Delta 协议的 DSH 插件，支持澜砥模型接入 DSH 并提供统一模型服务；通过 Delta 增量传输减少重复数据传输，有效降低带宽压力，提升模型接入与调用效率。
 - [jj55582498-ship-it/dsh-qwenlike](https://github.com/jj55582498-ship-it/dsh-qwenlike) ⭐1
 - [szye2005/dsh-image-studio](https://github.com/szye2005/dsh-image-studio) ⭐1 — DSH 生图插件：GPT-image / Gemini Nano Banana 出图与改图，可视化面板、中转站与模型热切换、历史记录、省钱参数
-- [taoziliyouchong/dsh-pdf-jump](https://github.com/taoziliyouchong/dsh-pdf-jump) ⭐1 — 在 DSH 侧栏里看本地 PDF：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内问答，回答基于整本手册，可以接着追问；模型也能直接搜全书、按页取原文。
+- [taoziliyouchong/dsh-pdf-jump](https://github.com/taoziliyouchong/dsh-pdf-jump) ⭐1 — 在 DSH 侧栏里看 PDF（本地文件与公共 http(s) 直链，网络件在内存里解析、不落盘）：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内直接问答，回答基于整本手册、可以接着追问；模型可用 pdf-text 搜全书（多候选词、any/all、分页摘要）或按页、按书签章节读正文，同时标出 PDF 页序与页脚印刷页码。
 - [HB00/dsh-llm-failover](https://github.com/HB00/dsh-llm-failover) — dsh-llm-failover
 - [kingsunb/dsh-model-plus](https://github.com/kingsunb/dsh-model-plus)
 - [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) — Multi-level provider fallback for same-named models (dsh plugin)
@@ -188,4 +187,4 @@
 ---
 
 
-*Generated on 2026-12-16 · 175 plugins in this category*
+*Generated on 2026-12-17 · 174 plugins in this category*

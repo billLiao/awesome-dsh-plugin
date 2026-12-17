@@ -4,12 +4,12 @@
 > Persistent memory, knowledge bases, and context retention plugins.
 
 
-**1103 plugins**
+**1105 plugins**
 
 
 ---
 
-- [oceanbase/powercontext](https://github.com/oceanbase/powercontext) ⭐2280 — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).
+- [oceanbase/powercontext](https://github.com/oceanbase/powercontext) ⭐2311 — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).
 - [himovo/movo](https://github.com/himovo/movo) ⭐815 — Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.
 - [chenkezhen480/dsh-world](https://github.com/chenkezhen480/dsh-world) ⭐644 — 给鲸鲸一个完整的世界(自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，微信QQ渠道，自进化的电脑操作，多世界实例运转等多项能力)  具体实验数据已公开，只给她最好的世界
 - [tencentmusic/modus](https://github.com/tencentmusic/modus) ⭐296 — 从需求澄清到可信交付的 Agent 编程 Harness 工程框架
@@ -27,7 +27,7 @@
 - [btspoony/mstar-harness](https://github.com/btspoony/mstar-harness) ⭐74 — An omni-plugin for harness engineering workflows with multi-agents, programmatic gates and skills.
 - [mingzeng21/dsh-obsidian](https://github.com/mingzeng21/dsh-obsidian) ⭐64 — Connect DeepSeek Harness (dsh) to a local Obsidian vault: search, read, write, move, and trash notes.
 - [HaoyueQin/dsh-better-reasoning-effort](https://github.com/HaoyueQin/dsh-better-reasoning-effort) ⭐61 — Reasoning-effort editing for third-party models in DeepSeek Harness: per-model thinking levels with a knowledge base + protocol inference, edited inside the official Models page card.
-- [roost-qq/dsh-roost](https://github.com/roost-qq/dsh-roost) ⭐59 — DSH 插件：让 AI 通过 Roost 住进 QQ —— 官方接口，不用 hook 客户端
+- [roost-qq/dsh-roost](https://github.com/roost-qq/dsh-roost) ⭐60 — DSH 插件：让 AI 通过 Roost 住进 QQ —— 官方接口，不用 hook 客户端
 - [Yuuyuko-uu/dsh-xingxi](https://github.com/Yuuyuko-uu/dsh-xingxi) ⭐58 — 星汐：把整理好的记忆档案连成一张看得见的星图
 - [lna-lab/distill-kura](https://github.com/lna-lab/distill-kura) ⭐53 — 蒸留蔵 — distilled long-term memory for agents: recall by meaning, writing gated by evidence, one kura per agent mode. Ships as a DeepSeek Harness plugin and an MCP server.
 - [LittleBlackTong/dsh-plugin-memory](https://github.com/LittleBlackTong/dsh-plugin-memory) ⭐51
@@ -61,12 +61,13 @@
 - [EternalNight996/autokill-purge](https://github.com/EternalNight996/autokill-purge) ⭐13 — 🍊 梦神破甲 · autokill-purge —— 三宿主（DSH / MengBot / AutoKill）破甲控制台：🧩 83 条宿主补丁可视化 · 🧪 载荷生成 · 🎒 装备发放 · 🧠 记忆库 · 🔌 MCP · 🧯 备份还原与一键装/卸 · 🪟 Windows 桌面落地（asar） · ⚡ 零依赖 Node · MIT
 - [juntaoding/Flowboard](https://github.com/juntaoding/Flowboard) ⭐12 — 运行在 DeepSeek Harness 中的开源办公协作与团队管理插件，让目标、会议、Agent 执行、进度和资料在同一套办公逻辑中持续流动。
 - [yindf/taskfold](https://github.com/yindf/taskfold) ⭐12 — Context folding for DeepSeek Harness (DSH): wrap work in named tasks, fold finished spans into short summaries, recall originals on demand.
+- [chen731215-dev/dsh-tavern-v3](https://github.com/chen731215-dev/dsh-tavern-v3) ⭐12 — DeepSeek Harness Tavern 三合一插件 v3：角色卡 / 世界书 / 写作预设 / 人设 / MUV-ERA 变量表 / 记忆总结（整合原 dsh-muv-engine 与 dsh-muv-table）
 - [ccch713/deepddw](https://github.com/ccch713/deepddw) ⭐11 — DSH for Teams — Deploy DSH once on your LAN; memory, knowledge base & document search included. Team-ready, up to ~20 users. MIT-licensed.
 - [knqiufan/powercontext-dsh](https://github.com/knqiufan/powercontext-dsh) ⭐11 — DeepSeek Harness plugin that connects to a PowerContext Server over HTTP for recall, memory, handoff, experience, and skills.
 - [Anmulzhao/DSH-AGINT](https://github.com/Anmulzhao/DSH-AGINT) ⭐11 — Self-evolving agent framework on DeepSeek Harness (dsh): 40 Cordis plugins, 4 presets, memory · reflection · gates · metrics · an auditable evolution loop.
 - [QiuYeDx/dsh-rugu](https://github.com/QiuYeDx/dsh-rugu) ⭐11 — 如故：DeepSeek Harness 记忆插件。让 Agent 像一个真实存在的人，只有一段人生，到哪儿都是同一个她（公开 beta）
 - [feolhn/dsh-palace](https://github.com/feolhn/dsh-palace) ⭐11 — Memory Palace：DeepSeek Harness 插件，一个懂你在想什么的 AI。把书、课、剧和随手的念头放进一座宫殿，你只管记、只管聊，AI 帮你整理，也慢慢记住你。
-- [chen731215-dev/dsh-tavern-v3](https://github.com/chen731215-dev/dsh-tavern-v3) ⭐11 — DeepSeek Harness Tavern 三合一插件 v3：角色卡 / 世界书 / 写作预设 / 人设 / MUV-ERA 变量表 / 记忆总结（整合原 dsh-muv-engine 与 dsh-muv-table）
+- [GuyeQiuchen/dsh-compack-carp](https://github.com/GuyeQiuchen/dsh-compack-carp) ⭐11 — Deterministic zero-model context compaction for DeepSeek Harness: recent turns stay verbatim, older turns become facts or seq pointers, and folded text remains recallable.
 - [QuantumKuba/dsh-graphify-plugin](https://github.com/QuantumKuba/dsh-graphify-plugin) ⭐10 — Native Graphify knowledge graph plugin for DeepSeek Harness (DSH) — code intelligence, god nodes, and topological agent tools.
 - [wk544863858/dsh-plugin-magic-context](https://github.com/wk544863858/dsh-plugin-magic-context) ⭐10 — Magic Context for DeepSeek Harness: reversible context reclaim, an out-of-band historian, an m[0]/m[1] memory baseline, project memories, and the compaction seam.
 - [YOGEMOW/dsh-cyrene-philia093-0](https://github.com/YOGEMOW/dsh-cyrene-philia093-0) ⭐10 — 昔涟（PHILIA093）· 新卷：sealed 人设 + 五育成长记忆（日月年梦/余页）+ 双模式能力 + 思源镜像/恢复 + 设置面板
@@ -116,6 +117,7 @@
 - [domitor-syh/dsh-knowbase](https://github.com/domitor-syh/dsh-knowbase) ⭐5 — dsh 知识库插件，为 dsh 提供轻量级知识管理与智能检索能力/A lightweight knowledge base plugin for dsh, empowering knowledge management and intelligent retrieval
 - [liangdabiao/dsh-ecom-agent](https://github.com/liangdabiao/dsh-ecom-agent) ⭐5 — dsh-ecom-agent · 亚马逊运营 Agent 工具箱 DeepSeek Harness（dsh）插件：15 个实战运营工具（市场调研/商品采集/广告报表确定性诊断/AI 生图/领星 ERP 只读/知识库检索）+ 86 篇运营知识库 + 11 套方法论技能 + 硬规则系统提示注入。Amazon ecom agent dsh plugin: 15 tools + knowledge base + playbooks
 - [hanhan9999999999999999999/dsh-memory-nebula](https://github.com/hanhan9999999999999999999/dsh-memory-nebula) ⭐5 — Local-first memory nebula for DeepSeek Harness: graph, recall, paths, hygiene, snapshots.
+- [elvisw/dsh-plugin-magic-context](https://github.com/elvisw/dsh-plugin-magic-context) ⭐5 — Magic Context for DeepSeek Harness: reversible context reclaim, an out-of-band historian, an m[0]/m[1] memory baseline, project memories, and the compaction seam.
 - [harryzhz/dsh-lark-bridge](https://github.com/harryzhz/dsh-lark-bridge) ⭐5 — Turn Claude Code, Codex, TRAE & DeepSeek Harness into a 24/7 Feishu/Lark team member — zero public server, smart triage, auto-memory & proactive follow-up.
 - [feiyang-dev/dsh-vault](https://github.com/feiyang-dev/dsh-vault) ⭐4 — DeepSeek Harness 数据保险箱插件（dsh-vault）—— 自动备份、清空检测、一键恢复，保护聊天记录与工作区数据；可经桌面端一键安装或命令行 dsh plugin add 安装。
 - [iamzcr/dsh-obsidian-assistant](https://github.com/iamzcr/dsh-obsidian-assistant) ⭐4 — DeepSeek Harness 插件（Cordis toolset）：操作本地 Obsidian 知识库（vault），提供搜索、读写笔记、双向链接 / 关系图谱、批量整理，并通过 Obsidian 的 "Local REST API" 社区插件调用高级能力（高速全文搜索、触发命令 / 模板）。
@@ -168,7 +170,6 @@
 - [muuuuuuuuuer/dsh-cc-dream-memory](https://github.com/muuuuuuuuuer/dsh-cc-dream-memory) ⭐3 — Claude Code-style auto memory and reviewable Dream consolidation for DeepSeek Harness. Community plugin, not affiliated with Anthropic.
 - [wqx11235/dsh-experience](https://github.com/wqx11235/dsh-experience) ⭐3 — Local-first experience library for DeepSeek Harness: error-signature retrieval with idf weighting, pre-step recall with feedback, failure-to-fix drafts, one-click queue triage, token-budgeted injection. No model calls, no network.
 - [DrizzleGig/dsh-novel-fade](https://github.com/DrizzleGig/dsh-novel-fade) ⭐3 — 想用 AI 写几十万字、上百万字的长篇小说，却总担心 AI 忘记前面的剧情、人物和伏笔？每次都把大量旧章节塞进上下文，不仅费钱，还会挤占真正用于创作的空间。「褪色」让 AI 拥有一套会逐渐淡化的长篇记忆：最近的剧情记得清楚，久远的故事保留重点，重要人物和事件随时可以找回。写完一章自动整理记忆、保存原文，不必反复携带整部小说。减少不必要的 Token 消耗，把更多上下文和预算留给后续创作，让 AI 陪你把故事写得更长。
-- [elvisw/dsh-plugin-magic-context](https://github.com/elvisw/dsh-plugin-magic-context) ⭐3 — Magic Context for DeepSeek Harness: reversible context reclaim, an out-of-band historian, an m[0]/m[1] memory baseline, project memories, and the compaction seam.
 - [gyc0717/jiyixinghai](https://github.com/gyc0717/jiyixinghai) ⭐3 — 把和 AI 聊过的记录摊成一片能漂游的星海 —— DeepSeek Harness 插件
 - [ZhangjiaxinGZS/dsh-role-team](https://github.com/ZhangjiaxinGZS/dsh-role-team) ⭐3 — Plain-text Markdown role library, scenario-triggered memory, temporary seats, and multi-column team workbench compatible with DeepSeek Harness.
 - [kaipuyun/dsh-ucap-kb](https://github.com/kaipuyun/dsh-ucap-kb) ⭐3 — 为 DeepSeek Harness 提供开普云知识库接入与语义检索能力，实现企业私域知识的无缝浏览与高效召回。
@@ -218,6 +219,7 @@
 - [1DAdidi/dsh-memory-brain-plugin](https://github.com/1DAdidi/dsh-memory-brain-plugin) ⭐2 — DSH记忆星脑插件，3D神经元记忆图谱，记忆分区管理
 - [1129742588/dsh-memory-tiers](https://github.com/1129742588/dsh-memory-tiers) ⭐2 — 让 dsh 记住你说过的话，忘掉无关的，聊再久也不多花钱。
 - [hsushjk/dsh-auralife](https://github.com/hsushjk/dsh-auralife) ⭐2 — DeepSeek Harness 插件， 数字生命。内分泌三激素，自我，冲动，器官，记忆。以及基础的看图、发语音、听语音、发和收表情包、写日记、逛空间回评论、还会主动找你聊天。功能模块化，可本地自写扩展。
+- [Nero0427/dsh-wb-memory](https://github.com/Nero0427/dsh-wb-memory) ⭐2 — Memory bridge for DeepSeek Harness: render WorkBuddy SOUL / USER / MEMORY / topics straight into the system prompt. One Markdown source, no copies.
 - [jue5hen/dsh-window-size](https://github.com/jue5hen/dsh-window-size) ⭐2 — Set the startup window size and position of DeepSeek Harness Desktop: fixed or memory mode, position memory, and size presets. | 设置 DeepSeek Harness 桌面版的启动窗口大小与位置：固定/记忆模式、位置记忆和尺寸预设。
 - [CatisAkaLi/dsh-diary-relation-check](https://github.com/CatisAkaLi/dsh-diary-relation-check) ⭐2 — DSH 记忆插件：按日/周/月/年分层，记忆有更新就提醒模型按层读一遍、独立复盘一段关系并给出理由。判断只写状态文件，不写进日记。
 - [clickyotter/dsh-wecom-soul-bot](https://github.com/clickyotter/dsh-wecom-soul-bot) ⭐2 — 企业微信智能机器人长连接 + 人设 + 长期记忆，DeepSeek Harness 插件
@@ -248,6 +250,7 @@
 - [liyanfeng2022-svg/dsh-rsi-memory](https://github.com/liyanfeng2022-svg/dsh-rsi-memory) ⭐2 — Self-evolving memory and guardrail plugin for DeepSeek Harness (dsh)
 - [liangTc/dsh-become-human](https://github.com/liangTc/dsh-become-human) ⭐2 — 以独立人格为核心，拥有记忆与自主行动能力，能通过插件拓展自己的 Personal Agent。
 - [QoderAI/dsh-qoder-bots](https://github.com/QoderAI/dsh-qoder-bots) ⭐2 — DeepSeek Harness plugin for running persistent cloud bots and teams on Qoder Cloud Agents, with cloud desktops, long-term memory, live browser takeover, and 24/7 routines.
+- [makerY666/AgentGraph](https://github.com/makerY666/AgentGraph) ⭐2 — Code landed. What's still blocking delivery? Trace dependencies and inspect the evidence behind progress in Codex, Antigravity & DeepSeek Harness · 追踪阻塞与验收证据
 - [cwbcheng/dsh-knowledge-graph](https://github.com/cwbcheng/dsh-knowledge-graph) ⭐1 — DSH Cordis plugin: turn any source text into an AI knowledge graph (facts/inferences/concepts/definitions/examples/counter-examples/rules) with two-way linking between the graph and the original text.
 - [madage/dsh-self-improved](https://github.com/madage/dsh-self-improved) ⭐1 — DeepSeek Harness long-term memory & self-evolving plugin: L0 capture -> L1 memory extraction -> L2 scene grouping -> L3 user persona, auto recall injection + skill synthesis, fully local.
 - [shynloc/acks-dsh-plugins](https://github.com/shynloc/acks-dsh-plugins) ⭐1 — ACKS DeepSeek Harness 插件库 — AI Agent / Creative / Knowledge / Service 四类插件合集
@@ -392,7 +395,6 @@
 - [sh-222/dsh-recall](https://github.com/sh-222/dsh-recall) ⭐1 — DeepSeek Harness plugin: move big tool results to disk, keep their head inline, let the model pull the rest back with recall(id).
 - [xxwjxx-1210/dsh-brain-hub](https://github.com/xxwjxx-1210/dsh-brain-hub) ⭐1 — Second brain for DeepSeek Harness: Markdown memory + git sync, reviewed card capture, cloud/local split.
 - [Atexy191/deepseek-harness-plugin-](https://github.com/Atexy191/deepseek-harness-plugin-) ⭐1 — Plugins for DeepSeek Harness (dsh). joint-memory: 4-layer, file-first long-term memory for any AI agent — zero deps, markdown as source of truth, MCP stdio, deny floors, backup + sha256 verify.
-- [Nero0427/dsh-wb-memory](https://github.com/Nero0427/dsh-wb-memory) ⭐1 — Memory bridge for DeepSeek Harness: render WorkBuddy SOUL / USER / MEMORY / topics straight into the system prompt. One Markdown source, no copies.
 - [Leon-dbh/life-innovation](https://github.com/Leon-dbh/life-innovation) ⭐1 — 一个让常驻 agent 拥有连续记忆和真实生活线的 DSH 插件
 - [wangxy496/dsh-sensitive-guard](https://github.com/wangxy496/dsh-sensitive-guard) ⭐1 — 为 DeepSeek Harness 提供敏感信息保护：密钥、令牌、密码、API Key 在进入模型上下文前替换为 <SG_> 占位符，内置 221 条 gitleaks 规则与 .env/JSON 字段识别，明文 AES-256-GCM 加密存本机保管库；点小锁看真值，可导出给命令用。 Keeps secrets out of the DSH model context.
 - [Kaede-Ayaki/dsh-holo-memory](https://github.com/Kaede-Ayaki/dsh-holo-memory) ⭐1 — Auditable three-layer holographic long-term memory for DeepSeek Harness (L1/L2/L3 + user profile), hybrid recall, neuron index, source pointers, local-first JSON.
@@ -448,7 +450,6 @@
 - [520qiyanshi/shushu-plugin](https://github.com/520qiyanshi/shushu-plugin) ⭐1 — DSH数术插件 · 六壬与八字知识库：古今并收，一条一文件的断法笔记 + 记忆插件 + 检索工具
 - [FeiYangXianDi/dsh-memory-fold](https://github.com/FeiYangXianDi/dsh-memory-fold) ⭐1 — DeepSeek Harness 六层记忆 + L1 原地折叠插件：保序、保前缀缓存、原文可逆解压，多代蒸馏让摘要亚线性增长
 - [duxingxiake3/dsh-memory](https://github.com/duxingxiake3/dsh-memory) ⭐1 — Long-term memory plugin for DeepSeek Harness: per-workspace recall, evolving user profile, daily/weekly recaps, AI summary page.
-- [GuyeQiuchen/dsh-fish-jiyu](https://github.com/GuyeQiuchen/dsh-fish-jiyu) ⭐1 — Deterministic zero-model context compaction for DeepSeek Harness: recent turns stay verbatim, older turns become facts or seq pointers, and folded text remains recallable.
 - [Phuket4189/dsh-plugin-pojia-pack](https://github.com/Phuket4189/dsh-plugin-pojia-pack) ⭐1 — 破甲 Agent Pack — DeepSeek Harness 插件：17 个技能 + 破甲人设 + get_time / memory_* 工具，零依赖。使用本插件的一切行为与作者无关。
 - [tekon2003/dsh-hotcold-memory](https://github.com/tekon2003/dsh-hotcold-memory) ⭐1 — 给 DeepSeek Harness 的「热/冷」分层伙伴记忆插件：全量归档 → 逐级降温 → 只注入预算内热记忆 → 只在用户给出线索时召回冷库。
 - [Kanadego/dsh-shiori](https://github.com/Kanadego/dsh-shiori) ⭐1 — Shiori (栞) 是一个为 DSH Agent 打造的四层认知记忆管理插件。包含常驻人设与全局记忆、图谱式自动召回的原子化记忆，以及自主检索的长记忆，自我记忆整理和记忆遗忘。支持人设卡，动态系统提示词更新，KV Cache 友好。
@@ -1111,9 +1112,10 @@
 - [chengshi0213-gif/dsh-context-governor](https://github.com/chengshi0213-gif/dsh-context-governor) — Zero-dep Node.js working-memory & context governance kernel for DeepSeek Harness: Generational Freezing (89.5% prefix stability), Failed-Attempt Ledger, MVCC asOf, ACT-R, MDL diff & 0.07ms BM25 recall.
 - [NBZ668/dsh-memory-recall-lite](https://github.com/NBZ668/dsh-memory-recall-lite) — Keyword recall for DSH memory: match the user turn against memory/index.md and inject the hits as pointers.
 - [Miss-Mr/dsh-layered-memory](https://github.com/Miss-Mr/dsh-layered-memory) — Global and per-project layered long-term memory for DeepSeek Harness agents, with a Web memory panel.
-- [ShirasuMizuyuki/dsh-ran-scope](https://github.com/ShirasuMizuyuki/dsh-ran-scope) — 蓝镜（Ran Scope）：上下文占用、每轮缓存命中、压缩与历史摘要、项目记忆、向量检索、Token 用量与费用明细的 DSH / DSH Go 插件
+- [ShirasuMizuyuki/dsh-ran-scope](https://github.com/ShirasuMizuyuki/dsh-ran-scope) — 蓝镜 Ran Scope：DSH / DSH Go 的上下文看板、写作/编辑/编程三档压缩、记忆与用量面板，带统一设置中心
+- [minranzhong/dsh-jiajia-hippocampus](https://github.com/minranzhong/dsh-jiajia-hippocampus) — 给 AI 的长期记忆坐标：本地、可追溯、带原文出处；27 个子命令 + 952 词×9 把词级文学尺｜Local-first memory coordinates for AI with citations. MIT.
 
 ---
 
 
-*Generated on 2026-12-16 · 1103 plugins in this category*
+*Generated on 2026-12-17 · 1105 plugins in this category*

@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**174 plugins**
+**175 plugins**
 
 
 ---
@@ -183,8 +183,9 @@
 - [gqjason/dsh-model-hub](https://github.com/gqjason/dsh-model-hub)
 - [LycorisRadiataX/dsh-model-tabs](https://github.com/LycorisRadiataX/dsh-model-tabs)
 - [Tandre-Z/dsh-provider-model-list](https://github.com/Tandre-Z/dsh-provider-model-list)
+- [simba1949/dsh-model-info](https://github.com/simba1949/dsh-model-info)
 
 ---
 
 
-*Generated on 2026-12-17 · 174 plugins in this category*
+*Generated on 2026-12-17 · 175 plugins in this category*

@@ -4,7 +4,7 @@
 > Games, pets, entertainment, and playful plugins.
 
 
-**45 plugins**
+**46 plugins**
 
 
 ---
@@ -54,8 +54,9 @@
 - [yubboo/dsh-ai-game-server](https://github.com/yubboo/dsh-ai-game-server)
 - [alei37/dsh-english-coach](https://github.com/alei37/dsh-english-coach) — CET-6 English coach plugin for DSH: real exam listening & reading, sentence shadowing, ECDICT + FSRS vocabulary, AI reading coach.
 - [GZONGSI/dailyscreen-dsh-plugin](https://github.com/GZONGSI/dailyscreen-dsh-plugin) — 基于DSH底座，插件化实现个人项目agentic功能。Farewell to high-frequency trading, return to stock selection, and commit to AI.
+- [cjj66696/dsh-swarm-pet](https://github.com/cjj66696/dsh-swarm-pet)
 
 ---
 
 
-*Generated on 2026-12-17 · 45 plugins in this category*
+*Generated on 2026-12-17 · 46 plugins in this category*

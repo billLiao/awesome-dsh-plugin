@@ -4,7 +4,7 @@
 > Persistent memory, knowledge bases, and context retention plugins.
 
 
-**1109 plugins**
+**1111 plugins**
 
 
 ---
@@ -1118,8 +1118,10 @@
 - [ABK3528/dsh-projects](https://github.com/ABK3528/dsh-projects) — Claude-style Projects for DeepSeek Harness (DSH): project instructions, files, memory and threads
 - [chunnim1/dsh-ai-growth](https://github.com/chunnim1/dsh-ai-growth) — ???? AI:DSH ????????????? Agent ??????
 - [MeliodasYa/dsh-oom-shield](https://github.com/MeliodasYa/dsh-oom-shield) — Zero-token OOM & memory leak auditor for JS/TS and Python: flags unbounded Map/Set caches, unpaginated ORM findMany()/objects.all(), whole-file RAM buffering in HTTP handlers, unthrottled Promise.all/asyncio.gather, and per-request listener/timer leaks.
+- [yuduok/dsh-qq-memory](https://github.com/yuduok/dsh-qq-memory) — Give your QQ bot long-term group memory with DeepSeek Harness: local SQLite, automatic extraction, recall injection, and a visual memory panel.
+- [iwixxx/dsh-experience-memory](https://github.com/iwixxx/dsh-experience-memory) — Experience Memory for DeepSeek Harness — search project lessons and submit new memories with approval via local MCP.
 
 ---
 
 
-*Generated on 2026-12-18 · 1109 plugins in this category*
+*Generated on 2026-12-18 · 1111 plugins in this category*

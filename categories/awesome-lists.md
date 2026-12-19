@@ -4,7 +4,7 @@
 > Curated collections and awesome lists of DSH plugins.
 
 
-**735 plugins**
+**737 plugins**
 
 
 ---
@@ -28,7 +28,7 @@
 - [like-study1/Oh-My-DSH](https://github.com/like-study1/Oh-My-DSH) ⭐104 — 🐳 DeepSeek Harness 插件聚合社区 — 自动同步 dsh-plugin 生态 · 精选目录 · 每 4 小时自动维护 | Oh-My-DSH: a community-maintained catalog of DeepSeek Harness plugins, auto-synced from the dsh-plugin topic
 - [bruc3van/dsh-market-pro](https://github.com/bruc3van/dsh-market-pro) ⭐100 — DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、500 精选技能与 500 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-native DSH plugin market (plugins, skills & MCP) for DeepSeek Harness.
 - [Sanqi-normal/dsh-webui-market-plugin](https://github.com/Sanqi-normal/dsh-webui-market-plugin) ⭐99 — dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (dsh) web GUI: browse, install and uninstall plugins into a profile.
-- [kejixiaoliang/awesome-dsh-plugins](https://github.com/kejixiaoliang/awesome-dsh-plugins) ⭐95 — DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness.
+- [kejixiaoliang/awesome-dsh-plugins](https://github.com/kejixiaoliang/awesome-dsh-plugins) ⭐96 — DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness.
 - [kenz1117/dsh-engram](https://github.com/kenz1117/dsh-engram) ⭐86 — Local-first cross-session long-term memory for DeepSeek Harness — 22 narrow tools, hybrid FTS5 + local-vector retrieval, evidence gate, provenance audit, SM-2 review. Zero external services, zero API keys.
 - [suifei/dsh-ai-team](https://github.com/suifei/dsh-ai-team) ⭐83 — 文渊阁 — 把工作交给一支 AI 团队：有 owner 的 Task、独立验收、append-only 账本，与 DSH 原生模型目录联动。
 - [dream12347/dsh-session-manager](https://github.com/dream12347/dsh-session-manager) ⭐77 — DSH 会话管理插件：删除（回收站恢复/彻底清除）、统计、继续/暂停、打开日志目录、对话顶部抽屉、工作区分组与排序、上下文压缩阈值设置。DSH session manager: delete with trash/restore/purge, stats, continue/pause, log folder, header drawer, workspace grouping, context compaction threshold.
@@ -744,8 +744,10 @@
 - [cnPauLi/dsh-kexplorer](https://github.com/cnPauLi/dsh-kexplorer) — DeepSeek Harness 侧栏文件管理插件：将当前会话工作区挂载为 KExplorer 文件管理器，支持目录树、文件预览、代码编辑、上传下载、压缩包解压、权限管理和毛玻璃主题；Host API 基于 Node.js，附带 Vue 3 独立预览模式与 Playwright 端到端测试。
 - [SangonomiyaSomi/dsh-force-cn-thinking](https://github.com/SangonomiyaSomi/dsh-force-cn-thinking) — 强制中文思考：将 DSH 官方系统提示、运行时上下文、技能目录与工具定义在出站前译为简体中文。
 - [xhj-cloud/deepseek-code-panel](https://github.com/xhj-cloud/deepseek-code-panel) — DeepSeek Harness 右侧代码面板插件：上半文件代码，下半目录树（Python + venv + dsh）
+- [Awesome-DSH-Mods/dsh-rea](https://github.com/Awesome-DSH-Mods/dsh-rea) — REA (Reverse Engineer Anything) for DeepSeek Harness — pinned rea-agents 7.2.0, all tools, skill, workflows, CLI, and provider diagnostics
+- [zhan-junxiong/dsh-word-stream](https://github.com/zhan-junxiong/dsh-word-stream) — English-only vocabulary plugin for DeepSeek Harness: 12 word books, graded study plans with daily quotas, Ebbinghaus review, audio, and the complete IELTS reading collection.
 
 ---
 
 
-*Generated on 2026-12-19 · 735 plugins in this category*
+*Generated on 2026-12-19 · 737 plugins in this category*

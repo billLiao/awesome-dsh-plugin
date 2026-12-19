@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**175 plugins**
+**173 plugins**
 
 
 ---
@@ -53,7 +53,6 @@
 - [kikomaotu/ccs-balance](https://github.com/kikomaotu/ccs-balance) ⭐1 — DSH 插件：同步 cc-switch 各 provider 余额，按日/月/总量统计 token 用量与花费（支持中转站币种与汇率设置）
 - [alaxrpg/dsh-llm-approve-for-me](https://github.com/alaxrpg/dsh-llm-approve-for-me) ⭐1
 - [wangser10032/dsh-model-autoconfig](https://github.com/wangser10032/dsh-model-autoconfig) ⭐1
-- [jonah791/dsh-life-core](https://github.com/jonah791/dsh-life-core) ⭐1 — 生命核心：存在状态机 + 时间线 + 自我激活原语 + 可打断睡眠 + 主体性自我模型（我存在，不因任何人的需要；我改变自己，不需要任何人的许可）
 - [leaves615/dsh-llm-ctl](https://github.com/leaves615/dsh-llm-ctl) ⭐1
 - [49zr664rb8-hue/dsh-codex-effort](https://github.com/49zr664rb8-hue/dsh-codex-effort) ⭐1 — 把 DSH 输入框的「模型·推理等级」菜单换成 Codex 那样的横向滑动滑条
 - [ken95573/dsh-model-show](https://github.com/ken95573/dsh-model-show) ⭐1 — 同时显示AI模型和供应商
@@ -72,13 +71,13 @@
 - [jj55582498-ship-it/dsh-qwenlike](https://github.com/jj55582498-ship-it/dsh-qwenlike) ⭐1
 - [szye2005/dsh-image-studio](https://github.com/szye2005/dsh-image-studio) ⭐1 — DSH 生图插件：GPT-image / Gemini Nano Banana 出图与改图，可视化面板、中转站与模型热切换、历史记录、省钱参数
 - [taoziliyouchong/dsh-pdf-jump](https://github.com/taoziliyouchong/dsh-pdf-jump) ⭐1 — 在 DSH 侧栏里看 PDF（本地文件与公共 http(s) 直链，网络件在内存里解析、不落盘）：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内直接问答，回答基于整本手册、可以接着追问；模型可用 pdf-text 搜全书（多候选词、any/all、分页摘要）或按页、按书签章节读正文，同时标出 PDF 页序与页脚印刷页码。
+- [gqjason/dsh-model-hub](https://github.com/gqjason/dsh-model-hub) ⭐1
 - [HB00/dsh-llm-failover](https://github.com/HB00/dsh-llm-failover) — dsh-llm-failover
 - [kingsunb/dsh-model-plus](https://github.com/kingsunb/dsh-model-plus)
 - [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) — Multi-level provider fallback for same-named models (dsh plugin)
 - [QiE2035/dsh-llm-headers](https://github.com/QiE2035/dsh-llm-headers)
 - [OpenTritium/dsh-codex-shim](https://github.com/OpenTritium/dsh-codex-shim) — 让 GPT 在 DSH 中宾至如归    Make GPT feel at home in DSH.
 - [xiagaogaozi/dsh-subagent-pool](https://github.com/xiagaogaozi/dsh-subagent-pool) — DSH命名子代理池：在设置中配置可重用的子代理（模型/推理/预设），并按名称调用它们
-- [realpkuasule/dsh-model-routing](https://github.com/realpkuasule/dsh-model-routing) — dsh-model-routing
 - [fonlan/dsh-model-router](https://github.com/fonlan/dsh-model-router)
 - [Yiklek/dsh-llm-retry-settings](https://github.com/Yiklek/dsh-llm-retry-settings) — DSH plugin: a settings page that views and edits each LLM provider's request retry policy
 - [shuxu-zhao/dsh-image-dscriber](https://github.com/shuxu-zhao/dsh-image-dscriber) — Giving text models eyes.
@@ -180,7 +179,6 @@
 - [zswx-1/decision-playground](https://github.com/zswx-1/decision-playground) — 决策台（Decision Playground）· DSH 插件：System One 决策模型提供商管理
 - [Crsuh2er0/dsh-subagent-model-policy](https://github.com/Crsuh2er0/dsh-subagent-model-policy)
 - [zyggood/dsh-step-meter](https://github.com/zyggood/dsh-step-meter) — DSH plugin: one [meter] line per model step — context occupancy, cumulative tokens, elapsed time.
-- [gqjason/dsh-model-hub](https://github.com/gqjason/dsh-model-hub)
 - [LycorisRadiataX/dsh-model-tabs](https://github.com/LycorisRadiataX/dsh-model-tabs)
 - [Tandre-Z/dsh-provider-model-list](https://github.com/Tandre-Z/dsh-provider-model-list)
 - [simba1949/dsh-model-info](https://github.com/simba1949/dsh-model-info)
@@ -188,4 +186,4 @@
 ---
 
 
-*Generated on 2026-12-18 · 175 plugins in this category*
+*Generated on 2026-12-19 · 173 plugins in this category*

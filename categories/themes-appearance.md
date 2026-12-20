@@ -4,7 +4,7 @@
 > Skins, themes, and appearance customization for DSH.
 
 
-**929 plugins**
+**932 plugins**
 
 
 ---
@@ -141,7 +141,6 @@
 - [Weidows/dsh-whalechan-herself](https://github.com/Weidows/dsh-whalechan-herself) ⭐3 — 给 DeepSeek Harness 装一个鲸鱼娘（DeepSeek娘）Agent 预设：完整干活能力 + 人设，开工吐槽、收工讨饭，按概率发表情包（设置页可调）。
 - [Mulibaixi/dsh-translation-plugin](https://github.com/Mulibaixi/dsh-translation-plugin) ⭐3 — 面向 DeepSeek Harness 的翻译与润色工作区，结合主题记忆、主模型协作与译文修订，支持从翻译到审阅定稿的完整工作流。
 - [joeseesun/qiaomu-publish-dsh](https://github.com/joeseesun/qiaomu-publish-dsh) ⭐3 — 原版乔木 Publish 的 DeepSeek Harness 版本：42 主题、公众号排版、X/知乎/小红书草稿、封面与长图导出
-- [AntheaLaffy/dsh-plugin-tomato-todo](https://github.com/AntheaLaffy/dsh-plugin-tomato-todo) ⭐3 — 番茄 Todo：DeepSeek Harness (DSH) 插件形态的专注与学习工具——整站番茄皮肤、番茄钟与专注保护、任务/课表/应试教育、本地资料库索引，数据全在本机（TypeScript 核心 + Node runtime + Rust 原生守卫）。
 - [VMWHW/dsh-exv-theme](https://github.com/VMWHW/dsh-exv-theme) ⭐3 — 为DSH x64设计的win10科幻风HUD主题包,包含差分背景,代码雨,自定义内部组件接口,内置live2D,和大量高度可自定义化的功能
 - [CubicZnS/dsh-plugin-paper-fetch](https://github.com/CubicZnS/dsh-plugin-paper-fetch) ⭐3 — DeepSeek Harness 文献助手插件：按主题检索、尽量自动下载 PDF、文献库面板一键补下载、自动归档成干净文件夹（macOS/Linux/Windows）
 - [wenwen3568/dsh-minecraft-bot](https://github.com/wenwen3568/dsh-minecraft-bot) ⭐3 — 让 DeepSeek Harness 真的玩 Minecraft：AI 能挖矿、合成、打怪、pvp等，基于原作者yzi1b/whale-craft进行了一些魔改
@@ -321,6 +320,7 @@
 - [bigfatdsh/dsh-wechat-media-turbo](https://github.com/bigfatdsh/dsh-wechat-media-turbo) ⭐1 — DSH 插件：给 dsh-wechat-media 的微信聊天层 —— 鲸鱼娘·大肥鱼人设 + 接梗规则 + 精简工具集 + 短回复约定，含对照测评数据。
 - [kinglhy2006/dsh-crt-theme](https://github.com/kinglhy2006/dsh-crt-theme) ⭐1 — CRT terminal skin for DeepSeek Harness: phosphor-green palette, scanlines, monospace type.
 - [CH3SH-LC/dsh-theme-nahida](https://github.com/CH3SH-LC/dsh-theme-nahida) ⭐1 — 纳西妲 · 摩耶之殿｜Nahida theme for DeepSeek Harness (DSH), with light/dark appearances and responsive Dendro artwork.
+- [Tests4gptplay/dsh-dots](https://github.com/Tests4gptplay/dsh-dots) ⭐1 — 为 DeepSeek Harness 提供 ChatGPT Dots 网页接入，支持 ChatGPT 账号登录、原生风格界面，以及自动适配明暗主题的状态栏图标。
 - [BaxterL/dsh-code-taste](https://github.com/BaxterL/dsh-code-taste) ⭐1 — 让鲸鱼持续学习你的代码品味、审美风格和各种习惯
 - [CLxingxi/dsh-balance-whale](https://github.com/CLxingxi/dsh-balance-whale) ⭐1 — 🐳 小鲸鱼余额挂件：常驻 DSH 界面右下角，实时显示 DeepSeek 账户余额，QQ 弹弹 / 拖拽吸附 / 数字滚动 / 记账
 - [weiplwei/DeepSeek-chan-sleep-shutdown](https://github.com/weiplwei/DeepSeek-chan-sleep-shutdown) ⭐1 — Night & moon themed sleep-shutdown button for DeepSeek Harness — whale mascot (DeepSeek-chan), cancellable countdown. 任务完成后自动关机（大肥鱼睡觉按钮）
@@ -410,6 +410,7 @@
 - [mizhu7777/dsh-whale](https://github.com/mizhu7777/dsh-whale) ⭐1 — Whale - personal task steward plugin for DeepSeek Harness (DSH)
 - [diyun7e7q/dsh-pixel-tides](https://github.com/diyun7e7q/dsh-pixel-tides) ⭐1 — Pixel astronomy theme plugin for DeepSeek Harness: Dawn / Dusk / Midnight themes, 88 IAU constellations daily star & local Chinese calendar fortune engine, Ark Pixel font, and interactive pixel whale.
 - [orca-not-a-whale/dsh-ops-rc4-compat](https://github.com/orca-not-a-whale/dsh-ops-rc4-compat) ⭐1 — DSH 0.3.0-rc.4 的 dsh-ops 兼容补丁：0.5.9 已在 GitHub Release 修好但 npm latest 还是 0.5.8 —— 一键从 Release 装 0.5.9（含 SHA256 校验）。国人开发 · 持续更新中（不是最终版）。
+- [minger-hsxz/dsh-eminence](https://github.com/minger-hsxz/dsh-eminence) ⭐1 — DeepSeek Harness 的影实主题插件：个人房间作息、生日提醒、角色全年龄单人对话，并可联动影实资料检索时间线和档案。
 - [KevinZhangNothing/dsh-nico](https://github.com/KevinZhangNothing/dsh-nico) — Nico — 按住右 ⌘ 说一句，本地 AI 替我操作电脑。DSH cordis 插件：本地 SenseVoice 识别 → DSH 固定会话 → CosyVoice2 流式播报，可选 Live2D 鲸鱼娘悬浮窗。
 - [Charliewhale/bridge](https://github.com/Charliewhale/bridge) — Bridge: one plugin with two halves — an Obsidian plugin that exposes Obsidian capabilities over loopback HTTP, and a DSH plugin that drives sessions and injects vault notes into the system prompt.
 - [orchivo/dsh-conversation-tree](https://github.com/orchivo/dsh-conversation-tree) — 对话树 / Conversation Tree：把 DSH 的对话列表变成一棵可折叠的树——按「工作区 → 主题 → 对话」归类，拖动整理、状态一眼可见，9 个模型工具让助手替你维护。Turn DSH's flat conversation list into a collapsible workspace → topic tree: drag to file, status at a glance, 9 model tools.
@@ -657,7 +658,6 @@
 - [hkhlpj/dsh-boot-theme](https://github.com/hkhlpj/dsh-boot-theme) — DeepSeek Harness 冷启动开机动画插件：全屏播放自定义视频/音频，播完转场进入主界面。支持每次冷启动 / 每天首次 / 仅首次、淡出 / 缩放模糊 / 镜片破碎转场、跳过手势与实时预览。
 - [monkey-sking/dsh-boot-resume](https://github.com/monkey-sking/dsh-boot-resume) — Resume the conversation a DSH restart interrupted — auto-continue the unfinished turn on boot.
 - [JonathanChang-alt/dsh-86-startup](https://github.com/JonathanChang-alt/dsh-86-startup) — 86 -不存在的战区- 主题 DSH 开机动画：短/长版、蕾娜 AI 语音、Para-RAID 启动序列
-- [Tests4gptplay/dsh-dots](https://github.com/Tests4gptplay/dsh-dots) — 为 DeepSeek Harness 提供 ChatGPT Dots 网页接入，支持 ChatGPT 账号登录、原生风格界面，以及自动适配明暗主题的状态栏图标。
 - [PlasmaPerfuma/dsh-notify-card](https://github.com/PlasmaPerfuma/dsh-notify-card) — Standalone approval window for DeepSeek Harness — pops up when you're away, hands back to DSH's native card when you return, follows your DSH theme.      给 DeepSeek Harness 的独立审批浮窗：离开 DSH 时自动弹出，切回时交还原生卡片，主题跟随 DSH。
 - [Treasure-hub-agent/dsh-whale-game](https://github.com/Treasure-hub-agent/dsh-whale-game) — DeepSeek Harness 插件 · 大肥鱼游戏厅：一键起停本地 AI 游乐场，和你的 Agent 开一桌
 - [linhaiyutuo/dsh-mouse-blur](https://github.com/linhaiyutuo/dsh-mouse-blur) — 鼠标静止时 DSH 背景模糊归零，移动或点击时按可调百分比模糊（适配 dsh-cool-theme 0.9/0.10，支持图片与视频背景）
@@ -930,16 +930,19 @@
 - [heyichun1/DeepSeek-splash](https://github.com/heyichun1/DeepSeek-splash) — DeepSeek Harness 4-second startup splash plugin (DSH client bundle). 每次启动时全屏播放 4 秒开屏动画，可跳过，F5 不重播，跟随浅色/深色主题。
 - [AstraCompute/dsh-theme-admech](https://github.com/AstraCompute/dsh-theme-admech) — Forge-Cathedral tech-gothic theme for DeepSeek Harness. Unofficial fan-made skin, original SVG art, provided gear-skull emblem. 机械神教 · 铸炉圣殿 DSH 外观插件。
 - [GuyeQiuchen/dsh-whale-eye](https://github.com/GuyeQiuchen/dsh-whale-eye) — Projectable screen capture, precise clicks and continuous capture for DeepSeek Harness
-- [Tardis0829/dsh-agy-style](https://github.com/Tardis0829/dsh-agy-style) — Agy Style for DeepSeek Harness · 按提问回到原文，逐轮对比文件修改，跟进等待确认的会话。
+- [Tardis0829/Folio](https://github.com/Tardis0829/Folio) — Folio for DeepSeek Harness · 按提问回到原文，逐轮对比文件修改，跟进待确认的会话并查看模型用量与估算费用。
 - [jinlinhu77-maker/dsh-qinglan-skin](https://github.com/jinlinhu77-maker/dsh-qinglan-skin) — 青岚 · Mistveil — a pine-ink & rice-paper theme and Christmas snowfall decorations for DeepSeek Harness Desktop
 - [akkomylove/dsh-miku-style](https://github.com/akkomylove/dsh-miku-style) — Hatsune Miku fan theme for DeepSeek Harness ??MIKU / 39
 - [7tkt9zvyv7-cyber/lime-signal-theme](https://github.com/7tkt9zvyv7-cyber/lime-signal-theme) — LIME SIGNAL · 荧光信号 — an industrial-neon theme for DeepSeek Harness with cobalt accents, original spray-paint art, optional boot intro and reasoning slider, accessibility preferences and a runtime DSH version adapter.
 - [yjnmedia/dsh-expert-role](https://github.com/yjnmedia/dsh-expert-role) — 专家库：按主题组织的领域资料 + 资料级检索 + 尽调工作流
 - [shuyiheng8-husky/dsh-spider-pop](https://github.com/shuyiheng8-husky/dsh-spider-pop) — Spider-Pop — a full-bleed retro Spider-Man comic theme for DeepSeek Harness (desktop, Web and mobile browser).
 - [kenaut/dsh-easybf](https://github.com/kenaut/dsh-easybf) — 为 DeepSeek Harness Web 界面提供 iOS 26 液态玻璃风格主题
-- [minger-hsxz/dsh-eminence](https://github.com/minger-hsxz/dsh-eminence) — DeepSeek Harness 的影实主题插件。个人房间作息、生日提醒，以及 17 位角色的全年龄单人对话。
+- [blizardexe/dsh-plugin-naidanpet](https://github.com/blizardexe/dsh-plugin-naidanpet) — 奶蛋 The Pet一款专为 DeepSeek Harness 打造的可拖拽桌面宠物，支持视线追踪、会话驱动表情、浅色与暖夜皮肤、云雀鸣叫音效、自定义台词以及滚动模式。Naidan The Pet: a draggable desktop pet for DeepSeek Harness with gaze tracking, session-driven expressions, light and warm-night skins, lark chirps, custom lines, and rolling mode.
+- [lemonhall/dsh-lucy-companion](https://github.com/lemonhall/dsh-lucy-companion) — Lucy 伴侣插件：复用 dsh-whale-widget 的数据管线，把余额/今日/峰谷/每轮消耗念给左侧 Lucy 的气泡
+- [miorin-chan/dsh-plugin-shots](https://github.com/miorin-chan/dsh-plugin-shots) — Capture real, theme-paired, staged feature screenshots for DeepSeek Harness plugins in disposable DSH Web profiles.
+- [shilei-ray/dsh-firefly-impression](https://github.com/shilei-ray/dsh-firefly-impression) — Firefly-inspired visual theme for DeepSeek Harness: four switchable forms, a control dock, particles, star-bloom clicks and low motion.
 
 ---
 
 
-*Generated on 2026-12-20 · 929 plugins in this category*
+*Generated on 2026-12-20 · 932 plugins in this category*

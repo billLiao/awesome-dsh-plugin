@@ -4,7 +4,7 @@
 > WeChat, Telegram, IM bridges, desktop notifications, and external integrations.
 
 
-**78 plugins**
+**79 plugins**
 
 
 ---
@@ -87,8 +87,9 @@
 - [ilharp/dsh-im-more](https://github.com/ilharp/dsh-im-more) — More adapters for official dsh-im, including OneBot, Milky, Telegram, Slack, Discord, DingTalk, KOOK, Zulip, Mail, Matrix, LINE, WhatsApp, WeCom
 - [vansonffff/dsh-runtime-bridge](https://github.com/vansonffff/dsh-runtime-bridge) — 在 dsh 中 runtime 本地其他 cli
 - [ZhangEnlin/dsh-turn-notify](https://github.com/ZhangEnlin/dsh-turn-notify) — dsh platform native notifications / dsh 平台原生通知
+- [Hyna-hla/dsh-vscode](https://github.com/Hyna-hla/dsh-vscode)
 
 ---
 
 
-*Generated on 2026-12-20 · 78 plugins in this category*
+*Generated on 2026-12-20 · 79 plugins in this category*

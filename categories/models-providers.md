@@ -4,11 +4,12 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**173 plugins**
+**176 plugins**
 
 
 ---
 
+- [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) ⭐116 — 千星沙箱模拟器：2D Lua 奇域外置沙箱，模拟试玩并进行批注 ，支持用不同方式安装到dsh/codex等
 - [guohwa/dsh-plugin-image-workbench](https://github.com/guohwa/dsh-plugin-image-workbench) ⭐41 — Bluxe 手绘工坊 · 生图工作台：装在 DSH 侧栏的 AI 生图工作台插件，内置账号池装好即用，输入提示词一键生成图文 / 摄影配图，也能接你自己的 OpenAI 兼容接口。
 - [CM-Silence/dsh-mo-image](https://github.com/CM-Silence/dsh-mo-image) ⭐26 — 让DSH能够接入生图模型并像GPT一样生成图片
 - [dingminhua/dsh-subagent-default-model](https://github.com/dingminhua/dsh-subagent-default-model) ⭐20 — Configurable default model for subagent delegations via settings.yaml, with single-model and multi-model round-robin/random strategies.
@@ -182,8 +183,10 @@
 - [LycorisRadiataX/dsh-model-tabs](https://github.com/LycorisRadiataX/dsh-model-tabs)
 - [Tandre-Z/dsh-provider-model-list](https://github.com/Tandre-Z/dsh-provider-model-list)
 - [simba1949/dsh-model-info](https://github.com/simba1949/dsh-model-info)
+- [DrizzleGig/agent-rolecast](https://github.com/DrizzleGig/agent-rolecast) — 独立的 Codex 与 DSH 分工面板。逐项确认人设、模型、交接权限和预算，核对回执与用量。
+- [FearlessSong/dsh-model-hierarchy](https://github.com/FearlessSong/dsh-model-hierarchy) — 在 DSH 输入框的模型菜单里按来源选择模型：先选来源，再选模型。
 
 ---
 
 
-*Generated on 2026-12-19 · 173 plugins in this category*
+*Generated on 2026-12-20 · 176 plugins in this category*

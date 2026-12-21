@@ -429538,21 +429538,6 @@
         "updated_at": "2026-12-20T16:03:46Z"
       },
       {
-        "full_name": "BullModel/dsh-plugin-bullmodel",
-        "url": "https://github.com/BullModel/dsh-plugin-bullmodel",
-        "description": "BullModel multi-model provider and live token pricing tools for DeepSeek Harness (dsh-plugin)",
-        "stars": 0,
-        "topics": [
-          "deepseek-harness",
-          "dsh",
-          "dsh-plugin",
-          "llm-gateway",
-          "openai-compatible",
-          "pricing"
-        ],
-        "updated_at": "2026-12-20T15:39:01Z"
-      },
-      {
         "full_name": "qihang518887/dsh_plugin_request_tweaks",
         "url": "https://github.com/qihang518887/dsh_plugin_request_tweaks",
         "description": "DeepSeek Harness（DSH）请求调节插件：统一设置 pi-ai 图片总预算、数量和最大边长，过滤自动时间提示，跟随 Windows 系统代理。",
@@ -519530,6 +519515,21 @@
           "model-selector"
         ],
         "updated_at": "2026-12-19T14:31:42Z"
+      },
+      {
+        "full_name": "BullModel/dsh-plugin-bullmodel",
+        "url": "https://github.com/BullModel/dsh-plugin-bullmodel",
+        "description": "BullModel multi-model provider and live token pricing tools for DeepSeek Harness (dsh-plugin)",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "llm-gateway",
+          "openai-compatible",
+          "pricing"
+        ],
+        "updated_at": "2026-12-20T15:39:01Z"
       }
     ],
     "development-runtime": [

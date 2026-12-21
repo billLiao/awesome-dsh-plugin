@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**176 plugins**
+**177 plugins**
 
 
 ---
@@ -185,8 +185,9 @@
 - [simba1949/dsh-model-info](https://github.com/simba1949/dsh-model-info)
 - [DrizzleGig/agent-rolecast](https://github.com/DrizzleGig/agent-rolecast) — 独立的 Codex 与 DSH 分工面板。逐项确认人设、模型、交接权限和预算，核对回执与用量。
 - [FearlessSong/dsh-model-hierarchy](https://github.com/FearlessSong/dsh-model-hierarchy) — 在 DSH 输入框的模型菜单里按来源选择模型：先选来源，再选模型。
+- [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) — BullModel multi-model provider and live token pricing tools for DeepSeek Harness (dsh-plugin)
 
 ---
 
 
-*Generated on 2026-12-21 · 176 plugins in this category*
+*Generated on 2026-12-21 · 177 plugins in this category*

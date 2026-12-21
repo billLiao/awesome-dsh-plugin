@@ -24,10 +24,10 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 | 🎭 [主题与外观](categories/themes-appearance.md) | 934 | DSH 皮肤、主题与外观定制。 |
 | 💬 [会话与消息](categories/sessions-messages.md) | 6501 | 会话管理、消息编辑、分享与对话工具。 |
 | 🧠 [记忆](categories/memory.md) | 1134 | 持久记忆、知识库与上下文保留插件。 |
-| 🛠️ [工具与能力](categories/tools-capabilities.md) | 9325 | 视觉、浏览器、终端、SSH、Docker 等能力扩展。 |
+| 🛠️ [工具与能力](categories/tools-capabilities.md) | 9324 | 视觉、浏览器、终端、SSH、Docker 等能力扩展。 |
 | 🔁 [工作流与自动化](categories/workflow-automation.md) | 6605 | 自动化循环、定时任务、多智能体团队与工作流引擎。 |
 | 🔔 [通知与集成](categories/notifications-integrations.md) | 79 | 微信、Telegram、IM 桥接、桌面通知与外部集成。 |
-| 🔌 [模型与账号接入](categories/models-providers.md) | 176 | 多模型支持、OAuth 登录、LLM 回退策略与提供商桥接。 |
+| 🔌 [模型与账号接入](categories/models-providers.md) | 177 | 多模型支持、OAuth 登录、LLM 回退策略与提供商桥接。 |
 | 🧑‍💻 [开发与运行时](categories/development-runtime.md) | 101 | 插件管理器、SDK、CLI、桌面壳与开发者工具。 |
 | 🔒 [安全与隐私](categories/security-privacy.md) | 24 | 凭证管理、加密、审计与安全工具。 |
 | 🎮 [娱乐](categories/fun.md) | 46 | 游戏、桌宠、娱乐与趣味插件。 |
@@ -79,7 +79,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 - [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) ⭐20920 — DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版
 - [liustack/modlens](https://github.com/liustack/modlens) ⭐5159 — The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。
 
-▶️ [查看全部 9325 个插件 →](categories/tools-capabilities.md)
+▶️ [查看全部 9324 个插件 →](categories/tools-capabilities.md)
 
 
 ### 🔁 工作流与自动化
@@ -106,7 +106,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 - [guohwa/dsh-plugin-image-workbench](https://github.com/guohwa/dsh-plugin-image-workbench) ⭐41 — Bluxe 手绘工坊 · 生图工作台：装在 DSH 侧栏的 AI 生图工作台插件，内置账号池装好即用，输入提示词一键生成图文 / 摄影配图，也能接你自己的 OpenAI 兼容接口。
 - [CM-Silence/dsh-mo-image](https://github.com/CM-Silence/dsh-mo-image) ⭐26 — 让DSH能够接入生图模型并像GPT一样生成图片
 
-▶️ [查看全部 176 个插件 →](categories/models-providers.md)
+▶️ [查看全部 177 个插件 →](categories/models-providers.md)
 
 
 ### 🧑‍💻 开发与运行时

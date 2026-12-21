@@ -243,6 +243,14 @@ def categorize(repo):
     ]):
         return 'memory'
 
+    # Issue #50 (2026-12-21): BullModel/dsh-plugin-bullmodel is a multi-model
+    # gateway *provider* (OpenAI/Anthropic-compatible endpoint + live token
+    # pricing tools). Its description's 'tools' word hits the Tools list before
+    # the Models list is reached. Owner-prefixed name token → Models & Providers
+    # (submitted category).
+    if 'bullmodel/dsh-plugin-bullmodel' in name:
+        return 'models-providers'
+
     # Tools & Capabilities
     if any(kw in text for kw in [
         'tool', 'skill', 'capability', '能力', '工具',

@@ -4,7 +4,7 @@
 > Vision, browser, terminal, SSH, Docker, and other capability extensions.
 
 
-**9325 plugins**
+**9324 plugins**
 
 
 ---
@@ -9316,7 +9316,6 @@
 - [AythyaCrispus/dsh-pdf-helper](https://github.com/AythyaCrispus/dsh-pdf-helper) — Page-aware PDF reading for DeepSeek Harness with five tools, PDFium image views, and cache cleanup.
 - [XueHua-s/dsh-bybit-ai-quant](https://github.com/XueHua-s/dsh-bybit-ai-quant) — Safety-first Bybit quantitative trading, multi-role AI research, and NautilusTrader backtesting plugin for DeepSeek Harness (DSH). TypeScript + Python.
 - [machthiennguyen72237-design/dsh-first-light](https://github.com/machthiennguyen72237-design/dsh-first-light) — FIRST LIGHT — an original four-beat startup experience for DeepSeek Harness with Web Audio sound design, original synthesized voice and an optional local transition film.
-- [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) — BullModel multi-model provider and live token pricing tools for DeepSeek Harness (dsh-plugin)
 - [qihang518887/dsh_plugin_request_tweaks](https://github.com/qihang518887/dsh_plugin_request_tweaks) — DeepSeek Harness（DSH）请求调节插件：统一设置 pi-ai 图片总预算、数量和最大边长，过滤自动时间提示，跟随 Windows 系统代理。
 - [MajidAsghariTabrizi/dsh-workbench-context](https://github.com/MajidAsghariTabrizi/dsh-workbench-context) — Opt-in plugin compatible with DeepSeek Harness (DSH): bounded, ranked code context and impact analysis (workbench_context) for large workspaces.
 - [2945061698lm/dsh-map-png](https://github.com/2945061698lm/dsh-map-png) — DeepSeek Harness 的地图出图插件：本地纯 Python 出 PNG，自动排版、投影选择、经纬网、图例、标注避让
@@ -9338,4 +9337,4 @@
 ---
 
 
-*Generated on 2026-12-21 · 9325 plugins in this category*
+*Generated on 2026-12-21 · 9324 plugins in this category*

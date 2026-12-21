@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**177 plugins**
+**176 plugins**
 
 
 ---
@@ -42,6 +42,7 @@
 - [Shizuku-keop/dsh-micro-inversion-standard](https://github.com/Shizuku-keop/dsh-micro-inversion-standard) ⭐2 — 一个可复用的 DSH Agent Preset：双阶段、Token 精益的编码智能体模式。  核心目标：把模型思维链的起手习惯从 "let me" 翻转为 "we need"，同时把上下文占用与 Token 消耗压到最低，并保持供应商 KV Cache 对未变前缀持续命中。
 - [2404723600/dsh-router-loomy](https://github.com/2404723600/dsh-router-loomy) ⭐2 — DSH plugin: Loomy (iFlyTek) OpenAI-compatible supplier for dsh-router
 - [lakeofsky347/dsh-oauth](https://github.com/lakeofsky347/dsh-oauth) ⭐2 — 一个适用于dsh的通过oauth认证实现模型注入的插件
+- [No-ni/billion-context-patched](https://github.com/No-ni/billion-context-patched) ⭐2 — DSH 上下文压缩与请求加速插件：fork 继承、图片折叠，内置模型请求加速器。
 - [HuoGu-Hub/dsh-sense-img](https://github.com/HuoGu-Hub/dsh-sense-img) ⭐2 — DSH插件：商汤生图模型调用插件
 - [a1398394385/dsh-active-compression](https://github.com/a1398394385/dsh-active-compression) ⭐2 — Model-driven active context compression for DSH: prefix-stable summary nodes, tiered notices, per-preset takeover.
 - [clarkzhao/dsh-llm-grok](https://github.com/clarkzhao/dsh-llm-grok) ⭐1 — dsh plugin for grok
@@ -63,7 +64,6 @@
 - [Esper967/dsh-music-insight](https://github.com/Esper967/dsh-music-insight) ⭐1 — 让你的dsh模型感受音乐
 - [GaoHu1997/dsh-maestro-codex](https://github.com/GaoHu1997/dsh-maestro-codex) ⭐1
 - [betsunninda9-lgtm/dsh-model-groups](https://github.com/betsunninda9-lgtm/dsh-model-groups) ⭐1 — DSH 模型选择器：供应商与多密钥配置折叠、精确模型路由（DSH 0.2.2-rc.1）
-- [No-ni/billion-context-patched](https://github.com/No-ni/billion-context-patched) ⭐1 — DSH 上下文压缩与请求加速插件：fork 继承、图片折叠，内置模型请求加速器。
 - [windxxf/dsh-nvidia-models-panel](https://github.com/windxxf/dsh-nvidia-models-panel) ⭐1 — NVIDIA 模型面板，侧栏面板，用于发现和配置 NVIDIA NIM 模型，带有模型简介
 - [AmazarashiEnduerRain/dsh-unread](https://github.com/AmazarashiEnduerRain/dsh-unread) ⭐1 — A DSH plugin, enabling unread signal of Codex style.
 - [znshmily/dsh-model-value](https://github.com/znshmily/dsh-model-value) ⭐1 — Provide a cost-performance ranking of the models already integrated in DSH.
@@ -183,11 +183,10 @@
 - [LycorisRadiataX/dsh-model-tabs](https://github.com/LycorisRadiataX/dsh-model-tabs)
 - [Tandre-Z/dsh-provider-model-list](https://github.com/Tandre-Z/dsh-provider-model-list)
 - [simba1949/dsh-model-info](https://github.com/simba1949/dsh-model-info)
-- [DrizzleGig/agent-rolecast](https://github.com/DrizzleGig/agent-rolecast) — 独立的 Codex 与 DSH 分工面板。逐项确认人设、模型、交接权限和预算，核对回执与用量。
 - [FearlessSong/dsh-model-hierarchy](https://github.com/FearlessSong/dsh-model-hierarchy) — 在 DSH 输入框的模型菜单里按来源选择模型：先选来源，再选模型。
 - [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) — BullModel multi-model provider and live token pricing tools for DeepSeek Harness (dsh-plugin)
 
 ---
 
 
-*Generated on 2026-12-21 · 177 plugins in this category*
+*Generated on 2026-12-22 · 176 plugins in this category*

@@ -30,6 +30,15 @@
       footerRepo: "GitHub 仓库", footerHarness: "DeepSeek Harness", footerContrib: "参与收录",
       footerMeta: "数据每 8 小时自动同步 · CC0 1.0",
       footerAffil: "与 DeepSeek 官方无关的社区项目",
+      marketBadge: "DSH 插件市场索引源",
+      marketTitle: "在 DSH 里直接安装这里的插件",
+      marketSub: "把这个索引源地址添加到 DSH 的插件市场，就能在 DSH 里搜索并一键安装以下插件。",
+      marketCopy: "复制地址", marketCopied: "已复制", marketCopyFail: "复制失败，请手动选中复制",
+      marketSteps: [
+        "打开 DSH → 插件 → 实验性插件 → 自定义插件市场 → 发现 → 添加索引源",
+        "粘贴上面的地址并确认（DSH 会提示这是第三方索引源，需自行判断是否信任）",
+        "在市场里搜索插件，选择版本安装，或在对话里让 agent 帮你装",
+      ],
       langBtn: "EN", htmlLang: "zh-CN",
       dateLocale: "zh-CN",
     },
@@ -53,6 +62,15 @@
       footerRepo: "GitHub Repo", footerHarness: "DeepSeek Harness", footerContrib: "Contribute",
       footerMeta: "Auto-synced every 8 hours · CC0 1.0",
       footerAffil: "Community project, not affiliated with DeepSeek",
+      marketBadge: "DSH plugin market index source",
+      marketTitle: "Install these plugins straight from DSH",
+      marketSub: "Add this index source to DSH's plugin market to search and install the plugins listed below without leaving DSH.",
+      marketCopy: "Copy URL", marketCopied: "Copied", marketCopyFail: "Copy failed — select and copy manually",
+      marketSteps: [
+        "Open DSH → Plugins → Experimental plugins → Custom plugin market → Discover → Add index source",
+        "Paste the URL above and confirm (DSH warns that this is a third-party index — trust it at your own discretion)",
+        "Search the market, pick a version to install, or just ask the agent to install it for you",
+      ],
       langBtn: "中", htmlLang: "en",
       dateLocale: "en-US",
     },
@@ -127,6 +145,14 @@
     $("footerContrib").textContent = L.footerContrib;
     $("footerMeta").textContent = L.footerMeta;
     $("footerAffil").textContent = L.footerAffil;
+    $("marketBadge").textContent = L.marketBadge;
+    $("marketTitle").textContent = L.marketTitle;
+    $("marketSub").textContent = L.marketSub;
+    $("copyUrlBtn").textContent = L.marketCopy;
+    var steps = $("marketSteps").children;
+    for (var i = 0; i < steps.length; i++) {
+      steps[i].textContent = L.marketSteps[i] || "";
+    }
     $("langToggle").textContent = L.langBtn;
   }
 
@@ -411,6 +437,44 @@
     state.theme = state.theme === "dark" ? "light" : "dark";
     localStorage.setItem("dsh-theme", state.theme);
     document.documentElement.setAttribute("data-theme", state.theme);
+  });
+
+  /* ---------- market index copy button ---------- */
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      if (ok) resolve(); else reject(new Error("copy failed"));
+    });
+  }
+
+  $("copyUrlBtn").addEventListener("click", function () {
+    var btn = this;
+    var L = t();
+    var text = $("marketUrl").textContent.trim();
+    copyText(text).then(function () {
+      btn.textContent = L.marketCopied;
+      btn.classList.add("copied");
+      setTimeout(function () {
+        btn.textContent = t().marketCopy;
+        btn.classList.remove("copied");
+      }, 1800);
+    }).catch(function () {
+      btn.textContent = L.marketCopyFail;
+      setTimeout(function () { btn.textContent = t().marketCopy; }, 2400);
+    });
   });
 
   /* ---------- boot ---------- */

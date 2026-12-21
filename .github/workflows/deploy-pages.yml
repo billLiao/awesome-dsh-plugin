@@ -7,6 +7,8 @@ on:
       - "site/**"
       - "data/plugins.json"
       - "scripts/generate_site.py"
+      - "scripts/build_market_index.py"
+      - "scripts/validate_market_index.mjs"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -29,6 +31,19 @@ jobs:
           python-version: "3.12"
       - name: Generate site data
         run: python3 scripts/generate_site.py
+      # 市场索引门禁：site/index.json 必须通过官方 validator（format 1）
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate DSH plugin market index
+        run: |
+          if [ -f site/index.json ]; then
+            npm install --no-save --no-package-lock --no-audit --no-fund \
+              @deepseek-ai/dsh-plugin-market-index@0.2.1-alpha.4
+            node scripts/validate_market_index.mjs site/index.json
+          else
+            echo "site/index.json not present — skipping market index validation"
+          fi
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

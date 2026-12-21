@@ -4,3 +4,14 @@ __pycache__/
 # 中间产物：体积大且可由 fetch_plugins.py 重新生成，不进 git
 data/raw_plugins.json
 data/raw/
+
+# npm 探测缓存（build_market_index.py 的增量缓存，首次全量约 40 分钟）
+data/market-index-cache.json
+
+# 本地依赖（市场索引校验器 @deepseek-ai/dsh-plugin-market-index）
+node_modules/
+package-lock.json
+
+# 市场索引写入中间文件
+site/index.json.tmp
+data/market-index-cache.json.tmp

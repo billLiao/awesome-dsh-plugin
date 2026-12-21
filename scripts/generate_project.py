@@ -168,13 +168,21 @@ def generate_readme():
         lines.append(f"\n{len(weak)} repositories tagged `dsh-plugin` but with low relevance confidence.\n")
         lines.append(f"\n▶️ [View all {len(weak)} repos →](categories/{weakly_related_cat}.md)\n")
 
+    lines.append("\n## Use in DSH (plugin market index source)\n")
+    lines.append("\nThis repo also publishes a [plugin market index](https://billliao.github.io/awesome-dsh-plugin/index.json) (format 1), so DSH can search and install these plugins without leaving the client:\n")
+    lines.append("\n```\nhttps://billliao.github.io/awesome-dsh-plugin/index.json\n```\n")
+    lines.append("\n1. Open DSH → **Plugins** → **Experimental plugins** → **Custom plugin market** → **Discover** → **Add index source**\n")
+    lines.append("2. Paste the URL above and confirm (DSH shows a trust prompt for third-party index sources)\n")
+    lines.append("3. Search the market, pick a version to install — or ask the agent to install it for you\n")
+    lines.append("\nThe index lists npm packages whose `package.json` declares `dsh.bundle` and whose `repository` points back at the listed GitHub repo; it is rebuilt by `scripts/build_market_index.py` on every sync.\n")
+
     lines.append("\n## Data\n")
     lines.append("\nThe raw repository store is split by category under `data/raw/<category>/part-NNN.json` (each shard capped at 10 MB; large categories span multiple parts). `data/plugins.json` holds the categorized summary used to generate the category pages.\n")
 
     lines.append("\n## Contributing\n")
     lines.append("\nFound a plugin that should be here? Open a PR or issue!\n")
     lines.append("\n1. Ensure your repo has the `dsh-plugin` topic on GitHub\n")
-    lines.append("2. The plugin should declare a `dsh.bundle` manifest\n")
+    lines.append("2. The plugin should declare a `dsh.bundle` manifest — publishing it to npm with a matching package name gets it into the DSH plugin market index automatically\n")
     lines.append("3. Submit a PR adding it to the appropriate category file\n")
     lines.append("\n## License\n")
     lines.append("\n[CC0 1.0 Universal](LICENSE)\n")
@@ -235,13 +243,21 @@ def generate_readme_zh():
         lines.append(f"\n{len(weak)} 个标记了 `dsh-plugin` 但关联性较低的仓库。\n")
         lines.append(f"\n▶️ [查看全部 {len(weak)} 个仓库 →](categories/{weakly_related_cat}.md)\n")
 
+    lines.append("\n## 在 DSH 里安装（插件市场索引源）\n")
+    lines.append("\n本仓库同时发布一份 [DSH 插件市场索引](https://billliao.github.io/awesome-dsh-plugin/index.json)（format 1），可以在 DSH 里直接搜索并安装这里的插件：\n")
+    lines.append("\n```\nhttps://billliao.github.io/awesome-dsh-plugin/index.json\n```\n")
+    lines.append("\n1. 打开 DSH → **插件** → **实验性插件** → **自定义插件市场** → **发现** → **添加索引源**\n")
+    lines.append("2. 粘贴上面的地址并确认（DSH 会提示这是第三方索引源，需自行判断是否信任）\n")
+    lines.append("3. 在市场里搜索插件、选择版本安装，或者在对话里让 agent 帮你装\n")
+    lines.append("\n索引只收录已发布到 npm、`package.json` 声明了 `dsh.bundle` 且 `repository` 指回对应 GitHub 仓库的插件，由 `scripts/build_market_index.py` 在每次同步时重建。\n")
+
     lines.append("\n## 数据\n")
     lines.append("\n原始仓库数据按分类拆分存储在 `data/raw/<分类>/part-NNN.json`（每个分片上限 10 MB，大分类自动拆分为多个分片）。`data/plugins.json` 保存用于生成分类页面的分类汇总。\n")
 
     lines.append("\n## 贡献\n")
     lines.append("\n发现了一个应该收录的插件？欢迎提交 PR 或 Issue！\n")
     lines.append("\n1. 确保你的仓库有 `dsh-plugin` 话题标签\n")
-    lines.append("2. 插件应声明 `dsh.bundle` manifest\n")
+    lines.append("2. 插件应声明 `dsh.bundle` manifest——发到 npm（包名与仓库名一致）就会被自动收进 DSH 插件市场索引\n")
     lines.append("3. 提交 PR 将插件添加到对应分类文件\n")
     lines.append("\n## 许可\n")
     lines.append("\n[CC0 1.0 Universal](LICENSE)\n")
@@ -282,6 +298,14 @@ If the entry already exists in the wrong category, open an issue instead.
             lines.append(f"| {info['icon']} {info['name']} | `categories/{cat}.md` |\n")
 
     lines.append("""
+## Shipping to the DSH plugin market index
+
+If your plugin is published to npm and its `package.json` declares `dsh.bundle` (with a `patch` file path or list) and a `repository` field pointing back at your GitHub repo, the sync picks it up automatically and lists it in [index.json](https://billliao.github.io/awesome-dsh-plugin/index.json) (the DSH plugin market index source) — no PR needed.
+
+- Package name must match the repo name (lowercased), e.g. repo `owner/dsh-foo` → npm package `dsh-foo`
+- Package must not be `private` and the listed version must not be deprecated
+- GitHub repo still needs the `dsh-plugin` topic to appear in the category lists
+
 ## Not sure which category?
 
 Open an issue and we'll help categorize it.

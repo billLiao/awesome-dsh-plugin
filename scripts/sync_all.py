@@ -136,6 +136,33 @@ def step_generate():
     return {"display": display, "categories": cats, "weak": weak}
 
 
+def step_market():
+    """重建 site/index.json（DSH 插件市场索引源）。非致命：失败只记进摘要，不阻断同步。"""
+    log("构建 DSH 插件市场索引 …")
+    try:
+        rc, out = run([sys.executable or "python3", "-u", "scripts/build_market_index.py"], timeout=2400)
+    except Exception as e:
+        log(f"市场索引异常: {e}")
+        return {"market": f"error {type(e).__name__}", "market_plugins": 0}
+    payload = None
+    for line in reversed(out.splitlines()):
+        line = line.strip()
+        if line.startswith("{") and '"plugins"' in line:
+            try:
+                payload = json.loads(line)
+                break
+            except Exception:
+                continue
+    if rc != 0 or not payload:
+        log(f"市场索引构建失败 rc={rc}: {out.strip()[-300:]}")
+        return {"market": f"failed rc={rc}", "market_plugins": 0}
+    size_mb = round((payload.get("bytes") or 0) / 1048576.0, 2)
+    log(f"市场索引 OK：{payload.get('plugins')} 条、{size_mb} MB"
+        f"（丢弃 {len(payload.get('dropped') or [])}）")
+    return {"market": "ok", "market_plugins": payload.get("plugins"),
+            "market_bytes": payload.get("bytes")}
+
+
 def step_commit():
     rc, out = git("status", "--porcelain", timeout=60)
     if rc != 0:
@@ -271,6 +298,7 @@ def step_pages(sha, waited=300):
     # 工作流文件本身的提交不会触发 Pages，直接报 no_trigger 免得误判 pending。
     rc, out = git("diff", "--name-only", f"{sha}^", sha, timeout=30)
     trigger_paths = ("site/", "data/plugins.json", "scripts/generate_site.py",
+                     "scripts/build_market_index.py", "scripts/validate_market_index.mjs",
                      ".github/workflows/deploy-pages.yml")
     if rc == 0:
         files = [f for f in out.strip().splitlines() if f.strip()]
@@ -337,7 +365,8 @@ def main():
     TOKEN = get_token(args.token or args.pos_token)
     started = datetime.now(TZ)
     summary = {"ok": False, "window": started.strftime("%Y-%m-%dT%H:%M"),
-               "push": "skipped", "pages": "none", "notified": False}
+               "push": "skipped", "pages": "none", "notified": False,
+               "market": "skipped"}
 
     try:
         if not TOKEN:
@@ -346,6 +375,7 @@ def main():
             pass
         summary.update(step_fetch())
         summary.update(step_generate())
+        summary.update(step_market())
 
         sha = step_commit() if args.push else None
         if not args.push:
@@ -377,6 +407,11 @@ def main():
                 lines.append(f"开放 PR {summary.get('prs')} / Issue {summary.get('issues')}")
                 for t in (summary.get("pr_titles") or [])[:5]:
                     lines.append(f"　{t}")
+            if summary.get("market") == "ok":
+                lines.append(f"市场索引 {summary.get('market_plugins')} 条 · "
+                             f"{round((summary.get('market_bytes') or 0) / 1048576.0, 2)} MB")
+            elif summary.get("market") not in (None, "skipped", "ok"):
+                lines.append(f"市场索引 {summary.get('market')}")
             summary["notified"] = notify("\n".join(lines))
     except Exception as e:
         summary["ok"] = False

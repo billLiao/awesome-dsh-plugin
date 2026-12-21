@@ -157,6 +157,27 @@ A selection of notable plugins by category:
 ▶️ [View all 2204 repos →](categories/weakly-related.md)
 
 
+## Use in DSH (plugin market index source)
+
+
+This repo also publishes a [plugin market index](https://billliao.github.io/awesome-dsh-plugin/index.json) (format 1), so DSH can search and install these plugins without leaving the client:
+
+
+```
+https://billliao.github.io/awesome-dsh-plugin/index.json
+```
+
+
+1. Open DSH → **Plugins** → **Experimental plugins** → **Custom plugin market** → **Discover** → **Add index source**
+
+2. Paste the URL above and confirm (DSH shows a trust prompt for third-party index sources)
+
+3. Search the market, pick a version to install — or ask the agent to install it for you
+
+
+The index lists npm packages whose `package.json` declares `dsh.bundle` and whose `repository` points back at the listed GitHub repo; it is rebuilt by `scripts/build_market_index.py` on every sync.
+
+
 ## Data
 
 
@@ -171,7 +192,7 @@ Found a plugin that should be here? Open a PR or issue!
 
 1. Ensure your repo has the `dsh-plugin` topic on GitHub
 
-2. The plugin should declare a `dsh.bundle` manifest
+2. The plugin should declare a `dsh.bundle` manifest — publishing it to npm with a matching package name gets it into the DSH plugin market index automatically
 
 3. Submit a PR adding it to the appropriate category file
 

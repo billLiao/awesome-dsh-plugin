@@ -670,6 +670,106 @@ html[data-theme="light"] .icon-moon { display: none; }
   }
 }
 
+/* ---------- DSH plugin market index source card ---------- */
+
+.market {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 24px 8px;
+}
+
+.market-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 24px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  backdrop-filter: blur(var(--blur-glass));
+}
+
+.market-badge {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--brand-border);
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.market-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.market-sub {
+  color: var(--text-secondary);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.market-url {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 8px 8px 14px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-input);
+}
+
+.market-url code {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  scrollbar-width: none;
+}
+
+.market-url code::-webkit-scrollbar { display: none; }
+
+.market-url .btn-pill {
+  flex: none;
+  margin-top: 0;
+  height: 36px;
+  padding: 0 18px;
+}
+
+.market-url .btn-pill.copied {
+  background: var(--brand);
+  color: #fff;
+}
+
+.market-steps {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.market-steps li::marker { color: var(--brand); font-family: var(--font-mono); }
+
+@media (max-width: 720px) {
+  .market { padding: 0 16px 4px; }
+  .market-inner { padding: 18px 16px; }
+  .market-title { font-size: 18px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }

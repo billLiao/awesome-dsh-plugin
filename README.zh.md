@@ -154,6 +154,27 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 ▶️ [查看全部 2204 个仓库 →](categories/weakly-related.md)
 
 
+## 在 DSH 里安装（插件市场索引源）
+
+
+本仓库同时发布一份 [DSH 插件市场索引](https://billliao.github.io/awesome-dsh-plugin/index.json)（format 1），可以在 DSH 里直接搜索并安装这里的插件：
+
+
+```
+https://billliao.github.io/awesome-dsh-plugin/index.json
+```
+
+
+1. 打开 DSH → **插件** → **实验性插件** → **自定义插件市场** → **发现** → **添加索引源**
+
+2. 粘贴上面的地址并确认（DSH 会提示这是第三方索引源，需自行判断是否信任）
+
+3. 在市场里搜索插件、选择版本安装，或者在对话里让 agent 帮你装
+
+
+索引只收录已发布到 npm、`package.json` 声明了 `dsh.bundle` 且 `repository` 指回对应 GitHub 仓库的插件，由 `scripts/build_market_index.py` 在每次同步时重建。
+
+
 ## 数据
 
 
@@ -168,7 +189,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 
 1. 确保你的仓库有 `dsh-plugin` 话题标签
 
-2. 插件应声明 `dsh.bundle` manifest
+2. 插件应声明 `dsh.bundle` manifest——发到 npm（包名与仓库名一致）就会被自动收进 DSH 插件市场索引
 
 3. 提交 PR 将插件添加到对应分类文件
 

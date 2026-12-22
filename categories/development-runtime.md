@@ -4,12 +4,12 @@
 > Plugin managers, SDKs, CLIs, desktop wrappers, and developer tooling.
 
 
-**101 plugins**
+**102 plugins**
 
 
 ---
 
-- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) ⭐472 — SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.
+- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) ⭐474 — SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.
 - [lxj5820/dsh-boot-animation](https://github.com/lxj5820/dsh-boot-animation) ⭐339 — DSH plugin: replaces the kernel boot page with a full-window video clip, then dissolves into the app. 中文说明见 MANUAL.md
 - [multica-ai/dsh-multica-runtime](https://github.com/multica-ai/dsh-multica-runtime) ⭐93 — Support dsh runtime on Multica.
 - [wzxaaaa/dsh-w-plugin-ecosystem](https://github.com/wzxaaaa/dsh-w-plugin-ecosystem) ⭐21 — 为dsh专属打造的贴近原生的自定义插件生态，支持插件可配置，独立协议，热拔插
@@ -49,6 +49,7 @@
 - [Daaaaavid-zhou/dsh-camera](https://github.com/Daaaaavid-zhou/dsh-camera) ⭐1 — Lets DeepSeek access the camera directly, supports one-click photo capture into the input box, and bundles a Mac camera app.
 - [high-landway/dsh-clear-debug](https://github.com/high-landway/dsh-clear-debug) ⭐1 — 我真是受够了dsh修bug的时候一个劲的通过打补丁和修改期望效果表述来假装自己修好了问题，所以我让打补丁变得代价高昂并冻结期望值以防止篡改，至少让dsh不再一个劲的使用补丁和欺骗性表述。基于这个目的我开发了我的第一个插件
 - [fubai-fenzhi/dsh-gate](https://github.com/fubai-fenzhi/dsh-gate) ⭐1 — 确定性门禁：gates.json 配置驱动，PASS/FAIL + 失败码；随包带 grill-me 与 gate 两个技能。
+- [little-yuxi/xiaoyu-bot](https://github.com/little-yuxi/xiaoyu-bot) ⭐1 — 小鱼机器人 XiaoyuBot — 米游游戏插件优先的开源 QQ 群插件平台（可自托管、插件化；根包也可作为 DSH 插件一键安装）
 - [zdjmrq/dsh-restart-plugin](https://github.com/zdjmrq/dsh-restart-plugin) — DSH web plugin: one-click backend shutdown & frontend refresh that keeps creation-mode hot plugins
 - [GoGoGoDoge/dsh-plugin-installer](https://github.com/GoGoGoDoge/dsh-plugin-installer)
 - [jiay98528-dev/dsh-plugin-weaknet-adaptor](https://github.com/jiay98528-dev/dsh-plugin-weaknet-adaptor)
@@ -114,4 +115,4 @@
 ---
 
 
-*Generated on 2026-12-22 · 101 plugins in this category*
+*Generated on 2026-12-22 · 102 plugins in this category*

@@ -4,7 +4,7 @@
 > Skins, themes, and appearance customization for DSH.
 
 
-**941 plugins**
+**943 plugins**
 
 
 ---
@@ -112,6 +112,7 @@
 - [Small-tailqwq/dsh-internet-angel-desktop](https://github.com/Small-tailqwq/dsh-internet-angel-desktop) ⭐4 — 一款基于主播女孩重度依赖创建的 适用于 DSH 的 实验性主题皮肤 / Unofficial pixel desktop skin for DSH Web inspired by NEEDY GIRL OVERDOSE. Experimental, non-commercial fan project.
 - [WTStarMark/dsh-myskin](https://github.com/WTStarMark/dsh-myskin) ⭐4 — DSH 通用皮肤框架：可视化自定义 + 实时预览 + 「皮肤管理」，可以随心设计你的专属皮肤，并通过分发皮肤包和你的小伙伴们分享
 - [km5473/dsh-customizable-theme](https://github.com/km5473/dsh-customizable-theme) ⭐4 — DSH自定义主题：可自行修改背景图片，主题色，表情包与文案。基于[dsh-vesna-theme](https://github.com/Mahiru0427/dsh-vesna-theme)
+- [Weidows/dsh-whalechan-herself](https://github.com/Weidows/dsh-whalechan-herself) ⭐4 — 给 DeepSeek Harness 装一个鲸鱼娘（DeepSeek娘）Agent 预设：完整干活能力 + 人设，开工吐槽、收工讨饭，按概率发表情包（设置页可调）。
 - [pyyxzi/dsh-deepmoyu](https://github.com/pyyxzi/dsh-deepmoyu) ⭐4 — DeepMoYu 鲸鱼摸鱼 — DSH 插件：让鲸鱼娘自主刷 B站，自己搜片、读字幕、发评论、发动态、回私信，还能写日报、做视频。Fork of c1overzz/dsh-bili-scroll
 - [wuxiaosong10/dsh-lotm-sequence-atlas](https://github.com/wuxiaosong10/dsh-lotm-sequence-atlas) ⭐4 — 诡秘十序列：DSH 桌面主题插件，十套独立场景、静音动态背景与可读内容面板
 - [0825bingo-glitch/dsh-hello-pcr](https://github.com/0825bingo-glitch/dsh-hello-pcr) ⭐4 — 「Hello~PCR~」给Deepseek HARNESS 加上公主连结Re!Dive的对话角色、界面主题、会记账的看板娘
@@ -139,7 +140,6 @@
 - [proglop/dsh-skin-silver-wolf-topic](https://github.com/proglop/dsh-skin-silver-wolf-topic) ⭐3 — This is a Silver Wolf-themed skin for the DeepSeek Harness.这是一个以银狼为主题的DeepSeek Harness皮肤。
 - [nailiang002-wq/deepseek-girl-harness](https://github.com/nailiang002-wq/deepseek-girl-harness) ⭐3 — DeepSeek Harness Desktop 小鲸鱼：手绘转轮、五套换装、白饭互动，摸头显示余额与今日用量。 / Companion with a compact action wheel, outfits, rice and a head-pat ledger.
 - [zuoyunlai/dsh-theme-palette](https://github.com/zuoyunlai/dsh-theme-palette) ⭐3 — DSH 主题配色插件：4 套配色 × 明暗两模式，OKLCH 色域钳位 + 真实承载面对比度求解
-- [Weidows/dsh-whalechan-herself](https://github.com/Weidows/dsh-whalechan-herself) ⭐3 — 给 DeepSeek Harness 装一个鲸鱼娘（DeepSeek娘）Agent 预设：完整干活能力 + 人设，开工吐槽、收工讨饭，按概率发表情包（设置页可调）。
 - [Mulibaixi/dsh-translation-plugin](https://github.com/Mulibaixi/dsh-translation-plugin) ⭐3 — 面向 DeepSeek Harness 的翻译与润色工作区，结合主题记忆、主模型协作与译文修订，支持从翻译到审阅定稿的完整工作流。
 - [joeseesun/qiaomu-publish-dsh](https://github.com/joeseesun/qiaomu-publish-dsh) ⭐3 — 原版乔木 Publish 的 DeepSeek Harness 版本：42 主题、公众号排版、X/知乎/小红书草稿、封面与长图导出
 - [VMWHW/dsh-exv-theme](https://github.com/VMWHW/dsh-exv-theme) ⭐3 — 为DSH x64设计的win10科幻风HUD主题包,包含差分背景,代码雨,自定义内部组件接口,内置live2D,和大量高度可自定义化的功能
@@ -950,8 +950,10 @@
 - [Meru-tea/dsh-prism-whale-skin](https://github.com/Meru-tea/dsh-prism-whale-skin)
 - [koolara/dsh-theme-studio](https://github.com/koolara/dsh-theme-studio) — Theme Studio for DeepSeek Harness: 17 colour palettes in one dropdown (Everforest, Gruvbox, and 14 themes adapted from Obsidian).
 - [VoyagerZhou/dsh-whale-aliyun-bridge](https://github.com/VoyagerZhou/dsh-whale-aliyun-bridge) — DSH 小鲸鱼（dsh-whale-widget）的阿里云余额桥：把代金券 + 现金合成 /balance.json 供挂件轮询，支持 AK:SK 合写、/setup 网页换 AK/SK，换号自动清基线。
+- [Qingyu666888/dsh-skin-nightwire](https://github.com/Qingyu666888/dsh-skin-nightwire) — NIGHTWIRE · 夜线 — low-noise futuristic digital-rain skin for DeepSeek Harness
+- [Asukahimi/dsh-dania-theme](https://github.com/Asukahimi/dsh-dania-theme) — [DEPRECATED] Character theme template for DeepSeek Harness Desktop. Superseded by Asukahimi/dsh-nier-theme. Code MITNC-1.0 (MIT + NO CLAUDE); bring your own artwork.
 
 ---
 
 
-*Generated on 2026-12-22 · 941 plugins in this category*
+*Generated on 2026-12-22 · 943 plugins in this category*

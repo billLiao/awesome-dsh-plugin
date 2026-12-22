@@ -4,7 +4,7 @@
 > WeChat, Telegram, IM bridges, desktop notifications, and external integrations.
 
 
-**80 plugins**
+**81 plugins**
 
 
 ---
@@ -89,8 +89,9 @@
 - [ZhangEnlin/dsh-turn-notify](https://github.com/ZhangEnlin/dsh-turn-notify) — dsh platform native notifications / dsh 平台原生通知
 - [Hyna-hla/dsh-vscode](https://github.com/Hyna-hla/dsh-vscode)
 - [yadongfan/dsh-sip-notify](https://github.com/yadongfan/dsh-sip-notify) — dsh-sip-notify
+- [Swcmb/dsh-acp-hider](https://github.com/Swcmb/dsh-acp-hider)
 
 ---
 
 
-*Generated on 2026-12-22 · 80 plugins in this category*
+*Generated on 2026-12-22 · 81 plugins in this category*

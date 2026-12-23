@@ -17,7 +17,7 @@
       searchPlaceholder: "搜索插件、功能、话题…",
       statTotal: "插件", statCats: "分类", statUpdated: "最近同步",
       all: "全部", sortLabel: "排序",
-      sortStars: "最多 Star", sortUpdated: "最近更新", sortName: "名称",
+      sortStars: "最多 Star", sortUpdated: "最近更新", sortName: "名称", sortRelevance: "相关度",
       resultInfo: function (n) { return "共 <b>" + fmt(n) + "</b> 个插件"; },
       emptyTitle: "没有找到匹配的插件",
       emptySub: "换个关键词试试，或清除筛选条件",
@@ -49,7 +49,7 @@
       searchPlaceholder: "Search plugins, features, topics…",
       statTotal: "Plugins", statCats: "Categories", statUpdated: "Last sync",
       all: "All", sortLabel: "Sort",
-      sortStars: "Most stars", sortUpdated: "Recently updated", sortName: "Name",
+      sortStars: "Most stars", sortUpdated: "Recently updated", sortName: "Name", sortRelevance: "Relevance",
       resultInfo: function (n) { return "<b>" + fmt(n) + "</b> plugins"; },
       emptyTitle: "No plugins found",
       emptySub: "Try a different keyword or clear the filters",
@@ -136,6 +136,7 @@
     $("optStars").textContent = L.sortStars;
     $("optUpdated").textContent = L.sortUpdated;
     $("optName").textContent = L.sortName;
+    $("optRelevance").textContent = L.sortRelevance;
     $("emptyTitle").textContent = L.emptyTitle;
     $("emptySub").textContent = L.emptySub;
     $("clearBtn").textContent = L.clearBtn;
@@ -291,20 +292,25 @@
       list = list.filter(function (p) { return p._cat === state.cat; });
     }
     var tokens = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var scores = null;
     if (tokens.length) {
       var scored = [];
+      scores = new Map();
       for (var i = 0; i < list.length; i++) {
         var s = score(list[i], tokens);
-        if (s > 0) { list[i]._score = s; scored.push(list[i]); }
+        if (s > 0) { scores.set(list[i], s); scored.push(list[i]); }
       }
       list = scored;
     }
+    /* Relevance is a tiebreak only — the selected sort always wins. */
+    var sc = function (p) { return scores ? (scores.get(p) || 0) : 0; };
     var sorters = {
-      stars: function (a, b) { return (b._score || 0) - (a._score || 0) || b.stars - a.stars || a.full_name.localeCompare(b.full_name); },
-      updated: function (a, b) { return (b.updated_at || "").localeCompare(a.updated_at || "") || b.stars - a.stars; },
+      stars: function (a, b) { return b.stars - a.stars || sc(b) - sc(a) || a.full_name.localeCompare(b.full_name); },
+      updated: function (a, b) { return (b.updated_at || "").localeCompare(a.updated_at || "") || b.stars - a.stars || sc(b) - sc(a); },
       name: function (a, b) { return a.full_name.localeCompare(b.full_name); },
+      relevance: function (a, b) { return sc(b) - sc(a) || b.stars - a.stars || a.full_name.localeCompare(b.full_name); },
     };
-    return list.slice().sort(sorters[state.sort]);
+    return list.slice().sort(sorters[state.sort] || sorters.stars);
   }
 
   /* ---------- render ---------- */

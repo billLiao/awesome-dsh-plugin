@@ -4,7 +4,7 @@
 > Skins, themes, and appearance customization for DSH.
 
 
-**949 plugins**
+**951 plugins**
 
 
 ---
@@ -21,7 +21,7 @@
 - [Something11235/dsh-video-skin](https://github.com/Something11235/dsh-video-skin) ⭐104 — DSH 视频皮肤：聊天背景 + 有声开机动画 + 界面内透明度调节
 - [Yuuyuko-uu/dsh-fish-buddy](https://github.com/Yuuyuko-uu/dsh-fish-buddy) ⭐84 — 鱼搭子：桌面小鲸鱼挂件 + DSH 插件（语音送话、陪看字幕、游戏弹幕、截图）
 - [berhbro/dsh-cyrene-theme](https://github.com/berhbro/dsh-cyrene-theme) ⭐65 — Cyrene theme dsh plugin. Contributions are welcome!
-- [Darianliu23/dsh-stardew-blind-whale-farmer](https://github.com/Darianliu23/dsh-stardew-blind-whale-farmer) ⭐56 — 大肥鱼种白饭 Blind Whale Farmer: let DeepSeek play Stardew Valley without a vision model (SMAPI mod + MCP + DSH plugin)
+- [Darianliu23/dsh-stardew-blind-whale-farmer](https://github.com/Darianliu23/dsh-stardew-blind-whale-farmer) ⭐57 — 大肥鱼种白饭 Blind Whale Farmer: let DeepSeek play Stardew Valley without a vision model (SMAPI mod + MCP + DSH plugin)
 - [gulagala001/oh-my-dsh](https://github.com/gulagala001/oh-my-dsh) ⭐53 — DeepSeek Harness 增强插件：上下文压缩与 Dream 记忆、Ultra 多智能体、OpenCU 电脑操作、代码理解、扩展管理、人格和主题。 All-in-one plugin for DeepSeek Harness: context compaction and memory, multi-agent Ultra, computer use, code understanding, extensions, personalities and themes.
 - [chen731215-dev/dsh-tavern-v2](https://github.com/chen731215-dev/dsh-tavern-v2) ⭐53 — DeepSeek Harness Tavern Plugin - character card roleplay, worldbook management, preset switching, dark theme, memory summary, relationship graph, PolyForm-Noncommercial-Copyleft-1.0.0
 - [seaison/dsh-plugin-eva-theme](https://github.com/seaison/dsh-plugin-eva-theme) ⭐46 — DSH / DeepSeek Harness EVA 主题插件：明日香暗色、绫波丽亮色，含驾驶员选择、启动语音、时钟与音乐播放器
@@ -915,7 +915,7 @@
 - [vitcourse/dsh-retro-skeuomorphic](https://github.com/vitcourse/dsh-retro-skeuomorphic) — dsh-retro-skeuomorphic theme
 - [ff0724/dsh-hakimi-theme](https://github.com/ff0724/dsh-hakimi-theme) — DSH的哈基米主题插件,非常可爱
 - [PandaHYY/dsh-snowdown-theme](https://github.com/PandaHYY/dsh-snowdown-theme) — Snowdown theme for DeepSeek Harness: falling snow, a small winter scene, and snow-topped bubbles.
-- [vitcourse/dsh-retro-bauhaus](https://github.com/vitcourse/dsh-retro-bauhaus) — dsh-retro-bauhaus-0.1.0
+- [vitcourse/dsh-bauhaus-FORM](https://github.com/vitcourse/dsh-bauhaus-FORM) — dsh-bauhaus-FORM
 - [Anliways/dsh-force-square](https://github.com/Anliways/dsh-force-square) — 强制直角：把 DeepSeek Harness 界面每一个圆角压成直角，与任何主题叠加
 - [ashtina980-arch/dsh-ai-girl-office](https://github.com/ashtina980-arch/dsh-ai-girl-office) — AI娘事务所 · AI Girl Office — 六套像素主题、十八张场景背景与十二幅双立绘联动 (DeepSeek Harness theme plugin)
 - [hprike1993-star/dsh-nikki-widget](https://github.com/hprike1993-star/dsh-nikki-widget) — 暖暖挂件：参考 dsh-whale-widget-plus（作者：aploses）开发的 DSH 美化插件，四态角色立绘、暖暖主题气泡与玫瑰配色、原创台词与提示音。
@@ -958,8 +958,10 @@
 - [ccncana/dsh-effort-gpt-skin](https://github.com/ccncana/dsh-effort-gpt-skin) — Compatible with Claude Code-style DSH skins: GPT-style flashy reasoning-effort slider skin with GPT, Aurora and Nebula looks.
 - [itanka9/dsh-solarized-theme](https://github.com/itanka9/dsh-solarized-theme) — Solarized Light by day, Solarized Dark by night — a ready-to-install DeepSeek Harness theme.
 - [qcswsl/dsh-whale-relay](https://github.com/qcswsl/dsh-whale-relay) — Global multi-group OpenAI-compatible relay tool for DeepSeek Harness: chat, image generation, editing and design workflow (whale_gpt).
+- [miorin-chan/dsh-whale-post](https://github.com/miorin-chan/dsh-whale-post) — Surfaces pending approvals and questions from the Activity Hub as breaching whales over the workspace.
+- [MengXingXiaoMing/dsh-whale-pet](https://github.com/MengXingXiaoMing/dsh-whale-pet) — 鲸鲸 · DSH 3D whale-maid desktop companion with Hub, mini-games, diary, room, mobile PWA, voice wake-word & task voice; optional local LlamaFactory integration for LLM training / fine-tuning / evaluation / export (可接本机 LlamaFactory 训练/微调/评测/导出大模型)
 
 ---
 
 
-*Generated on 2026-12-22 · 949 plugins in this category*
+*Generated on 2026-12-23 · 951 plugins in this category*

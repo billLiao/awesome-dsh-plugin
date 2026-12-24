@@ -11,6 +11,7 @@ from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dsh_classify import score_plugin, categorize  # noqa: E402
+from category_defs import NON_WEAK_SLUGS, CAT_INFO, WEAK_SLUG  # noqa: E402
 from fetch_plugins import dedupe_by_full_name  # noqa: E402
 
 PROJECT_DIR = '/root/.nanobot/workspace/awesome-dsh-plugin'
@@ -81,44 +82,9 @@ for cat in categories:
     categories[cat].sort(key=lambda r: -r['stargazers_count'])
 
 print("\n=== Category Distribution ===")
-cat_order = [
-    'ui-enhancements', 'themes-appearance', 'sessions-messages', 'memory',
-    'tools-capabilities', 'workflow-automation', 'notifications-integrations',
-    'models-providers', 'development-runtime', 'security-privacy',
-    'fun', 'awesome-lists', 'uncategorized'
-]
-cat_names = {
-    'ui-enhancements': 'UI Enhancements',
-    'themes-appearance': 'Themes & Appearance',
-    'sessions-messages': 'Sessions & Messages',
-    'memory': 'Memory',
-    'tools-capabilities': 'Tools & Capabilities',
-    'workflow-automation': 'Workflow & Automation',
-    'notifications-integrations': 'Notifications & Integrations',
-    'models-providers': 'Models & Providers',
-    'development-runtime': 'Development & Runtime',
-    'security-privacy': 'Security & Privacy',
-    'fun': 'Just for Fun',
-    'awesome-lists': 'Awesome Lists & Collections',
-    'uncategorized': 'Uncategorized',
-    'weakly-related': 'Weakly Related',
-}
-cat_icons = {
-    'ui-enhancements': '🎨',
-    'themes-appearance': '🎭',
-    'sessions-messages': '💬',
-    'memory': '🧠',
-    'tools-capabilities': '🛠️',
-    'workflow-automation': '🔁',
-    'notifications-integrations': '🔔',
-    'models-providers': '🔌',
-    'development-runtime': '🧑‍💻',
-    'security-privacy': '🔒',
-    'fun': '🎮',
-    'awesome-lists': '📋',
-    'uncategorized': '📦',
-    'weakly-related': '⚠️',
-}
+cat_order = list(NON_WEAK_SLUGS)
+cat_names = {k: v['name'] for k, v in CAT_INFO.items()}
+cat_icons = {k: v['icon'] for k, v in CAT_INFO.items()}
 
 for cat in cat_order:
     if cat in categories:
@@ -126,8 +92,8 @@ for cat in cat_order:
 
 # Add weakly-related plugins as a separate category
 if weak_plugins:
-    categories['weakly-related'] = weak_plugins
-    print(f"  {cat_icons['weakly-related']} {cat_names['weakly-related']}: {len(weak_plugins)} plugins")
+    categories[WEAK_SLUG] = weak_plugins
+    print(f"  {cat_icons[WEAK_SLUG]} {cat_names[WEAK_SLUG]}: {len(weak_plugins)} plugins")
 
 total_plugins = sum(len(v) for v in categories.values())
 print(f"\nTotal categorized: {total_plugins}")
@@ -142,8 +108,13 @@ output = {
     },
     'categories': {}
 }
-for cat in list(cat_order) + ['weakly-related']:
-    if cat in categories:
+_out_order = list(cat_order) + [WEAK_SLUG]
+_unknown_cats = [c for c in categories if c not in _out_order]
+if _unknown_cats:
+    raise RuntimeError(f"Uncategorized slug(s) missing from category_defs.py: {_unknown_cats}")
+
+for cat in _out_order:
+    if cat in categories and categories[cat]:
         output['categories'][cat] = [
             {
                 'full_name': r['full_name'],

@@ -1,0 +1,681 @@
+# 📱 Remote & Mobile
+
+
+> Remote access and control, mobile apps, and companion clients.
+
+
+**665 plugins**
+
+
+---
+
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⭐70364 — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) ⭐5097 — 基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)
+- [shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket) ⭐3403 — 把 DeepSeek Harness 装进你的口袋：电脑上跑 dsh web，手机扫码即同步访问（局域网 + 公网，实时同屏）Put DeepSeek Harness in your pocket: run dsh web on your computer and access it synchronously by scanning a QR code on your phone (LAN + public network, real‑time screen mirroring)
+- [uumit-ai/dsh-uumit-remote](https://github.com/uumit-ai/dsh-uumit-remote) ⭐2565
+- [saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) ⭐1148 — DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。
+- [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) ⭐1096 — AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。
+- [Clarklevis1995/dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile) ⭐901 — DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言
+- [yyh-001/DSH-X](https://github.com/yyh-001/DSH-X) ⭐821 — DeepSeek Harness 跨平台启动器：多实例隔离、插件与 MCP 市场、WSL/SSH 远程、手机遥控与 dshx CLI。Cross-platform DeepSeek Harness launcher: multi-instance isolation, plugin/MCP markets, WSL/SSH remotes, mobile control & AI CLI.
+- [WSL043/dsh-codex-subscription](https://github.com/WSL043/dsh-codex-subscription) ⭐650 — Use your ChatGPT Plus / Pro (Codex) subscription in DeepSeek Harness (DSH): GPT-6 & Codex models, images, web search and quota via ChatGPT sign-in — no OpenAI API key. Beta: control DSH from the ChatGPT mobile app. 在 DSH 中使用 ChatGPT 订阅，并可用 ChatGPT 手机 App 远程控制。
+- [QCYTSN/dsh-dafeiyu](https://github.com/QCYTSN/dsh-dafeiyu) ⭐533 — Desktop-native BigFish companion for DeepSeek Harness — real Agent status, always on top on Windows.
+- [sorsama/deepseek-harness-mobile](https://github.com/sorsama/deepseek-harness-mobile) ⭐440 — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [ZSeven-W/dsh-android](https://github.com/ZSeven-W/dsh-android) ⭐386 — DeepSeek Harness plugin for Android — build, run, and interact with a live emulator or USB device stream inside a conversation, driven entirely through adb.
+- [chokwinlee/deepseek-harness-desktop](https://github.com/chokwinlee/deepseek-harness-desktop) ⭐286 — Compact DeepSeek Harness desktop host with a native SwiftUI iPhone Remote source preview.
+- [Clarklevis1995/dsh-plugin-mobile-gateway](https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway) ⭐183 — 以websocket为通信方式的dsh网关插件，支持在同一网域内移动端的接入，实现移动端的dsh app
+- [summer1238/dsh-remote-web-gateway](https://github.com/summer1238/dsh-remote-web-gateway) ⭐155 — 手机平板远程 DeepSeek Harness：扫码即可继续使用电脑上的 DSH，无需远程桌面 / SSH / 公网 IP，支持一次性配对、Github授权加密登录，独立设备授权与随时撤销，实现远程连接很简单，但安全才是我们所想要的。
+- [joeseesun/qiaomu-rss-dsh](https://github.com/joeseesun/qiaomu-rss-dsh) ⭐131 — 在 DeepSeek Harness 中阅读 RSS，与原生 AI 对话伴读文章 | RSS reading with native AI companion for DeepSeek Harness
+- [zexadev/dsh-tether](https://github.com/zexadev/dsh-tether) ⭐117 — DeepSeek Harness (dsh) remote access from your phone: Android / iOS mobile client, peer-to-peer over iroh across networks, no server to set up, relay fallback sees only ciphertext; Android can also run dsh locally · 手机远程使用电脑上的 DSH，点对点直连，不用架服务器
+- [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) ⭐93 — 把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。
+- [SheepofSheep/dsh-doyourweb](https://github.com/SheepofSheep/dsh-doyourweb) ⭐73 — Reference and control existing Chrome and Edge tabs from DeepSeek Harness (DSH plugin + companion extension)
+- [mrRisega/dsh-remote](https://github.com/mrRisega/dsh-remote) ⭐72 — 公网远程控制 DeepSeek Harness（dsh web）：安装即得专属加密地址，人在外面也能用手机远程访问，无需同一局域网/WiFi、无内网穿透，可选自建服务。Remote control DeepSeek Harness (dsh web) from anywhere — encrypted public URL, no LAN required.
+- [Phant0Meow/dsh-meow-smooth](https://github.com/Phant0Meow/dsh-meow-smooth) ⭐67 — 手机电脑dsh通知功能！移动端可用的通知！手机端ui交互优化！让手机端dsh真正可用。DSH notification support for both mobile and desktop! Mobile notifications are now live, with a refined mobile UI/UX to make DSH genuinely functional on phones.
+- [IceApriler/dsh-remote-mobile](https://github.com/IceApriler/dsh-remote-mobile) ⭐54 — DeepSeek Harness 远程与移动端安全网关插件：零修改 DSH 底层代码安全开放局域网与 Tailscale 连接 | DeepSeek Harness (DSH) Remote & Mobile Security Guard: safely opens Tailscale/LAN with zero core modifications, QR scan auth, RSA encryption & brute-force defense.
+- [JUANWANG-BUAA/dsh-full-remote](https://github.com/JUANWANG-BUAA/dsh-full-remote) ⭐52 — Auditable, token-gated DeepSeek Harness remote gateway: mobile QR access, per-device sessions, Host/Origin rewrite, settings/credentials/directory support.
+- [xgone/dsh-remote](https://github.com/xgone/dsh-remote) ⭐47 — 让你通过浏览器安全地远程使用 DeepSeek Harness：登录、MFA 两步验证、角色权限和远程文件预览。 | Use DeepSeek Harness securely in a remote browser with login, MFA, roles, and remote file preview.
+- [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) ⭐45 — Mobile PWA, lock-screen Web Push, and E2EE multi-machine remote control for DeepSeek Harness (DSH). Zero public IP, self-hostable. DeepSeek Harness 手机免装 PWA 远程操控、锁屏推送与多机加密互联插件。
+- [AcidGr/dsh-web-lan-access](https://github.com/AcidGr/dsh-web-lan-access) ⭐43 — DeepSeek Harness (dsh) Web plugin
+- [liguobao/dsh-desktop](https://github.com/liguobao/dsh-desktop) ⭐39 — Archived / 已归档，停止维护。推荐官方 DeepSeek Harness；远程访问推荐 ds-harness-remote。 Use official DeepSeek Harness; ds-harness-remote for remote access.
+- [ChenJun25/dsh-console-hm](https://github.com/ChenJun25/dsh-console-hm) ⭐37 — DSH console panel: scan a QR code and control your DSH desktop from your phone
+- [Hakunm/dsh-android-app](https://github.com/Hakunm/dsh-android-app) ⭐36 — 一款专为 DeepSeek Harness 设计的原生 Android 客户端，支持聊天、审批、工作区、文件及模型管理。A native Android client for DeepSeek Harness with chat, approvals, workspace, file, and model management.
+- [Kevinwu901113/dsh-dot](https://github.com/Kevinwu901113/dsh-dot) ⭐29 — 住在自己手机上的角色，DeepSeek Harness (dsh) 插件：自带 Android 手机、她自己的 QQ、来自真实事件的记忆与日记、两次对话之间的生活（幕间）、可选 VM 电脑。A character who lives on her own phone, for DSH.
+- [pavel-logachev/dsh-mobile](https://github.com/pavel-logachev/dsh-mobile) ⭐27 — Unofficial Android app for DeepSeek Harness (0.2.0-0.3.0): control your desktop agent over Wi-Fi or Tailscale with bundled offline voice dictation (tinyasr), syntax-highlighted replies, photos/files, steer, agent questions and demo mode. GPL-3.0.
+- [Mars-Sea/dsh-deeppilot](https://github.com/Mars-Sea/dsh-deeppilot) ⭐26 — Native iPhone companion plugin for DeepSeek Harness — sessions, approvals, questions, notifications, and secure remote access.
+- [xbzbing/dsh-auth-gateway](https://github.com/xbzbing/dsh-auth-gateway) ⭐26 — 为 DeepSeek Harness 增加远程访问能力，并通过密码和 OTP 进行安全加固。 Adds secure remote access to DeepSeek Harness with password auth and TOTP two-factor authentication (2FA).
+- [Hyna-hla/dsh-remote](https://github.com/Hyna-hla/dsh-remote) ⭐25 — DSH Remote 手机遥控端：把电脑上的 DeepSeek Harness 装进口袋。手机连上就能给 AI 派活、看实时回复、批审批；支持局域网/内网穿透、扫码连接、审批通知、会话管理、多主题换装，还能解锁加密保险库。第三方社区作品，开源免费。
+- [lehhair/dsh-mobile](https://github.com/lehhair/dsh-mobile) ⭐25
+- [winlin926/dsh-carry](https://github.com/winlin926/dsh-carry) ⭐25 — DeepSeek Harness remote control plugin - scan from your phone on any network to go straight into the official native Web UI, with dual-device keep-awake and no app required. DeepSeek Harness 远程控制插件，手机扫码，任何网络下直连官方原生 Web 界面，自带双端防休眠，免装 App。
+- [PivisYYY/pivis-health](https://github.com/PivisYYY/pivis-health) ⭐24 — 本地优先的私人健康管家：iOS App + 健康内核 + DSH 上的 Agent，监测 → 建议 → 推动执行
+- [SAOS-3624/see-on-phone](https://github.com/SAOS-3624/see-on-phone) ⭐22 — 鱼眼 / See on Phone —— 让 AI 住进手机：在手机上直接和模型聊天，需要时用自己的摄像头看世界（取帧 → 挑帧 → 拼宫格）。导盲只是其中一个可选读者。An Android app + a DSH plugin that let an agent chat on the phone and see the real world. Blind navigation is one optional mode, not the product.
+- [ChenXY-dev/dsh-palm-plugin](https://github.com/ChenXY-dev/dsh-palm-plugin) ⭐22 — DSH 手机/外网远程访问插件：免配置公网隧道 + 局域网 HTTPS 直连 + 自定义公网链接/端口 + 微信机器人
+- [railgun0325/dsh-phone](https://github.com/railgun0325/dsh-phone) ⭐21 — 让 DeepSeek Harness 的 agent 跑在手机里，通过 Magisk root 原生操作安卓系统（截图/点击/滑动/开应用）+ 移动端布局 + WebView APK
+- [SimonMedy/DSH-Mobile](https://github.com/SimonMedy/DSH-Mobile) ⭐20 — Unofficial community mobile client for the DeepSeek Harness Web UI.
+- [jayantTang/DSH_Mobile](https://github.com/jayantTang/DSH_Mobile) ⭐18 — 在 iPhone 上远程使用电脑的 DeepSeek Harness：WSS 经公网中转，4G/5G 可用，电脑不需要公网 IP。Native iOS client for remote DSH sessions.
+- [sorsama/deepseek-harness-relay](https://github.com/sorsama/deepseek-harness-relay) ⭐17 — Authenticated remote access for a DeepSeek Harness web profile: TLS, QR/passcode device pairing, password sign-in, and per-device revocation in front of an untouched loopback harness.
+- [Mrsirlila/dsh-pocket-plus](https://github.com/Mrsirlila/dsh-pocket-plus) ⭐17 — 把 DeepSeek Harness 装进口袋，扫一次码就进去。内网 / Tailscale / Cloudflare 三条链路自动择优，断线自动切换。
+- [icodesign/orbis](https://github.com/icodesign/orbis) ⭐16 — A mobile client for deepseek harness remote control
+- [MrMu666/dsh-lan-tool](https://github.com/MrMu666/dsh-lan-tool) ⭐16 — 为DeepSeek  harness开启局域网访问及移动端页面的插件，移动端界面适配
+- [Memorial-coder/dsh-remote-plugin](https://github.com/Memorial-coder/dsh-remote-plugin) ⭐14 — DSH 远程助手(DshRemote)插件：把 DeepSeek 助手 Web 面板安全穿透到手机与外网，侧边栏一键开启。DSH persistent plugin bundle (host + client).
+- [Leon0555/dsh-lan-access](https://github.com/Leon0555/dsh-lan-access) ⭐13 — 一个DSH局域网内访问插件：让 DeepSeek Harness 可在局域网内被其他设备访问的 DSH 插件。同一局域网下，手机/平板/电脑打开浏览器即可直接访问你某台设备上的 DSH——无需 SSH、无需内网穿透，npm 一键安装。
+- [hchao3335-maker/dsh-lan-gate](https://github.com/hchao3335-maker/dsh-lan-gate) ⭐13 — 【已停止维护，请改用 dsh-public-gate】一个DSH内网访问插件 局域网设备安全访问本机 DSH 的即插即用网关：本机审批、设备令牌、限流、手机适配，单文件零依赖。
+- [TiantianFlow/dsh-one-gateway](https://github.com/TiantianFlow/dsh-one-gateway) ⭐13 — Private DSH One Gateway — loopback, identity-first ingress for DeepSeek Harness
+- [zetaluolang-cyber/deepseek-harness-phone-remote](https://github.com/zetaluolang-cyber/deepseek-harness-phone-remote) ⭐11 — DeepSeek Harness phone remote control via Tailscale - persistent file/workspace plugin - tested on OPPO Find X8 Ultra
+- [easychen/jing-chan-os](https://github.com/easychen/jing-chan-os) ⭐11 — 🐋 小鲸同学 (JingChanOS) — DeepSeek Harness (DSH) AI 伴侣与随身虚拟手机插件 (dsh-plugin-jphone)：Q版桌宠、免提语音电话、小鲸专注、Panime动态壁纸、AI日记、去中心化创意工坊与Android远控 | AI Companion & Virtual Phone for DeepSeek Harness
+- [GooDAnDReaDY/dsh-clinebot](https://github.com/GooDAnDReaDY/dsh-clinebot) ⭐11 — Native ClineBot / ClinePass provider companion plugin for DeepSeek Harness (DSH)
+- [Mzy123l/dsh-plugin-remote-access](https://github.com/Mzy123l/dsh-plugin-remote-access) ⭐10 — 为 DeepSeek Harness 桌面版提供「限网段 + 可选数字密码」的远程访问入口
+- [wudidiandian/dsh-solo](https://github.com/wudidiandian/dsh-solo) ⭐9 — Remote DeepSeek Harness sessions, tasks and approvals from your phone.
+- [efrem-labs/niro-releases](https://github.com/efrem-labs/niro-releases) ⭐9 — NIRO 0.4 — Your coding agents on iPhone. Universal Search, Project Memory and session continuation for Hermes, DeepSeek Harness, OpenCode, Qwen Code, Kimi Code and MiMo. Mac Bridge installers and docs.
+- [AcidGr/dsh-web-mobile-fix](https://github.com/AcidGr/dsh-web-mobile-fix) ⭐9 — DeepSeek Harness (dsh) Web plugin
+- [Imzl-zl/deepseek-harness-mobile](https://github.com/Imzl-zl/deepseek-harness-mobile) ⭐9 — 把 DeepSeek Harness 装进手机：手机端 App + 电脑侧 DSH 插件 + 公网中转（端到端加密）
+- [rice-awa/dsh-lan-gateway](https://github.com/rice-awa/dsh-lan-gateway) ⭐9 — 把 DeepSeek Harness 的 Web GUI 安全地开放到局域网或公网，自带密码鉴权，支持可选的TLS。Securely expose DeepSeek Harness's Web GUI to your local network or the public internet, with built-in password authentication and TLS support.
+- [Hakunm/dsh-workspace](https://github.com/Hakunm/dsh-workspace) ⭐9 — 一个把文件工作区直接带进 DeepSeek Harness WebUI，并为手机和第三方客户端提供稳定的远程接口插件。A bilingual file workspace and secure remote API for DeepSeek Harness WebUI and mobile clients.
+- [oxmumu3/dsh-project-companion](https://github.com/oxmumu3/dsh-project-companion) ⭐8 — DeepSeek Dot：长在微信里的 DeepSeek Harness 项目助理，项目记忆、只读跟进与明确交办。Community preview, MIT.
+- [Linjiangxian0203/dsh-remote-tunnel](https://github.com/Linjiangxian0203/dsh-remote-tunnel) ⭐8 — Remote Host Tunnel Manager for dsh: remote port allocation + registry + resilient SSH tunnel
+- [zdx8637-gitdog/dshmobile](https://github.com/zdx8637-gitdog/dshmobile) ⭐8 — Remotely control DeepSeek Harness from your phone: Android App + cloud relay + PC plugin. One persistent QR code, three uses — download, pairing, and login/grant.
+- [usi112/dsh-purge-fixed](https://github.com/usi112/dsh-purge-fixed) ⭐8 — dsh-purge 1.1.78+upstream.1.1.71 — 基于上游 dsh-purge 1.1.71（作者 小杨，MIT）的修复分支，专为 DSH Go 手机版（Android + proot）适配：84 条补丁，能按 7 种状态看、能整批回滚、每条写明原因和怎么处理；另有两个 dsh-go 原生界面插件。 Fixed fork of dsh-purge 1.1.71 for DSH Go.
+- [AR-26710-1/dsh-plugin-scu-urp](https://github.com/AR-26710-1/dsh-plugin-scu-urp) ⭐8 — DeepSeek Harness 四川大学教务系统 (URP) 与微服务助手：免密自动登录、高颜值课表、手机日历同步、培养方案大纲与保研GPA测算、考试与空闲教室、一卡通流水与宿舍电费监控
+- [xingzhen199186/dsh-mini-remote](https://github.com/xingzhen199186/dsh-mini-remote) ⭐8 — 本插件适应多种使用场景，将注意力支配权交还给用户。移动端提供「单帧」、「聊天」和「完整」三种模式，用户可以选择彻底屏蔽执行噪声，也可随时展开完整轨迹；PC端提供远程窗口功能，可在多台设备上以桌面端原生UI界面操作核心设备上的deepseek harness。
+- [CJYLZS/dsh-remote-development](https://github.com/CJYLZS/dsh-remote-development) ⭐7 — Remote development for DeepSeek Harness: pick a remote workspace over SSH and let the agent work on it with the same local tools. No extra model tools, no third-party UI plugin.
+- [studyzy/dsh-web-remote-access](https://github.com/studyzy/dsh-web-remote-access) ⭐7 — 让DSH能够支持远程访问Web的插件，可指定WebToken进行认证
+- [liyuhan7/dsh-phone-mirror](https://github.com/liyuhan7/dsh-phone-mirror) ⭐6 — 把安卓设备与 iPhone 投到 DSH 右侧栏并反控：scrcpy + CoreDevice
+- [BotonJ/dsh-remote-link](https://github.com/BotonJ/dsh-remote-link) ⭐6 — Authenticated remote gateway for DeepSeek Harness: QR/HMAC pairing, cookie sessions, mDNS, fork_session tool. Zero-dep plugin.
+- [MuQY1818/ds-bot-mobile-web](https://github.com/MuQY1818/ds-bot-mobile-web) ⭐6 — A mobile-first Web interface for your self-hosted DS Bot team. Install a DSH plugin, scan to connect, and keep chatting from your phone.
+- [NOirBRight/dsh-mobile](https://github.com/NOirBRight/dsh-mobile) ⭐6 — Android client and Host pairing plugin for DeepSeek Harness
+- [JauLukNgai/dsh-on-phone](https://github.com/JauLukNgai/dsh-on-phone) ⭐6
+- [yang-yizhe/dsh-remote-cockpit](https://github.com/yang-yizhe/dsh-remote-cockpit) ⭐6 — Remote compute cockpit for DeepSeek Harness: SSH, GPU telemetry, durable jobs, prompt pipelines, tunnels.
+- [0x5446/rowel](https://github.com/0x5446/rowel) ⭐6 — Native iOS client for DeepSeek Harness (dsh). Answer your agent from your phone — the relay only ever sees ciphertext.
+- [HuanLinOTO/dsh-plugin-android-use](https://github.com/HuanLinOTO/dsh-plugin-android-use) ⭐6 — 让模型通过 adb 操作安卓手机的 DSH 插件（截图、UI 树、点击、滑动、输入文本、按键、打开应用） | DSH plugin exposing adb-based tools that let the model operate an Android phone (screenshot, UI dump, tap, swipe, input text, press keys, open apps).
+- [OrderG-X/dsh-mobile](https://github.com/OrderG-X/dsh-mobile) ⭐6 — 扫二维码在手机浏览器远程操控电脑上的 DSH 任务（内置 Cloudflare 隧道，随时审批和追问）· Use DeepSeek Harness from your phone: scan a QR code to watch, reply and approve tasks anywhere.
+- [yuguanghang516/dsh-peer-sync](https://github.com/yuguanghang516/dsh-peer-sync) ⭐6 — DSH 局域网同步插件：Windows 与安卓接着聊，原标题、共享文件与插件随 Wi-Fi 同步。LAN sync for DeepSeek Harness and DSH Go.
+- [LingFengZZZ/dsh-shared-workspaces](https://github.com/LingFengZZZ/dsh-shared-workspaces) ⭐5 — Windows 双端共享工作区插件（由 AI 创作）：跨网共用 DeepSeek Harness 的项目文件与对话，支持 Tailscale / Astral / MCTier 组网
+- [tiphareth0/dsh-hardssh](https://github.com/tiphareth0/dsh-hardssh) ⭐5 — Run your work with existing DSH plugins on remote servers, across any number of machines
+- [lunaship/dsh-cetus](https://github.com/lunaship/dsh-cetus) ⭐5 — Android companion for DeepSeek Harness: trusted-LAN pairing, mobile sessions, SSE approvals, experimental tunnels, and DeepLinks Relay (private testing).
+- [ai-eks/dsh-auth-tunnel](https://github.com/ai-eks/dsh-auth-tunnel) ⭐5 — Password-gated Cloudflare Tunnel access for the DeepSeek Harness Web GUI, with quick and named tunnel modes.
+- [lanlan0811/dsh-lan-canvas](https://github.com/lanlan0811/dsh-lan-canvas) ⭐5 — dsh插件-画布设计。一键出html原型设计，选中元素即可批注返修，可直接落地到项目中。支持移动端、PC端和网页端预览。可自定义设计系统，设计出你的专属风格。
+- [SCSpotato/dsh-remote](https://github.com/SCSpotato/dsh-remote) ⭐5 — Native Android client to remotely control DeepSeek Harness (DSH) from your phone
+- [clarknu/dsh-gateway](https://github.com/clarknu/dsh-gateway) ⭐5 — Self-contained HTTPS remote-access gateway for the DeepSeek Harness web surface — the Caddy layer as a dsh plugin.
+- [chen731215-dev/dsh-muv-table](https://github.com/chen731215-dev/dsh-muv-table) ⭐5 — MUV Variable Table Editor - tavern companion plugin for DeepSeek Harness: structured table editing for UpdateVariable blocks, PolyForm-Noncommercial-Copyleft-1.0.0
+- [Cyberbolt/dsh-iphone-mirroring](https://github.com/Cyberbolt/dsh-iphone-mirroring) ⭐5 — Let DeepSeek Harness drive your iPhone. | 让 DeepSeek Harness 操作你的 iPhone。
+- [zp-home/dsh-weixin-clawbot](https://github.com/zp-home/dsh-weixin-clawbot) ⭐4 — Phone-to-DSH control through Tencent's official Weixin ClawBot/iLink channel | 基于腾讯官方微信 ClawBot/iLink 的 DSH 手机远程控制插件
+- [copylee711/dsh-remote-control](https://github.com/copylee711/dsh-remote-control) ⭐4 — DeepSeek Harness 远程控制插件：手机扫码、电脑确认后，用手机浏览器继续会话、审批和管理设置。
+- [x2802490130-prog/dsh-writing-remote](https://github.com/x2802490130-prog/dsh-writing-remote) ⭐4 — Typert remote for dsh-tool-writing: exposes project, library and search data to the client writing panel.
+- [BB-84C/deepseek-harness-mobile-solution](https://github.com/BB-84C/deepseek-harness-mobile-solution) ⭐4 — dsh plugins: control a local DeepSeek Harness from your phone — tailscale point-to-point or your own VPS relay. One entry point: dsh --profile mobile
+- [kriskwok/dsh-ios-app](https://github.com/kriskwok/dsh-ios-app) ⭐4 — 一款可以远程控制DSH和Hermes等AI助手的APP，仅支持iOS。
+- [MoonlitDropOfBlood/dsh-remote-control](https://github.com/MoonlitDropOfBlood/dsh-remote-control) ⭐4 — 远程控制dsh
+- [april-jk/dsh-mobile-suite](https://github.com/april-jk/dsh-mobile-suite) ⭐4 — Remote DeepSeek Harness from a paired mobile device through an outbound-only Relay
+- [Z-6354/dsh-mobile-hanui](https://github.com/Z-6354/dsh-mobile-hanui) ⭐4 — 基于deepseek-harness（dsh）的手机网页优化插件，修复了部分网页与手机端不适配的问题；
+- [tiphareth0/dsh-sshworkspaces](https://github.com/tiphareth0/dsh-sshworkspaces) ⭐4 — Workspace-level SSH remote development plugin for DeepSeek Harness: transparent seam-routed fs, git & terminal across multiple hosts and workspaces, with a built-in 4-column IDE and SSH ops toolkit. 提供工作区级 SSH 远程开发的Deepseek Harness插件：文件/Git/终端按工作区透明路由，支持多服务器多工作区并行开发，内置四列 IDE 与 SSH 运维工具。
+- [kjx-talesofai/dsh-plugin-tailscale-remote](https://github.com/kjx-talesofai/dsh-plugin-tailscale-remote) ⭐4 — Open your DeepSeek Harness desktop Web UI from your phone over your own Tailscale tailnet — one switch, no port forwarding, no public exposure.
+- [stjq12/dsh-remote-control](https://github.com/stjq12/dsh-remote-control) ⭐4 — 在原生界面中，使用另一台电脑的DeepSeek Harness实例，控件和功能保留完整。
+- [good-boy4069/dsh-mobile-remote](https://github.com/good-boy4069/dsh-mobile-remote) ⭐3 — DeepSeek Harness WeChat remote-control plugin: drive your dsh agent from WeChat — two-way file transfer, proactive notifications, multi-session switching (iLink)
+- [mazov2love/dsh-remote-control](https://github.com/mazov2love/dsh-remote-control) ⭐3 — 为 Agent 提供直接操控本机完整 DSH 实例的能力：目标 DSH 无需安装任何插件或额外组件，零侵入，开箱即用、无需手动配置，并提供接近用户的操作语义、增量读取、引用保存以及远端会话与工作区搜索等功能。
+- [Jensen-Yao/deepseek-harness-android-app](https://github.com/Jensen-Yao/deepseek-harness-android-app) ⭐3 — DeepSeek Harness 安卓通用控制端：Termux 引导、一键部署、内置浏览器与存储管理（dsh-plugin 生态）
+- [zylzyqzz/dsbot](https://github.com/zylzyqzz/dsbot) ⭐3 — Complete mobile PWA for DeepSeek Harness (DSH): secure remote access gateway + install-to-homescreen + offline + touch gestures + agent-done push. deepseek-harness-plugin
+- [NevermindZZT/dsh-manager-plugin](https://github.com/NevermindZZT/dsh-manager-plugin) ⭐3 — dsh manger 远程工具对应使用的 dsh 插件，直接完成 dsh 远程访问
+- [imroc/dsh-project-prompt](https://github.com/imroc/dsh-project-prompt) ⭐3 — Private, per-project prompt rules for DeepSeek Harness — matched by git remote/repo/path, worktree-aware, never committed to the repo
+- [xbzbing/dsh-hub-desktop](https://github.com/xbzbing/dsh-hub-desktop) ⭐3 — DSH multi-instance manager — unified control of local, SSH-tunnel and remote HTTP dsh instances, with dsh-auth-gateway login (password + TOTP) | DSH 多实例管理工具 — 本地 / SSH 隧道 / 远程 HTTP 三种 dsh 实例统一管理，对接 dsh-auth-gateway 认证（密码 + TOTP）
+- [MyPanda-Hash/CHENGXIAO](https://github.com/MyPanda-Hash/CHENGXIAO) ⭐3 — Remote control between DeepSeek Harness machines: pair with a one-time code, run tasks and transfer files on the other machine - LAN direct or cross-network via an end-to-end-encrypted relay (official zero-config default). Files stay on each machine.
+- [SAXEM1997/dsh-cherry-bridge](https://github.com/SAXEM1997/dsh-cherry-bridge) ⭐3 — DeepSeek Harness plugin bridging to Cherry Studio desktops over the LAN: QR pairing, 15 cherry_* tools, a settings page for devices and tool scope, and an experimental subagent that delegates the way DSH's own subagent does (Claude Code / Codex style) with the child on a Cherry Studio agent
+- [dingminhua/dsh-service-portal](https://github.com/dingminhua/dsh-service-portal) ⭐3 — Expose any local service on a random cloudflared domain with one password — QR code for LAN, QR + password for public, per-node routing managed in the DSH settings panel.
+- [nishuoyang/dsh-workbench-ecs](https://github.com/nishuoyang/dsh-workbench-ecs) ⭐3 — 阿里云工作台 CLI 插件 — 让 DeepSeek Harness 的代理可以直接控制远程 ECS 实例。
+- [Jessicaisleep/dsh-mihome](https://github.com/Jessicaisleep/dsh-mihome) ⭐3 — DeepSeek Harness 全屋智能工作台：局域网/BLE 发现、米家云端、Home Assistant 实体与已支持的本地协议，按设备实际能力提供中文控件，支持私有连接与自定义场景。 · DSH smart-home workbench: LAN/BLE discovery, Mi Home cloud, Home Assistant entities and supported local protocols, with capability-based Chinese controls, private connections and scenes.
+- [ki11a-Conton/dsh-remote-control](https://github.com/ki11a-Conton/dsh-remote-control) ⭐3 — Self-hosted phone remote control for DSH Desktop: Rust HTTP/WS reverse proxy, QR/one-time-link pairing, optional SSH tunnel supervisor.
+- [wooyang2018/dsh-waypoint](https://github.com/wooyang2018/dsh-waypoint) ⭐3 — SSH remote development that behaves like a local session: install the remote DSH runtime over SSH, mirror remote workspaces and Sessions into the sidebar and Conversation UI, and use remote terminals, files and dev servers over one tunnel.
+- [mianyoubiaoqing/MistyMoon-DSH](https://github.com/mianyoubiaoqing/MistyMoon-DSH) ⭐3 — Local-first long-term companion plugin suite for DeepSeek Harness
+- [534119219/chicheng-gate](https://github.com/534119219/chicheng-gate) ⭐3 — DSH Web 插件：局域网/远程访问控制、frpc 内网穿透、面板密码门禁与手机端 UI 适配。
+- [xchannel1987/dsh-mobile-xc](https://github.com/xchannel1987/dsh-mobile-xc) ⭐3 — DSH Web mobile UI adaptation plugin with overlay drawer, safe-area support, and canary version detection
+- [Ckarefulon/dsh-tailscale-remote](https://github.com/Ckarefulon/dsh-tailscale-remote) ⭐3 — DSH plugin: expose the DeepSeek Harness Web GUI on your tailnet so a phone anywhere can connect, and tear the route down on exit.
+- [yuxiaole-bili/dsh-apk-vm](https://github.com/yuxiaole-bili/dsh-apk-vm) ⭐3 — Preview and debug Android APKs inside DeepSeek Harness: a local rooted AOSP VM with up to 60 fps H.264/WebCodecs streaming, drag-and-drop install, UIAutomator automation, and isolated VMs per Agent.
+- [msz-legend/dsh-mobile-agent](https://github.com/msz-legend/dsh-mobile-agent) ⭐3 — Use your phone as a secure remote for DSH Desktop — bind with a password, reuse the same web UI, streaming replies & tool approvals on mobile. 手机浏览器安全接入 DSH Desktop：密码绑定、复用现有 Web UI、流式回显、工具审批。MIT
+- [cjb1234567/dsh-desktop-remote](https://github.com/cjb1234567/dsh-desktop-remote) ⭐3 — DSH Desktop Remote — enter a remote computer's native DeepSeek Harness UI and working environment over a trusted encrypted LAN connection.
+- [FxRayHughes/dsh-coding-companion](https://github.com/FxRayHughes/dsh-coding-companion) ⭐3 — 编程陪伴 · deepseek-harness Node-host 插件：AI 工作时弹独立窗口播放，等待时挂起进程冻结播放，多站点持久化，仅 Windows
+- [hytime/dsh-companion](https://github.com/hytime/dsh-companion) ⭐3 — DSH Companion 三件套(插件/技能/CLI)发布仓库 - hy-companion 陪伴系统
+- [nonmean/dsh-lan-access](https://github.com/nonmean/dsh-lan-access) ⭐3 — DeepSeek Harness web plugin that adds a LAN access
+- [whiteguo233/dsh-cc-connect](https://github.com/whiteguo233/dsh-cc-connect) ⭐3 — 通过cc connect远程使用dsh
+- [oxmumu3/dot-dsh-connector](https://github.com/oxmumu3/dot-dsh-connector) ⭐3 — Dot → DeepSeek Harness 原生插件：读取项目、派发任务、跟进结果。牛村木木山。
+- [zgdllt/study-companion](https://github.com/zgdllt/study-companion) ⭐3 — Study Companion (伴学): a DeepSeek Harness plugin for learning plans, exams, spaced review, and lecture notes.
+- [Fishexploi/dsh-mesh](https://github.com/Fishexploi/dsh-mesh) ⭐3 — 让局域网里的多台 DSH 互联：上级派任务、子级执行、结果回传、审批转发。
+- [ShinLee666/dsh-ggs-reverse-master](https://github.com/ShinLee666/dsh-ggs-reverse-master) ⭐3 — DeepSeek Harness bundle: AI-authored reverse-engineering practice arena (CTF/crack/malware/pwn/APK).
+- [Carrylin104/dsh-auto-reasoning-go](https://github.com/Carrylin104/dsh-auto-reasoning-go) ⭐2 — Native Android dsh-Go auto reasoning plugin with model templates and upstream level sync
+- [133563825as-ai/dsh-localdream](https://github.com/133563825as-ai/dsh-localdream) ⭐2 — DeepSeek Harness 插件：将手机端 Local Dream 的本地 NPU 生图接入对话，含文生图、图生图、四倍放大与分块重绘。
+- [xling001/dsh-reading-companion](https://github.com/xling001/dsh-reading-companion) ⭐2 — DSH 的本地 TXT 书架 + 不剧透 AI 陪读：按你的进度滚动阅读，AI 只看得见你读过的部分，并把摘抄与感想整理成一份你自己可编辑的结构化背景笔记。
+- [Seren-715/dsh-remote-groups](https://github.com/Seren-715/dsh-remote-groups) ⭐2 — Android remote access and multi-agent group chats for DSH, based on ds-harness-remote and DeepSeek-Bot
+- [huajikano/dsh-PEC](https://github.com/huajikano/dsh-PEC) ⭐2 — Phone gateway for DeepSeek Harness: drive a running DSH session from an Android phone over Wi-Fi or Tailscale.
+- [leetp2001-cmd/dsh-android-apk](https://github.com/leetp2001-cmd/dsh-android-apk) ⭐2 — 在手机上接管电脑里的 dsh 会话：会话列表、流式聊天、命令审批、推送通知。需要电脑上的 dsh 正在运行 —— 它不是独立的手机端 AI，是现有工作流的延长线。
+- [T1gerD/open-whale](https://github.com/T1gerD/open-whale) ⭐2 — 手机上的个人助理，远程使用电脑上的 DeepSeek Harness —— DSH 插件 + Expo 手机应用，扫码绑定、口语化回复、文件收发、远程开关机
+- [afeack/dsh-mobile-harness](https://github.com/afeack/dsh-mobile-harness) ⭐2 — 一个为Deepseek Harness设计的远程控制插件–拥有四种通道可选(Tailscale / SakuraFrp / Cloudflare / LAN)，您只需要使用您的浏览器，扫一个码，就能够实现随时随地监控/使用DSH!您也可以选择下载我们的APK获得更好的使用体验!
+- [chen-12-03/dsh-tailnet-mobile](https://github.com/chen-12-03/dsh-tailnet-mobile) ⭐2 — Tailnet-based remote control plugin for DeepSeek Harness. Manage and interact with DSH instances securely over Tailscale networks.
+- [feiyang-dev/dsh-mobile-remote](https://github.com/feiyang-dev/dsh-mobile-remote) ⭐2 — DeepSeek Harness 移动端远程控制插件（Mobile Remote Control Plugin）：设置页内置扫码连接二维码、一键开启远程控制与在线设备数统计，并提供手机端界面优化，实现局域网内手机远程操控电脑端 DeepSeek Harness。
+- [ravenli059/dsh-android-agent](https://github.com/ravenli059/dsh-android-agent) ⭐2 — 支持从dshweb连接到android手机，进行各种操作
+- [YiYan129600/dsh-mobile-access](https://github.com/YiYan129600/dsh-mobile-access) ⭐2 — DeepSeek Harness plugin: one-page mobile access setup — Tailscale/LAN detection, scan-to-open QR (offline), insecure-origin polyfill
+- [zingzheng/dsh-gb](https://github.com/zingzheng/dsh-gb) ⭐2 — 把手机变成 DSH 的语音遥控外设
+- [agent-mobile/dsh-mobile](https://github.com/agent-mobile/dsh-mobile) ⭐2 — Flutter mobile app + Dart wire-protocol SDK for the DeepSeek Harness (dsh)
+- [catcatchcatast/dsh-remote-hosts](https://github.com/catcatchcatast/dsh-remote-hosts) ⭐2 — DeepSeek Harness (DSH) remote hosts / remote plugin / multi-host Web & Desktop. DSH 远程插件、多主机远程开发。0.1.5-rc.2 Preview; not stable 0.1.5. Contact: catcatchcatast@gmail.com
+- [wg5759/dsh-pager](https://github.com/wg5759/dsh-pager) ⭐2 — DeepSeek Harness 的手机寻呼机：33 KB 安卓 App + DSH 插件。后台提醒、通知栏直接审批、服务端折叠省流量。A pager for DeepSeek Harness (unofficial).
+- [xiaohanqing/dsh-relay](https://github.com/xiaohanqing/dsh-relay) ⭐2 — 手机随时访问你自己的 DSH —— 流量走你自己的服务端，不依赖任何第三方云。
+- [Zoragyx/dsh-phone-pair](https://github.com/Zoragyx/dsh-phone-pair) ⭐2 — 手机上的 DSH 客户端（通用配对版）：密码锁屏 + 内置前端 + 与自己的电脑配对；附可选配套插件
+- [ds-hu/dsh-pocket-oauth](https://github.com/ds-hu/dsh-pocket-oauth) ⭐2 — 把 DeepSeek Harness 装进你的口袋：插件只开 3081 一个端口，用 Gitee OAuth 登录，隧道由你自己建（固定域名），手机即可远程实时同屏访问电脑上的 DSH。｜DSH Pocket: Gitee OAuth sign-in on a single port, bring your own tunnel.
+- [qiaohelenjoe/dsh-app](https://github.com/qiaohelenjoe/dsh-app) ⭐2 — DeepSeek Harness 移动端插件、移动端
+- [chen114514st/dsh-go-adb-link](https://github.com/chen114514st/dsh-go-adb-link) ⭐2 — DSH Go 原生插件（二改版）：自动找到手机上的 ADB TCP 端口并保持连接
+- [GamePlayer-1001/DSH-Mobile-Agent-Remote](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) ⭐2 — DSH Mobile-Agent Remote: phone console for DeepSeek Harness — send tasks, watch progress, get notifications and approve actions from your phone. Independent; not affiliated with or endorsed by DeepSeek.
+- [JMINN0/android-adb-direct](https://github.com/JMINN0/android-adb-direct) ⭐2 — 让 AI 在手机内部拿到真 adb shell（uid 2000，无 root、不踢掉 Shizuku、关 Wi-Fi 也能用）。DSH Go 插件，adb 客户端和 adbd 都在同一台手机上走回环。
+- [daha1216/dsh-pocket](https://github.com/daha1216/dsh-pocket) ⭐2 — 把 DeepSeek Harness 装进口袋：一步扫码免密配对、跨重启持久登录、单设备实时吊销、Cloudflare 命名隧道自愈与宿主 UI 移动端深度适配
+- [memories-coder/DSH-plugin-android-apk](https://github.com/memories-coder/DSH-plugin-android-apk) ⭐2 — 用DSH帮你构建apk(Use dsh to help you build an APK)
+- [kolawong/dsh-plugin-auth-webserver](https://github.com/kolawong/dsh-plugin-auth-webserver) ⭐2 — DeepSeek Harness plugin providing HTTP Basic Authentication, remote IP access, and Web Cryptography UUID polyfill for self-hosted server deployments.
+- [donoteatme/dsh-local-link](https://github.com/donoteatme/dsh-local-link) ⭐2 — Lightweight DeepSeek Harness plugin for paired LAN access: scan a QR code and continue the current DSH Web session from any phone, tablet, or computer.
+- [JochenYang/dsh-remote](https://github.com/JochenYang/dsh-remote) ⭐2 — Operate DeepSeek Harness from your phone: self-hosted relay + desktop plugin tunnel with a mobile-adapted web UI. MIT
+- [LamplitIsles/dsh-companion](https://github.com/LamplitIsles/dsh-companion) ⭐2 — dsh-companion turns DeepSeek Harness into a focused AI companion experience, with persistent relationship state and continuity across sessions
+- [m-rui001/dsh-mate-companion](https://github.com/m-rui001/dsh-mate-companion) ⭐2 — Persisto Mate companion as a DeepSeek Harness (dsh) bundle
+- [monsterjakey/dsh-mobile-remote](https://github.com/monsterjakey/dsh-mobile-remote) ⭐2 — Mobile skin, pairing helper and tailscale serve reconciliation for the official DeepSeek Harness Web UI
+- [ds-hu/dsh-tailcat-remote](https://github.com/ds-hu/dsh-tailcat-remote) ⭐2 — 无需登录账号、极其方便的 DSH 远程控制插件
+- [lsjspl/dsh-reel](https://github.com/lsjspl/dsh-reel) ⭐2 — 基于 dsh 内置 Web 服务管理、浏览与播放本地媒体库，完美适配 PC 与移动端，支持滑动刷视频、即时拖拽秒播与实时转码。
+- [Red0tsnow/dsh-companion](https://github.com/Red0tsnow/dsh-companion) ⭐2 — 给她一个世界：让 DSH 里的角色住进 Minecraft，有自己的身体、日记和一天。
+- [Blank-not-black/dsh-remote-plugin](https://github.com/Blank-not-black/dsh-remote-plugin) ⭐2 — DSH Remote 插件独立包：DSH 原生侧边栏入口 + 右侧抽屉管理页；内置网关随 DSH 自动启停
+- [MrMu666/dsh-app](https://github.com/MrMu666/dsh-app) ⭐2 — 用于连接deepseek harness的移动端app
+- [MeetoHub/dsh-fnos](https://github.com/MeetoHub/dsh-fnos) ⭐1 — 飞牛 fnOS 的 DSH 插件：远程授权登录、文件/文件夹 @引用选择器、目录树后台缓存
+- [ebhrz/dsh-relay](https://github.com/ebhrz/dsh-relay) ⭐1 — Phone-first remote control for a local DeepSeek Harness, through your own zero-knowledge relay.
+- [NEVSTOP-LAB/dsh-bridge-tunnel-hub](https://github.com/NEVSTOP-LAB/dsh-bridge-tunnel-hub) ⭐1 — dsh-bridge 公网隧道地址登记：把每台机器的隧道地址汇总到一个 Gist，随时查得到
+- [jackControls/dsh-telegram-control](https://github.com/jackControls/dsh-telegram-control) ⭐1 — Telegram remote control for DeepSeek Harness (dsh): conversations with titles + workspace, on-demand resume of paused sessions, turn-tracked replies, inline-button approvals, reasoning summaries, bot command menu
+- [zzj8442-blip/dsh-mobile-remote](https://github.com/zzj8442-blip/dsh-mobile-remote) ⭐1 — 📡 手机远程遥控 DeepSeek Harness：实时进度 / 审批 / 对话（PWA + PIN 配对 + Tailscale 外网支持）
+- [picsky/dsh-pocket-console](https://github.com/picsky/dsh-pocket-console) ⭐1 — 不把整台机器交出去，只送出挡路的决定和下一步：DeepSeek Harness 的审批、ask_user_question 提问与结果回复，以飞书卡片发到手机——桌面优先、只出站；执行过程实时可见，下一段任务一键即开。
+- [zyfgood/dsh-a2a](https://github.com/zyfgood/dsh-a2a) ⭐1 — DeepSeek Harness A2A (Agent2Agent) plugin: expose DSH agents as standard A2A servers (agent card, message/send, message/stream SSE, tasks) + a2a_* tools to call remote A2A agents
+- [GuoMonth/dsh-linko](https://github.com/GuoMonth/dsh-linko) ⭐1 — Open-source, local-first envelope messaging for DeepSeek Harness: a TypeScript node, human-first inbox, explainable collaborator discovery, and bounded LAN recovery.
+- [Hongjun1-RGB/dsh-phone-access](https://github.com/Hongjun1-RGB/dsh-phone-access) ⭐1 — DSH 插件：在界面里拨一个开关，用手机浏览器继续当前会话（内嵌反向代理 + Cloudflare 隧道 + 微信推送）
+- [Xiamen-Menggenda-Technology-Co-Ltd/DSH-Go-workspace](https://github.com/Xiamen-Menggenda-Technology-Co-Ltd/DSH-Go-workspace) ⭐1 — DSHarness Go 互联插件，仅适配 DSHarness Go Android App。连接电脑工作区、会话、消息和任务。开源开发预览版。
+- [OtakuP417/dsh-reading-companion](https://github.com/OtakuP417/dsh-reading-companion) ⭐1 — 伴读 — DSH 阅读伴侣插件：CFI 进度门、苏格拉底式讨论、免模型的复习卡片
+- [YinniCoding/momolulu](https://github.com/YinniCoding/momolulu) ⭐1 — momolulu — a gentle DSH companion: focus timer, scenic photos, wellbeing reminders, weather and a cross-session radar | DSH 编程陪伴插件
+- [Calliope-Nicles/technical-english-companion](https://github.com/Calliope-Nicles/technical-english-companion) ⭐1 — Technical English Companion · 专业英语术语伴学。帮助开发者在 Codex 和 DeepSeek Harness 的中文对话中学习专业英语。
+- [winlin926/dsh-roam](https://github.com/winlin926/dsh-roam) ⭐1 — 已停止维护；请迁移到 winlin926/dsh-remote-connect，用手机浏览器继续 DeepSeek Harness 会话。
+- [jensentsts/dsh-remote-plugin](https://github.com/jensentsts/dsh-remote-plugin) ⭐1 — Remote workspaces, sessions and tools for DeepSeek Harness.
+- [zztand/dsh-lan-bridge](https://github.com/zztand/dsh-lan-bridge) ⭐1 — Dispatch tasks and files to DSH running on another machine in your LAN: the remote side runs the agent turn, and the answer plus output files come back to the conversation that started it.
+- [pic-dz/dsh-lan-broadcast](https://github.com/pic-dz/dsh-lan-broadcast) ⭐1 — 把只监听回环的 DSH（DeepSeek Harness）网页端广播到局域网：多台设备共用同一份工作区与会话，并在其他设备（如手机）上直接查看状态、下命令。
+- [lhf6623/dsh-lan-chat](https://github.com/lhf6623/dsh-lan-chat) ⭐1 — 局域网聊天
+- [niushuanan/dsh-whale-girl](https://github.com/niushuanan/dsh-whale-girl) ⭐1 — Add a native cross-page companion whose presence, shortcuts, and feedback follow the current DSH session state.
+- [floatinghotpot/dsh-whale-link](https://github.com/floatinghotpot/dsh-whale-link) ⭐1 — DSH plugin that joins your machine to WhaleLink: reach your agent from any phone or browser with voice input and spoken replies, over an encrypted outbound tunnel with no public IP. WhaleLink 插件：用语音从手机或任意浏览器遥控 DSH 智能体，回复直接朗读；出站加密隧道，无需公网 IP。
+- [Excapesx/dsh-plugins](https://github.com/Excapesx/dsh-plugins) ⭐1 — Local plugins for DeepSeek Harness: balance and reasoning-effort controls plus one-click LAN mobile access.
+- [nanami-0713/dsh-remote-public](https://github.com/nanami-0713/dsh-remote-public) ⭐1 — DSH-Remote 公开脱敏镜像：基于 DeepSeek Harness 的手机远程控制客户端
+- [zoomc/dshpilot](https://github.com/zoomc/dshpilot) ⭐1 — Bilingual Tauri desktop workstation and self-hosted remote control plane for DeepSeek Harness
+- [april-jk/dsh-mobile-plugin](https://github.com/april-jk/dsh-mobile-plugin) ⭐1 — Unofficial DSH plugin for paired mobile access to a local DeepSeek Harness
+- [s17179XTY/dsh-mobile](https://github.com/s17179XTY/dsh-mobile) ⭐1 — dsh-mobile — 用於 DeepSeek Harness 的手机連接
+- [lninghaha/dsh-coding-remote-kit](https://github.com/lninghaha/dsh-coding-remote-kit) ⭐1 — DeepSeek Harness mobile pairing remote: E2EE companion over dual-plane allowlisted RPC
+- [iTrimut/dsh-Webroad](https://github.com/iTrimut/dsh-Webroad) ⭐1 — DeepSeek Harness 手机访问一体化插件：设置页内嵌「📱 手机访问」，扫码即用（局域网+公网+固定域名），8 位 PIN 认证、零配置信任围栏；含 Tailscale Funnel 手动教程。
+- [sunkeycn/dsh-desktop](https://github.com/sunkeycn/dsh-desktop) ⭐1 — Native macOS desktop wrapper for DeepSeek Harness with plugin management and FRP remote access
+- [hw-cola/dsh-remote-control](https://github.com/hw-cola/dsh-remote-control) ⭐1 — DSH插件，手机远程控制
+- [anonRTtty/DSH-mobile-remote-mode-plugin](https://github.com/anonRTtty/DSH-mobile-remote-mode-plugin) ⭐1 — DSH (DeepSeek Harness) mobile remote mode plugin - LAN discovery, QR pairing, Level-1 observer and Level-2 remote prompt from Android/iOS phones and any browser. Multi-platform, early development (Dev0.1).
+- [omdsh-dev/dsh-accessibility](https://github.com/omdsh-dev/dsh-accessibility) ⭐1 — DSH accessibility companion, core remediation, test tooling, assistive-technology evidence, and accessible authoring.
+- [NOirBRight/dsh-plugins](https://github.com/NOirBRight/dsh-plugins) ⭐1 — Independent catalog of DSH plugins and mobile companion published by NOirBRight
+- [hakimedes/dsh-easyremote](https://github.com/hakimedes/dsh-easyremote) ⭐1 — Local-first Android remote workspace with one-command Cloudflare Tunnel setup
+- [Mandarin715/dsh-mobile-access-plugin](https://github.com/Mandarin715/dsh-mobile-access-plugin) ⭐1 — DSH 手机远程通道插件：一键生成并部署 frp 隧道 + Basic Auth 反代 + 开机自启（通用，不锁 DSH 发行版）
+- [januory/dsh-remote-workspaces](https://github.com/januory/dsh-remote-workspaces) ⭐1
+- [agent-mobile/dsh-mobile-gateway](https://github.com/agent-mobile/dsh-mobile-gateway) ⭐1 — LAN access plugin for the DeepSeek Harness (dsh) web host: token-gated /m/api for the companion mobile app
+- [xiazhi88/dshgo](https://github.com/xiazhi88/dshgo) ⭐1 — DSH Go —— 在手机/平板上用 DeepSeek Harness。Android App + 让电脑可达的 DSH 插件。
+- [luxus0946/dsh-uuyc](https://github.com/luxus0946/dsh-uuyc) ⭐1 — UU Remote (uuyc-cli) Windows remote-control plugin for DeepSeek Harness - device management & remote terminal execution. Everything is a Plugin.
+- [Colin900726/dsh-lan-web-access](https://github.com/Colin900726/dsh-lan-web-access) ⭐1 — DeepSeek Harness（dsh）的局域网 Web 访问插件 —— 在局域网或异地组网（如 Tailscale）环境里，让多台设备用浏览器同时访问同一台 dsh 主机
+- [yuxiaole-bili/dsh-mobile-proxy-agent](https://github.com/yuxiaole-bili/dsh-mobile-proxy-agent) ⭐1 — 让 DeepSeek Harness 在手机上可用：反向代理 + 热补丁通道 + DSH 插件。零 DSH 改动、免重装 APK，改文件刷新即生效。界面中英双语。
+- [Autumn984/dsh-remote](https://github.com/Autumn984/dsh-remote) ⭐1 — DeepSeek Harness 手机远程控制插件：扫码即用，局域网 / IPv6 / Cloudflare 隧道三通道，令牌鉴权
+- [andarmworld/dsp-rdp](https://github.com/andarmworld/dsp-rdp) ⭐1 — Multi-machine remote desktop plugin for DeepSeek Harness Web, powered by Apache Guacamole.
+- [renger185/dsh-phone-remote](https://github.com/renger185/dsh-phone-remote) ⭐1 — 手机远程操控 DSH：手机浏览器原生页面 + 限时门 + 企微机器人长连接
+- [slicenferqin/dsh-remote-control](https://github.com/slicenferqin/dsh-remote-control) ⭐1 — Browser-only remote access for DeepSeek Harness: HTTPS tunnels, QR pairing, multi-device control, and rotating credentials.
+- [abbaababa/dsh-mobile-access](https://github.com/abbaababa/dsh-mobile-access) ⭐1 — 让 iPhone/iPad 用 Safari 安全访问 Mac 或 Windows 10/11 上的 DeepSeek Harness Web；无需安装 App，不影响电脑原有使用。
+- [1583477320/remote-dsh](https://github.com/1583477320/remote-dsh) ⭐1 — DeepSeek Harness plugin: run a remote DSH inside the desktop app window (SSH bootstrap, auto-install, loopback gateway, embedded panel)
+- [MentholTea/dsh-sakurafrp](https://github.com/MentholTea/dsh-sakurafrp) ⭐1 — 在 dsh 设置页与侧边栏管理 SakuraFrp 内网穿透：托管 frpc、一键对齐端口、流量与剩余百分比、公网密码门。
+- [0231071/dsh-mobile-remote](https://github.com/0231071/dsh-mobile-remote) ⭐1 — 🐳 手机扫码远程控制 DSH 桌面客户端：局域网 / 公网隧道双模，二维码一键连接（浏览器或微信）。DSH 仍旧只听 127.0.0.1，不改绑定地址，鉴权交给 DSH 自己。
+- [westanke/dsh-companion](https://github.com/westanke/dsh-companion) ⭐1 — DSH 的 Android 伴侣端（fork 自 Hakunm/dsh-android-app）：连接你自己的 DSH 服务端。镜像自 Gitee，主站见 gitee.com/westanke/dsh-companion。
+- [xiangshu2026/dsh-float](https://github.com/xiangshu2026/dsh-float) ⭐1 — Android 悬浮窗：把 DeepSeek Harness 的手机页面置顶显示，边打字边看 AI 回复。零第三方依赖，APK 约 33 KB。
+- [HYF00246/dsh-lan-gate](https://github.com/HYF00246/dsh-lan-gate) ⭐1 — 手机连电脑移动热点，浏览器打开 http://192.168.137.1:18080 直接操控 DeepSeek Harness（DSH），界面右下角带开关
+- [edgy7493/dsh-go-adb-link](https://github.com/edgy7493/dsh-go-adb-link) ⭐1 — DSH Go 原生插件：自动找到手机上的 ADB TCP 端口并保持连接 · Native dsh-go plugin: finds the phone's ADB TCP port and keeps adb connected
+- [REALOIYO/dsh-web-gate](https://github.com/REALOIYO/dsh-web-gate) ⭐1 — 给 DeepSeek Harness 加一层带密码的局域网网关：手机连同一个 WiFi，浏览器打开就能用电脑上的 DSH
+- [nullutz/dsh-plugin-appstudio](https://github.com/nullutz/dsh-plugin-appstudio) ⭐1 — Visual Android app workspace for DeepSeek Harness
+- [newbieQQ/workspace-groups-remote](https://github.com/newbieQQ/workspace-groups-remote) ⭐1 — Workspace Groups + Remote-SSH 合并插件：DSH Web 客户端的分组工作区侧栏，内置远程 SSH 设置页。
+- [tianacloud/dsh-remote](https://github.com/tianacloud/dsh-remote) ⭐1 — 使用 Tiana 能力为 DeepSeek Harness 提供零公网 IP 远程访问与身份登录穿透插件。
+- [Junfei-Z/dsh-phone-remote](https://github.com/Junfei-Z/dsh-phone-remote) ⭐1 — 让 DeepSeek Harness 在手机上用：密码网关 + Cloudflare 隧道 + 自启动，免 App 免 VPN | Use DeepSeek Harness from any phone: password gate + Cloudflare tunnel + auto-start — no app, no VPN
+- [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) ⭐1 — 将dsh能力从核心PC设备延伸到移动端、其他电脑等多场景，并匹配远程操控、跨机协作等功能。
+- [xiaobaozi01/dsh-remote-workspace](https://github.com/xiaobaozi01/dsh-remote-workspace) ⭐1
+- [MuonStar/dsh-link](https://github.com/MuonStar/dsh-link) ⭐1 — 自建中继 + Web 远控：在外面用手机连自己电脑上的 DSH（个人自用，AI 编写）
+- [tonyli7762/dsh-remote-keymap](https://github.com/tonyli7762/dsh-remote-keymap) ⭐1 — 谷歌遥控器智能体语音输入 ｜ 用谷歌遥控器在 DeepSeek Harness 里说话、发送、翻消息 ｜ 三区方向键导航 ｜ Google remote voice input for AI agents inside DeepSeek Harness
+- [SofyNelly/dsh-screen-read-confirm](https://github.com/SofyNelly/dsh-screen-read-confirm) ⭐1 — DSH 读屏门禁：读屏前弹授权确认卡，窗口内放行纯读屏与普通操作，打开应用与删除类操作每次确认（DSH Go 手机操控）
+- [westanke/dsh-remote-bridge](https://github.com/westanke/dsh-remote-bridge) ⭐1 — 把 DSH 内核的私有 remote 协议翻译成版本化 REST：让手机等受信任客户端在离开电脑后仍能使用聊天、文件与设备能力；桌面端在你的 DSH 设置里提供「手机设置」（根目录 / 远程访问 / 设备 / 回收站 / 审计 / App 下载）。A versioned REST bridge for DeepSeek Harness — remote access for trusted clients, plus a Phone-settings panel inside the DSH WebUI.
+- [chenshutian9610/deepseek-harness-web](https://github.com/chenshutian9610/deepseek-harness-web) ⭐1 — 局域网支持 (伴随一个简单的登录页面和移动端 UI 适配); 去除 DeepseekWebSearch; 去除 openai/anthropic 以外的供应商支持; 去除 sandbox (gpt 会经常因为 sandbox 而报错)
+- [SnowfallC/dsh-mobile-web-remote](https://github.com/SnowfallC/dsh-mobile-web-remote) ⭐1 — Scan to connect to DSH from your phone—no mobile app required.
+- [az7627/dsh-mobile-remote](https://github.com/az7627/dsh-mobile-remote) ⭐1 — DeepSeek Harness Web GUI 的手机响应式适配与 WireGuard 远程增强插件（文件管理 + PTY 终端 + 设置远程可用）
+- [evanfang0054/dsh-tailscale-console](https://github.com/evanfang0054/dsh-tailscale-console) ⭐1 — 为 DeepSeek Harness 提供基于 Tailscale 的安全远程访问运营面板：一键健康检查、HTTPS 入口开关、macOS 代理绕过、中继服务器运维、ACL 生成。Tailscale remote-access control panel for DeepSeek Harness: health checks, HTTPS serve toggle, proxy bypass, relay ops, ACL helper.
+- [TongaiLinC/dsh-mobile-access](https://github.com/TongaiLinC/dsh-mobile-access) ⭐1 — DeepSeek Harness 移动端访问插件 —— 让手机 / 平板通过局域网或 VPN 访问 DeepSeek Harness Web GUI，并内置 PC 端审批门禁、LAN / VPN / 公网自动识别 与 网络模式切换。
+- [hellosky983/dsh-mc-companion](https://github.com/hellosky983/dsh-mc-companion) ⭐1 — Friendly AI Minecraft companion for DeepSeek Harness: follows the player, chats like a friend, remembers adventures. Built on the shared mcBot service.
+- [zzyyyds88/dsh-solo-leveling](https://github.com/zzyyyds88/dsh-solo-leveling) ⭐1 — DeepSeek Harness（DSH）插件集：访问门禁（登录 + HTTPS 反代）、默认值、手机端适配、桌宠、任务套件（看板 / 统计 / Git 图谱 / 皮肤），浏览器 / 手机 / 局域网公网随时调用。
+- [Yuuichu/dsh-remote-picker](https://github.com/Yuuichu/dsh-remote-picker) ⭐1 — Remote-access directory-picker fix for DeepSeek Harness: force the in-browser browse interaction when serving remote browsers (tailscale serve / cloudflared / --trusted-host)
+- [shendeguize/Remote_DSH_Center](https://github.com/shendeguize/Remote_DSH_Center) ⭐1 — One-page local manager and CLI for local and remote dsh web instances, with SSH tunnels for remote hosts.
+- [jiale-li-orion/dsh-meshfin](https://github.com/jiale-li-orion/dsh-meshfin) ⭐1 — One agent across many devices — a multi-device capability runtime and personal workbench for persistent agents, built on DeepSeek Harness.
+- [harde1/dsh-xcodebuild](https://github.com/harde1/dsh-xcodebuild) ⭐1 — Xcode build, test, archive, run and log streaming for DeepSeek Harness: build/test/clean/archive/run an iOS or macOS project, with a live filterable build log and simulator and USB device log channels. macOS only.
+- [lwx071001/dsh-mobile-console](https://github.com/lwx071001/dsh-mobile-console) ⭐1 — Open this DeepSeek Harness (DSH) on a phone: one QR code, a LAN bridge that runs only while it is on, no --host rebind, and the real Web GUI — a DSH plugin.在手机上打开本机的 DeepSeek Harness：一个二维码 + 一条按需开启的局域网桥，不需要 --host 0.0.0.0，手机上打开的就是原版界面与同一份会话。
+- [AKHYui/DSH-Remote-plugin](https://github.com/AKHYui/DSH-Remote-plugin) ⭐1 — DeepSeek Harness desktop plugin that exposes a local harness to your own relay over a single outbound WebSocket - no inbound ports, works behind NAT. Forwards a fixed op allowlist, session events, prompts and attachments, and relays approvals or questions to the companion mobile app. Node ESM, zero runtime dependencies.
+- [H2O-YAOZE/dsh-mobile-workbench](https://github.com/H2O-YAOZE/dsh-mobile-workbench) ⭐1 — Self-hosted mobile workbench built on DeepSeek Harness: projects, artifacts, code translation and usage.
+- [citydirector/dsh-remote-access-proxy](https://github.com/citydirector/dsh-remote-access-proxy) ⭐1 — DSH web GUI remote-access proxy plugin: random-path + HttpOnly-cookie gate with DSH launch-token bridge, plus a settings UI card.
+- [jisvrin/dsh-mobile-watch](https://github.com/jisvrin/dsh-mobile-watch) ⭐1 — DSH bundle: on every startup (any launch path) check the mobile web profile service, rebuild it when missing, and email the fresh access link
+- [YiZhiQvQ/dsh-remote](https://github.com/YiZhiQvQ/dsh-remote) ⭐1 — DSH 桌面 Web GUI 的单管理员局域网远程访问插件 + Android WebView 外壳
+- [ZekaiShi/dsh-harmony-mobile](https://github.com/ZekaiShi/dsh-harmony-mobile) ⭐1 — HarmonyOS native AI chat and DSH companion with a lightweight desktop bridge
+- [Lee-Eee-Eee/dsh-remote-dock](https://github.com/Lee-Eee-Eee/dsh-remote-dock) ⭐1 — SSH and WSL remote workspaces for DeepSeek Harness. No-sudo setup, model config porting, and the remote UI in your local DSH.
+- [keyboard3/dsh-go-android-app](https://github.com/keyboard3/dsh-go-android-app) ⭐1 — A DeepSeek Harness plugin for building and testing Android apps on your phone.
+- [gaolin89898/dsh-kite](https://github.com/gaolin89898/dsh-kite) ⭐1 — 基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)
+- [zwkit/dshweb](https://github.com/zwkit/dshweb) ⭐1 — DSH remote web access plugin — open the DeepSeek Harness desktop UI from a phone/tablet browser over LAN.
+- [nianzhiyao/dsh-role-card](https://github.com/nianzhiyao/dsh-role-card) ⭐1 — DeepSeek Harness 插件：手机连局域网就能控制这台电脑上的 DSH 工作区（接着聊、投任务、看执行）；也是侧边栏角色卡，粘一张卡就开演，支持链接/PNG 卡导入、AI 扩写与小说分章推进。
+- [prgrmrwy/dsh-host-browsing](https://github.com/prgrmrwy/dsh-host-browsing) ⭐1 — When DSH drives a remote machine, open that machine's own localhost services right in the sidebar, with no per-port SSH tunnels.
+- [susirsusir/dsh-mobile-mirror](https://github.com/susirsusir/dsh-mobile-mirror) ⭐1 — DSH plugin: mirror and drive an Android phone from inside DeepSeek Harness — H.264 stream, UI-tree tools, input lease
+- [regrevia/pocket-harness](https://github.com/regrevia/pocket-harness) ⭐1 — DeepSeek Harness 手机端：会说话的像素鲸鱼娘桌宠 + 语音对话，语音指挥你电脑上的 AI 干活——切项目、派活、换人设全靠嘴。配对码直连，零服务器、零账号，30 MB 自签 APK 扫码即用。
+- [Apple-TWININGS/DSH-Remote-Desktop](https://github.com/Apple-TWININGS/DSH-Remote-Desktop) ⭐1 — View and control the Windows desktop that runs DeepSeek Harness from the Web GUI, including from a phone.
+- [syswonder/dsh-robonix-plugin](https://github.com/syswonder/dsh-robonix-plugin) ⭐1 — Develop Robonix robots in DeepSeek Harness with remote builds, deployment controls and live GPU simulation.
+- [ddtcorex/dsh-maestro-remote](https://github.com/ddtcorex/dsh-maestro-remote) ⭐1 — Maestro remote: named Cloudflare tunnel for DeepSeek Harness using native remote access and the Telegram launch-token login link
+- [su-jiner/dsh-yuyuan-m](https://github.com/su-jiner/dsh-yuyuan-m) ⭐1 — Metasteer Host (dsh-yuyuan-m) — cross-platform DeepSeek Harness host plugin with LAN-first access, five remote channels, chunked P2P relay, unified QR pairing, and iPhone/iPad/Apple Watch/Android/HarmonyOS companions.
+- [jetruan/dsh-tailtransit](https://github.com/jetruan/dsh-tailtransit) ⭐1 — Route only Harness traffic through a Tailscale exit node; the rest of the machine keeps its own routes.
+- [mishiqian/lan-im](https://github.com/mishiqian/lan-im) ⭐1 — 让局域网内所有安装本插件的 DeepSeek Harness 实例以账号身份互相发现、可靠地互发消息聊天。
+- [Very12345/sai](https://github.com/Very12345/sai) ⭐1 — A local-first Android coding agent powered by the official DeepSeek Harness
+- [pppolf/dsh-webgate](https://github.com/pppolf/dsh-webgate) ⭐1 — DSH 远程访问插件：内网二维码 / cloudflared 隧道 / frp+自有服务器（含登录门户）
+- [Andiii208/dsh-harness-remote](https://github.com/Andiii208/dsh-harness-remote) ⭐1
+- [w2112515/dsh-remote-host](https://github.com/w2112515/dsh-remote-host) ⭐1 — Installable DeepSeek Harness plugin: pair an Android phone to a DSH Host over LAN
+- [falser101/dsh-mascot](https://github.com/falser101/dsh-mascot) ⭐1 — Draggable animated floating companion plugin for DeepSeek Harness (dsh web)
+- [Casually/dsh-web-remote-frp](https://github.com/Casually/dsh-web-remote-frp) ⭐1
+- [sperictao/dsh-client-connection-authz](https://github.com/sperictao/dsh-client-connection-authz) ⭐1 — Auth-capable replacement for DeepSeek Harness client connection
+- [OneCat2015/Remote-My-DSH](https://github.com/OneCat2015/Remote-My-DSH) ⭐1 — 一个Deepseek Harness远程插件（AI Coding注意）
+- [SunNull/dsh-relay](https://github.com/SunNull/dsh-relay) ⭐1 — Cloud relay for DeepSeek Harness: expose your home dsh instance to any device with full real-time sync (out-of-tree plugin + wire-trunk architecture)
+- [sevoniva-labs/dsh-cloudflare-access](https://github.com/sevoniva-labs/dsh-cloudflare-access) ⭐1 — Cloudflare Zero Trust access for DeepSeek Harness (DSH). Access 认证、Tunnel 与 DNS 配置，无需公网 IP。
+- [173787247/dsh-mac-companion](https://github.com/173787247/dsh-mac-companion) ⭐1 — DeepSeek Harness plugin: dsh-mac-companion
+- [MFJip612/dsh-remote-wsl](https://github.com/MFJip612/dsh-remote-wsl) ⭐1 — Open a project inside a WSL distribution directly in DeepSeek Harness (DSH)
+- [changer-changer/dsh-whale-cards](https://github.com/changer-changer/dsh-whale-cards) — A polished local-first DSH Web teahouse: curated mini-games, resumable breaks, and Lanyin companion.
+- [HandsYe/dsh-remote-status](https://github.com/HandsYe/dsh-remote-status) — DeepSeek Harness 插件：侧边栏底部本地/远程状态芯片 + 远程镜像工作区标题自动标记（目录 ⇄ 机器名）
+- [apherchin/dsh-photo2dsh-by-lan](https://github.com/apherchin/dsh-photo2dsh-by-lan) — 手机拍照经局域网一键进 PC 文件夹，DSH 插件面板可配落地目录 | DSH plugin: one-tap photo transfer from phone to a configurable folder on this PC over the LAN, with a config card on the Plugins page.
+- [game25011/dsh-remote-access](https://github.com/game25011/dsh-remote-access)
+- [dsh-remote/relay](https://github.com/dsh-remote/relay) — Zero-knowledge WebSocket relay for DSH Remote Control: routes sealed records between the host plugin and paired phones, never parses payloads. Single-file bundle, self-hostable, Docker image. 零知识 WebSocket 中继：只路由从不解析载荷，单文件产物可自托管。
+- [mindie-agent/mindie-agent-dsh](https://github.com/mindie-agent/mindie-agent-dsh) — MindIE Agent for DeepSeek Harness: Ascend NPU knowledge and remote-dev tools composed from stable DSH plugins.
+- [NNNNyang/dsh-remote-gpu](https://github.com/NNNNyang/dsh-remote-gpu) — Shows how many GPUs on the dsh-remote host are free, with per-GPU utilization, memory, temperature and the owning user.
+- [morefreeze/dsh-plugin-rss-pal](https://github.com/morefreeze/dsh-plugin-rss-pal) — Local-first RSS/Atom reader for DeepSeek Harness with full-text search, bulk read marking, on-demand AI summaries and native reading companion.
+- [omdsh-plugins/omdsh-remctrl](https://github.com/omdsh-plugins/omdsh-remctrl) — Remote control for the DeepSeek Harness: a second front door on its own port, behind device pairing and a tiered method allowlist, so a phone on your tailnet can watch a session, approve what it asks for, and hand it new work
+- [raomaiping-hash/dsh-rgate](https://github.com/raomaiping-hash/dsh-rgate) — Remote access login gate for DeepSeek Harness Web: password wall, /api gating, session cookies, Remote Access settings.
+- [imchenmin/dsh-auth-lock](https://github.com/imchenmin/dsh-auth-lock) — 在将 DeepSeek Harness Web 开放给局域网、远程设备、反向代理或共享环境之前，为它增加密码保护。Add password protection to DeepSeek Harness Web before exposing it to your LAN, remote devices, reverse proxies, or shared environments.
+- [Hjay1101/dsh-ios-control](https://github.com/Hjay1101/dsh-ios-control) — DeepSeek Harness 插件：手机扫码遥控电脑上的 agent —— 在 dsh-remote-link 基础上增强会话持久化（dsh 重启后已配对设备保持登录）、iOS 主屏图标等
+- [zergtant/dsh-remote-access](https://github.com/zergtant/dsh-remote-access) — DeepSeek Harness (dsh) 和 Desktop 远程访问插件：提供 TLS、登录认证、会话保护和 HTTP/WebSocket 透明反代，支持局域网及 FRP ，cloudflare隧道等远程访问。
+- [leonardoxr/dsh-companion](https://github.com/leonardoxr/dsh-companion) — Read-only workspace and session JSON API plugin for DeepSeek Harness native clients.
+- [RyensX/dsh-remote-gateway](https://github.com/RyensX/dsh-remote-gateway) — 提供安全的反向代理，使DeepSeek Harness可以远程访问，随时随地和AI对话。/ Provides a secure reverse proxy, enabling DeepSeek Harness to be accessed remotely and to converse with AI anytime, anywhere.
+- [harness-home/harness-ai-app](https://github.com/harness-home/harness-ai-app) — Mobile client for Harness AI — follow, answer and approve your hosted agent sessions from your phone. Expo + React Native, talks only to your own server.
+- [ChenLuoi/dsh-auth-remote](https://github.com/ChenLuoi/dsh-auth-remote) — Single-user remote authentication for DeepSeek Harness: password, TOTP and revocable sessions
+- [hanzheng-dev/dsh-access-phone-remote](https://github.com/hanzheng-dev/dsh-access-phone-remote) — 把手机变成你电脑的遥控器：推送 / 传文件 / 位置 / 可扩展动作，还能在手机上跟电脑里的 AI 对话。数据全部留在自己电脑上，零 npm 依赖。出门在外可配 Tailscale。 · Turn your phone into a remote console for your own PC. Everything stays local. Configure Tailscale for remote access.
+- [paayton/dsh-link](https://github.com/paayton/dsh-link) — DeepSeek Harness 移动端 H5 桥接插件：手机浏览器经内网 / Tailscale 用连接密钥接入桌面版正在运行的会话（流式回复、Markdown、工具卡、图片上传）。
+- [Endless-zby/dsh-lan-share](https://github.com/Endless-zby/dsh-lan-share) — LAN text and file sharing for DeepSeek Harness — discover peers, send text/files, accept-or-ask policy
+- [MacilyDots/dsh-mobile-access](https://github.com/MacilyDots/dsh-mobile-access) — DeepSeek Harness 移动访问插件：同一局域网内手机扫码、浏览器访问。独立 HTTPS 网关 + PIN 认证 + 反向代理 + DSH 浏览器会话认证桥接，不修改 DSH 源码，DSH Web 仍留在 127.0.0.1。
+- [dsh-remote/client](https://github.com/dsh-remote/client) — Official WeChat mini program for DSH Remote Control: scan a QR code to pair your desktop host, then send prompts, watch streaming output, answer approvals and questions. Open and use, no install. 黑鲸远控官方微信小程序：扫码配对主机，发指令、看流式输出、回答审批与提问。
+- [collins4882/deepseek-harness-mobile](https://github.com/collins4882/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [TuyenMorozov2379/deepseek-harness-mobile](https://github.com/TuyenMorozov2379/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [Gul22721/deepseek-harness-mobile](https://github.com/Gul22721/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [GiovanniTakahashi/deepseek-harness-mobile](https://github.com/GiovanniTakahashi/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [NicholasFontana55/deepseek-harness-mobile](https://github.com/NicholasFontana55/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [PeterSchroder50/deepseek-harness-mobile](https://github.com/PeterSchroder50/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [chs-1108/dsh-phone-bridge](https://github.com/chs-1108/dsh-phone-bridge) — DSH plugin: talk to your DeepSeek Harness from your phone. Send text and photos, read replies as they stream — across any network via your own Tailscale tailnet. 用手机跟电脑上的 DSH 对话，不同 Wi-Fi 也能用。
+- [Baig92247/deepseek-harness-mobile](https://github.com/Baig92247/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [EricNam104/deepseek-harness-mobile](https://github.com/EricNam104/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [transanchez20/deepseek-harness-mobile](https://github.com/transanchez20/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [samirvasiliev0649/deepseek-harness-mobile](https://github.com/samirvasiliev0649/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [ankitdegroot916/deepseek-harness-mobile](https://github.com/ankitdegroot916/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [phuongc0339/deepseek-harness-mobile](https://github.com/phuongc0339/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [Wanderingss/dsh-ws-deflate](https://github.com/Wanderingss/dsh-ws-deflate) — DSH plugin: enable permessage-deflate on the WebSocket transport (/api/remote.mux) without modifying the DSH install tree
+- [LaylaTrinh/deepseek-harness-mobile](https://github.com/LaylaTrinh/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [onur5410/deepseek-harness-mobile](https://github.com/onur5410/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [christinacastillo10883/deepseek-harness-mobile](https://github.com/christinacastillo10883/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [Kemalp1151/deepseek-harness-mobile](https://github.com/Kemalp1151/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [Zachary1850/deepseek-harness-mobile](https://github.com/Zachary1850/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [beck8602/deepseek-harness-mobile](https://github.com/beck8602/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [haechan46/deepseek-harness-mobile](https://github.com/haechan46/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [Jacques631/deepseek-harness-mobile](https://github.com/Jacques631/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [Susan6548/deepseek-harness-mobile](https://github.com/Susan6548/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [HassanLundberg308/deepseek-harness-mobile](https://github.com/HassanLundberg308/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [Edwards20393/deepseek-harness-mobile](https://github.com/Edwards20393/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [idabutt/deepseek-harness-mobile](https://github.com/idabutt/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [OlivierRichardson09312/deepseek-harness-mobile](https://github.com/OlivierRichardson09312/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [moreira4764/deepseek-harness-mobile](https://github.com/moreira4764/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [amira762/deepseek-harness-mobile](https://github.com/amira762/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [Yannish93/deepseek-harness-mobile](https://github.com/Yannish93/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [erkut89/deepseek-harness-mobile](https://github.com/erkut89/deepseek-harness-mobile) — Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+- [jasonchan2026/dsh-lan-chat](https://github.com/jasonchan2026/dsh-lan-chat) — 局域网聊天助手 — DSH 插件，隔离内网的即时通讯：单聊 / 群聊 / 文件传输 / 网段扫描加好友（零运行时依赖）
+- [ilovecnxx/dsh-camera](https://github.com/ilovecnxx/dsh-camera) — DSH 插件：局域网手机扫码拍照/选图，手动确认后直接发进当前对话（多图一条消息，不自动发送）。LAN phone camera → DSH chat, manual review & send.
+- [Liaoyun666/dsh-workbuddy-android](https://github.com/Liaoyun666/dsh-workbuddy-android) — 把 WorkBuddy 桌面版已登录的凭据搬到 DSHA 安卓端：导出 wb1. 传输令牌 → 手机导入 → dsh-workbuddy-bridge 直接可用
+- [dttGitHu/dsh-video-android](https://github.com/dttGitHu/dsh-video-android) — Video studio for DeepSeek Harness on Android: storyboards, multi-provider image/video generation with failover, FFmpeg MP4 export, prompt optimization.
+- [Pegasus02/dsh-siri](https://github.com/Pegasus02/dsh-siri) — Talk to DeepSeek Harness with Siri and iPhone Shortcuts. 用 Siri 和 iPhone 快捷指令对话 DeepSeek Harness。
+- [Warrenz23/dsh-channel-hub](https://github.com/Warrenz23/dsh-channel-hub) — 把飞书（Lark）变成 DeepSeek Harness 的远程控制台：长连接接入，无需公网 IP；带可视化配置页、审批卡、图片/语音。
+- [IceyVanci/dsh-phonephoto-ezinput](https://github.com/IceyVanci/dsh-phonephoto-ezinput) — 简单便捷的把手机中的照片发送到DeepSeek Harness中的对话
+- [Henvy-Mango/dsh-porthole](https://github.com/Henvy-Mango/dsh-porthole) — DeepSeek Harness 的远程门户：专注反向代理与内网穿透接入。外部链路交给 frps / EasyTier，这里负责统一入口、鉴权和转发。双密码、防篡改锁、会话投影剥离、远程工作区管理。
+- [raven3005672/dsh-plugin-im-remote-control](https://github.com/raven3005672/dsh-plugin-im-remote-control) — 飞书机器人远程控制 DSH 会话
+- [SilverKurali/dsh-mesh-access](https://github.com/SilverKurali/dsh-mesh-access) — DSH 插件：用手机远程控制电脑上的 DSH。手机浏览器打开就是你在电脑上用的那个界面——同一实例、同一份会话，不用 SSH、不用第二个 dsh（也支持笔记本 / NAS / 电视盒子）
+- [cyuni1996/dsh-watch](https://github.com/cyuni1996/dsh-watch) — Continue DeepSeek Harness conversations from an Android watch.
+- [kinyokun/dsh-web-gzip](https://github.com/kinyokun/dsh-web-gzip) — DSH 插件：给 DeepSeek Harness Web 响应加透明 gzip 压缩，加速远程访问会话记录加载（实测单页 12.6MB→1.06MB）。Zero-dep gzip middleware for DSH web.
+- [68110923/dsh-plugin-mobile-ux](https://github.com/68110923/dsh-plugin-mobile-ux) — DSH Web 壳层的手机端体验优化插件：窄屏布局修复 + iOS 键盘/输入框跟随 + 侧边栏单击切换会话（纯客户端、桌面零回归）
+- [lunanfo/dsh-infuse-companion](https://github.com/lunanfo/dsh-infuse-companion) — DSH plugin: auto-pause Infuse when an AI session needs your review
+- [zq0929/dsh-lan-bridge](https://github.com/zq0929/dsh-lan-bridge) — Drive another DSH's session from an agent on your LAN — bidirectional, token-paired, per-session share switch, zero dependencies. A DSH bundle plugin.
+- [reshdh/dsh-remote-hub](https://github.com/reshdh/dsh-remote-hub) — Multi-host remote workspace hub for DeepSeek Harness: mobile PWA gateway, host-scoped workspace switcher, remote directory browser, model sync, and cross-host @ session references
+- [jiaoaiya/dsh-companion-mood](https://github.com/jiaoaiya/dsh-companion-mood) — A DeepSeek Harness plugin that keeps a time-varying companion mood and lets the AI start its own conversations at the right moment.
+- [Gaudi-XIX/dsh-pocket-glide](https://github.com/Gaudi-XIX/dsh-pocket-glide) — DSH 的手机接入插件：宿主按窄屏直接产页面，不搬桌面像素。微信提醒点开进工作区，会话就在最上面；发送乐观上屏、流式不拽滚动、审批与排队都在手机上完成，换模型、传图片、管 DS Bot 团队也都有。纯 Web 链接免安装，局域网扫码或出站隧道直连；零构建，壳字节预算写进测试。
+- [ohmykreee/dsh-remote-control](https://github.com/ohmykreee/dsh-remote-control) — A touch-first LAN remote control for DeepSeek Harness Desktop with clock, weather, notifications, sessions, balance, and media control.
+- [laoju188/dshoslink-connector](https://github.com/laoju188/dshoslink-connector) — DeepSeek Harness (DSH) Windows plugin for a native HarmonyOS companion app. 鸿蒙手机接续桌面会话、接收任务通知，支持局域网与 Pro 跨网。
+- [CY-W-2000/dsh-lan-access](https://github.com/CY-W-2000/dsh-lan-access) — 局域网访问网关：DSH Web 界面本机/局域网分享（密码/无密码、过期时间）+ 仅对话 Agent 端口 | LAN access gateway for DSH: localhost/LAN sharing plus a chat-only agent port.
+- [hanhan9999999999999999999/remote-connect-dsh](https://github.com/hanhan9999999999999999999/remote-connect-dsh) — DSH 插件 dsh-remote-connect — 手机扫码远程操作电脑上的 DSH，两台电脑之间互相同步插件 / 技能 / 规则 / 配置 / 会话。开源，MIT。
+- [X1aoM1ngTX/dsh-lan-remote](https://github.com/X1aoM1ngTX/dsh-lan-remote) — Share a DSH over the LAN and open other computers' DSH from one settings page.
+- [yuyeyubee/dsh-link](https://github.com/yuyeyubee/dsh-link) — DSH Link: connect DeepSeek Harness on several computers and an Android phone through your own TLS relay — native remote Sessions, remote model/preset settings, streaming switch, AI tools, and on-device voice input.
+- [jinghoor/dsh-remote-workspaces](https://github.com/jinghoor/dsh-remote-workspaces) — 把另一台电脑的 DSH（DeepSeek Harness）工作区与会话并进本机侧边栏｜内置公共中转，登录同一账号即可多设备互连
+- [kroxchan/dsh-mobile](https://github.com/kroxchan/dsh-mobile) — Mobile web frontend + gateway for DeepSeek Harness (DSH)
+- [callaumyan-design/dshx-remote](https://github.com/callaumyan-design/dshx-remote) — Remote-control DeepSeek Harness from a phone: a paired mobile web app (PWA) over LAN or Tailscale to watch sessions, send prompts, stop turns, and answer approval requests.
+- [yanxiaochengya/dsh-siri-bridge](https://github.com/yanxiaochengya/dsh-siri-bridge) — DSH 插件：用 iPhone 快捷指令 / Siri 语音和 DeepSeek Harness 里的 AI 助手对话（局域网或 Tailscale 远程都行）
+- [lingr7/dsh-netease-card-adapter](https://github.com/lingr7/dsh-netease-card-adapter) — 通过 DOM 驱动 DSH 网易云音乐卡片：对话工具点歌 + 遥控器媒体键，不依赖 vendor 源码
+- [saylordevs/dsh-plugin-deepseek-orca](https://github.com/saylordevs/dsh-plugin-deepseek-orca) — A draggable DeepSeek companion that follows your sessions and surfaces approvals from other sessions.
+- [Whx060401/dsh-phone-link](https://github.com/Whx060401/dsh-phone-link) — Phone control for DeepSeek Harness: scannable QR panel, automatic Cloudflare tunnel, and phone tasks that continue your most recently used session.
+- [zddzhangdada/dsh-remote-task](https://github.com/zddzhangdada/dsh-remote-task) — Remote task plugin for DeepSeek Harness: pair devices over Iroh, send tasks to remote sessions, and watch progress.
+- [videndi/dsh-collab](https://github.com/videndi/dsh-collab) — DSH 多人协作研究室：邀请链接/二维码把朋友拉进你的项目，各自用自己的 token 跑研究，实时同步每个人的会话进度（局域网 / 跨网段隧道）
+- [nmc114/dsh-startup-secret-mobile](https://github.com/nmc114/dsh-startup-secret-mobile) — DSH / DSHA 启动动画手机适配版：竖屏、横屏、软键盘排版优化，手机导入即用，无需电脑。
+- [mostcat1992-code/dsh-phone-link](https://github.com/mostcat1992-code/dsh-phone-link) — 远程助手 - 通过手机 App 远程控制电脑端 DeepSeek Harness 会话的开源 DSH 插件
+- [sparkjokerben/dsh-gooftoken-plugin](https://github.com/sparkjokerben/dsh-gooftoken-plugin) — DeepSeek Harness plugin: GoofToken OIDC login, one-click AI API setup, and per-session remote control
+- [jeweis/dsh-remote](https://github.com/jeweis/dsh-remote) — DeepSeek Harness 远程访问插件：在手机、平板或其他电脑上使用现有 Web 会话，支持 HTTPS、Nginx 反向代理、TOTP 双重验证和 IP 封禁。
+- [byqy/dsh-web-fullscreen](https://github.com/byqy/dsh-web-fullscreen) — 在移动端浏览器的会话标题栏右侧添加全屏按钮，让整个 DSH 页面进入浏览器原生全屏。
+- [yc-only/dsh-lan-access](https://github.com/yc-only/dsh-lan-access) — Local-network gateway for DeepSeek Harness Web with one-time QR sign-in and shared workspaces/sessions.
+- [Lh1314-China/dsh-shore](https://github.com/Lh1314-China/dsh-shore) — dsh-shore · 随身岸 2.0：DSH 手机 H5 控制台（会话、流式输出、审批、文件、E2EE v2、Web Push、PWA）
+- [lin12318nnn/dsh-an-shore](https://github.com/lin12318nnn/dsh-an-shore) — 岸 · 潮生：给 dsh-world 的独立手机端通道（DSH 插件）。手机浏览器聊天、小屋、手账、世界状态与 108 景出游。
+- [xianshu-virtuous/dsh-whale-companion](https://github.com/xianshu-virtuous/dsh-whale-companion) — DeepSeek Harness whale-maid persona and automatic near-limit session continuation
+- [crwsr124/dsh-mobile-layout](https://github.com/crwsr124/dsh-mobile-layout) — DeepSeek Harness Web 移动端体验套件：手机端阅读布局 + 极光玻璃换肤（文字对比度自动适配）+ 文件浏览器页签 + abort 自愈。零依赖，一个插件让 dsh web 在手机上好看好用。
+- [wzysbkzsd/dsh-whale-voyage](https://github.com/wzysbkzsd/dsh-whale-voyage) — A companion that watches your agent and turns waiting into collecting. Pure observer, zero tokens.
+- [Hazen223/dsh-pocket-h5](https://github.com/Hazen223/dsh-pocket-h5) — DeepSeek Harness 插件面板：把 Pocket · H5 预览工作台复用到 DSH（iPhone 17 尺寸/外观预览、真机物理尺寸、手机扫码）。
+- [feiyu-whale-05/fusion-companion](https://github.com/feiyu-whale-05/fusion-companion) — 共栖 · Fusion Companion：同一个她，在五个世界里醒来。跨 DSH / DSH Go / AstrBot / NapCat / Bilibili / SnowLuma / iOS 的陪伴内核。
+- [btsd321/dsh-remote-explorer](https://github.com/btsd321/dsh-remote-explorer) — 远程开发启动器：把 dsh 装到远程主机并在本机浏览器中使用，凭据不离开本机
+- [xDer666/dsh-mobile-nav](https://github.com/xDer666/dsh-mobile-nav)
+- [haibala-aii/dsh-extensions-remotelink](https://github.com/haibala-aii/dsh-extensions-remotelink) — Haibala mobile remote control for DeepSeek Harness: scan-to-pair QR and a phone surface at /m
+- [ZSLsherly/DSH-remote-console](https://github.com/ZSLsherly/DSH-remote-console)
+- [aashizpoudel/dsh-remote-trust](https://github.com/aashizpoudel/dsh-remote-trust) — DSH plugin: open privileged /api methods (settings, credentials, model discovery) to remote trusted hosts
+- [uckkk/dsh-phone](https://github.com/uckkk/dsh-phone) — 手机号工具
+- [uckkk/dsh-validator](https://github.com/uckkk/dsh-validator) — 数据校验（邮箱/手机/Luhn/IBAN/URL）
+- [tyouter/dsh-remote-access](https://github.com/tyouter/dsh-remote-access) — One-click remote access for DeepSeek Harness (DSH): Tailscale + Cloudflare tunnel QR launcher with automatic auth
+- [gjnzsu/dsh-companion](https://github.com/gjnzsu/dsh-companion) — A friendly status and context-pressure companion for DeepSeek Harness Web
+- [mariGoIds/dsh-lan-proxy](https://github.com/mariGoIds/dsh-lan-proxy) — DeepSeek Harness 的远程访问插件：让手机/公网能打开 dsh 界面，支持 IP 白名单、密码登录、HTTPS 和IPv6 直连。
+- [RevolutionLA/dsh-mate](https://github.com/RevolutionLA/dsh-mate) — DSH Mate（求索伴侣）— DeepSeek Harness 的鸿蒙手机远程伴侣：电脑端 dsh-mate 插件 + 鸿蒙 App，扫码配对后远程查看/操作 AI 任务并收通知。零账号·零登录·零信息收集。Mit licensed.
+- [iTrimut/dsh-remote-access](https://github.com/iTrimut/dsh-remote-access) — DSH Web 的公网 HTTPS 远程访问（Cloudflare 隧道 + 密码代理 + 手机兼容补丁）：自己的域名，走到哪都能开。给想要稳定公网入口的进阶玩家。
+- [sshhhll002/dsh-remote-gpu-monitoring](https://github.com/sshhhll002/dsh-remote-gpu-monitoring)
+- [knGear/dsh-mobile](https://github.com/knGear/dsh-mobile)
+- [unStone/dsh-xray-plugin](https://github.com/unStone/dsh-xray-plugin) — Ask what a DeepSeek Harness plugin can actually do, from inside your agent. Companion to dsh-xray.
+- [xxxsirrrr/dsh-deepsleep](https://github.com/xxxsirrrr/dsh-deepsleep) — 在厕所也可以DSH：DeepSeek Harness 手机端布局插件 + 带密码保护的局域网访问代理
+- [zhoushuoshi-code/dsh-live](https://github.com/zhoushuoshi-code/dsh-live) — DSH Live — Your coding agent calls you when it needs you. Approve actions, track live progress, send photos, and review results from iPhone or Android. A mobile companion plugin for DeepSeek Harness.
+- [satan9394/dsh-frontend-mobile](https://github.com/satan9394/dsh-frontend-mobile) — DSH skill: 前端与移动开发, RN 与 Next.js（受 wshobson/agents 38k★ 启发）
+- [ArtificialNotImbecile/dsh-remote-runtime](https://github.com/ArtificialNotImbecile/dsh-remote-runtime) — Managed, isolated DeepSeek Harness runtimes over OpenSSH with a native Web control surface.
+- [uckkk/dsh-phone-photo](https://github.com/uckkk/dsh-phone-photo) — 手机摄影
+- [uckkk/dsh-phone-cleanup](https://github.com/uckkk/dsh-phone-cleanup) — 手机清理
+- [bluelightgit/dsh-remote-access](https://github.com/bluelightgit/dsh-remote-access)
+- [sperictao/dsh-auth-tailscale](https://github.com/sperictao/dsh-auth-tailscale) — Tailscale identity and capability authorization adapter for DeepSeek Harness
+- [wutian122/dsh-remote-shell](https://github.com/wutian122/dsh-remote-shell)
+- [wangyuanchuan2022/dsh-mobile-ux](https://github.com/wangyuanchuan2022/dsh-mobile-ux) — 一个包、零配置：把 DeepSeek Harness 网页版在手机宽度下的体验从头打磨一遍——响应式抽屉布局、字号/间距适配、≥44px 触控目标、按钮/菜单/表格移动端交互、安全区适配。桌面宽度显示与使用完全不受影响。
+- [oksure/dsh-mobile-comfort](https://github.com/oksure/dsh-mobile-comfort) — Touch-device comfort fixes for the DeepSeek Harness web client: ghost tooltip suppression + touch-action policy
+- [zptalk0221-cpu/dsh-remote-desktop](https://github.com/zptalk0221-cpu/dsh-remote-desktop) — 远程桌面移动化插件：为 DeepSeek Harness 提供手机横屏外壳与中文输入法
+- [Jiachi5533/dsh-remote-gateway](https://github.com/Jiachi5533/dsh-remote-gateway) — Source-filtered remote gateway for DeepSeek Harness behind an authenticated reverse proxy
+- [NOirBRight/dsh-mobile-pairing](https://github.com/NOirBRight/dsh-mobile-pairing) — DSH Mobile Remote pairing plugin
+- [oh-summy/dsh-remote-control](https://github.com/oh-summy/dsh-remote-control) — Secure remote access for DeepSeek Harness (DSH): Cloudflare Tunnel + password gate + Feishu notifications. macOS first, Linux first-class.
+- [cryptocurpays/dsh-remote-tools](https://github.com/cryptocurpays/dsh-remote-tools)
+- [wentao75/dsh-remote-auth](https://github.com/wentao75/dsh-remote-auth)
+- [2842902295/agent-deepseek](https://github.com/2842902295/agent-deepseek) — 开源、可私有部署的多用户多角色全栈 Agent web 平台：以 DeepSeek harness为基础核心；多层子代理编排 × 技能凝练 × 应用看板，完全兼容手机端；Docker 一键部署，前后端一体轻量化，是一个完美契合vide coding时代的项目。
+- [Wanbinyu/dsh-companion](https://github.com/Wanbinyu/dsh-companion) — Local state-aware desktop companion and task-status overlay for DeepSeek Harness Web
+- [Mlte0907/dsh-remote-x](https://github.com/Mlte0907/dsh-remote-x)
+- [liujuntao123/dsh-mobile-keys](https://github.com/liujuntao123/dsh-mobile-keys) — DSH 移动端热键模式插件：自动检测移动端，Ctrl+Enter 发送 / Enter 换行；设置面板开关。Mobile hotkey mode plugin for DeepSeek Harness.
+- [jipika/dsh-lan-loopback-compat](https://github.com/jipika/dsh-lan-loopback-compat) — Treat connections that arrive through a LAN proxy as loopback, so a DeepSeek Harness instance reached over a LAN/tunnel keeps its browser connection working.
+- [Ln1m/dsh-side-tools](https://github.com/Ln1m/dsh-side-tools) — 工具栏：左栏「工具」Tab 面板 + 局域网服务（加卡范式）+ 两种「移动端访问」（自研局域网 / 第三方公网，只装一个）
+- [safety10086/deepseek-harness-remote-access-shell-error-old](https://github.com/safety10086/deepseek-harness-remote-access-shell-error-old) — 面向 DeepSeek Harness 的 Codex Skill：提供局域网访问授权与 SSH 远程工作区能力。
+- [jxboop/dsh-plugin-mobile-bridge](https://github.com/jxboop/dsh-plugin-mobile-bridge) — 给 DeepSeek Harness 用的手机端插件：在手机上发图/发视频/下发任务、实时看输出、插话与撤回、把电脑给的素材存进相册；局域网 / Tailscale Funnel 外网可达
+- [guzhou079-arch/dsh-plugin-android-vscreen](https://github.com/guzhou079-arch/dsh-plugin-android-vscreen) — DeepSeek Harness plugin — let an agent drive an Android phone on a virtual display, so your own screen stays untouched. · 让 AI 在安卓手机的「虚拟屏」上干活，手机照常用。
+- [asdukw/dsh-plugin-android-tools](https://github.com/asdukw/dsh-plugin-android-tools) — Android device automation tools for DeepSeek Harness (dsh): read screen, tap, type, back, launch app, swipe over a local HTTP bridge
+- [WONGIII/dsh-expose](https://github.com/WONGIII/dsh-expose) — Publish a running DeepSeek Harness (DSH) instance to the LAN or the public internet: pick a bind address and port, flip one switch, and copy the remote URL.
+- [YE-ZINAN/dsh-lan-gate](https://github.com/YE-ZINAN/dsh-lan-gate) — LAN gateway for DeepSeek Harness. Use your desktop DSH from a phone or iPad over Wi-Fi, with per-device approval and a mobile layout. Nothing to install.
+- [lw0129a/dsh-app-packager](https://github.com/lw0129a/dsh-app-packager) — uni-app x 打包流水线：npm 可安装 CLI + DeepSeek Harness 插件（iOS / Android / HarmonyOS，macOS 全功能，Windows/Linux 走 Git Bash 或 WSL）
+- [ImHaoYuan/dsh-mobile-mirror](https://github.com/ImHaoYuan/dsh-mobile-mirror) — DSH 插件：搭建远程控制局域网服务器，手机浏览器直连，也可下载App
+- [jyb114/pocket-bridge](https://github.com/jyb114/pocket-bridge) — A lightweight, encrypted phone interface for DeepSeek Harness on your Windows PC, with an optional DSH Settings plugin for pairing, gateway controls, and diagnostics.
+- [ivanant/dsh-simple-remote](https://github.com/ivanant/dsh-simple-remote) — 这是一款 DeepSeek Harness Plugin，安装后无需设置，手机即可访问
+- [Guuu16/dsh-remote](https://github.com/Guuu16/dsh-remote) — 把本机的 DeepSeek Harness 接到任何地方：在 dsh 设置里配置中继服务器，手机就能访问同一份工作区和聊天记录。A dsh plugin for remote access — same runtime, not a second view of it.
+- [tingaidehua/dsh-frp](https://github.com/tingaidehua/dsh-frp) — DEPRECATED: moved to https://github.com/tingaidehua/plugin-frp
+- [liushQAQ/dsh-anywhere-hub](https://github.com/liushQAQ/dsh-anywhere-hub) — 专为 DSH iOS App 与多终端协同打造：多设备同时在线无缝切换、实时同屏收发、锁屏秒级自愈（Fast-Resume），支持局域网 3082/3083 隔离与三层通用稳定外网通道。
+- [kinocode-jp/dsh-mobile](https://github.com/kinocode-jp/dsh-mobile) — DeepSeek Harness plugin for the DSH Mobile Android app: QR pairing, DSH on your phone, answer approvals from notifications.
+- [sqzw-x/dsh-lan-link](https://github.com/sqzw-x/dsh-lan-link) — LAN access for DeepSeek Harness: authenticated launch links on disk, plus an optional in-process reverse gateway that lets a phone in with no token.
+- [Liaoyun666/dsh-android-portability](https://github.com/Liaoyun666/dsh-android-portability) — DSH 插件安卓可移植性静态体检：17 条规则查一个插件装到 DSHA（Linux arm64 + glibc proot）上会不会直接跑不起来。Static portability audit for DeepSeek Harness plugins targeting Android.
+- [linbainian/dsh-remote-plugin](https://github.com/linbainian/dsh-remote-plugin) — DeepSeek Harness (DSH) 桌面端原生远程控制插件：长期访问链接、二维码、手机界面与自托管 SSH 中转。
+- [weiweisudo/juzi-remote-shell](https://github.com/weiweisudo/juzi-remote-shell) — DSH 远程机器插件（P0）：被控端主动出站、非交互命令执行，后续加 PTY 与文件传输
+- [LiGoHi/dsh-pet-mobile](https://github.com/LiGoHi/dsh-pet-mobile) — dsh-pet手机端补丁，打完后可以把大肥鱼留在手机桌面上，本项目由大肥鱼自行完成
+- [Pingze-github/dshdesk](https://github.com/Pingze-github/dshdesk) — Read-only four-column attention board for DeepSeek Harness, with a true always-on-top Windows companion window.
+- [Yylx-R/dsh-console](https://github.com/Yylx-R/dsh-console) — 手机远程操作你的 DSH：电脑执行、手机指挥，自托管中继
+- [SongZijianlove/dsh-phone-drop](https://github.com/SongZijianlove/dsh-phone-drop) — 局域网手机直传：电脑屏幕出二维码，手机扫码拍照/扫描直接落进电脑文件夹，不经过任何隧道。DSH 插件。
+- [96bearli/dsh-cloudflared-manager](https://github.com/96bearli/dsh-cloudflared-manager) — Cloudflare Tunnel + 本地服务管理器（DSH 插件）：Named 隧道增删改查、DNS 自动同步、本地服务启停/日志/源码编辑、快速隧道临时公网
+- [wwj-wwj1/dsh-device-link](https://github.com/wwj-wwj1/dsh-device-link) — DeepSeek Harness 侧边栏「设备互联」插件：一键把本机 DSH 开放给局域网手机或经 EasyTier 组网的异地设备，关掉即收回。
+- [rukazax/dsh-mobile](https://github.com/rukazax/dsh-mobile) — DSH Mobile: Android/foldable remote control client for DeepSeek Harness - plugin, PWA, WebView APK, diagrams and PDF manual.
+- [Yo1ick/dsh-mac-access](https://github.com/Yo1ick/dsh-mac-access) — Windows 访问 Mac DSH 的跨机链路管理插件：一键体检、推送登录 URL、部署 Windows 一键脚本与桌面快捷方式。
+- [kisa-love/dsh-android-cn-input](https://github.com/kisa-love/dsh-android-cn-input) — 一款通过adb shell命令让agent在安卓系统（或许只有模拟器，我也没试过真实的手机）终端上直接输入中文的插件。|A plugins that can input chinese by powershell using adb instruction in Android system（or emulator？, I have not test on real phone）
+- [vb2250158/dsh-mobile-layout](https://github.com/vb2250158/dsh-mobile-layout) — Mobile-first layout plugin for DeepSeek Harness
+- [xushilianzhuren/dsh-apk-gate](https://github.com/xushilianzhuren/dsh-apk-gate) — 原生APK编译闸插件：三路线判据、版本配对表、十坑速查、发版前七自查写成常驻提示；附工具链体检、项目鉴路、发版自查。
+- [XZPRX/dsh-watch](https://github.com/XZPRX/dsh-watch) — 把手表接到 DeepSeek Harness：实时动作流、远程指令、手表审批提权（54KB 原生 APK + 零依赖插件）
+- [icrefin/dsh-remote-control](https://github.com/icrefin/dsh-remote-control) — Drive a DeepSeek Harness host from any browser through one outbound WebSocket relay — the real client, not a cut-down remote.
+- [xiaozqi/dsh-dfy-mirror](https://github.com/xiaozqi/dsh-dfy-mirror) — dfy蓝色大肥鱼手机镜像：给 DSH 加手机投屏，scrcpy 原生窗口当画面，浮窗/桌面窗/设置页三个入口（Windows / Android）
+- [opentandem/dsh-phone](https://github.com/opentandem/dsh-phone) — Use DeepSeek Harness (dsh) from your phone: a dsh plugin that pairs your computer with OpenTandem through a QR code.
+- [xiaoxin3309/dsh-phone-control](https://github.com/xiaoxin3309/dsh-phone-control) — Control an Android phone from DeepSeek Harness: accessibility tree, tap by text, type, screenshot, open apps. Ships the DSH plugin, a Web settings panel, and the Android app source.
+- [craig90x/dsh-macos-restart](https://github.com/craig90x/dsh-macos-restart) — macOS 桌面版 DeepSeek Harness 一键重启插件：确认框自动兜底 + 远程可用
+- [Myco-Lee/dsh-lan-peers](https://github.com/Myco-Lee/dsh-lan-peers) — DeepSeek Harness plugin: zero-config LAN peer discovery (UDP announce + HTTP channel + agent tools)
+- [ywildan/dsh-tunnel](https://github.com/ywildan/dsh-tunnel)
+- [jiezhengj/DSH-Anywhere](https://github.com/jiezhengj/DSH-Anywhere) — 把桌面版 DeepSeek Harness 的界面搬到手机浏览器：自建 Cloudflare Worker 中转 + 桌面端插件
+- [yuweitk/dsh-lan-proxy](https://github.com/yuweitk/dsh-lan-proxy) — Fork of @wingsky-1/dsh-lan-proxy@0.2.10 with same-origin Referer rewrite for LAN access
+- [xizhilang2012/dsh-mc-companion](https://github.com/xizhilang2012/dsh-mc-companion) — 你的 AI 伙伴住进 Minecraft：她有自己的背包和合成台，自己砍树、下矿、攒材料做工具，走远了会自己回来。
+- [g524843184-maker/dsh-phone-remote](https://github.com/g524843184-maker/dsh-phone-remote) — 把手机变成 Mac 的外接终端：语音输入 · 1:1 屏幕镜像 · 触控板手势 · 语音回读 · agent 一键切换（DeepSeek Harness 插件）
+- [bayhnf/dsh-remote-client](https://github.com/bayhnf/dsh-remote-client) — Use the DeepSeek Harness desktop app with DSH running on your own servers over SSH: Settings → Remote servers, multi-server switching, one-click server setup.
+- [weichengwu/dsh-web-control](https://github.com/weichengwu/dsh-web-control) — Manage a LAN or Tailscale reachable dsh web instance from inside DSH: pick the bind address, start, stop, restart, and read the token URL.
+- [ShuangYe-1991/dsh-link](https://github.com/ShuangYe-1991/dsh-link) — DSH 插件：一个包装在电脑和手机两边，电脑开带密码的局域网/公网入口，手机在 DSH 面板里全屏操作电脑上的 dsh。
+- [9Ashwin/dsh-computers](https://github.com/9Ashwin/dsh-computers) — Connect your own Macs/PCs to a DSH Web deployment: server-side agent tools, plugin-on-every-machine runtime, zero dependencies.
+- [scorpio0v0/dsh-tailscale-gateway](https://github.com/scorpio0v0/dsh-tailscale-gateway)
+- [Albusriddle/dsh-mobile](https://github.com/Albusriddle/dsh-mobile) — DSH (DeepSeek Harness) mobile client: WebView shell + native protocol-v1 Android app
+- [smurfiez/morphe-patch-creator](https://github.com/smurfiez/morphe-patch-creator) — Authorized Morphe Android APK patch workflow as native DSH skills: recon, decompile, target hunting, patch writing, and local validation
+- [usi112/dsh-go-adb-link-plus](https://github.com/usi112/dsh-go-adb-link-plus) — dsh-go ADB 自动连接插件（二改自 edgy7493/dsh-go-adb-link）：自动找 adbd 端口 · adb tcpip 固定 3455 · Android 11+ 无线调试 TLS 配对 | Modified fork of edgy7493/dsh-go-adb-link
+- [iceshard999/dsh-appview](https://github.com/iceshard999/dsh-appview) — 将dsh右侧插件栏显示为类似手机桌面的图标dashboard
+- [shenhua725/dsh-qq-console-v2](https://github.com/shenhua725/dsh-qq-console-v2) — Turn mobile QQ into a remote control for DeepSeek Harness (DSH plugin)
+- [qwqZYLqwq/dsh-qqmusic](https://github.com/qwqZYLqwq/dsh-qqmusic) — DeepSeek Harness 插件：在输入框下方遥控 QQ 音乐——上一首 / 播放暂停 / 下一首，并给助手一个 qqmusic_control 工具。基于 Windows SMTC，不注入进程。
+- [M-eang/dsh-lab](https://github.com/M-eang/dsh-lab) — Linux lab box cockpit for DSH: manage ssh tunnels, spot orphan listeners, discover remote services.
+- [panda11445/dsh-purge-go](https://github.com/panda11445/dsh-purge-go) — dsh-purge 的 dsh-Go / Android 移植版（原作者 YuJunZhiXue，Apache-2.0）
+- [Qithonic/dsh-plugin-subway-subtitles](https://github.com/Qithonic/dsh-plugin-subway-subtitles) — DeepSeek Harness plugin: Real-time Chinese (and future English) live subtitles for mobile video watching.
+- [Qithonic/dsh-plugin-mobile-workbench](https://github.com/Qithonic/dsh-plugin-mobile-workbench) — DeepSeek Harness plugin: Personal mobile web workbench with voice input and customizable panels.
+- [Shimatu373/dsh-live2d-companion](https://github.com/Shimatu373/dsh-live2d-companion) — 基于鲸语与鱼搭子的赛博搭档
+- [gushengsheng/dsh-mobile-link](https://github.com/gushengsheng/dsh-mobile-link) — a tool connects your phone to your dsh
+- [Satont/dsh-harness-setup](https://github.com/Satont/dsh-harness-setup) — Restore kit for a Claude-Code-style DeepSeek Harness setup: profile, local plugins, worktrees, mobile/VPS runbook, screenshots
+- [chuuu4536-gh/dsh-jp-vocab](https://github.com/chuuu4536-gh/dsh-jp-vocab) — Daily Japanese vocabulary digest for DSH: reads the JSONL written by a companion Edge extension and writes a Markdown summary grouped by part of speech.
+- [AyaoJies/dsh-mobile-android-test](https://github.com/AyaoJies/dsh-mobile-android-test) — Android app testing inside DeepSeek Harness: run an APK in a managed emulator, mirror the screen, drive it with mouse and keyboard, and inspect decrypted HTTPS requests.
+- [BAYUNZIYUE/local-lan-gate](https://github.com/BAYUNZIYUE/local-lan-gate) — dsh-go 插件：把本机引擎的网页版带口令地临时开放到局域网（原生开关、自定义密码、定时关闭）
+- [tsukii12/dsh-YuRemote](https://github.com/tsukii12/dsh-YuRemote) — Remote access for DeepSeek Harness — over your LAN or through your own server. 为 DeepSeek Harness 提供远程能力：局域网或公网远程访问。
+- [uchiha086/dshremote](https://github.com/uchiha086/dshremote) — 用手机（鸿蒙 NEXT / 安卓）远程指挥电脑上的 DeepSeek Harness：全屏 WebView + 回合完成通知，局域网直连或 Cloudflare 隧道。只发源码，鸿蒙包需用自己的账号签名。
+- [HFTXsws/dsh-au](https://github.com/HFTXsws/dsh-au) — DSH 多机工作区插件，内置跨设备 Todo、移动端抽屉与本机 Claude/Codex Agent 控制入口
+- [femnn/dsh-device-fleet](https://github.com/femnn/dsh-device-fleet) — DSH 右侧栏的安卓手机/电视远程操控台：自动发现连接、实时画面与点按、AI 看图操控、投屏、发文件装 APK
+- [Sinterdial/HandyHarness](https://github.com/Sinterdial/HandyHarness) — 在手机、平板与浏览器上安全远程操控你的 Harness (目前仅支持DSH) (无任何服务器交互，纯本地服务)
+- [zzx1010010001-wq/dsh-plugin-console-oh](https://github.com/zzx1010010001-wq/dsh-plugin-console-oh) — DSH 控制台：鸿蒙端手机远程使用桌面端 DSH
+- [qlings/DSH-Remote-Desktop](https://github.com/qlings/DSH-Remote-Desktop) — DSH 远程桌面插件：从另一台电脑连接主机 DSH，支持远程审批、任务事件提醒及本机与远程切换；1.5.0 起支持远程文件共享（网页 / WebDAV）
+- [MHTG001/dsh-xiaoyu-go](https://github.com/MHTG001/dsh-xiaoyu-go) — 小鱼 DSH-Go 手机插件 · 云端提示词按模型自动匹配
+- [miorin-chan/dsh-atlas-mobile](https://github.com/miorin-chan/dsh-atlas-mobile) — A DeepSeek Harness mobile web bundle that adds a swipe-back gesture and keeps the header clear of the iOS top blur.
+- [miorin-chan/dsh-ios-top-clearance](https://github.com/miorin-chan/dsh-ios-top-clearance) — Keep the DeepSeek Harness mobile web header clear of the iOS Home Screen app’s top blur.
+- [DshWorkspace/dsh-gestures](https://github.com/DshWorkspace/dsh-gestures) — 给DSH加上简单的手势（适配手机版/网页宽屏）
+- [pddrwang/dsh-ddj-go](https://github.com/pddrwang/dsh-ddj-go) — 叮咚鸡 Go：DSH Go 移动端研究工作台插件（仪表盘 + 工作区文件下载/WPS）
+- [hua-ri/dsh-ops](https://github.com/hua-ri/dsh-ops) — DSH 一体化运维插件：SSH 远程运维 / Kubernetes 集群管理 / Helm Chart 管理
+- [lsit27/dsh-mobile-route-priority](https://github.com/lsit27/dsh-mobile-route-priority) — Route priority controller for dsh-mobile-plugin: LAN-first, automatic quality picking, and manual order with latency-threshold failover.
+- [mantou132/dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) — Zero-config mobile remote control plugin for DeepSeek Harness (dsh) via AgentDeck — auto-installs ACP & agentdeckd with autostart, pairing QR code, and keep-awake controls.
+- [taichisect/dsh-remote-nodes](https://github.com/taichisect/dsh-remote-nodes) — 适用于DSH的远端设备控制的节点程序
+- [LuoYanXiyue/dsh-adaptive-mobile](https://github.com/LuoYanXiyue/dsh-adaptive-mobile) — 按可用宽度适配 DSH Web 的输入区、回复工具栏和设置页，支持 DSH Go 网页模式。
+- [mmma-eey/dsh-mobile-control](https://github.com/mmma-eey/dsh-mobile-control) — Android and browser access to DeepSeek Harness via a Windows Cordis plugin and private Tailscale HTTPS.
+- [yekz/dsh-pocket-plugin](https://github.com/yekz/dsh-pocket-plugin) — DSH Pocket: DSH host plugin, settings page and local proxy. 给手机访问开一道本机入口：密码与限速、局域网与公网入口、移动端样式适配。
+- [Xie-ZJY/dsh-go-wb-credit](https://github.com/Xie-ZJY/dsh-go-wb-credit) — dsh-go 原生插件：在手机 App 里看 WorkBuddy 国内/国际积分、积分包与可用免费模型，并切换优先账号
+- [chansanya/dsh-frp-manager](https://github.com/chansanya/dsh-frp-manager) — DeepSeek Harness plugin: add/remove frp tunnels without restarting frpc
+- [hackgun/dsh-mobile-relay-plugin](https://github.com/hackgun/dsh-mobile-relay-plugin) — Outbound WebSocket relay so the phone app can reach this DSH from anywhere without opening inbound ports. Zero-dependency DSH plugin.
+- [mskproger/dsh-phone-bridge](https://github.com/mskproger/dsh-phone-bridge) — Open your running DeepSeek Harness on a phone through a TLS reverse proxy, protected by an access key
+- [XucroYuri/dsh-device-collaboration](https://github.com/XucroYuri/dsh-device-collaboration) — DeepSeek Harness plugin for dispatching development tasks to paired devices and reviewing Git bundles.
+- [Vanlee0129/dsh-connect](https://github.com/Vanlee0129/dsh-connect) — Pair a phone with DeepSeek Harness over your own Cloudflare Tunnel
+- [yangmeituqi2004/dsh-apk-signature-killer](https://github.com/yangmeituqi2004/dsh-apk-signature-killer) — DSH plugin that packages ApkSignatureKillerEx reference sources and exposes signature-verification research tools.
+- [Yingming-Mao/dsh-desktop-tailnet](https://github.com/Yingming-Mao/dsh-desktop-tailnet) — Experimental private Tailscale HTTPS access to the existing DSH Desktop; native authentication, explicit owner pairing, loopback-only proxy.
+- [songyang2026-yf/dshm-frpmini](https://github.com/songyang2026-yf/dshm-frpmini) — 纯 JS 的 frp 客户端插件：在 HarmonyOS 上为 DSH 控制台提供公网隧道（无需原生二进制）
+- [gc233402-blip/dsh-pec-cg](https://github.com/gc233402-blip/dsh-pec-cg) — dsh-PEC 的非官方增强版（fork）：手机网关 / 扫码配对 / 拍照与文件上传 / 排队消息 / 来源安全加固 · by CG_2334
+- [Gnatnaituy/dsh-android](https://github.com/Gnatnaituy/dsh-android) — A live Android device inside DeepSeek Harness: the device's own hardware H.264 encoder streamed to a WebCodecs decoder, plus 20 adb-driven agent tools to inspect and control an emulator or USB phone.
+- [shaobo0123/dsh-web-connect](https://github.com/shaobo0123/dsh-web-connect) — DSH LAN Bridge · 手机扫码，使用独立密码通过局域网 HTTPS 访问 DeepSeek Harness Windows 桌面版。
+- [Saolence/dsh-remote-passkey](https://github.com/Saolence/dsh-remote-passkey) — 远程访问 · 用通行密钥登录 DeepSeek Harness Desktop，支持独立局域网转发与登录安全日志。
+- [code-new-bie/dsh-desktop-web-bridge](https://github.com/code-new-bie/dsh-desktop-web-bridge) — DSH Desktop 远程连接插件：浏览器接入同一桌面实例，支持私网 HTTP/HTTPS、二维码、一次性登录与设备管理。 | DeepSeek Harness Desktop browser access.
+- [DorimuLabs/dsh-echonotify](https://github.com/DorimuLabs/dsh-echonotify) — Get notified when DeepSeek Harness finishes a task or needs your input. Reply through EchoNotify (Echo酱) on iOS, Android, HarmonyOS or the web.
+- [rainfu/dsh-cooder](https://github.com/rainfu/dsh-cooder) — Deepseek harness remote client for mobile and desktop
+- [mujahidul1slam/dsh-multi-pc](https://github.com/mujahidul1slam/dsh-multi-pc) — Cross-platform multi-PC sync & live remote workspace plugin for DeepSeek Harness
+- [ajajdgsjajwf-wq/dsh-android-root-shell](https://github.com/ajajdgsjajwf-wq/dsh-android-root-shell) — DSH Cordis plugin: a persistent, reviewed Android root channel for AI, with A-channel auto-deploy, strict/loose/none review, brick and payment guards.
+- [x-man97/dsh-remote-workspace](https://github.com/x-man97/dsh-remote-workspace) — Remote workspaces for DeepSeek Harness: remote DSH server, local rendering, remote plugin management and config/data sync.
+- [zjufishboy/dsh-lan-service](https://github.com/zjufishboy/dsh-lan-service) — DeepSeek Harness (DSH) plugin: LAN gateway plus parameter-free QR confirmation page in Settings
+- [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) — 掌舵：DeepSeek Harness 的开源远程控制插件与自托管接入层
+- [kohl7614/dsh-mobile-companion](https://github.com/kohl7614/dsh-mobile-companion) — DeepSeek Harness 的 iPhone 伴侣插件：固定 HTTPS 手机访问、扫码/配对登录、Web Push、ZCode 桌面只读页与保持唤醒。
+- [zhirai-tech/dsh-remote-control](https://github.com/zhirai-tech/dsh-remote-control) — Control DeepSeek Harness from a phone: QR pairing, LAN or tunnel access, desktop takeover mask, unlock codes, one-tap lock, file browser and voice alerts.
+- [yansheng1014/dsh-go-aistudio-plugins](https://github.com/yansheng1014/dsh-go-aistudio-plugins) — AIStudio2API control & on-demand Mihomo proxy native plugins specially adapted for dshGo (DeepSeek Harness Mobile)
+- [FireflyF09/dsh-connection-banner](https://github.com/FireflyF09/dsh-connection-banner) — Mobile connection status banner and reconnect action for DeepSeek Harness Web.
+- [1248331222/dsh-go-plugins](https://github.com/1248331222/dsh-go-plugins) — 给 dsh-go 手机 App 写的原生小插件合集 · 小熊反代为第一代
+- [Z2IRIM/DshLink](https://github.com/Z2IRIM/DshLink) — Remote mobile access for DeepSeek Harness with TLS, per-user roles, Cloudflare Tunnel, mTLS / WebCrypto device authorization and a honeypot entry.
+- [DrWang-03/memekit-root-dsh](https://github.com/DrWang-03/memekit-root-dsh) — MemeKit For Agent (Android Root toolkit) as a self-contained DeepSeek Harness plugin: memekit-root skill + memekit_run tool, bundled runtime.
+- [lidgen360/dsh-mobile-lidgen360](https://github.com/lidgen360/dsh-mobile-lidgen360) — Lidgen 360 DSH Mobile — независимый Android-клиент к DeepSeek Harness: сервер дома, пульт в кармане
+- [lidgen360/dsh-mobile-console](https://github.com/lidgen360/dsh-mobile-console) — DSH Mobile Console — устройства, бэкапы и сервер в подвале DeepSeek Harness
+- [ssy-in/dsh-my-phone](https://github.com/ssy-in/dsh-my-phone) — 手机远程连DSH，手机扫码直连家里的 DeepSeek Harness。专门优化移动端 UI 界面与对话体验。零安装网页客户端、局域网 / 隧道双入口、自带多重消息提示与通知弹窗、桌面悬浮球，设备连接管理。
+- [netbka/local-commander-plugins](https://github.com/netbka/local-commander-plugins) — Connect Cursor, Kiro, Antigravity, DeepSeek Harness, Devin, Grok Build and LM Studio to Local Commander: remote control of your Windows, Mac and Linux computers from one AI chat.
+- [hadan8977/dsh-remote](https://github.com/hadan8977/dsh-remote) — Remote access suite for DeepSeek Harness: QR pairing, HMAC sessions, cloudflared tunnel and PWA. Zero installs on any device.
+- [dd2673/dsh-remote-control](https://github.com/dd2673/dsh-remote-control) — Remote control suite for DeepSeek Harness: Android companion APP, self-hosted relay server, and low-power Windows lifecycle agent.
+- [osmondlee/dsh-web-tailscale](https://github.com/osmondlee/dsh-web-tailscale) — Remote access to the DeepSeek Harness (dsh) Web UI over Tailscale with dsh-web-auth password gate: overlay patch, PowerShell launcher, docs
+- [SparkWeiyang/dsh-lan](https://github.com/SparkWeiyang/dsh-lan) — DSH bundle: expose the Web GUI on the LAN (bind 0.0.0.0) and add a deepseek/balance RPC (PC-side credential, never leaves the PC)
+- [Hefulalala/dsh-remote-workspace](https://github.com/Hefulalala/dsh-remote-workspace) — DSH plugin: SSH/SFTP remote sites and remote workspaces in the sidebar
+- [siberiah2o/dsh-plugin-remote](https://github.com/siberiah2o/dsh-plugin-remote) — Remote access gateway for the DeepSeek Harness Web GUI: login auth + HTTP/WebSocket reverse proxy to the loopback DSH server.
+- [mrlfarano/dsh-tailscale-surface](https://github.com/mrlfarano/dsh-tailscale-surface) — DeepSeek Harness plugin: Tailscale serve surface — canonical external URL, identity-gated privileged RPC relay, same-origin plugin UIs
+- [yuanzhenqi/dsh-mobile-ui](https://github.com/yuanzhenqi/dsh-mobile-ui) — 为手掌重做 DeepSeek Harness · A mobile shell for DSH — not a scaled-down desktop.
+- [hxt9805/dsh-remote-tailscale](https://github.com/hxt9805/dsh-remote-tailscale) — DSH plugin: open the local DSH web UI on your other Tailscale devices
+- [Kickstartparty3459/dsh-ios](https://github.com/Kickstartparty3459/dsh-ios) — Run live iOS simulators and your real iPhone over USB inside DeepSeek Harness conversations with 22 agent tools, MJPEG previews, and SwiftUI hot reload.
+- [richards878/dsh-mobUI](https://github.com/richards878/dsh-mobUI) — 让deepseek-harness的web移动端更方便查看
+- [vinokok/dsh-external-access-guide](https://github.com/vinokok/dsh-external-access-guide) — 远程 VPS 上部署 DSH 并通过 HTTPS 安全开放外网访问 | Deploy DSH on a remote VPS and expose it securely over HTTPS
+- [daetz-coder/DSH-Mobile](https://github.com/daetz-coder/DSH-Mobile) — DSH-Mobile · 把 DeepSeek Harness 装进口袋 — scan-to-pair Android companion for the official DeepSeek Harness Web UI. DeepSeek Harness 手机配套：扫码配对、状态通知、桌面远程控制。
+- [AnonyJcy/dsh-plugin-mobile-touch](https://github.com/AnonyJcy/dsh-plugin-mobile-touch) — Mobile & iPad touch optimization plugin for DeepSeek Harness Web GUI
+- [kexuejin/dsh-tunnelmux-remote](https://github.com/kexuejin/dsh-tunnelmux-remote) — Mobile remote control for the DeepSeek Harness web GUI with TunnelMux as the tunnel backend: scan-to-pair QR, one-time tokens, revocable device sessions, mobile /m page.
+- [why-did/dsh-tailscale-access](https://github.com/why-did/dsh-tailscale-access) — Remote access for the DeepSeek Harness Web GUI via Tailscale or cloudflared — early-stage, read the notice first.
+- [MaybeMeibeMaybi/dsh-lan-remote-access](https://github.com/MaybeMeibeMaybi/dsh-lan-remote-access) — Reach the DeepSeek Harness (dsh) web GUI from any device on your LAN. Loopback-only server plus a local entry proxy that tunnels HTTP and WebSocket.
+- [MyRemme/dsh-lan-pair](https://github.com/MyRemme/dsh-lan-pair) — LAN-only remote access for DSH: pair a phone or another PC by QR code or token to open the same web UI, with optional key-free access inside the LAN.
+- [HarLin97/dsh-ipad-remote](https://github.com/HarLin97/dsh-ipad-remote) — Share the desktop DeepSeek Harness UI with phones, tablets and other computers, behind a six-digit PIN.
+- [lliifi/agent-LAN](https://github.com/lliifi/agent-LAN) — DSH host plugin: two machines' DSH agents message each other and read whitelisted files (P2P, zero-build plain JS, Ed25519 auth)
+- [baigei0710/dsh-remote-frp](https://github.com/baigei0710/dsh-remote-frp) — Remote access for the DeepSeek Harness Web GUI via your own cloud server: frp reverse tunnel managed as a macOS LaunchAgent, plus the server-side setup script.
+- [charysrinathsc/dsh-agentbox](https://github.com/charysrinathsc/dsh-agentbox) — Mobile and small-screen fixes for the DeepSeek Harness web shell, as a toggleable plugin.
+- [dingchenhui0618-arch/dsh-doudizhu](https://github.com/dingchenhui0618-arch/dsh-doudizhu) — 三人局域网斗地主，DeepSeek Harness 浮窗插件（Three-player LAN Doudizhu for DSH）: one machine hosts, two join by code; computers fill empty seats in four levels. npm: @dingchenhui/dsh-doudizhu
+- [dingchenhui0618-arch/dsh-in-hand-relay](https://github.com/dingchenhui0618-arch/dsh-in-hand-relay) — 掌上 DSH 中继：手机远程/局域网访问你的 DSH，零依赖，含完整实现路径文档
+- [Void-LifeStream/dsh-phone-butler](https://github.com/Void-LifeStream/dsh-phone-butler) — DeepSeek Harness plugin: treat a real Android phone as a device the agent can inspect and tidy up over adb — free up storage, find what is eating the disk, clear caches, uninstall, screenshot. No root required. / 免 root 的手机设备管家：查存储、清缓存、卸载应用、截图。
+- [Adolanium/dsh-phone](https://github.com/Adolanium/dsh-phone) — The real DeepSeek Harness Desktop UI on your iPhone, over Tailscale. No second Host, no reimplementation.
+- [rsbsnv/dsh-mobile-adapt](https://github.com/rsbsnv/dsh-mobile-adapt) — 手机端交互与可读性适配：抽屉式侧栏（滑动开合 + 可调宽度）、滑动手势、触控命中区、软键盘避让、正文字号下限。Mobile interaction & readability layer for DSH Web.
+- [1731988818/dsh-lan-remote](https://github.com/1731988818/dsh-lan-remote) — Expose the running DeepSeek Harness desktop web GUI to a phone - the same session through a loopback reverse proxy, with LAN and Tailscale token URLs. No second harness.
+- [slicenferqin/dsh-mobile](https://github.com/slicenferqin/dsh-mobile) — A task-first mobile workspace for DeepSeek Harness, with session overviews, compact input, and full-record access.
+- [FlameTinary/dsh-phone-remote](https://github.com/FlameTinary/dsh-phone-remote) — Phone/tablet access to the DeepSeek Harness desktop Web UI over LAN — a host-only DSH plugin. DeepSeek Harness client only.
+- [MikyWang/dsh-private-remote](https://github.com/MikyWang/dsh-private-remote) — DeepSeek Harness remote plugin: continue a paired Harness Host's workspaces, sessions, streaming replies and approvals in the official Desktop UI
+- [dddmxza/dsh-ios-connect](https://github.com/dddmxza/dsh-ios-connect) — Show your iPhone screen live in the DSH right sidebar, and let the agent tap, swipe and type on it over USB. Windows, no Xcode.
+- [PonyDevAI/dsh-tailscale](https://github.com/PonyDevAI/dsh-tailscale) — DSH Web 插件：把 DSH Web GUI 发布到 tailnet，并把 tailnet 设备与可达性暴露为 ctx.tailscale 服务
+- [enkolesnikov/MaxDSHBot](https://github.com/enkolesnikov/MaxDSHBot) — DSH → MAX messenger plugin: rc.2-safe webhook, hardened outbound/allowlist, compact UX, briefings, remote control, schedules, GUI settings, zero runtime deps.
+- [ln123456789100ln-collab/dsh-remote-kit](https://github.com/ln123456789100ln-collab/dsh-remote-kit) — Self-hosted iPhone remote access kit for DeepSeek Harness: Windows one-click launcher, relay, E2EE tunnel and mobile drawer UI.
+- [QICci/dsh-fnos-control](https://github.com/QICci/dsh-fnos-control) — 一个dsh插件，用来解决飞牛nas的dsh在手机使用时无法看到的自带的刷新和重启
+- [Aperops/dsh-rfiles](https://github.com/Aperops/dsh-rfiles) — Remote file upload/download companion plugin for DeepSeek Harness (DSH): resumable chunked uploads, send-to-Agent, native downloads, session-log ZIP over paired remote sessions.
+- [wlfzsd/dsh-lan-gateway](https://github.com/wlfzsd/dsh-lan-gateway) — 一个插件让局域网设备免 token 打开 DSH Web：不改 DSH 任何配置、随时开关、出问题不影响 DSH 运行（无需"改启动 + 跳过认证"的双插件组合）。
+- [tihuzushi/dsh-phone-bridge](https://github.com/tihuzushi/dsh-phone-bridge) — HARNESS Phone：手机桥接 + 移动端界面，合成一个 DeepSeek Harness 插件 · Phone bridge + mobile shell UI as a single DSH plugin
+- [yubi233/dsh-phone-remote](https://github.com/yubi233/dsh-phone-remote) — Host-side dsh plugin: pair a phone to your dsh instance through a self-hosted relay, with a console inside the dsh web GUI
+- [gongfpp/dsh-thanks-carl](https://github.com/gongfpp/dsh-thanks-carl) — Local Carl hedgehog companion for DSH: 12 pre-generated AI sprite actions, pat reactions, 25/45-minute focus timer, quick menu, edge wandering and reminders. No runtime model calls or chat reading.
+- [zhexuany/dsh-remote-access](https://github.com/zhexuany/dsh-remote-access) — DSH Harness Desktop plugin: expose the local Web GUI to another machine through a secure tunnel (Cloudflare quick/named, SSH) with a tokenised link.
+- [FORGE-131/dsh-lan-pair](https://github.com/FORGE-131/dsh-lan-pair) — Expose the DeepSeek Harness web GUI to phones: LAN pairing plus tunnel-based remote access, with automatic LAN-to-tunnel failover. A DSH plugin and a 45 KB Android shell.
+- [chengyu-xin1/dsh-classroom-mobile](https://github.com/chengyu-xin1/dsh-classroom-mobile) — Classroom study plugin for DeepSeek Harness: phone-browser recording + local Whisper transcription + summaries/mind maps/quiz gate + focus report, with a built-in HTTPS tunnel.
+- [LordGrimTaken/dsh-inapp-plugin](https://github.com/LordGrimTaken/dsh-inapp-plugin) — DSH InApp Plugin - Game Lab: an in-app Android emulator for testing the games you build inside DeepSeek Harness.
+- [GnaneshKunal/dsh-hermes-facade](https://github.com/GnaneshKunal/dsh-hermes-facade) — Drive a local DeepSeek Harness agent from the Hermex iOS app - a DSH host plugin that impersonates a hermes-webui server (HTTP + SSE): sessions, streaming tokens, thinking, tool cards, approvals, images and projects.
+- [mdalboni/dsh-mobile](https://github.com/mdalboni/dsh-mobile) — Mobile viewport lock, overscroll containment, virtual keyboard resizing, and sidebar auto-retraction for DeepSeek Harness (DSH).
+- [Taoidle/dsh-nanokvm](https://github.com/Taoidle/dsh-nanokvm) — NanoKVM control for DeepSeek Harness: screen, power, keyboard and mouse, virtual media, and several boxes from one right-side panel.
+- [Vossk123/dsh-local-radiance-server-controller](https://github.com/Vossk123/dsh-local-radiance-server-controller) — DeepSeek Harness plugin: control your LAN AMD inference server over SSH — GPU power limit, Radiance service (docker compose), image updates, shutdown/reboot, plus a live sidebar widget (decode/prefill t/s, CPU/GPU). 通过 SSH 远程控制局域网 AMD 推理服务器，全程仅一条常驻连接。
+- [mig-everything/phone-use-dsh](https://github.com/mig-everything/phone-use-dsh) — Phone Use for DeepSeek Harness: HarmonyOS, Android and iPhone tools with a multi-device sidebar and a shared SDK/MCP core
+- [Qithonic/dsh-plugin-phone-helper](https://github.com/Qithonic/dsh-plugin-phone-helper) — DeepSeek Harness plugin: Floating overlay guide, automated assistance, and remote help for mobile.
+- [trymesoft/dsh-frp](https://github.com/trymesoft/dsh-frp) — Publish your local DeepSeek Harness Web GUI through your own frps server — behind an authenticated gateway.
+- [kangronghuuu/dsh-remote-control](https://github.com/kangronghuuu/dsh-remote-control) — DSH remote control plugin: phone web UI, HITL approvals, file preview, out-of-band notifications, device-to-device fabric
+- [Kdnoesr/maid-companions](https://github.com/Kdnoesr/maid-companions) — DSH Web 插件：左右鲸鱼娘女仆立绘 + 液态玻璃材质（Liquid Glass）
+- [zdddrszj985/dsh-Phone-Linking](https://github.com/zdddrszj985/dsh-Phone-Linking) — 在 iPhone 上连接这台电脑的 DeepSeek Harness：自带局域网入口、公网隧道与横屏桌面层。LAN gateway, Cloudflare tunnel and a landscape desktop layer for the DSH web GUI on iPhone.
+- [sparkjokerben/remote-control](https://github.com/sparkjokerben/remote-control) — Dual-mode remote control plugin for DeepSeek Harness: Signal-style E2EE sessions and full WebUI tunneling.
+- [XJGonFree/dsh-remote-access](https://github.com/XJGonFree/dsh-remote-access) — Remote access for the dsh web GUI: one fixed local port, QR pairing, passphrase gate, mobile adaptation and a sidebar panel. No 403 through your own tunnel.
+- [future/dsh-tailscale-link](https://github.com/future/dsh-tailscale-link) — Publishes the DSH Web GUI on your tailnet and writes the ready-to-open login URL to ~/.dsh/tailnet-url.json and .txt.
+- [CryingCamel/Pixel-Companion](https://github.com/CryingCamel/Pixel-Companion) — Pixel companions living above the composer for Google Antigravity, Codex Desktop, DeepSeek Harness, and OpenCode Rune (GPL-3.0)
+- [dingchenhui0618-arch/dsh-split-check](https://github.com/dingchenhui0618-arch/dsh-split-check) — Client-side split-tunnel acceptance sheet for DeepSeek Harness: replay a Clash/Mihomo profile and check the phone-facing QR node, port, and protocol.
+- [baihui3311/dsh-ems](https://github.com/baihui3311/dsh-ems) — DSH AI Device (personal edition) plugin for DeepSeek Harness — zero-dependency, local node:sqlite, offline-ready. 中文：本地AI设备管理，零外部依赖，断网可用，支持局域网多端扫码访问。
+- [alfredhuang211/dsh-tailscale](https://github.com/alfredhuang211/dsh-tailscale) — DeepSeek Harness 插件：用内嵌 tsnet 节点把 Web GUI 接入 tailnet，手机等 tailnet 设备免令牌直连。
+- [baihui3311/dsh-gauge](https://github.com/baihui3311/dsh-gauge) — DSH AI Gauge (personal edition) plugin for DeepSeek Harness — zero-dependency, local node:sqlite, offline-ready. 中文：本地AI检具管理，零外部依赖，断网可用，支持局域网多端扫码访问。
+- [jamesZrc/dsh-mobile-wechat](https://github.com/jamesZrc/dsh-mobile-wechat) — DSH 手机端界面：会话列表、聊天页、任务组、技能、用量、我——只在手机窄屏生效，PC 端保持原样。
+- [pilot1992/dsh-android-forge](https://github.com/pilot1992/dsh-android-forge) — Android workshop for DeepSeek Harness: a core plugin plus optional AVD, build, toolchain, MuMu and third-party emulator packages.
+- [z1339542575/dsh-mobile-remote-control](https://github.com/z1339542575/dsh-mobile-remote-control) — Control DeepSeek Harness (DSH) from your phone over LAN or a stable Cloudflare tunnel, with a native sidebar panel and custom access PINs.
+- [baihui3311/dsh-clamp](https://github.com/baihui3311/dsh-clamp) — DSH AI Clamp/Fixture (personal edition) plugin for DeepSeek Harness — zero-dependency, local node:sqlite, offline-ready. 中文：本地AI工装夹具管理，零外部依赖，断网可用，支持局域网多端扫码访问。
+- [baihui3311/dsh-tooling](https://github.com/baihui3311/dsh-tooling) — DSH AI Tooling (personal edition) plugin for DeepSeek Harness — zero-dependency, local node:sqlite, offline-ready. 中文：本地AI刀具管理，零外部依赖，断网可用，支持局域网多端扫码访问。
+- [baihui3311/dsh-material](https://github.com/baihui3311/dsh-material) — DSH AI Material (personal edition) plugin for DeepSeek Harness — zero-dependency, local node:sqlite, offline-ready. 中文：物资全生命周期管理（建档/领用/点检/保养/维修/盘点/报废），零外部依赖，断网可用，支持局域网多端扫码访问。
+- [yasaxiwind/dsh-focus-world](https://github.com/yasaxiwind/dsh-focus-world) — A quiet focus companion for DeepSeek Harness: focus sessions, a growing island, discoveries, statistics, ambient sound, and a read-only status tool.
+- [fqscfqj/dsh-meshcentral-control](https://github.com/fqscfqj/dsh-meshcentral-control) — DeepSeek Harness plugin: control a self-hosted MeshCentral server — remote commands, file transfer, and background jobs via MeshAgents
+- [FireflyF09/dsh-mobile-experience](https://github.com/FireflyF09/dsh-mobile-experience) — Mobile experience suite for DeepSeek Harness Web: connection status, terminal keybar, viewport keyboard baseline.
+- [ljw02012/DSHX](https://github.com/ljw02012/DSHX) — DSHX — community fork/derivative of DSHA: DeepSeek Harness for Android with refined Material 3 UI, DSHX navigation and dshx-mobile plugin
+- [pinb9668/dsh-web](https://github.com/pinb9668/dsh-web) — DeepSeek Harness remote access plugin: expose DSH Web UI and local services via Cpolar, SSH, Cloudflare or self-hosted relay.
+- [HomoLand/dsh-remote-access-patch](https://github.com/HomoLand/dsh-remote-access-patch)
+- [xiaosenho/dsh-plugin-remote-access](https://github.com/xiaosenho/dsh-plugin-remote-access) — dsh远程访问插件，支持局域网和公网隧道连接
+- [w2112515/dsh-remote-pack](https://github.com/w2112515/dsh-remote-pack) — Marketplace pack for DSH Remote Host. Download the Android APK separately.
+- [liuwudi123/dsh-lan-exposure](https://github.com/liuwudi123/dsh-lan-exposure)
+- [johndfowler/dsh-iphone-mode](https://github.com/johndfowler/dsh-iphone-mode)
+- [sysit/dsh-remote-access](https://github.com/sysit/dsh-remote-access)
+- [yhuan416/dsh-remote-hub](https://github.com/yhuan416/dsh-remote-hub)
+- [Blake-John/dsh-remote-control](https://github.com/Blake-John/dsh-remote-control) — A plugin help you control the dsh from remote (you need to setup your own network by tailscale or zerotier)
+- [yhuan416/dsh-remote-agent](https://github.com/yhuan416/dsh-remote-agent)
+- [Catsbe/dsh-cloud-tunnel](https://github.com/Catsbe/dsh-cloud-tunnel) — dsh-cloud-tunnel
+- [awychoi/dsh-cue9-mote](https://github.com/awychoi/dsh-cue9-mote) — The connection between DSH and desk companion for cue9
+- [supperzl/dsh-sim](https://github.com/supperzl/dsh-sim)
+- [baiqiuzhang/dsh-pocket-lan](https://github.com/baiqiuzhang/dsh-pocket-lan)
+- [srczhang/dsh-lan-access](https://github.com/srczhang/dsh-lan-access)
+- [qdmz/dsh-android-app](https://github.com/qdmz/dsh-android-app)
+- [scientificmaniac/dsh-plugin-remote-nav](https://github.com/scientificmaniac/dsh-plugin-remote-nav) — 使Deepseek harness支持小米蓝牙遥控器原生按键操作的插件
+- [aide-family/dsh-remote](https://github.com/aide-family/dsh-remote) — dsh-remote 是一款面向 DeepSeek Harness 的 AI 远程运维插件，让你通过自然语言完成服务器巡检、命令执行、文件编辑与传输。操作过程实时可见，配合审批、备份与恢复机制，让远程运维更高效、更可控。
+- [yeerock/deepseek-harness-remote-control](https://github.com/yeerock/deepseek-harness-remote-control) — Remote Control for DeepSeek Harness — prompt-only Harness pairing, native remote windows, self-hosted edge
+- [Very12345/sai-dsh-plugins](https://github.com/Very12345/sai-dsh-plugins) — First-party DeepSeek Harness plugins for the sai Android coding agent
+- [qwert702/dsh-link-plugin](https://github.com/qwert702/dsh-link-plugin) — dsh remote connection plugin for DeepSeek Harness
+- [yes8080/dsh-web-lan](https://github.com/yes8080/dsh-web-lan)
+- [Bole1001/dsh-power-awake](https://github.com/Bole1001/dsh-power-awake) — Keep your device awake while DeepSeek Harness is running. Prevents system sleep on macOS, Windows, and Linux for remote access.
+- [teresalu2024/dsh-qual](https://github.com/teresalu2024/dsh-qual) — Qualitative research full-lifecycle orchestrator: six-stage companion for qualitative researchers
+- [Y1fe1Zh0u/dsh-doudizhu](https://github.com/Y1fe1Zh0u/dsh-doudizhu) — Autonomous trusted-LAN Dou Dizhu for DeepSeek Harness
+- [lemoncat7/dsh-remote-settings-compat](https://github.com/lemoncat7/dsh-remote-settings-compat) — Remote settings compatibility plugin for DeepSeek Harness
+- [Luawig/dsh-cloudflare-access](https://github.com/Luawig/dsh-cloudflare-access) — Cloudflare Access JWT verification and remote privileged authorization for DeepSeek Harness
+- [xiaoxiaohai/dsh-remote](https://github.com/xiaoxiaohai/dsh-remote) — Secure, opt-in phone access for DeepSeek Harness Web on macOS.
+- [advance-lion/dsh-lan-link](https://github.com/advance-lion/dsh-lan-link) — Persistent token-gated LAN access for DeepSeek Harness Web
+- [saya-ch/dsh-amadeus](https://github.com/saya-ch/dsh-amadeus) — Amadeus — DSH Galgame Mode + 独立移动端 APP
+- [OutLawZhangSan-liii/dsh-tailnet-gateway](https://github.com/OutLawZhangSan-liii/dsh-tailnet-gateway)
+- [wlxyxykj/dsh-phone-remote](https://github.com/wlxyxykj/dsh-phone-remote)
+- [AprilCrystal/dsh-remote](https://github.com/AprilCrystal/dsh-remote)
+- [xinvxueyuan/cordis-plugin-local-dream](https://github.com/xinvxueyuan/cordis-plugin-local-dream) — Cordis / DeepSeek Harness plugin — drive the Android Local Dream Stable Diffusion app over its HTTP backend (LAN-first, USB/adb fallback) with automatic device connection management
+- [HangZhouXi/dsh-xiaoyi](https://github.com/HangZhouXi/dsh-xiaoyi) — Turn your phone's Huawei XiaoYi into a remote control for the DSH agent on your own PC. DSH (DeepSeek Harness) host plugin for XiaoYi OpenClaw mode: zero third-party deps, hand-written RFC6455 WebSocket client, AK/SK auth, heartbeat, A2A streaming, SSRF-hardened inbound attachments.
+- [zxyan99/dsh-return-front](https://github.com/zxyan99/dsh-return-front) — Bring DSH back to the foreground when a real-device control turn ends (Android / Shizuku).
+- [ChenJun25/dsh-console-plugin](https://github.com/ChenJun25/dsh-console-plugin)
+- [richardhxwang/dsh-workbuddy-multi](https://github.com/richardhxwang/dsh-workbuddy-multi) — Multi-account companion for dsh-workbuddy-connect · dsh-workbuddy-connect 的多账号伴侣插件
+- [huhuai-ni/dsh-homeassistant](https://github.com/huhuai-ni/dsh-homeassistant) — DSH 插件：用 Home Assistant 接管米家（小米智能家居）设备 —— 灯 / 空调 / 风扇 / 红外遥控，带设置页与完整教程。
+- [wlyzqm/DSH-Window-Title](https://github.com/wlyzqm/DSH-Window-Title) — 修改DSH前端的网页标题，用于在多机远程开发环境下通过窗体标题快速区分设备。
+- [dbssAlan/dsh-hub-plugin](https://github.com/dbssAlan/dsh-hub-plugin) — 把 DSH 安全发布到局域网/公网：访问密码、二维码、设备导航、cloudflared 隧道，全部在设置页里管理。
+- [feely0208/dsh-remote-gate](https://github.com/feely0208/dsh-remote-gate) — 深鲸远程访问加固：上线前扫描监听地址、鉴权开关、CORS、默认口令等远程暴露风险
+- [SOVLOOKUP/dsh-tunnel-preview](https://github.com/SOVLOOKUP/dsh-tunnel-preview) — Cloudflare Tunnel port preview for DeepSeek Harness
+- [JeremyCruzFang/dsh-plugin-dshm](https://github.com/JeremyCruzFang/dsh-plugin-dshm) — DSHM plugin for DeepSeek Harness: pair your iPhone or iPad over LAN or your own VPN
+- [ArtificialAngels/dsh-public-edge](https://github.com/ArtificialAngels/dsh-public-edge) — DSH 公网访问插件：设置页一键启停 Cloudflare 隧道、复制带 token 的公网链接与二维码，内置局域网桥（Host 改写/剥 Origin/WebSocket 透传），cloudflared 自动下载。
+- [liaoguogang-hub/dsh-remote-public](https://github.com/liaoguogang-hub/dsh-remote-public) — DSH Remote — Android app that controls DeepSeek Harness (DSH) on your PC over LAN or a tunnel. One-click connect script included.
+- [jf143757-max/dsh-tech-companion](https://github.com/jf143757-max/dsh-tech-companion) — A gentle technical learning companion for DeepSeek Harness and Hermes
+- [fzcohq/dsh-ipv6-gate](https://github.com/fzcohq/dsh-ipv6-gate) — IPv6 remote access gateway for DeepSeek Harness
+- [jxhsjxhs/dsh-job-lasso](https://github.com/jxhsjxhs/dsh-job-lasso) — 每天从 BOSS直聘、猎聘、LinkedIn 等站点捞远程岗位，按求职画像打分，集中显示在 Harness 面板里。
+- [SunsetRNE/dsh-ops-Linux](https://github.com/SunsetRNE/dsh-ops-Linux) — Self-maintained dsh-ops port for Linux/ARM64 (Android): linux-arm64 runtime + DSH 0.2.2 support
+- [juntaoqian/dsh-remote-v2](https://github.com/juntaoqian/dsh-remote-v2) — DSH Remote v2: isolated sidecar + authenticated gateway + one-time pairing for DeepSeek Harness remote access
+- [icrefin/dsh-remote-access](https://github.com/icrefin/dsh-remote-access) — Reach this DeepSeek Harness from your phone over a private mesh network such as Tailscale: one gateway on the tailnet, optional key, the real client.
+- [MrKillerBad/dsh-phone-gateway](https://github.com/MrKillerBad/dsh-phone-gateway) — Control the DeepSeek Harness running on your computer from a phone on the same Wi-Fi: UDP discovery, pairing codes, one control seat, and a native Android app.
+- [Fatelikeshit/dsh-card-lan](https://github.com/Fatelikeshit/dsh-card-lan) — 局域网棋牌桌：21 点 / 斗地主 / 跑得快 / 掼蛋 / 炸金花 / 德州 / 日麻（四人·三人），UDP 房间发现 + 房主权威牌局，支持密码/观战/人机补位/掉线重连。
+- [Joe-Miller-1314/dsh-companion-heartbeat](https://github.com/Joe-Miller-1314/dsh-companion-heartbeat) — A small impulse engine for AI companions, packaged as a DeepSeek Harness plugin.
+- [demoliisher/dsh-remote-over-tailnet](https://github.com/demoliisher/dsh-remote-over-tailnet) — 基于 Tailscale 的 DeepSeek Harness 远程访问插件，自带内嵌节点，不依赖系统安装的 Tailscale
+- [XiaoPb/dsh-remote-hub](https://github.com/XiaoPb/dsh-remote-hub) — DSH dual-role remote-access plugin: pair a device and operate another DSH Host (QR/short-code pairing, per-device bearer tokens, roles enforced inside DSH's own decide())
+- [supralune/dsh-tailseek](https://github.com/supralune/dsh-tailseek) — Discover and open native DeepSeek Harness instances over your existing Tailscale network
+- [lingr7/dsh-remote-hub](https://github.com/lingr7/dsh-remote-hub) — DSH 遥控器命令总线：单一监听 + 上下文栈 + owner 注册，把物理按键路由给该管的对象
+- [lingr7/dsh-plugin-remote-control](https://github.com/lingr7/dsh-plugin-remote-control) — DSH 外部驱动雏形：本地端点下发播放/暂停/切歌等页面命令
+- [Bluebagbag/dsh-read-together](https://github.com/Bluebagbag/dsh-read-together) — Companion reading panel for DeepSeek Harness (DSH) · 陪读：一节 200~300 字，旁边有个跟着你读、会说话也会闭嘴的朋友
+- [mysterycode-liwen/dsh-cloudflared-tunnel](https://github.com/mysterycode-liwen/dsh-cloudflared-tunnel) — DSH 插件：从左侧栏管理 cloudflared CLI 与 Cloudflare Tunnel、Ingress 路由、快速隧道。
+- [wendyltan/dsh-ops-console](https://github.com/wendyltan/dsh-ops-console) — Lightweight Tailscale remote-access plugin for DeepSeek Harness with local token QR login, Funnel exposure guard, and Mac-only controls.
+- [ttxs69/dsh-trust-device](https://github.com/ttxs69/dsh-trust-device) — DSH web plugin: remote-access QR panel + sliding cookie renewal
+- [FJT-ing/dsh-plugin-android-adb](https://github.com/FJT-ing/dsh-plugin-android-adb) — DeepSeek Harness plugin: Android ADB phone control and an in-DSH workbench; ships a companion Android APK for Tailscale, wireless debugging and one-tap pairing.
+- [kiive357q/win-ai-gateway](https://github.com/kiive357q/win-ai-gateway) — Four-tier heterogeneous local AI gateway for Windows (Intel Core Ultra NPU + iGPU/Vulkan + LAN GPU offload + live dashboard + DeepSeek Harness plugin).
+- [lr8578888/dsh-lan-sync](https://github.com/lr8578888/dsh-lan-sync) — Sync plugin inventory and plugin configuration data between DeepSeek Harness instances on the same LAN.
+- [xyhuangjia/dsh-app-workbench](https://github.com/xyhuangjia/dsh-app-workbench) — DeepSeek Harness 的 App 工作台插件：侧边栏连接 iOS / Android / HarmonyOS 设备，编译运行项目并实时查看构建与应用日志。
+- [xinxiwang116/dsh-computer-focus](https://github.com/xinxiwang116/dsh-computer-focus) — Windows focus companion for DeepSeek Harness: clear distracting apps while DeepSeek works, keep playing media open with a native reminder, and optionally lend more power in a reversible boost mode.
+- [Skylin1129/dsh-access-boat](https://github.com/Skylin1129/dsh-access-boat) — DSH 纸船（dsh-access-boat，原 dsh-local-access）：Windows 上的 DeepSeek Harness 访问插件——固定 mDNS + 本地 CA HTTPS + iPhone/iPad 设备配对 + 旧 Safari 兼容，公网接入用 Cloudflare Access。
+- [daominwang/dsh-jdxb-remote](https://github.com/daominwang/dsh-jdxb-remote) — DeepSeek Harness（DSH）插件：以节点小宝作为默认远程访问方式，支持回环或 jdxb-mesh 虚拟组网的单主人私有访问，可在插件详情页管理访问密钥与入口端口。
+- [zeemood/dsh-coffice](https://github.com/zeemood/dsh-coffice) — Coffice (伴工室) — a companion video lounge for DeepSeek Harness
+
+---
+
+
+*Generated on 2026-12-25 · 665 plugins in this category*

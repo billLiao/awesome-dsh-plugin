@@ -20,6 +20,7 @@ Compact row layout (array positions fixed, decoded in site/assets/js/app.js):
 import datetime
 import json
 import os
+import sys
 from datetime import date
 
 from seo_pages import write_seo_pages
@@ -37,37 +38,9 @@ FLAG_CUSTOM_URL = 4
 WEAK_SLUG = "weakly-related"
 KEEP_DATA_FILES = {"meta.json", "catalog.json", "weakly-related.json"}
 
-# slug, zh name, en name, icon, zh description, en description
-CATEGORIES = [
-    ("ui-enhancements", "UI 增强", "UI Enhancements", "🎨",
-     "增强 DSH 网页与终端界面。", "Enhance the DSH web/terminal interface."),
-    ("themes-appearance", "主题外观", "Themes & Appearance", "🎭",
-     "皮肤、主题与外观定制。", "Skins, themes, and appearance customization."),
-    ("sessions-messages", "会话消息", "Sessions & Messages", "💬",
-     "会话管理、消息编辑与分享。", "Session management, message editing, and sharing."),
-    ("memory", "记忆", "Memory", "🧠",
-     "持久记忆、知识库与上下文保留。", "Persistent memory, knowledge bases, and context retention."),
-    ("tools-capabilities", "工具能力", "Tools & Capabilities", "🛠️",
-     "视觉、浏览器、终端、SSH 等能力扩展。", "Vision, browser, terminal, SSH, and other capability extensions."),
-    ("workflow-automation", "工作流自动化", "Workflow & Automation", "🔁",
-     "自动化循环、定时任务与多智能体协作。", "Automation loops, scheduled tasks, and multi-agent teams."),
-    ("notifications-integrations", "通知集成", "Notifications & Integrations", "🔔",
-     "微信、Telegram、IM 桥接与外部集成。", "WeChat, Telegram, IM bridges, and external integrations."),
-    ("models-providers", "模型接入", "Models & Providers", "🔌",
-     "多模型支持与 Provider 桥接。", "Multi-model support and provider bridges."),
-    ("development-runtime", "开发运行时", "Development & Runtime", "🧑‍💻",
-     "插件管理器、SDK、CLI 与开发工具。", "Plugin managers, SDKs, CLIs, and developer tooling."),
-    ("security-privacy", "安全隐私", "Security & Privacy", "🔒",
-     "凭证管理、加密与审计工具。", "Credential management, encryption, and audit tooling."),
-    ("fun", "趣味", "Just for Fun", "🎮",
-     "游戏、宠物与娱乐插件。", "Games, pets, and playful plugins."),
-    ("awesome-lists", "清单合集", "Awesome Lists", "📋",
-     "DSH 插件精选清单与合集。", "Curated collections and awesome lists of DSH plugins."),
-    ("uncategorized", "未分类", "Uncategorized", "📦",
-     "尚未归类的插件。", "Plugins not yet categorized."),
-    (WEAK_SLUG, "弱相关", "Weakly Related", "⚠️",
-     "关联信号较弱的仓库，可能仅使用 DeepSeek API。", "Repos with weak relevance signals — may use the DeepSeek API."),
-]
+# slug, zh name, en name, icon, zh description, en description — single source: category_defs.py
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from category_defs import CATEGORIES  # noqa: E402  (slug, zh, en, icon, desc_zh, desc_en)
 
 
 def _epoch(iso_str):

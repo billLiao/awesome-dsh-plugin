@@ -16,12 +16,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://billliao.github.io/awesome-dsh-plugin/categories/usage-billing/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://billliao.github.io/awesome-dsh-plugin/categories/sessions-messages/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://billliao.github.io/awesome-dsh-plugin/categories/memory/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://billliao.github.io/awesome-dsh-plugin/categories/models-providers/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://billliao.github.io/awesome-dsh-plugin/categories/skills/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -41,7 +56,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://billliao.github.io/awesome-dsh-plugin/categories/models-providers/</loc>
+    <loc>https://billliao.github.io/awesome-dsh-plugin/categories/remote-mobile/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

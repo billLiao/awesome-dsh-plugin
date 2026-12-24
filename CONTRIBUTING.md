@@ -23,12 +23,15 @@ If the entry already exists in the wrong category, open an issue instead.
 |----------|------|
 | 🎨 UI Enhancements | `categories/ui-enhancements.md` |
 | 🎭 Themes & Appearance | `categories/themes-appearance.md` |
+| 💰 Usage & Billing | `categories/usage-billing.md` |
 | 💬 Sessions & Messages | `categories/sessions-messages.md` |
 | 🧠 Memory | `categories/memory.md` |
+| 🔌 Models & Providers | `categories/models-providers.md` |
+| 🧩 Skills | `categories/skills.md` |
 | 🛠️ Tools & Capabilities | `categories/tools-capabilities.md` |
 | 🔁 Workflow & Automation | `categories/workflow-automation.md` |
 | 🔔 Notifications & Integrations | `categories/notifications-integrations.md` |
-| 🔌 Models & Providers | `categories/models-providers.md` |
+| 📱 Remote & Mobile | `categories/remote-mobile.md` |
 | 🧑‍💻 Development & Runtime | `categories/development-runtime.md` |
 | 🔒 Security & Privacy | `categories/security-privacy.md` |
 | 🎮 Just for Fun | `categories/fun.md` |

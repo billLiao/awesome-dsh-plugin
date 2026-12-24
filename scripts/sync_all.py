@@ -121,19 +121,35 @@ def step_fetch():
     return {"fetched": fetched, "store": total}
 
 
-def step_generate():
-    log("分类 + 生成文件 …")
-    for script in ("scripts/categorize_and_generate.py", "scripts/generate_project.py", "scripts/generate_site.py"):
+def step_generate_catalog():
+    """分类并生成 data/plugins.json + README + categories/*.md（市场索引读取它）。"""
+    log("分类 + 生成仓库目录文件 …")
+    for script in ("scripts/categorize_and_generate.py", "scripts/generate_project.py"):
         rc, out = run([sys.executable or "python3", "-u", script], timeout=600)
         if rc != 0:
             raise RuntimeError(f"{script} 失败 rc={rc}: {out.strip()[-400:]}")
+    log("仓库目录文件生成 OK")
+    return {}
+
+
+def step_generate_site():
+    """生成站点 catalog.json / SEO 页（需在本轮 market 之后跑，installable 角标才新鲜）。"""
+    log("生成站点数据与静态页 …")
+    rc, out = run([sys.executable or "python3", "-u", "scripts/generate_site.py"], timeout=600)
+    if rc != 0:
+        raise RuntimeError(f"scripts/generate_site.py 失败 rc={rc}: {out.strip()[-400:]}")
     display = cats = weak = -1
     for line in out.splitlines():
         m = re.search(r"site data written: (\d+) plugins across (\d+) categories", line)
         if m:
             display, cats = int(m.group(1)), int(m.group(2))
-    log(f"生成 OK：展示 {display} 条 / {cats} 分类")
+    log(f"站点生成 OK：展示 {display} 条 / {cats} 分类")
     return {"display": display, "categories": cats, "weak": weak}
+
+
+def step_generate():
+    step_generate_catalog()
+    return step_generate_site()
 
 
 def step_market():
@@ -381,9 +397,14 @@ def main():
             raise RuntimeError("缺少 GITHUB_TOKEN（source /root/.config/env/github.sh 或传 --token）")
         if args.push or args.verify or args.notify:
             pass
+        # Order matters to avoid one-sync lag:
+        # 1) catalog writes data/plugins.json (read by build_market_index.py)
+        # 2) market writes site/index.json (read by generate_site.py for installable flags)
+        # 3) site writes site/data/catalog.json + SEO pages
         summary.update(step_fetch())
+        summary.update(step_generate_catalog())
         summary.update(step_market())
-        summary.update(step_generate())
+        summary.update(step_generate_site())
 
         sha = step_commit() if args.push else None
         if not args.push:

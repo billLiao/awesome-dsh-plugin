@@ -11,7 +11,7 @@
 
   var I18N = {
     zh: {
-      heroBadge: "社区目录 · 每 8 小时自动同步",
+      heroBadge: "社区目录 · 每日两次自动同步",
       heroTitle: '一切皆<span class="grad">插件</span>',
       heroSub: '发现并搜索 DeepSeek Harness 生态中的社区插件，全部收录自 GitHub topic <code>dsh-plugin</code>。',
       searchPlaceholder: "搜索插件、功能、话题…",
@@ -28,7 +28,7 @@
       retry: "重新加载",
       footerDesc: "DeepSeek Harness 社区插件精选，由 GitHub topic dsh-plugin 自动收录与分类。",
       footerRepo: "GitHub 仓库", footerHarness: "DeepSeek Harness", footerContrib: "参与收录",
-      footerMeta: "数据每 8 小时自动同步 · CC0 1.0",
+      footerMeta: "数据每日两次自动同步 · CC0 1.0",
       footerAffil: "与 DeepSeek 官方无关的社区项目",
       marketBadge: "DSH 插件市场索引源",
       marketTitle: "在 DSH 里直接安装这里的插件",
@@ -43,7 +43,7 @@
       dateLocale: "zh-CN",
     },
     en: {
-      heroBadge: "Community Directory · Auto-synced every 8h",
+      heroBadge: "Community Directory · Synced twice daily",
       heroTitle: 'Everything is a <span class="grad">Plugin</span>',
       heroSub: 'Discover and search community plugins for the DeepSeek Harness ecosystem, collected from the GitHub topic <code>dsh-plugin</code>.',
       searchPlaceholder: "Search plugins, features, topics…",
@@ -60,7 +60,7 @@
       retry: "Retry",
       footerDesc: "A curated directory of DeepSeek Harness community plugins, auto-collected and categorized from the GitHub topic dsh-plugin.",
       footerRepo: "GitHub Repo", footerHarness: "DeepSeek Harness", footerContrib: "Contribute",
-      footerMeta: "Auto-synced every 8 hours · CC0 1.0",
+      footerMeta: "Synced twice daily · CC0 1.0",
       footerAffil: "Community project, not affiliated with DeepSeek",
       marketBadge: "DSH plugin market index source",
       marketTitle: "Install these plugins straight from DSH",
@@ -172,6 +172,9 @@
       });
       return Promise.all(files).then(function (groups) {
         state.plugins = [].concat.apply([], groups);
+        var validCats = ["all"].concat(meta.categories.map(function (c) { return c.slug; }));
+        if (validCats.indexOf(state.cat) === -1) state.cat = "all";
+        writeUrl();
         renderMeta();
         renderChips();
         apply();
@@ -232,6 +235,7 @@
         state.cat = el.getAttribute("data-cat");
         state.visible = PAGE_SIZE;
         renderChips();
+        writeUrl();
         apply();
       });
     });
@@ -346,6 +350,7 @@
     var L = t();
     var tokens = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
     var list = currentList();
+    filteredList = list;
     var shown = list.slice(0, state.visible);
 
     var html = "";
@@ -357,22 +362,54 @@
     els.empty.hidden = list.length > 0;
     els.resultInfo.innerHTML = L.resultInfo(list.length);
 
-    if (list.length > state.visible) setupInfiniteScroll(list);
+    syncObserver(list.length > state.visible);
   }
 
+  /* Single observer instance; always disconnected before re-observing and
+     callback reads live state (no stale list closure). Appending reuses
+     existing card DOM nodes instead of rebuilding innerHTML. */
   var observer = null;
-  function setupInfiniteScroll(list) {
-    if (observer) observer.disconnect();
-    observer = new IntersectionObserver(function (entries) {
-      if (entries[0].isIntersecting && state.visible < list.length) {
-        state.visible += PAGE_SIZE;
-        apply();
-      }
-    }, { rootMargin: "600px 0px" });
-    observer.observe(els.sentinel);
+  var filteredList = [];
+
+  function syncObserver(hasMore) {
+    if (typeof IntersectionObserver === "undefined") return;
+    if (!observer) {
+      observer = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) loadMore();
+      }, { rootMargin: "600px 0px" });
+    }
+    observer.disconnect();
+    if (hasMore) observer.observe(els.sentinel);
+  }
+
+  function updateLoadingMore(hasMore) {
+    var slot = $("loadingMore");
+    if (hasMore && !slot) {
+      els.grid.insertAdjacentHTML("beforeend", '<div class="loading-more" id="loadingMore">' + t().loadingMore + "</div>");
+    } else if (!hasMore && slot && slot.parentNode) {
+      slot.parentNode.removeChild(slot);
+    }
+  }
+
+  function loadMore() {
+    var total = filteredList.length;
+    if (state.visible >= total) { syncObserver(false); return; }
+    var start = state.visible;
+    var end = Math.min(start + PAGE_SIZE, total);
+    var tokens = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var html = "";
+    for (var i = start; i < end; i++) html += cardHtml(filteredList[i], tokens);
+    var slot = $("loadingMore");
+    if (slot) slot.insertAdjacentHTML("beforebegin", html);
+    else els.grid.insertAdjacentHTML("beforeend", html);
+    state.visible = end;
+    updateLoadingMore(end < total);
+    syncObserver(end < total);
   }
 
   /* ---------- url params ---------- */
+
+  var VALID_SORTS = ["stars", "relevance", "updated", "name"];
 
   function readUrl() {
     var sp = new URLSearchParams(location.search);
@@ -380,12 +417,15 @@
     if (sp.get("lang") === "zh") state.lang = "zh";
     if (sp.get("q")) state.q = sp.get("q");
     if (sp.get("cat")) state.cat = sp.get("cat");
+    var s = sp.get("sort");
+    if (VALID_SORTS.indexOf(s) !== -1) state.sort = s;
   }
 
   function writeUrl() {
     var sp = new URLSearchParams();
     if (state.q) sp.set("q", state.q);
     if (state.cat !== "all") sp.set("cat", state.cat);
+    if (state.sort !== "stars") sp.set("sort", state.sort);
     if (state.lang !== "zh") sp.set("lang", state.lang);
     var qs = sp.toString();
     history.replaceState(null, "", qs ? "?" + qs : location.pathname);
@@ -409,6 +449,7 @@
   els.sortSelect.addEventListener("change", function () {
     state.sort = els.sortSelect.value;
     state.visible = PAGE_SIZE;
+    writeUrl();
     apply();
   });
 
@@ -489,6 +530,7 @@
   readUrl();
   applyI18n();
   els.searchInput.value = state.q;
+  els.sortSelect.value = state.sort;
   renderSkeletons();
   loadData().catch(function (err) {
     console.error(err);

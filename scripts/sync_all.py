@@ -179,6 +179,11 @@ def step_commit():
     if rc != 0:
         raise RuntimeError(f"git commit 失败: {out[-300:]}")
     sha = head_local()
+    # 非致命：让 git 按需打包松散对象，避免长期同步积累数百 MB loose objects
+    try:
+        git("gc", "--auto", "--quiet", timeout=120)
+    except Exception as e:
+        log(f"git gc --auto 跳过（不影响同步）: {e}")
     log(f"已提交 {sha[:7]}（Sync {ts}）")
     return sha
 

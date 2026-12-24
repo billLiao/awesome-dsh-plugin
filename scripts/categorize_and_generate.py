@@ -150,5 +150,5 @@ for cat in list(cat_order) + ['weakly-related']:
         ]
 
 with open('/tmp/plugins_categorized.json', 'w') as f:
-    json.dump(output, f, ensure_ascii=False, indent=2)
+    json.dump(output, f, ensure_ascii=False, separators=(",", ":"))
 print("\nSaved to /tmp/plugins_categorized.json")

@@ -319,7 +319,7 @@ os.makedirs(f'{PROJECT_DIR}/data', exist_ok=True)
 
 # Save plugins data
 with open(f'{PROJECT_DIR}/data/plugins.json', 'w') as f:
-    json.dump(data, f, ensure_ascii=False, indent=2)
+    json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 
 # Generate category files
 all_cats = cat_order + ([weakly_related_cat] if weakly_related_cat in data['categories'] else [])

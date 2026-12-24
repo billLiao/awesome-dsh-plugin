@@ -4,7 +4,7 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**179 plugins**
+**180 plugins**
 
 
 ---
@@ -46,6 +46,8 @@
 - [No-ni/billion-context-patched](https://github.com/No-ni/billion-context-patched) ⭐2 — DSH 上下文压缩与请求加速插件：fork 继承、图片折叠，内置模型请求加速器。
 - [HuoGu-Hub/dsh-sense-img](https://github.com/HuoGu-Hub/dsh-sense-img) ⭐2 — DSH插件：商汤生图模型调用插件
 - [clarkzhao/dsh-llm-grok](https://github.com/clarkzhao/dsh-llm-grok) ⭐1 — dsh plugin for grok
+- [fonlan/dsh-model-router](https://github.com/fonlan/dsh-model-router) ⭐1
+- [fonlan/dsh-model-parameters](https://github.com/fonlan/dsh-model-parameters) ⭐1
 - [Xpectuer/dsh-llm-approver](https://github.com/Xpectuer/dsh-llm-approver) ⭐1
 - [lakabuji-arch/dsh-model-accordion](https://github.com/lakabuji-arch/dsh-model-accordion) ⭐1
 - [iceprosurface/dsh-gateway-config](https://github.com/iceprosurface/dsh-gateway-config) ⭐1 — DSH web profile and TapSVC model configuration plugin
@@ -81,10 +83,8 @@
 - [QiE2035/dsh-llm-headers](https://github.com/QiE2035/dsh-llm-headers)
 - [OpenTritium/dsh-codex-shim](https://github.com/OpenTritium/dsh-codex-shim) — 让 GPT 在 DSH 中宾至如归    Make GPT feel at home in DSH.
 - [xiagaogaozi/dsh-subagent-pool](https://github.com/xiagaogaozi/dsh-subagent-pool) — DSH命名子代理池：在设置中配置可重用的子代理（模型/推理/预设），并按名称调用它们
-- [fonlan/dsh-model-router](https://github.com/fonlan/dsh-model-router)
 - [Yiklek/dsh-llm-retry-settings](https://github.com/Yiklek/dsh-llm-retry-settings) — DSH plugin: a settings page that views and edits each LLM provider's request retry policy
 - [shuxu-zhao/dsh-image-dscriber](https://github.com/shuxu-zhao/dsh-image-dscriber) — Giving text models eyes.
-- [fonlan/dsh-model-parameters](https://github.com/fonlan/dsh-model-parameters)
 - [shenzhantu/dsh-subagent-model](https://github.com/shenzhantu/dsh-subagent-model) — 通过模型插件用来修改subagent所使用的模型和Agent预设/Use model plugins to modify the model used by the subagent and the agent presets.
 - [lilei0311/dsh-plugin-modality-fallback](https://github.com/lilei0311/dsh-plugin-modality-fallback)
 - [morlay/dsh-llm-openai-compatible](https://github.com/morlay/dsh-llm-openai-compatible)
@@ -188,8 +188,9 @@
 - [SakurajimMai/dsh-coralbricks-provider](https://github.com/SakurajimMai/dsh-coralbricks-provider)
 - [uppercrusteve/dsh-model-fallback](https://github.com/uppercrusteve/dsh-model-fallback) — DSH plugin that falls back to a backup model when the primary model fails before producing output.
 - [reizyn/dsh-modelscope-pool-magic](https://github.com/reizyn/dsh-modelscope-pool-magic)
+- [Yannis931123/dsh-model-monitor](https://github.com/Yannis931123/dsh-model-monitor)
 
 ---
 
 
-*Generated on 2026-12-23 · 179 plugins in this category*
+*Generated on 2026-12-24 · 180 plugins in this category*

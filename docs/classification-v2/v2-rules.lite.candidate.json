@@ -1,0 +1,26 @@
+{
+  "version": "2-lite",
+  "status": "candidate-only-do-not-use-in-production",
+  "description": "分类 v2-lite 低争议候选（仅 dry-run 用，未被任何运行时脚本引用）：①拉丁关键词词边界匹配；②notifications-integrations 提到 sessions-messages 之前（其余顺序与线上一致）；③仅删 background/easy 两个非专属词；④保留全部 D1 overrides 与 score_plugin 口径。",
+  "latin_word_boundary": true,
+  "keep_overrides": true,
+  "awesome_lists_first": true,
+  "order": [
+    "ui-enhancements",
+    "themes-appearance",
+    "notifications-integrations",
+    "sessions-messages",
+    "memory",
+    "tools-capabilities",
+    "workflow-automation",
+    "models-providers",
+    "development-runtime",
+    "security-privacy",
+    "fun"
+  ],
+  "remove": {
+    "ui-enhancements": ["background"],
+    "tools-capabilities": ["easy"]
+  },
+  "add": {}
+}

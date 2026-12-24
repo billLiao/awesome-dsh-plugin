@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "status": "candidate-only-do-not-use-in-production",
+  "description": "分类 v2 候选规则（仅 dry-run 对比用，未被任何运行时脚本引用）。score_plugin 与 weakly-related 口径完全不变；仅调整强相关仓库在 categorize 阶段的类别优先级、拉丁词边界匹配与少量抢词清理。关键词基表由 scripts/dsh_classify.py 的 categorize 动态解析提取，再按 remove/add 增删。",
+  "latin_word_boundary": true,
+  "keep_overrides": true,
+  "awesome_lists_first": true,
+  "order": [
+    "security-privacy",
+    "notifications-integrations",
+    "themes-appearance",
+    "models-providers",
+    "memory",
+    "development-runtime",
+    "workflow-automation",
+    "sessions-messages",
+    "ui-enhancements",
+    "tools-capabilities",
+    "fun"
+  ],
+  "remove": {
+    "ui-enhancements": ["usage", "quota", "spend", "billing", "账单", "background"],
+    "workflow-automation": ["harness"],
+    "tools-capabilities": ["easy", "git"],
+    "sessions-messages": ["导入"],
+    "development-runtime": ["config", "配置", "安装"],
+    "models-providers": ["proxy"]
+  },
+  "add": {}
+}

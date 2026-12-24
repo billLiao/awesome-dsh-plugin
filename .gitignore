@@ -8,6 +8,9 @@ data/raw/
 # npm 探测缓存（build_market_index.py 的增量缓存，首次全量约 40 分钟）
 data/market-index-cache.json
 
+# 站点首屏/分类数据分片（由 scripts/generate_site.py 在同步与 CI 中生成）
+site/data/
+
 # 本地依赖（市场索引校验器 @deepseek-ai/dsh-plugin-market-index）
 node_modules/
 package-lock.json

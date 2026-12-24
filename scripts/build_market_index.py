@@ -33,6 +33,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 import urllib.error
@@ -49,6 +50,9 @@ SRC = os.path.join(ROOT, "data", "plugins.json")
 OUT = os.path.join(ROOT, "site", "index.json")
 CACHE = os.path.join(ROOT, "data", "market-index-cache.json")
 VALIDATOR = os.path.join(ROOT, "scripts", "validate_market_index.mjs")
+PREPARER = os.path.join(SCRIPT_DIR, "prepare_market_versions.mjs")
+DSH_PEER_RE = re.compile(r"^@deepseek-ai/dsh(?:-|$)")
+PMV_OK = shutil.which("node") is not None and os.path.exists(PREPARER)
 STATS = "/tmp/market_index_build.json"
 
 REGISTRY = "https://registry.npmjs.org"
@@ -360,14 +364,61 @@ def probe_repo(entry):
     return record
 
 
+def _is_bundle_official(manifest):
+    """Official isBundle(): dsh.bundle.patch is a string or an array of strings."""
+    dsh = manifest.get("dsh")
+    if not isinstance(dsh, dict):
+        return False
+    bundle = dsh.get("bundle")
+    if not isinstance(bundle, dict):
+        return False
+    patch = bundle.get("patch")
+    return isinstance(patch, str) or (isinstance(patch, list) and all(isinstance(p, str) for p in patch))
+
+
+def extract_version_candidates(packument):
+    """Compact per-version tuples for prepare_market_versions.mjs (official readNpm inputs)."""
+    versions = packument.get("versions")
+    if not isinstance(versions, dict):
+        return []
+    time_map = packument.get("time") if isinstance(packument.get("time"), dict) else {}
+    out = []
+    for ver, man in versions.items():
+        if not isinstance(man, dict):
+            continue
+        ts = _parse_time(time_map.get(ver))
+        priv = man.get("private") is True
+        dep_val = man.get("deprecated")
+        dep = isinstance(dep_val, str) and dep_val != ""
+        bund = _is_bundle_official(man)
+        eng = man.get("engines") if isinstance(man.get("engines"), dict) else {}
+        ed = eng.get("dsh") if isinstance(eng.get("dsh"), str) else None
+        peers = None
+        if ed is None and isinstance(man.get("peerDependencies"), dict):
+            peers = {k: v for k, v in man["peerDependencies"].items()
+                     if isinstance(k, str) and DSH_PEER_RE.search(k) and isinstance(v, str)}
+        out.append([ver, ts, priv, dep, bund, ed, peers])
+    return out
+
+
+def _has_full_pkg(rec):
+    return bool(rec and isinstance(rec.get("pkg"), dict) and rec["pkg"].get("version"))
+
+
 def finish_repo(entry, record):
-    """Second phase: fetch the packument for time + final manifest, build pkg record."""
+    """Second phase: fetch packument, keep package gate identical, extract all versions."""
     full_name = entry["full_name"]
     owner = full_name.partition("/")[0]
-    name = record["pkg"]["name"]
+    prev_pkg = record.get("pkg") if isinstance(record.get("pkg"), dict) else None
+    prev_good = prev_pkg if prev_pkg and prev_pkg.get("version") else None
+    name = prev_pkg["name"] if prev_pkg and prev_pkg.get("name") else entry["full_name"].partition("/")[2].lower()
     packument, why = fetch_json("%s/%s" % (REGISTRY, name), attempts=4)
     if packument is None:
-        return {"repo_updated": record["repo_updated"], "pkg": None, "why": "packument-" + str(why)}
+        # On transient packument failure during a TTL refresh keep the previous good pkg.
+        if prev_good is not None:
+            return {"repo_updated": record.get("repo_updated", ""), "pkg": prev_good,
+                    "why": record.get("why", "")}
+        return {"repo_updated": record.get("repo_updated", ""), "pkg": None, "why": "packument-" + str(why)}
     dist = packument.get("dist-tags") if isinstance(packument.get("dist-tags"), dict) else {}
     version = pick_version(packument, dist.get("latest") if isinstance(dist, dict) else None)
     if not version:
@@ -397,21 +448,119 @@ def finish_repo(entry, record):
         "description": _text_loc(manifest.get("description")),
         "author": package_author(manifest, owner),
         "directory": valid_directory(directory),
+        "packument_at": int(time.time()),
     }
+    cands = extract_version_candidates(packument)
+    if cands and PMV_OK:
+        pkg["_candidates"] = cands
+    else:
+        # Fallback single-version list (also used when node/preparer unavailable).
+        v0 = {"version": version, "publishTimestamp": ts, "source": {"type": "npm"}}
+        if pkg.get("engines_dsh"):
+            v0["engines"] = {"dsh": pkg["engines_dsh"]}
+        pkg["versions"] = [v0]
     return {"repo_updated": record["repo_updated"], "pkg": pkg, "why": ""}
+
+
+def apply_prepared_versions(cache, entries, stats):
+    """Run prepare_market_versions.mjs once for all records carrying `_candidates`."""
+    jobs = []
+    owners = {}
+    for entry in entries:
+        fn = entry["full_name"]
+        rec = cache.get(fn)
+        if not rec or not isinstance(rec.get("pkg"), dict):
+            continue
+        cands = rec["pkg"].get("_candidates")
+        if cands is not None:
+            jobs.append({"key": fn, "name": rec["pkg"]["name"], "candidates": cands})
+            owners[fn] = rec
+    if not jobs:
+        return
+    t0 = time.time()
+    tmpdir = tempfile.mkdtemp(prefix="pmv_")
+    prepared = {}
+    batch_size = 1500
+    try:
+        for bi in range(0, len(jobs), batch_size):
+            batch = jobs[bi:bi + batch_size]
+            in_p = os.path.join(tmpdir, "in_%d.json" % bi)
+            out_p = os.path.join(tmpdir, "out_%d.json" % bi)
+            with open(in_p, "w", encoding="utf-8") as fh:
+                json.dump(batch, fh, ensure_ascii=False, separators=(",", ":"))
+            subprocess.run(["node", PREPARER, in_p, out_p], check=True, timeout=900,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            with open(out_p, encoding="utf-8") as fh:
+                prepared.update(json.load(fh))
+            os.remove(in_p)
+            os.remove(out_p)
+            print("  prepare versions batch %d/%d (%.0fs)"
+                  % (min(bi + batch_size, len(jobs)), len(jobs), time.time() - t0), flush=True)
+    except Exception as exc:
+        print("! prepare_market_versions failed (%s) — falling back to single version" % exc, flush=True)
+        stats["versions_fallback"] = str(exc)[:120]
+        for job in jobs:
+            rec = owners[job["key"]]
+            pkg = rec["pkg"]
+            pkg.pop("_candidates", None)
+            v0 = {"version": pkg["version"], "publishTimestamp": pkg["publishTimestamp"], "source": {"type": "npm"}}
+            if pkg.get("engines_dsh"):
+                v0["engines"] = {"dsh": pkg["engines_dsh"]}
+            pkg["versions"] = [v0]
+        return
+    finally:
+        shutil.rmtree(tmpdir, ignore_errors=True)
+
+    multi = 0
+    total_v = 0
+    for job in jobs:
+        fn = job["key"]
+        rec = owners[fn]
+        pkg = rec["pkg"]
+        pkg.pop("_candidates", None)
+        versions = (prepared.get(fn) or {}).get("versions") or []
+        if not versions:
+            rec["pkg"] = None
+            rec["why"] = "no-valid-version"
+            continue
+        pkg["versions"] = versions
+        if len(versions) >= 2:
+            multi += 1
+        total_v += len(versions)
+    stats["versions_total"] = total_v
+    stats["plugins_multi_version"] = multi
+    stats["version_prepare_secs"] = round(time.time() - t0, 1)
+    print("versions prepared: %d plugins with >=2 versions, %d version items (%.1fs)"
+          % (multi, total_v, time.time() - t0), flush=True)
 
 
 # ------------------------------------------------------------------ assembly
 
 def build_plugin(entry, pkg, owner):
+    vlist = []
+    for v in (pkg.get("versions") or []):
+        item = {
+            "version": v["version"],
+            "publishTimestamp": v["publishTimestamp"],
+            "source": {"type": "npm"},
+        }
+        eng = v.get("engines")
+        if isinstance(eng, dict) and isinstance(eng.get("dsh"), str):
+            item["engines"] = {"dsh": eng["dsh"]}
+        vlist.append(item)
+    if not vlist:
+        item = {
+            "version": pkg["version"],
+            "publishTimestamp": pkg["publishTimestamp"],
+            "source": {"type": "npm"},
+        }
+        if pkg.get("engines_dsh"):
+            item["engines"] = {"dsh": pkg["engines_dsh"]}
+        vlist = [item]
     plugin = {
         "name": pkg["name"],
         "title": {"en": entry["full_name"]},
-        "versions": [{
-            "version": pkg["version"],
-            "publishTimestamp": pkg["publishTimestamp"],
-            "source": {"type": "npm", "registry": REGISTRY + "/"},
-        }],
+        "versions": vlist,
     }
     desc = pkg.get("description") or _text_loc(None, entry.get("description"))
     if desc:
@@ -430,8 +579,6 @@ def build_plugin(entry, pkg, owner):
         "sortKeys": {"github-stars": int(entry.get("stars") or 0)},
     }
     plugin["metadata"] = meta
-    if pkg.get("engines_dsh"):
-        plugin["versions"][0]["engines"] = {"dsh": pkg["engines_dsh"]}
     return plugin
 
 
@@ -484,7 +631,7 @@ def write_and_validate(index, cache_entries, args, stats):
     """Write the index (temp file first) and iteratively drop entries the validator rejects."""
     tmp = OUT + ".tmp"
     dropped = []
-    for _ in range(30):
+    for _ in range(200):
         with open(tmp, "w", encoding="utf-8") as fh:
             json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
         if args.no_validate:
@@ -498,10 +645,37 @@ def write_and_validate(index, cache_entries, args, stats):
             print("! validator unavailable, skipping gate: %s"
                   % (payload or {}).get("error", {}).get("reason"), flush=True)
             break
-        path = ((payload or {}).get("error") or {}).get("path") or "$"
+        err = (payload or {}).get("error") or {}
+        path = err.get("path") or "$"
+        reason = str(err.get("reason"))[:80]
+        mv = re.match(r"^\$\.plugins\[(\d+)\]\.versions\[(\d+)\]", path)
         m = re.match(r"^\$\.plugins\[(\d+)\]", path)
-        print("! validator rejected %s — dropping entry (%s)"
-              % (path, (payload or {}).get("error", {}).get("reason")), flush=True)
+        print("! validator rejected %s — %s (%s)"
+              % (path, "dropping version" if mv else "dropping entry", reason), flush=True)
+        if mv:
+            pi, vi = int(mv.group(1)), int(mv.group(2))
+            if pi >= len(index["plugins"]) or vi >= len(index["plugins"][pi]["versions"]):
+                stats["validator"] = payload
+                stats["validator"]["fatal"] = True
+                os.remove(tmp)
+                return False, dropped
+            bad_ver = index["plugins"][pi]["versions"][vi]["version"]
+            index["plugins"][pi]["versions"].pop(vi)
+            pname = index["plugins"][pi]["name"]
+            emptied = not index["plugins"][pi]["versions"]
+            if emptied:
+                dropped.append(pname)
+                index["plugins"].pop(pi)
+            for rec in cache_entries.values():
+                p = rec.get("pkg")
+                if p and p.get("name") == pname:
+                    if isinstance(p.get("versions"), list):
+                        p["versions"] = [x for x in p["versions"] if x.get("version") != bad_ver]
+                    if emptied or not p.get("versions"):
+                        rec["pkg"] = None
+                        rec["why"] = "invalid:" + reason
+                    break
+            continue
         if not m:
             stats["validator"] = payload
             stats["validator"]["fatal"] = True
@@ -515,11 +689,10 @@ def write_and_validate(index, cache_entries, args, stats):
             return False, dropped
         victim = index["plugins"].pop(idx)
         dropped.append(victim["name"])
-        # Remember the verdict so the same entry is not rebuilt tomorrow.
-        for fname, rec in cache_entries.items():
+        for rec in cache_entries.values():
             if rec.get("pkg") and rec["pkg"].get("name") == victim["name"]:
                 rec["pkg"] = None
-                rec["why"] = "invalid:" + str((payload or {}).get("error", {}).get("reason"))[:80]
+                rec["why"] = "invalid:" + reason
                 break
     os.replace(tmp, OUT)
     return True, dropped
@@ -552,7 +725,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="only probe the first N stale repos (debug)")
     ap.add_argument("--workers", type=int, default=16, help="concurrency for /latest probes")
-    ap.add_argument("--packument-workers", type=int, default=8, help="concurrency for packument fetches")
+    ap.add_argument("--packument-workers", type=int, default=16, help="concurrency for packument fetches")
+    ap.add_argument("--packument-ttl-hours", type=float, default=72.0,
+                    help="refresh packuments of cached market plugins older than this TTL")
+    ap.add_argument("--packument-refresh-cap", type=int, default=3000,
+                    help="max TTL packument refreshes per run (oldest packument_at first)")
     ap.add_argument("--refresh-all", action="store_true", help="ignore the cache")
     ap.add_argument("--no-validate", action="store_true", help="skip the official validator gate")
     ap.add_argument("--out", default=None)
@@ -584,7 +761,7 @@ def main():
     # 否则会重复探测，且两边 updated_at 不一致时缓存永远“失效”。
     dedup = {}
     for e in entries:
-        dedup.setdefault(e["full_name"], e)
+        dedup.setdefault(e["full_name"].lower(), e)
     entries = list(dedup.values())
 
     cache = load_cache(args.cache)
@@ -595,7 +772,36 @@ def main():
     if args.limit:
         stale = stale[: args.limit]
     stale_names = {e["full_name"] for e in stale}
-    print("repos=%d cached=%d stale=%d" % (len(entries), len(cache), len(stale)), flush=True)
+
+    # Packument TTL / one-off multi-version migration refresh for cached plugins that
+    # do not need a fresh /latest probe (repo_updated unchanged and not stale).
+    ttl_secs = max(0.0, args.packument_ttl_hours * 3600.0)
+    now_ts = int(time.time())
+    pack_refresh = []
+    ttl_due = []
+    if not args.limit and not args.refresh_all:
+        for e in entries:
+            fn = e["full_name"]
+            if fn in stale_names:
+                continue
+            rec = cache.get(fn)
+            pkg = (rec or {}).get("pkg")
+            if not isinstance(pkg, dict) or not pkg.get("version"):
+                continue
+            if "versions" not in pkg or "packument_at" not in pkg:
+                pack_refresh.append(e)  # migrate legacy cache entries immediately
+            elif ttl_secs > 0 and (now_ts - int(pkg.get("packument_at") or 0)) > ttl_secs:
+                ttl_due.append(e)
+        ttl_due.sort(key=lambda e: int((cache[e["full_name"]]["pkg"].get("packument_at") or 0)))
+        if args.packument_refresh_cap >= 0:
+            ttl_due = ttl_due[: args.packument_refresh_cap]
+        pack_refresh.extend(ttl_due)
+    pack_refresh_map = {e["full_name"]: e for e in pack_refresh}
+    pack_refresh = [pack_refresh_map[k] for k in sorted(pack_refresh_map)]
+    pack_refresh_names = set(pack_refresh_map)
+
+    print("repos=%d cached=%d stale=%d pack_refresh=%d (migr/ttl)" %
+          (len(entries), len(cache), len(stale), len(pack_refresh)), flush=True)
 
     stats = {
         "repos": len(entries),
@@ -633,21 +839,34 @@ def main():
     print("phase1 /latest: %d candidates from %d repos (%.0fs)"
           % (len(phase1), len(stale), time.time() - t1), flush=True)
 
-    # phase 2: packuments for the surviving candidates
+    # phase 2: packuments for phase-1 survivors + TTL/migration refreshes
     t2 = time.time()
-    pending = [e for e in stale if e["full_name"] in phase1]
+    pending_map = {}
+    for e in stale:
+        if e["full_name"] in phase1:
+            pending_map[e["full_name"]] = (e, probes[e["full_name"]])
+    for e in pack_refresh:
+        pending_map.setdefault(e["full_name"], (e, cache.get(e["full_name"]) or probes.get(e["full_name"])))
+    pending = list(pending_map.values())
     if pending:
         done = 0
         with concurrent.futures.ThreadPoolExecutor(args.packument_workers) as pool:
-            futures = {pool.submit(finish_repo, e, probes[e["full_name"]]): e for e in pending}
+            futures = {}
+            for item in pending:
+                if item[0] is None or item[1] is None:
+                    continue
+                futures[pool.submit(finish_repo, item[0], item[1])] = item[0]
             for fut in concurrent.futures.as_completed(futures):
                 entry = futures[fut]
                 try:
                     rec = fut.result()
                 except Exception as exc:
-                    rec = {"repo_updated": entry.get("updated_at", ""), "pkg": None,
-                           "why": "finish-error:" + type(exc).__name__}
-                probes[entry["full_name"]] = rec
+                    prev = cache.get(entry["full_name"])
+                    if _has_full_pkg(prev):
+                        rec = prev
+                    else:
+                        rec = {"repo_updated": entry.get("updated_at", ""), "pkg": None,
+                               "why": "finish-error:" + type(exc).__name__}
                 cache[entry["full_name"]] = rec
                 done += 1
                 if done % 1000 == 0:
@@ -655,6 +874,9 @@ def main():
                     if not args.limit:
                         save_cache(args.cache, cache, datetime.now(TZ).strftime("%Y-%m-%dT%H:%M:%S%z"))
     print("phase2 packuments: %d candidates (%.0fs)" % (len(pending), time.time() - t2), flush=True)
+
+    if PMV_OK:
+        apply_prepared_versions(cache, entries, stats)
 
     # assemble
     plugins = []

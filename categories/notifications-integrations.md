@@ -4,7 +4,7 @@
 > WeChat, Telegram, IM bridges, desktop notifications, and external integrations.
 
 
-**81 plugins**
+**80 plugins**
 
 
 ---
@@ -58,7 +58,6 @@
 - [fegnze/dsh-notification-bridge](https://github.com/fegnze/dsh-notification-bridge) — DSH macOS notification bridge
 - [qipengxiang/dsh-cc-switch-bridge](https://github.com/qipengxiang/dsh-cc-switch-bridge) — CC-Switch中配置的模型可以在dsh中使用
 - [danilinao/dsh-telegram-channel-ru](https://github.com/danilinao/dsh-telegram-channel-ru)
-- [aleksvega/dsh-tg-bridge](https://github.com/aleksvega/dsh-tg-bridge)
 - [AlleyRain/dsh-notifier](https://github.com/AlleyRain/dsh-notifier) — 用于在dsh需要用户回应时及时通知
 - [heyitaowml-ctrl/dsh-vscode-bridge](https://github.com/heyitaowml-ctrl/dsh-vscode-bridge)
 - [lof6yo/dsh-opencode-live](https://github.com/lof6yo/dsh-opencode-live) — OpenCode as a DSH subagent, with a live ACP trace panel for its agents and self-spawned subagents
@@ -94,4 +93,4 @@
 ---
 
 
-*Generated on 2026-12-24 · 81 plugins in this category*
+*Generated on 2026-12-24 · 80 plugins in this category*

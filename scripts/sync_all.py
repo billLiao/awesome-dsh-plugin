@@ -108,7 +108,7 @@ def head_remote(retries=2):
 
 def step_fetch():
     log("抓取 dsh-plugin 仓库 …")
-    rc, out = run([sys.executable or "python3", "-u", "scripts/fetch_plugins.py"], timeout=900)
+    rc, out = run([sys.executable or "python3", "-u", "scripts/fetch_plugins.py"], timeout=1500)
     m = re.search(r"Fetched: (\d+) repos from API", out)
     fetched = int(m.group(1)) if m else -1
     total = -1
@@ -303,7 +303,8 @@ def step_pages(sha, waited=300):
     # 工作流文件本身的提交不会触发 Pages，直接报 no_trigger 免得误判 pending。
     rc, out = git("diff", "--name-only", f"{sha}^", sha, timeout=30)
     trigger_paths = ("site/", "data/plugins.json", "scripts/generate_site.py",
-                     "scripts/build_market_index.py", "scripts/validate_market_index.mjs",
+                     "scripts/seo_pages.py", "scripts/build_market_index.py",
+                     "scripts/validate_market_index.mjs",
                      ".github/workflows/deploy-pages.yml")
     if rc == 0:
         files = [f for f in out.strip().splitlines() if f.strip()]
@@ -368,6 +369,8 @@ def main():
     args = ap.parse_args()
 
     TOKEN = get_token(args.token or args.pos_token)
+    if TOKEN:
+        os.environ["GITHUB_TOKEN"] = TOKEN
     started = datetime.now(TZ)
     summary = {"ok": False, "window": started.strftime("%Y-%m-%dT%H:%M"),
                "push": "skipped", "pages": "none", "notified": False,
@@ -379,8 +382,8 @@ def main():
         if args.push or args.verify or args.notify:
             pass
         summary.update(step_fetch())
-        summary.update(step_generate())
         summary.update(step_market())
+        summary.update(step_generate())
 
         sha = step_commit() if args.push else None
         if not args.push:

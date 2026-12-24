@@ -4,7 +4,7 @@
 > Games, pets, entertainment, and playful plugins.
 
 
-**46 plugins**
+**44 plugins**
 
 
 ---
@@ -23,8 +23,6 @@
 - [qiumingzhi2006-web/shua-douyin](https://github.com/qiumingzhi2006-web/shua-douyin) ⭐1 — A DSH bundle that reads the Douyin For-You feed with a secondaryaccount, writes a one-line reaction, and records theresult.
 - [NIDEqt/dsh-diy-deskpet](https://github.com/NIDEqt/dsh-diy-deskpet) ⭐1
 - [zixing2333/dsh-gmk-game](https://github.com/zixing2333/dsh-gmk-game)
-- [zixing2333/dsh-gmk-game](https://github.com/zixing2333/dsh-gmk-game)
-- [Helly0000/dsh-life-game](https://github.com/Helly0000/dsh-life-game)
 - [wlc114514/dsh-upload-origin](https://github.com/wlc114514/dsh-upload-origin) — DSH host plugin that resolves the original local path of files uploaded to .dsh-uploads by matching name, size, and sha256.
 - [mpetruc/dsh-vcc](https://github.com/mpetruc/dsh-vcc) — Deterministic VCC compaction for DSH
 - [yvhcel888/slide-gauge-pygame](https://github.com/yvhcel888/slide-gauge-pygame) — 滑动测量仪 pygame 原版：拖动角色显示状态，边界彩蛋 · DSH 插件的源游戏
@@ -59,4 +57,4 @@
 ---
 
 
-*Generated on 2026-12-24 · 46 plugins in this category*
+*Generated on 2026-12-24 · 44 plugins in this category*

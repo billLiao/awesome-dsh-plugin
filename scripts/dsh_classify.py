@@ -4,11 +4,62 @@
 Used by fetch_plugins.py (to bucket the persistent store by category)
 and categorize_and_generate.py (to build the categorized output).
 
-Logic is a verbatim copy of the scoring/categorization rules that were
-previously embedded in categorize_and_generate.py — do not change the
-rules here without also updating the downstream generator.
+Narrow per-repo / special-case rules live in `scripts/category_overrides.json`
+(override via env `DSH_CATEGORY_OVERRIDES`); general keyword lists stay here.
+Keep execution order identical to the historical hardcoded rules.
 """
+import json
+import os
 import re
+
+OVERRIDES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'category_overrides.json')
+
+
+def _match_rule(rule, name, text, topics):
+    nc = rule.get('name_contains')
+    if nc:
+        if isinstance(nc, str):
+            if nc not in name:
+                return False
+        else:
+            if not all(s in name for s in nc):
+                return False
+    ta = rule.get('topics_all')
+    if ta is not None and not all(t in topics for t in ta):
+        return False
+    tc = rule.get('text_contains_all')
+    if tc is not None and not all(s in text for s in tc):
+        return False
+    if not (nc or ta is not None or tc is not None):
+        return False
+    return True
+
+
+def load_overrides(path=None):
+    p = path or os.environ.get('DSH_CATEGORY_OVERRIDES') or OVERRIDES_PATH
+    with open(p, encoding='utf-8') as fh:
+        return json.load(fh)
+
+
+def reload_overrides(path=None):
+    global _SCORE_BONUSES, _RULES_PRE, _RULES_PRE_TOOLS
+    data = load_overrides(path)
+    _SCORE_BONUSES = data.get('score_bonuses', [])
+    _RULES_PRE = data.get('pre_rules', [])
+    _RULES_PRE_TOOLS = data.get('pre_tools_rules', [])
+
+
+_OVERRIDES = load_overrides()
+_SCORE_BONUSES = _OVERRIDES.get('score_bonuses', [])
+_RULES_PRE = _OVERRIDES.get('pre_rules', [])
+_RULES_PRE_TOOLS = _OVERRIDES.get('pre_tools_rules', [])
+
+
+def _first_rule_cat(rules, name, text, topics):
+    for rule in rules:
+        if _match_rule(rule, name, text, topics):
+            return rule['category']
+    return None
 
 
 def score_plugin(repo):
@@ -52,14 +103,12 @@ def score_plugin(repo):
         score += 2
         reasons.append('dsh-plugin topic')
 
-    # Issue #26 (2026-10-31): omni-learning-anything carries the dsh-plugin
-    # topic but its description never mentions DSH, so the topic signal alone
-    # (+2) leaves it at score 2 = weakly-related and categorize() never runs
-    # on it. Narrow name-token rule lifts it to strong; see the matching
-    # categorize() rule below.
-    if 'omni-learning-anything' in name:
-        score += 2
-        reasons.append('known omni-learning-anything plugin (issue #26)')
+    # Narrow per-repo score bonuses (from category_overrides.json score_bonuses)
+    text_for_bonus = f"{name} {desc} {' '.join(topics)}"
+    for bonus in _SCORE_BONUSES:
+        if _match_rule(bonus, name, text_for_bonus, topics):
+            score += int(bonus.get('delta', 2))
+            reasons.append(bonus.get('reason') or bonus.get('id') or 'override score bonus')
 
     # --- Weak signals (+1) ---
 
@@ -107,9 +156,7 @@ def categorize(repo):
     text = f"{name} {desc} {' '.join(topics)}"
 
     # '根目录' (root directory) in plugin descriptions must not trigger the
-    # awesome-lists '目录' keyword below (PR #23, 2026-10-31:
-    # westanke/dsh-remote-bridge lists a settings panel "（根目录 / 远程访问 / …）"
-    # and was misfiled as an awesome list).
+    # awesome-lists '目录' keyword below (PR #23, 2026-10-31).
     text_list_check = text.replace('根目录', '')
 
     # Awesome lists / collections
@@ -117,86 +164,10 @@ def categorize(repo):
         if any(kw in text for kw in ['plugin', 'dsh']):
             return 'awesome-lists'
 
-    # Multi-account model provider pools (e.g. Gemini quota pools) → Models & Providers
-    # (must run before the generic workflow-automation keywords like '后台' catch them)
-    if 'gemini' in name and 'pool' in text:
-        return 'models-providers'
-
-    # MiniMax Code model providers → Models & Providers
-    # (must run before the UI keyword list, whose bare 'ui' token occurs inside
-    # some owner slugs — e.g. jefftsuicug — and would otherwise catch these first;
-    # PR #21 by JeffTsuiCUG, 2026-10-20)
-    if 'minimax-code' in topics and 'model-provider' in topics:
-        return 'models-providers'
-
-    # Context-folding compaction backends → Memory (context retention).
-    # 'ctxfold' is a memory-domain name token; without this rule the generic
-    # workflow-automation keyword 'harness' (from "DeepSeek Harness" in the
-    # description) would catch it first. PR #24 by HZDF-2026, 2026-10-31.
-    if 'ctxfold' in name:
-        return 'memory'
-
-    # Issue #26 (2026-10-31): omni-learning-anything is a learning/tools
-    # plugin; submitter requested tools-capabilities.
-    if 'omni-learning-anything' in name:
-        return 'tools-capabilities'
-
-    # Issue #28 (2026-11-03): dsh-plugin-upgrader is a plugin-version manager
-    # (one-click upgrades, version history and rollback for *plugins* on the
-    # Plugins page), not a session tool; the generic sessions-messages keyword
-    # 'rollback' catches its description first. Narrow name token →
-    # Development & Runtime (plugin managers live there).
-    if 'dsh-plugin-upgrader' in name:
-        return 'development-runtime'
-
-    # PR #32 (2026-11-09): dsh-theme-blue-planet is a DeepSeek Harness theme;
-    # the owner slug 'lianghui32' contains 'ui', so the bare 'ui' keyword in
-    # the UI list below misfiles it into UI Enhancements (same owner-slug
-    # root cause as jefftsuicug / Lingrui98 above). Narrow name token →
-    # Themes & Appearance.
-    if 'dsh-theme-blue-planet' in name:
-        return 'themes-appearance'
-
-    # Issue #36 (2026-11-13): dsh-mishu is a notification-triage secretary
-    # (GitHub notifications triaged by real state, read-only IMAP inbox,
-    # URL/RSS watching). Its description's reminder examples
-    # "（账单、续费、证件、生日）" hit the UI list's '账单' keyword (intended
-    # for billing/cost panels) before the notifications-integrations list is
-    # reached. Narrow name token → Notifications & Integrations.
-    if 'dsh-mishu' in name:
-        return 'notifications-integrations'
-
-    # PR #37 (2026-11-14): flymysql/dsh-remote is an SSH remote-development
-    # workspace (remote file editing, terminals, Git diffs, build/test over
-    # SSH). Its description's "build" hits the UI list's bare 'ui' substring
-    # before the development list is reached. Owner-prefixed name token →
-    # Development & Runtime (submitter/maintainer-requested placement).
-    if 'flymysql/dsh-remote' in name:
-        return 'development-runtime'
-
-    # PR #39 (2026-11-26): ackniuw/dsh-image-drag-fix is an asar repair
-    # recipe for DSH's image-intake MIME mismatch (QQ/WeChat drag-dropped
-    # images rejected as "Only PNG/JPG/WebP/GIF are supported"). Its topic
-    # 'drag-and-drop' hits the UI list's 'drag-and-drop' keyword before the
-    # development list is reached. Owner-prefixed name token →
-    # Development & Runtime (submitter-requested placement).
-    if 'ackniuw/dsh-image-drag-fix' in name:
-        return 'development-runtime'
-
-    # Issue #43 (2026-12-11): pscly/dsh-sub2api is a Sub2API gateway *provider*
-    # (email/password login to a Sub2API gateway, auto-provisions a `dsh` API
-    # key, syncs upstream /v1/models into the model picker). Its description's
-    # account-panel words 「余额 / 用量 / 充值」 and 'usage' / 'quota' hit the UI
-    # keyword list before the models list is reached. Owner-prefixed name token
-    # → Models & Providers (submitted via issue).
-    if 'pscly/dsh-sub2api' in name:
-        return 'models-providers'
-
-    # Cross-session inbox / session dashboards → Sessions & Messages
-    # (must run before the UI keyword list, whose bare 'ui' token occurs inside
-    # owner slugs like Lingrui98 — issue #22, 2026-10-23)
-    if 'inbox' in topics and 'session' in text:
-        return 'sessions-messages'
+    # Narrow pre-UI overrides (category_overrides.json pre_rules)
+    cat = _first_rule_cat(_RULES_PRE, name, text, topics)
+    if cat is not None:
+        return cat
 
     # UI Enhancements
     if any(kw in text for kw in [
@@ -243,13 +214,10 @@ def categorize(repo):
     ]):
         return 'memory'
 
-    # Issue #50 (2026-12-21): BullModel/dsh-plugin-bullmodel is a multi-model
-    # gateway *provider* (OpenAI/Anthropic-compatible endpoint + live token
-    # pricing tools). Its description's 'tools' word hits the Tools list before
-    # the Models list is reached. Owner-prefixed name token → Models & Providers
-    # (submitted category).
-    if 'bullmodel/dsh-plugin-bullmodel' in name:
-        return 'models-providers'
+    # Narrow pre-Tools overrides (category_overrides.json pre_tools_rules)
+    cat = _first_rule_cat(_RULES_PRE_TOOLS, name, text, topics)
+    if cat is not None:
+        return cat
 
     # Tools & Capabilities
     if any(kw in text for kw in [

@@ -11,6 +11,7 @@ from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dsh_classify import score_plugin, categorize  # noqa: E402
+from fetch_plugins import dedupe_by_full_name  # noqa: E402
 
 PROJECT_DIR = '/root/.nanobot/workspace/awesome-dsh-plugin'
 RAW_DIR = f'{PROJECT_DIR}/data/raw'
@@ -29,6 +30,11 @@ elif os.path.exists('/tmp/all_dsh_plugins.json'):
 else:
     print("No data found (neither data/raw shards nor /tmp/all_dsh_plugins.json)")
     exit(1)
+
+# Defensive B5 dedup by case-insensitive full_name (keep largest numeric repo id).
+repos, _fn_dedup_removed = dedupe_by_full_name(repos)
+if _fn_dedup_removed:
+    print(f"Deduped by full_name: removed {_fn_dedup_removed} duplicate rows")
 
 # Filter: exclude repos that are clearly NOT dsh plugins
 # (e.g., unrelated projects that just tagged dsh-plugin)
@@ -131,6 +137,7 @@ output = {
     'meta': {
         'total_repos': len(repos),
         'total_plugins': total_plugins,
+        'deduped_full_name': _fn_dedup_removed,
         'generated_at': __import__('datetime').datetime.now().strftime('%Y-%m-%d'),
     },
     'categories': {}
@@ -145,6 +152,7 @@ for cat in list(cat_order) + ['weakly-related']:
                 'stars': r['stargazers_count'],
                 'topics': r.get('topics', []),
                 'updated_at': r.get('updated_at', ''),
+                **({'archived': True} if r.get('archived') else {}),
             }
             for r in categories[cat]
         ]

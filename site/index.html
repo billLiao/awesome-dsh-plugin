@@ -16,6 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://billliao.github.io/awesome-dsh-plugin/">
 <meta property="og:locale" content="zh_CN">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%236799fe' d='M20.5 11H19V7a2 2 0 0 0-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4a2 2 0 0 0-2 2v3.8h1.5a2.7 2.7 0 0 1 0 5.4H2V20a2 2 0 0 0 2 2h3.8v-1.5a2.7 2.7 0 0 1 5.4 0V22H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 0-5z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -69,8 +70,8 @@
   <section class="market" aria-labelledby="marketTitle">
     <div class="market-inner">
       <span class="market-badge" id="marketBadge">DSH 插件市场索引源</span>
-      <h2 class="market-title" id="marketTitle">在 DSH 里直接安装这里的插件</h2>
-      <p class="market-sub" id="marketSub">把这个索引源地址添加到 DSH 的插件市场，就能在 DSH 里搜索并一键安装以下插件。</p>
+      <h2 class="market-title" id="marketTitle">在 DSH 里直接安装索引收录的插件</h2>
+      <p class="market-sub" id="marketSub">把这个索引源地址添加到 DSH 的插件市场，就能直接安装索引收录的 npm 插件。</p>
       <div class="market-url">
         <code id="marketUrl">https://billliao.github.io/awesome-dsh-plugin/index.json</code>
         <button class="btn-pill" id="copyUrlBtn" type="button">复制地址</button>
@@ -88,6 +89,7 @@
     <div class="toolbar">
       <div class="result-info" id="resultInfo"></div>
       <div class="sort-wrap">
+        <button type="button" class="filter-pill" id="installableToggle" aria-pressed="false"><span id="installableLabel">仅 DSH 可装</span><span class="pill-count" id="installableCount"></span></button>
         <label for="sortSelect" id="sortLabel">排序</label>
         <select id="sortSelect">
           <option value="stars" id="optStars">最多 Star</option>
@@ -108,6 +110,28 @@
   </section>
 </main>
 
+<noscript>
+  <section class="seo-noscript" style="max-width:1280px;margin:0 auto;padding:24px;">
+    <h2>分类浏览（静态页面）</h2>
+    <p>当前浏览器未启用 JavaScript，可访问以下静态分类页按 Star 浏览各分类热门插件：</p>
+    <ul>
+      <li><a href="categories/ui-enhancements/">🎨 UI 增强 (UI Enhancements)</a></li>
+<li><a href="categories/themes-appearance/">🎭 主题外观 (Themes & Appearance)</a></li>
+<li><a href="categories/sessions-messages/">💬 会话消息 (Sessions & Messages)</a></li>
+<li><a href="categories/memory/">🧠 记忆 (Memory)</a></li>
+<li><a href="categories/tools-capabilities/">🛠️ 工具能力 (Tools & Capabilities)</a></li>
+<li><a href="categories/workflow-automation/">🔁 工作流自动化 (Workflow & Automation)</a></li>
+<li><a href="categories/notifications-integrations/">🔔 通知集成 (Notifications & Integrations)</a></li>
+<li><a href="categories/models-providers/">🔌 模型接入 (Models & Providers)</a></li>
+<li><a href="categories/development-runtime/">🧑‍💻 开发运行时 (Development & Runtime)</a></li>
+<li><a href="categories/security-privacy/">🔒 安全隐私 (Security & Privacy)</a></li>
+<li><a href="categories/fun/">🎮 趣味 (Just for Fun)</a></li>
+<li><a href="categories/awesome-lists/">📋 清单合集 (Awesome Lists)</a></li>
+<li><a href="categories/uncategorized/">📦 未分类 (Uncategorized)</a></li>
+    </ul>
+  </section>
+</noscript>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-brand">
@@ -124,6 +148,6 @@
   </div>
 </footer>
 
-<script src="assets/js/app.js?v=3"></script>
+<script src="assets/js/app.js?v=4"></script>
 </body>
 </html>

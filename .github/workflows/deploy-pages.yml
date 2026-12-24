@@ -7,6 +7,7 @@ on:
       - "site/**"
       - "data/plugins.json"
       - "scripts/generate_site.py"
+      - "scripts/seo_pages.py"
       - "scripts/build_market_index.py"
       - "scripts/validate_market_index.mjs"
       - ".github/workflows/deploy-pages.yml"

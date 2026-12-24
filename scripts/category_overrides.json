@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "comment": "Per-repo / narrow-token overrides extracted verbatim from dsh_classify.py. Order is execution order (first match wins). General keyword lists remain in dsh_classify.py.",
+  "score_bonuses": [
+    {
+      "id": "omni-learning-anything-score",
+      "name_contains": "omni-learning-anything",
+      "delta": 2,
+      "reason": "known omni-learning-anything plugin (issue #26)"
+    }
+  ],
+  "pre_rules": [
+    {
+      "id": "gemini-pool-provider",
+      "category": "models-providers",
+      "name_contains": "gemini",
+      "text_contains_all": ["pool"]
+    },
+    {
+      "id": "minimax-code-provider",
+      "category": "models-providers",
+      "topics_all": ["minimax-code", "model-provider"]
+    },
+    {
+      "id": "ctxfold-memory",
+      "name_contains": "ctxfold",
+      "category": "memory"
+    },
+    {
+      "id": "omni-learning-anything-tools",
+      "name_contains": "omni-learning-anything",
+      "category": "tools-capabilities"
+    },
+    {
+      "id": "dsh-plugin-upgrader-dev",
+      "name_contains": "dsh-plugin-upgrader",
+      "category": "development-runtime"
+    },
+    {
+      "id": "dsh-theme-blue-planet-theme",
+      "name_contains": "dsh-theme-blue-planet",
+      "category": "themes-appearance"
+    },
+    {
+      "id": "dsh-mishu-notifications",
+      "name_contains": "dsh-mishu",
+      "category": "notifications-integrations"
+    },
+    {
+      "id": "flymysql-dsh-remote-dev",
+      "name_contains": "flymysql/dsh-remote",
+      "category": "development-runtime"
+    },
+    {
+      "id": "ackniuw-dsh-image-drag-fix-dev",
+      "name_contains": "ackniuw/dsh-image-drag-fix",
+      "category": "development-runtime"
+    },
+    {
+      "id": "pscly-dsh-sub2api-models",
+      "name_contains": "pscly/dsh-sub2api",
+      "category": "models-providers"
+    },
+    {
+      "id": "inbox-session-sessions",
+      "topics_all": ["inbox"],
+      "text_contains_all": ["session"],
+      "category": "sessions-messages"
+    }
+  ],
+  "pre_tools_rules": [
+    {
+      "id": "bullmodel-gateway-models",
+      "name_contains": "bullmodel/dsh-plugin-bullmodel",
+      "category": "models-providers"
+    }
+  ]
+}

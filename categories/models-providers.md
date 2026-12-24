@@ -9,66 +9,82 @@
 
 ---
 
-- [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) ⭐116 — 千星沙箱模拟器：2D Lua 奇域外置沙箱，模拟试玩并进行批注 ，支持用不同方式安装到dsh/codex等
-- [guohwa/dsh-plugin-image-workbench](https://github.com/guohwa/dsh-plugin-image-workbench) ⭐41 — Bluxe 手绘工坊 · 生图工作台：装在 DSH 侧栏的 AI 生图工作台插件，内置账号池装好即用，输入提示词一键生成图文 / 摄影配图，也能接你自己的 OpenAI 兼容接口。
+- [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) ⭐119 — 千星沙箱模拟器：2D Lua 奇域外置沙箱，模拟试玩并进行批注 ，支持用不同方式安装到dsh/codex等
+- [guohwa/dsh-plugin-image-workbench](https://github.com/guohwa/dsh-plugin-image-workbench) ⭐42 — Bluxe 手绘工坊 · 生图工作台：装在 DSH 侧栏的 AI 生图工作台插件，内置账号池装好即用，输入提示词一键生成图文 / 摄影配图，也能接你自己的 OpenAI 兼容接口。
 - [CM-Silence/dsh-mo-image](https://github.com/CM-Silence/dsh-mo-image) ⭐27 — 让DSH能够接入生图模型并像GPT一样生成图片
 - [dingminhua/dsh-subagent-default-model](https://github.com/dingminhua/dsh-subagent-default-model) ⭐20 — Configurable default model for subagent delegations via settings.yaml, with single-model and multi-model round-robin/random strategies.
 - [licyer/dsh-token-monitor](https://github.com/licyer/dsh-token-monitor) ⭐16 — DSH Web 模型余量与用量监控插件
 - [qikairo7/dsh-gemini-pool](https://github.com/qikairo7/dsh-gemini-pool) ⭐14 — 多账号 Google Gemini 提供商（DSH 插件）：订阅额度即用即扣，账号池自动调度；主模型没有视觉也能贴图看图（池内 Gemini 自动转述），另有生图工具与中英双语设置页
-- [HuanLinOTO/dsh-plugin-auto-blame](https://github.com/HuanLinOTO/dsh-plugin-auto-blame) ⭐11 — 模型回合结束后用 LLM 生成 3 条批判性跟进建议，点击即发送 | After a model turn, an LLM generates 3 critical follow-up suggestions shown as click-to-send chips
+- [liceses/dsh-memes-reply](https://github.com/liceses/dsh-memes-reply) ⭐13 — DSH 插件：蓝色大肥鱼表情包回复 —— 模型按语境在回复里贴一张会动的大肥鱼，支持设置页预览墙与下一轮指定
+- [HuanLinOTO/dsh-plugin-auto-blame](https://github.com/HuanLinOTO/dsh-plugin-auto-blame) ⭐10 — 模型回合结束后用 LLM 生成 3 条批判性跟进建议，点击即发送 | After a model turn, an LLM generates 3 critical follow-up suggestions shown as click-to-send chips
 - [HuanLinOTO/dsh-plugin-d399](https://github.com/HuanLinOTO/dsh-plugin-d399) ⭐9 — 模型生成时右下角弹出小游戏菜单（Wordle/消消乐/192 款参数化小游戏，可拓展注册表） | Pops up a mini-game menu while the model generates (Wordle/Match-3/192 parametric mini-games, extensible registry)
+- [upJiang/dsh-ccswitch](https://github.com/upJiang/dsh-ccswitch) ⭐8 — dsh 直接连接 ccswith 的所有可用模型，包括密钥以及 auth 登录
+- [edge-sky/dsh-oauth-adapter](https://github.com/edge-sky/dsh-oauth-adapter) ⭐8 — An OAuth adapter for DSH
+- [xiaobbl/dsh-opencode-go-model-list](https://github.com/xiaobbl/dsh-opencode-go-model-list) ⭐8 — 修复dsh上opencode go模型列表问题
 - [JeffTsuiCUG/dsh-connect-minimaxcode](https://github.com/JeffTsuiCUG/dsh-connect-minimaxcode) ⭐8 — Bring MiniMax Code desktop app models into DeepSeek Harness: zero-config, no API key, Anthropic Messages compatible, dynamic model catalog, and the credit balance plus expiring credits shown in the composer and plugin page. Unofficial plugin; relies on MiniMax non-public client APIs, for study and research use only.
+- [aiohow/dsh-prompt-wall](https://github.com/aiohow/dsh-prompt-wall) ⭐8 — 1077 image-generation prompt templates with example images, as a DSH plugin: card wall, search, favorites, per-model prompt adaptation. Fully local. 生图提示词选片墙，纯本地。
 - [MoRanYue/dsh-openrouter-providers](https://github.com/MoRanYue/dsh-openrouter-providers) ⭐7 — DSH 插件：设置页配置 OpenRouter 提供商列表，注入 provider.only / provider.order 路由参数；状态持久化
-- [edge-sky/dsh-oauth-adapter](https://github.com/edge-sky/dsh-oauth-adapter) ⭐7 — An OAuth adapter for DSH
-- [aiohow/dsh-prompt-wall](https://github.com/aiohow/dsh-prompt-wall) ⭐7 — 1077 image-generation prompt templates with example images, as a DSH plugin: card wall, search, favorites, per-model prompt adaptation. Fully local. 生图提示词选片墙，纯本地。
-- [liceses/dsh-memes-reply](https://github.com/liceses/dsh-memes-reply) ⭐6 — DSH 插件：蓝色大肥鱼表情包回复 —— 模型按语境在回复里贴一张会动的大肥鱼，支持设置页预览墙与下一轮指定
-- [534119219/chicheng-stats](https://github.com/534119219/chicheng-stats) ⭐5 — DSH 全局用量统计插件：高度可配置侧边栏组件（文字/卡片）+ 统计面板（模型分布/趋势/首字节/耗时明细）
-- [1624318455/dsh-plugin-adapter](https://github.com/1624318455/dsh-plugin-adapter) ⭐5 — DSH adapter for OpenCode Zen free models (maintained fork with gateway-compat fixes)
+- [534119219/chicheng-stats](https://github.com/534119219/chicheng-stats) ⭐6 — DSH 全局用量统计插件：高度可配置侧边栏组件（文字/卡片）+ 统计面板（模型分布/趋势/首字节/耗时明细）
+- [Vesna-Strivozha/DSH-LLM-wiki-plugin](https://github.com/Vesna-Strivozha/DSH-LLM-wiki-plugin) ⭐6 — 基于Karpathy的wiki方法论搭建的插件，让你的DSH直接变身成LLM wiki，不需要Obsidian+Claudian插件，国内网络友好
+- [zhubaohi/dsh-qwen38-compaction-fix](https://github.com/zhubaohi/dsh-qwen38-compaction-fix) ⭐5 — DSH plugin: stop qwen3.8-27b from burning its output budget on thinking during context compaction
+- [Leafyezi233/dsh-model-gateway](https://github.com/Leafyezi233/dsh-model-gateway) ⭐5
 - [hongdougao111/dsh-bagu](https://github.com/hongdougao111/dsh-bagu) ⭐5 — 两道门。发出去的话像八股就打回（聊天/评论/邮件/commit/PR/文档/注释全管）；对方抛梗就接住（内置梗wiki 6792 条，模型开始想之前就查好怎么接）。
+- [QiE2035/dsh-llm-headers](https://github.com/QiE2035/dsh-llm-headers) ⭐4
+- [OpenTritium/dsh-codex-shim](https://github.com/OpenTritium/dsh-codex-shim) ⭐4 — 让 GPT 在 DSH 中宾至如归    Make GPT feel at home in DSH.
 - [detpecca/dsh-llm-wiki](https://github.com/detpecca/dsh-llm-wiki) ⭐4
-- [upJiang/dsh-ccswitch](https://github.com/upJiang/dsh-ccswitch) ⭐4 — dsh 直接连接 ccswith 的所有可用模型，包括密钥以及 auth 登录
-- [jyao-SUSE-power-group/dsh-provider-rate-limit](https://github.com/jyao-SUSE-power-group/dsh-provider-rate-limit) ⭐4 — dsh-provider-rate-limit
-- [Vesna-Strivozha/DSH-LLM-wiki-plugin](https://github.com/Vesna-Strivozha/DSH-LLM-wiki-plugin) ⭐4 — 基于Karpathy的wiki方法论搭建的插件，让你的DSH直接变身成LLM wiki，不需要Obsidian+Claudian插件，国内网络友好
+- [shangjian2023/dsh-rss-daily](https://github.com/shangjian2023/dsh-rss-daily) ⭐4 — dsh plugin: 46-source daily RSS digest, LLM-edited, delivered via webhook (ServerChan/PushDeer/WxWork/TG/Bark/gotify)
+- [1624318455/dsh-plugin-adapter](https://github.com/1624318455/dsh-plugin-adapter) ⭐4 — DSH adapter for OpenCode Zen free models (maintained fork with gateway-compat fixes)
+- [zengxiangpeng123/dsh-our-free-model-balance-zxp](https://github.com/zengxiangpeng123/dsh-our-free-model-balance-zxp) ⭐4
+- [GaoHu1997/dsh-maestro-codex](https://github.com/GaoHu1997/dsh-maestro-codex) ⭐4
 - [wycto/dsh-balance-panel](https://github.com/wycto/dsh-balance-panel) ⭐4 — DSH插件-模型余额显示功能
+- [NLeRWantFly/dsh-HoldThatBigBlueFatFish](https://github.com/NLeRWantFly/dsh-HoldThatBigBlueFatFish) ⭐3 — 约束蓝色大肥鱼过度思考暂时的方案~模型测试opencode go实现
+- [wtiaw/dsh-ccswitch-importer](https://github.com/wtiaw/dsh-ccswitch-importer) ⭐3 — Import CCSwitch Codex profiles and configure per-model reasoning in DSH.
+- [jyao-SUSE-power-group/dsh-provider-rate-limit](https://github.com/jyao-SUSE-power-group/dsh-provider-rate-limit) ⭐3 — dsh-provider-rate-limit
 - [liaoyuqing/dsh-llm-error-retry](https://github.com/liaoyuqing/dsh-llm-error-retry) ⭐3 — 用于在deepseek-harnees中报错时重试大模型请求，支持配置http状态，字段-值命中。
-- [xiaobbl/dsh-opencode-go-model-list](https://github.com/xiaobbl/dsh-opencode-go-model-list) ⭐3 — 修复dsh上opencode go模型列表问题
-- [Leafyezi233/dsh-model-gateway](https://github.com/Leafyezi233/dsh-model-gateway) ⭐3
 - [Ralsei1337/dsh-doubao](https://github.com/Ralsei1337/dsh-doubao) ⭐3 — 把 DSH 的模型输出改造成「豆包语」：超长排比 + 否定清单 + 疗愈诊断 + 复读共情 + 服务化收尾。双通道、三种模式、全部参数可在设置页调。
 - [a1398394385/dsh-active-compression](https://github.com/a1398394385/dsh-active-compression) ⭐3 — Model-driven active context compression for DSH: prefix-stable summary nodes, tiered notices, per-preset takeover.
-- [NLeRWantFly/dsh-HoldThatBigBlueFatFish](https://github.com/NLeRWantFly/dsh-HoldThatBigBlueFatFish) ⭐2 — 约束蓝色大肥鱼过度思考暂时的方案~模型测试opencode go实现
+- [HB00/dsh-llm-failover](https://github.com/HB00/dsh-llm-failover) ⭐2 — dsh-llm-failover
 - [R-LEI2536/dsh-more-agent-presets](https://github.com/R-LEI2536/dsh-more-agent-presets) ⭐2 — More Agent Presets for DSH derived from other coding agents (e.g. qwen code, iflow)
-- [wtiaw/dsh-ccswitch-importer](https://github.com/wtiaw/dsh-ccswitch-importer) ⭐2 — Import CCSwitch Codex profiles and configure per-model reasoning in DSH.
 - [seriousz158/dsh-codex-use](https://github.com/seriousz158/dsh-codex-use) ⭐2
-- [shangjian2023/dsh-rss-daily](https://github.com/shangjian2023/dsh-rss-daily) ⭐2 — dsh plugin: 46-source daily RSS digest, LLM-edited, delivered via webhook (ServerChan/PushDeer/WxWork/TG/Bark/gotify)
 - [Shizuku-keop/dsh-micro-inversion-standard](https://github.com/Shizuku-keop/dsh-micro-inversion-standard) ⭐2 — 一个可复用的 DSH Agent Preset：双阶段、Token 精益的编码智能体模式。  核心目标：把模型思维链的起手习惯从 "let me" 翻转为 "we need"，同时把上下文占用与 Token 消耗压到最低，并保持供应商 KV Cache 对未变前缀持续命中。
+- [kikomaotu/ccs-balance](https://github.com/kikomaotu/ccs-balance) ⭐2 — DSH 插件：同步 cc-switch 各 provider 余额，按日/月/总量统计 token 用量与花费（支持中转站币种与汇率设置）
 - [2404723600/dsh-router-loomy](https://github.com/2404723600/dsh-router-loomy) ⭐2 — DSH plugin: Loomy (iFlyTek) OpenAI-compatible supplier for dsh-router
 - [lakeofsky347/dsh-oauth](https://github.com/lakeofsky347/dsh-oauth) ⭐2 — 一个适用于dsh的通过oauth认证实现模型注入的插件
+- [ken95573/dsh-model-show](https://github.com/ken95573/dsh-model-show) ⭐2 — 同时显示AI模型和供应商
+- [Esper967/dsh-music-insight](https://github.com/Esper967/dsh-music-insight) ⭐2 — 让你的dsh模型感受音乐
 - [No-ni/billion-context-patched](https://github.com/No-ni/billion-context-patched) ⭐2 — DSH 上下文压缩与请求加速插件：fork 继承、图片折叠，内置模型请求加速器。
 - [HuoGu-Hub/dsh-sense-img](https://github.com/HuoGu-Hub/dsh-sense-img) ⭐2 — DSH插件：商汤生图模型调用插件
+- [Carrylin104/dsh-auto-reasoning-go](https://github.com/Carrylin104/dsh-auto-reasoning-go) ⭐2 — Native Android dsh-Go auto reasoning plugin with model templates and upstream level sync
+- [KunChiang/dsh-kit-forecast](https://github.com/KunChiang/dsh-kit-forecast) ⭐2 — 用 KiT 扩散模型对任意 A 股做多周期概率预测：不是单一涨跌，而是一族未来路径
+- [zhiyecao20070301-netizen/dsh-model-health](https://github.com/zhiyecao20070301-netizen/dsh-model-health) ⭐2 — 模型红绿灯：DSH 侧栏模型健康灯，一眼看清哪些模型能用、哪些在限流倒计时、哪些已经废了。
 - [clarkzhao/dsh-llm-grok](https://github.com/clarkzhao/dsh-llm-grok) ⭐1 — dsh plugin for grok
 - [fonlan/dsh-model-router](https://github.com/fonlan/dsh-model-router) ⭐1
+- [Yiklek/dsh-llm-retry-settings](https://github.com/Yiklek/dsh-llm-retry-settings) ⭐1 — DSH plugin: a settings page that views and edits each LLM provider's request retry policy
 - [fonlan/dsh-model-parameters](https://github.com/fonlan/dsh-model-parameters) ⭐1
-- [Xpectuer/dsh-llm-approver](https://github.com/Xpectuer/dsh-llm-approver) ⭐1
 - [lakabuji-arch/dsh-model-accordion](https://github.com/lakabuji-arch/dsh-model-accordion) ⭐1
 - [iceprosurface/dsh-gateway-config](https://github.com/iceprosurface/dsh-gateway-config) ⭐1 — DSH web profile and TapSVC model configuration plugin
 - [iguowz/dsh-cortex](https://github.com/iguowz/dsh-cortex) ⭐1 — 低成本多模型编排插件（Cortex）：大模型规划验收，子agent小模型执行，降本保质
+- [alexpadholol/dsh-plugin-fusion](https://github.com/alexpadholol/dsh-plugin-fusion) ⭐1 — llm自采样插件
 - [ZhenXifu/dsh-collapsible-models](https://github.com/ZhenXifu/dsh-collapsible-models) ⭐1
-- [zhubaohi/dsh-qwen38-compaction-fix](https://github.com/zhubaohi/dsh-qwen38-compaction-fix) ⭐1 — DSH plugin: stop qwen3.8-27b from burning its output budget on thinking during context compaction
-- [kikomaotu/ccs-balance](https://github.com/kikomaotu/ccs-balance) ⭐1 — DSH 插件：同步 cc-switch 各 provider 余额，按日/月/总量统计 token 用量与花费（支持中转站币种与汇率设置）
+- [OPaimon/dsh-model-gate](https://github.com/OPaimon/dsh-model-gate) ⭐1
 - [alaxrpg/dsh-llm-approve-for-me](https://github.com/alaxrpg/dsh-llm-approve-for-me) ⭐1
+- [zhuzichen362/dsh-call-shrink](https://github.com/zhuzichen362/dsh-call-shrink) ⭐1 — dsh
 - [wangser10032/dsh-model-autoconfig](https://github.com/wangser10032/dsh-model-autoconfig) ⭐1
+- [ArcaneOrion/dsh-model-channel-manager](https://github.com/ArcaneOrion/dsh-model-channel-manager) ⭐1 — DSH model channel manager: roundrobin failover engine + model config panel
+- [aa2246740/dsh-orca-agents](https://github.com/aa2246740/dsh-orca-agents) ⭐1 — DSH plugin: dispatch Grok/Codex/Claude/Cursor/Antigravity into local Orca.
 - [DoctorxPriestess/dsh-llama-model-manager](https://github.com/DoctorxPriestess/dsh-llama-model-manager) ⭐1 — A DSH plugin that manages local llama.cpp GGUF model lifecycles, automatically loading and unloading models on demand through an OpenAI-compatible gateway.
+- [jcjyids/dsh-web-advanced-settings](https://github.com/jcjyids/dsh-web-advanced-settings) ⭐1 — 完全由DeepSeek大模型生成
 - [leaves615/dsh-llm-ctl](https://github.com/leaves615/dsh-llm-ctl) ⭐1
+- [YuMo-233/dsh-subagent-model-switch](https://github.com/YuMo-233/dsh-subagent-model-switch) ⭐1 — DSH ??:???/?????????????--??????????,????? turn ?????
 - [49zr664rb8-hue/dsh-codex-effort](https://github.com/49zr664rb8-hue/dsh-codex-effort) ⭐1 — 把 DSH 输入框的「模型·推理等级」菜单换成 Codex 那样的横向滑动滑条
-- [ken95573/dsh-model-show](https://github.com/ken95573/dsh-model-show) ⭐1 — 同时显示AI模型和供应商
 - [Asaiuta/dsh-blackhole](https://github.com/Asaiuta/dsh-blackhole) ⭐1
 - [Airisey/dsh-model-failover](https://github.com/Airisey/dsh-model-failover) ⭐1 — 模型接力 —— 用优先级队列接管 LLM 输出
 - [DeZhou123/dsh-model-orchestrator](https://github.com/DeZhou123/dsh-model-orchestrator) ⭐1 — DSH 插件：两级模型调度（先选模型、再选渠道；失败先换渠道再换模型），带偏好模式与实时渠道健康面板。与 dsh-our-free-model 配合使用（单向适配、非官方）：只读它写在本机的渠道账本作旁证，不改它、也不要求它为本插件做任何改动；两者零代码依赖，不装 OFM 也能完整路由。
-- [Esper967/dsh-music-insight](https://github.com/Esper967/dsh-music-insight) ⭐1 — 让你的dsh模型感受音乐
+- [vener0/dsh-auto-model](https://github.com/vener0/dsh-auto-model) ⭐1
 - [V01d-Project/dsh-chaos-plugins](https://github.com/V01d-Project/dsh-chaos-plugins) ⭐1 — Four mutually recursive DSH plugins: crash when codex / Claude Code is found, repair the crash, crash on the repair, repair that. Joke project - read the warnings.
-- [GaoHu1997/dsh-maestro-codex](https://github.com/GaoHu1997/dsh-maestro-codex) ⭐1
-- [betsunninda9-lgtm/dsh-model-groups](https://github.com/betsunninda9-lgtm/dsh-model-groups) ⭐1 — DSH 模型选择器：供应商与多密钥配置折叠、精确模型路由（DSH 0.2.2-rc.1）
+- [xiong4huo/dsh-recursive-best-of-n](https://github.com/xiong4huo/dsh-recursive-best-of-n) ⭐1 — DSH 插件 · Recursive Best-of-N（递归择优树）agent preset：并行数与递归深度跟随用户的 Subagent 设置，主 agent 一次并行派发多个子代理，每层择优上送。
 - [windxxf/dsh-nvidia-models-panel](https://github.com/windxxf/dsh-nvidia-models-panel) ⭐1 — NVIDIA 模型面板，侧栏面板，用于发现和配置 NVIDIA NIM 模型，带有模型简介
+- [ipedia825/dsh-ichuny-codex](https://github.com/ipedia825/dsh-ichuny-codex) ⭐1
 - [AmazarashiEnduerRain/dsh-unread](https://github.com/AmazarashiEnduerRain/dsh-unread) ⭐1 — A DSH plugin, enabling unread signal of Codex style.
 - [znshmily/dsh-model-value](https://github.com/znshmily/dsh-model-value) ⭐1 — Provide a cost-performance ranking of the models already integrated in DSH.
 - [lsit27/dsh-ad-manage](https://github.com/lsit27/dsh-ad-manage) ⭐1 — DSH 插件：可视化配置 AD/OpenLDAP 域连接，集中管理域用户、计算机、安全组/分发组、组织单元（OU）与组策略（GPO）。
@@ -77,23 +93,19 @@
 - [szye2005/dsh-image-studio](https://github.com/szye2005/dsh-image-studio) ⭐1 — DSH 生图插件：GPT-image / Gemini Nano Banana 出图与改图，可视化面板、中转站与模型热切换、历史记录、省钱参数
 - [taoziliyouchong/dsh-pdf-jump](https://github.com/taoziliyouchong/dsh-pdf-jump) ⭐1 — 在 DSH 侧栏里看 PDF（本地文件与公共 http(s) 直链，网络件在内存里解析、不落盘）：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内直接问答，回答基于整本手册、可以接着追问；模型可用 pdf-text 搜全书（多候选词、any/all、分页摘要）或按页、按书签章节读正文，同时标出 PDF 页序与页脚印刷页码。
 - [gqjason/dsh-model-hub](https://github.com/gqjason/dsh-model-hub) ⭐1
-- [HB00/dsh-llm-failover](https://github.com/HB00/dsh-llm-failover) — dsh-llm-failover
+- [simba1949/dsh-model-info](https://github.com/simba1949/dsh-model-info) ⭐1
 - [kingsunb/dsh-model-plus](https://github.com/kingsunb/dsh-model-plus)
 - [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) — Multi-level provider fallback for same-named models (dsh plugin)
-- [QiE2035/dsh-llm-headers](https://github.com/QiE2035/dsh-llm-headers)
-- [OpenTritium/dsh-codex-shim](https://github.com/OpenTritium/dsh-codex-shim) — 让 GPT 在 DSH 中宾至如归    Make GPT feel at home in DSH.
 - [xiagaogaozi/dsh-subagent-pool](https://github.com/xiagaogaozi/dsh-subagent-pool) — DSH命名子代理池：在设置中配置可重用的子代理（模型/推理/预设），并按名称调用它们
-- [Yiklek/dsh-llm-retry-settings](https://github.com/Yiklek/dsh-llm-retry-settings) — DSH plugin: a settings page that views and edits each LLM provider's request retry policy
 - [shuxu-zhao/dsh-image-dscriber](https://github.com/shuxu-zhao/dsh-image-dscriber) — Giving text models eyes.
 - [shenzhantu/dsh-subagent-model](https://github.com/shenzhantu/dsh-subagent-model) — 通过模型插件用来修改subagent所使用的模型和Agent预设/Use model plugins to modify the model used by the subagent and the agent presets.
 - [lilei0311/dsh-plugin-modality-fallback](https://github.com/lilei0311/dsh-plugin-modality-fallback)
+- [Xpectuer/dsh-llm-approver](https://github.com/Xpectuer/dsh-llm-approver)
 - [morlay/dsh-llm-openai-compatible](https://github.com/morlay/dsh-llm-openai-compatible)
 - [taot/dsh-openai-codex-auth](https://github.com/taot/dsh-openai-codex-auth)
 - [Canson666/dsh-finish-reason-patch](https://github.com/Canson666/dsh-finish-reason-patch) — 将gpt之类的项目在dsh中出现without finish reason的情况解决，可以正常使用gpt模型
 - [ARCJ137442/dsh-plugin-custom-provider-raw-key](https://github.com/ARCJ137442/dsh-plugin-custom-provider-raw-key) — 自定义设置，提供商token，不限制sk-前缀
 - [Wuxie233/dsh-plugin-model-capabilities](https://github.com/Wuxie233/dsh-plugin-model-capabilities)
-- [alexpadholol/dsh-plugin-fusion](https://github.com/alexpadholol/dsh-plugin-fusion) — llm自采样插件
-- [OPaimon/dsh-model-gate](https://github.com/OPaimon/dsh-model-gate)
 - [Henta111/dsh-more-models-thinking-level](https://github.com/Henta111/dsh-more-models-thinking-level)
 - [ZI-LV68/dsh-deepseek-model-router](https://github.com/ZI-LV68/dsh-deepseek-model-router)
 - [masknull/dsh-llm-resilience](https://github.com/masknull/dsh-llm-resilience) — DSH plugin: LLM retry & timeout configuration card. 在 DSH 设置->插件->插件配置 中自定义 LLM 请求重试策略与流空闲超时。
@@ -102,11 +114,8 @@
 - [qgx1992/dsh-model-select-style](https://github.com/qgx1992/dsh-model-select-style) — DSH web 插件：把输入框模型选择控件替换为两个独立按钮（供应商 + 模型两级联动，支持推理等级调节）
 - [johndfowler/dsh-model-search](https://github.com/johndfowler/dsh-model-search)
 - [publieople/dsh-omniroute-models](https://github.com/publieople/dsh-omniroute-models) — DSH plugin: searchable/filterable model manager for OmniRoute (or any OpenAI-compatible gateway) — provider directory, modality discovery, multi-select enable.
-- [zhuzichen362/dsh-call-shrink](https://github.com/zhuzichen362/dsh-call-shrink) — dsh
 - [alaxrpg/dsh-sensenova-provider](https://github.com/alaxrpg/dsh-sensenova-provider)
-- [ArcaneOrion/dsh-model-channel-manager](https://github.com/ArcaneOrion/dsh-model-channel-manager) — DSH model channel manager: roundrobin failover engine + model config panel
 - [xiyiyiru/dsh-mode](https://github.com/xiyiyiru/dsh-mode) — dsh plugin: switch_mode — five working modes, methodology injected at the moment of the switch (npm: @xiyiyiru/dsh-mode)
-- [aa2246740/dsh-orca-agents](https://github.com/aa2246740/dsh-orca-agents) — DSH plugin: dispatch Grok/Codex/Claude/Cursor/Antigravity into local Orca.
 - [ct-jyjntc/dsh-model-modality](https://github.com/ct-jyjntc/dsh-model-modality) — DSH plugin: declare whether a configured third-party model accepts image (multimodal) input
 - [starstorm-ai/dsh-embedded-codex](https://github.com/starstorm-ai/dsh-embedded-codex)
 - [sojo-negai/dsh-prompt-refine](https://github.com/sojo-negai/dsh-prompt-refine) — DSH 提示词优化插件 —— 发送前点一下 ✨,模型结合上下文给出「补丁式」建议,勾选回填,不抢发送权。
@@ -117,9 +126,7 @@
 - [Mushroomcowisheggs/dsh-hardlink-publish-fallback](https://github.com/Mushroomcowisheggs/dsh-hardlink-publish-fallback)
 - [masknull/dsh-model-tester](https://github.com/masknull/dsh-model-tester) — DSH 插件：在「模型」设置页一键测试模型可用性（可用性 / TPS / 首 token / 耗时）。 | DSH plugin: one-click model availability testing (available / TPS / first token / elapsed) in the Models settings page.
 - [pgnqukezrdxmhjso/dsh-llm-codebuddy-power](https://github.com/pgnqukezrdxmhjso/dsh-llm-codebuddy-power) — 功能齐全的 CodeBuddy（WorkBuddy）提供者插件。 A full-featured CodeBuddy (WorkBuddy) provider plugin.
-- [jcjyids/dsh-web-advanced-settings](https://github.com/jcjyids/dsh-web-advanced-settings) — 完全由DeepSeek大模型生成
 - [MCXCC303/dsh-hdsl-3dmodel](https://github.com/MCXCC303/dsh-hdsl-3dmodel)
-- [YuMo-233/dsh-subagent-model-switch](https://github.com/YuMo-233/dsh-subagent-model-switch) — DSH ??:???/?????????????--??????????,????? turn ?????
 - [SnowNight777/dsh-llm-gateway](https://github.com/SnowNight777/dsh-llm-gateway) — 把 DSH 已配置的模型共享给本机程序——无需重复配置，用 OpenAI 兼容接口直接调用
 - [Kiteluo/dsh-bgame](https://github.com/Kiteluo/dsh-bgame) — DSH Web 小游戏插件：德州扑克、21 点、五子棋、UNO，支持电脑和模型对手。
 - [LingYingNX/dsh-codex-parity](https://github.com/LingYingNX/dsh-codex-parity)
@@ -138,29 +145,24 @@
 - [XI180/dsh-citation-chips](https://github.com/XI180/dsh-citation-chips) — 一个DSH插件，使模型在引用了检索材料的话末尾，紧跟一个包含链接的数字角标，并在回答结尾附一份 来源 清单
 - [A-f-ish/dsh-emotion-feedback](https://github.com/A-f-ish/dsh-emotion-feedback) — DSH plugin that judges the working model's own emotion and silently re-injects it before the next turn.
 - [minutiae3/dsh-tier-brain](https://github.com/minutiae3/dsh-tier-brain) — 发送前判断这句话的难度，给出建议的模型与推理等级：只建议，不改请求。
-- [vener0/dsh-auto-model](https://github.com/vener0/dsh-auto-model)
-- [zengxiangpeng123/dsh-our-free-model-balance-zxp](https://github.com/zengxiangpeng123/dsh-our-free-model-balance-zxp)
 - [yorelog/dsh-open-model](https://github.com/yorelog/dsh-open-model)
 - [SB-TDM/dsh-rvc-cover](https://github.com/SB-TDM/dsh-rvc-cover) — 用本机 RVC 模型翻唱，并让说话走同一个模型。
 - [backtomyfuture/dsh-litellm-panel](https://github.com/backtomyfuture/dsh-litellm-panel)
 - [mhxy13867806343/dsh-plugin-select-model](https://github.com/mhxy13867806343/dsh-plugin-select-model)
 - [twoweeks1995/dsh-subagent-setup](https://github.com/twoweeks1995/dsh-subagent-setup)
-- [xiong4huo/dsh-recursive-best-of-n](https://github.com/xiong4huo/dsh-recursive-best-of-n) — DSH 插件 · Recursive Best-of-N（递归择优树）agent preset：并行数与递归深度跟随用户的 Subagent 设置，主 agent 一次并行派发多个子代理，每层择优上送。
 - [Mark-SmallCharlie/dsh-screen-roach](https://github.com/Mark-SmallCharlie/dsh-screen-roach)
 - [loiter1EM/dsh-tok-qty](https://github.com/loiter1EM/dsh-tok-qty) — DSH的用量统计插件，也可统计DSH调用的其他模型的总量。
 - [liufeicc/dsh-model-provider-label](https://github.com/liufeicc/dsh-model-provider-label) — DSH patch: show the model's provider on the current-model button
 - [Paurika1113/dsh-opencode-live](https://github.com/Paurika1113/dsh-opencode-live) — DSH route for OpenCode Go and Zen: live model roster, per-model wire protocol, and capacities from the official models.dev catalogue.
 - [Cheeserackery/deepseek-time](https://github.com/Cheeserackery/deepseek-time) — 一款Agent插件，能够实时直观显示DeepSeek当前收费时段状态。DeepSeek pricing-period status indicator with Hermes, DSH, and Codex adapters.
 - [locqueliu/lianben-workbench](https://github.com/locqueliu/lianben-workbench) — DSH 炼本工作台：1.0/2.0 双模式剧本前置、炼本与配乐插件
+- [betsunninda9-lgtm/dsh-model-groups](https://github.com/betsunninda9-lgtm/dsh-model-groups) — DSH 模型选择器：供应商与多密钥配置折叠、精确模型路由（DSH 0.2.2-rc.1）
 - [davzlcm/model-price-radar](https://github.com/davzlcm/model-price-radar) — DSH ??:?????????,???????,??????????
 - [YoungerHy/dsh-prompt-detailer](https://github.com/YoungerHy/dsh-prompt-detailer) — 输入一句粗需求，先由任意 OpenAI 兼容模型细化成可执行提示词，再交给 DSH 主模型执行。
 - [Darkhe55/dsh-plugin-models-fingerprint](https://github.com/Darkhe55/dsh-plugin-models-fingerprint) — 用于监控和诊断接入厂商的模型是否发生指纹变动，提示可能存在的不稳定路由情况。
 - [CharlesLizzy/dsh-model-lens](https://github.com/CharlesLizzy/dsh-model-lens) — 一个基于DSH的本地模型监管插件：监控模型服务的运行状态、请求速率和 GPU/CPU/内存的使用情况等，并提供一个手动拉起/卸载的入口。
-- [Carrylin104/dsh-auto-reasoning-go](https://github.com/Carrylin104/dsh-auto-reasoning-go) — Native Android dsh-Go auto reasoning plugin with model templates and upstream level sync
 - [Wakis-kaf/dsh-agents-models](https://github.com/Wakis-kaf/dsh-agents-models)
-- [ipedia825/dsh-ichuny-codex](https://github.com/ipedia825/dsh-ichuny-codex)
 - [liuhange789/dsh-geo-report-to-fix](https://github.com/liuhange789/dsh-geo-report-to-fix) — GEO audit to fix pack inside DSH: fetch a URL, score AI-search friendliness, then write ready-to-paste llms.txt and jsonld.html.
-- [KunChiang/dsh-kit-forecast](https://github.com/KunChiang/dsh-kit-forecast) — 用 KiT 扩散模型对任意 A 股做多周期概率预测：不是单一涨跌，而是一族未来路径
 - [moltocantabile/dsh-auto-model-router](https://github.com/moltocantabile/dsh-auto-model-router) — System One decision model routes every DSH agent request; tiers are envelopes, not model lists.
 - [SRTURK/dsh-writer](https://github.com/SRTURK/dsh-writer) — 把 README、文档、论文、回信的正文交给更人性化的写手模型，主模型只写代码
 - [NULLCOLORcat/dsh-Smarter-Subagent-level](https://github.com/NULLCOLORcat/dsh-Smarter-Subagent-level) — 针对于 DSH 子智能体的模型调用扩展
@@ -174,7 +176,6 @@
 - [Haaland-a/dsh-process-lens](https://github.com/Haaland-a/dsh-process-lens) — 把 AI 每一步干了什么、结果如何，用三行大白话摆在你面前；讲解用插件自己选的模型，只在你要的时候才花调用。
 - [Junfei-Z/dsh-provider-gmi](https://github.com/Junfei-Z/dsh-provider-gmi)
 - [wkylnj/dsh-channel-health](https://github.com/wkylnj/dsh-channel-health) — DSH 原生渠道测活：批量检测存活、首响应、速度、模型指纹与鹈鹕 SVG 动画，支持定期检测。
-- [zhiyecao20070301-netizen/dsh-model-health](https://github.com/zhiyecao20070301-netizen/dsh-model-health) — 模型红绿灯：DSH 侧栏模型健康灯，一眼看清哪些模型能用、哪些在限流倒计时、哪些已经废了。
 - [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) — DSH plugin: MiniMax Code models with unattended daily check-in (fork of dsh-connect-minimaxcode)
 - [constare/dsh-model-deck](https://github.com/constare/dsh-model-deck) — DSH 模型选择插件：模型分组 / 界面美化 / 进度条
 - [zswx-1/decision-playground](https://github.com/zswx-1/decision-playground) — 决策台（Decision Playground）· DSH 插件：System One 决策模型提供商管理
@@ -182,7 +183,6 @@
 - [zyggood/dsh-step-meter](https://github.com/zyggood/dsh-step-meter) — DSH plugin: one [meter] line per model step — context occupancy, cumulative tokens, elapsed time.
 - [LycorisRadiataX/dsh-model-tabs](https://github.com/LycorisRadiataX/dsh-model-tabs)
 - [Tandre-Z/dsh-provider-model-list](https://github.com/Tandre-Z/dsh-provider-model-list)
-- [simba1949/dsh-model-info](https://github.com/simba1949/dsh-model-info)
 - [FearlessSong/dsh-model-hierarchy](https://github.com/FearlessSong/dsh-model-hierarchy) — 在 DSH 输入框的模型菜单里按来源选择模型：先选来源，再选模型。
 - [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) — BullModel multi-model provider and live token pricing tools for DeepSeek Harness (dsh-plugin)
 - [SakurajimMai/dsh-coralbricks-provider](https://github.com/SakurajimMai/dsh-coralbricks-provider)

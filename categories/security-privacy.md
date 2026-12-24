@@ -10,15 +10,16 @@
 ---
 
 - [daijiaoshou-ds/Accounting-Entry-Test](https://github.com/daijiaoshou-ds/Accounting-Entry-Test) ⭐22 — 审计工作台（源码）：序时账清洗 / 现金流量表编写 / 对方科目分析 / 会计分录测试 —— DSH 插件 + Python 引擎
-- [simon300000/dsh-auto](https://github.com/simon300000/dsh-auto) ⭐7 — Auto Approve with Audit Agent
+- [simon300000/dsh-auto](https://github.com/simon300000/dsh-auto) ⭐6 — Auto Approve with Audit Agent
 - [daijiaoshou-ds/dsh-auditor](https://github.com/daijiaoshou-ds/dsh-auditor) ⭐5 — DSH 审计工作台插件：序时账清洗 / 现金流量表编写 / 对方科目分析 / 会计分录测试。A DSH plugin for Chinese accounting: journal cleaning, cash-flow statements, contra-account analysis and entry testing.
 - [MarchLiu/dsh-cf-sas](https://github.com/MarchLiu/dsh-cf-sas) ⭐4
-- [ravenli059/dsh-login](https://github.com/ravenli059/dsh-login) ⭐1 — 用于dsh-web加强安全性的插件，可设置用户名密码进行登录
-- [tmpdot/dsh-audit-foundation](https://github.com/tmpdot/dsh-audit-foundation) ⭐1
 - [CMSKL/dsh-plugin-observatory](https://github.com/CMSKL/dsh-plugin-observatory) ⭐1 — DSH plugin compatibility audit and bounded Loader lifecycle observation
 - [jonah791/dsh-prompt-defense](https://github.com/jonah791/dsh-prompt-defense) ⭐1 — DSH 提示词注入防御：外部内容标记 + 注入特征检测 + 危险动作人审门控 + 审计侧车
+- [anyeduke11/dsh-seckanban](https://github.com/anyeduke11/dsh-seckanban) ⭐1 — 安全从业者资讯看板dsh插件
 - [wodaimnd/dsh-forge](https://github.com/wodaimnd/dsh-forge) — Plugin forge · author, audit and repair DSH plugins
-- [Huauauaa/privacy](https://github.com/Huauauaa/privacy) — dsh-privacy-mask
+- [ravenli059/dsh-login](https://github.com/ravenli059/dsh-login) — 用于dsh-web加强安全性的插件，可设置用户名密码进行登录
+- [Huauauaa/dsh-privacy-mask](https://github.com/Huauauaa/dsh-privacy-mask) — dsh-privacy-mask
+- [tmpdot/dsh-audit-foundation](https://github.com/tmpdot/dsh-audit-foundation)
 - [nmsl1234/dsh-privacy-gate](https://github.com/nmsl1234/dsh-privacy-gate) — dsh-plugin
 - [kiwings/dsh-security](https://github.com/kiwings/dsh-security) — Plugins for performing security audits using dsh
 - [dsh-so/dsh-code-security](https://github.com/dsh-so/dsh-code-security)
@@ -31,7 +32,6 @@
 - [ICE03E/dsh-ecosystem-audit](https://github.com/ICE03E/dsh-ecosystem-audit) — dsh 插件: 自写插件 vs 官方/第三方对比、迁移建议与优秀插件推荐
 - [Lqba-dx/dsh-egress-audit](https://github.com/Lqba-dx/dsh-egress-audit)
 - [Lee2277-t/dsh-repo-audit](https://github.com/Lee2277-t/dsh-repo-audit) — 项目公开前的机器体检：凭据特征、泄漏的本机路径、缺失文档、过大文件，逐条给出文件与行号。
-- [anyeduke11/dsh-seckanban](https://github.com/anyeduke11/dsh-seckanban) — 安全从业者资讯看板dsh插件
 - [liangz-liangy/dsh-expert-enterprise-oss](https://github.com/liangz-liangy/dsh-expert-enterprise-oss) — 面向企业的 DSH 开源治理专家定义包：OSPO 制度、许可与供应链合规、安全基线、Open Core 商业边界。
 
 ---

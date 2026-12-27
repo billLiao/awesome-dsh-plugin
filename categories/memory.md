@@ -1627,3 +1627,4 @@
 
 
 *Generated on 2026-12-25 · 1613 plugins in this category*
+- [bsbofmusic/dsh-keen](https://github.com/bsbofmusic/dsh-keen) — Zero-runtime stdio MCP bridge for keen, a read-only Rust search engine for Markdown vaults.

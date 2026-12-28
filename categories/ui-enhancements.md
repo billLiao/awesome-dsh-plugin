@@ -4,7 +4,7 @@
 > Plugins that enhance the DSH web/terminal user interface.
 
 
-**6034 plugins**
+**6036 plugins**
 
 
 ---
@@ -902,6 +902,7 @@
 - [X-noesis/dsh-paste-packer](https://github.com/X-noesis/dsh-paste-packer) ⭐2 — 将>20行的粘贴文本打包为一个卡片。可预览，可解包到输入框
 - [big-head-pigeon/dsh-session-menu](https://github.com/big-head-pigeon/dsh-session-menu) ⭐2 — 给 DSH 侧边栏的会话右键菜单补上永久删除、在文件管理器中显示、其他应用打开、悬浮卡，以及项目行管理与未分组会话重链（置顶沿用 DSH 自带）。
 - [hawkongz/dsh-task-reminder](https://github.com/hawkongz/dsh-task-reminder) ⭐2 — Conversation task-completion reminders for the DeepSeek Harness Web UI: reminder card, four Web Audio chimes, and system notifications
+- [mengge237/dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) ⭐2 — DSH Web 输入框的补全与编辑：括号引号自动配对（中文输入法的全角括号默认换半角）、选中即环绕、跳闭符、删空对；弹层给本文词 / 语言词表 / 工作区文件 / 模型名 ｜ Completion and editing for the DSH web composer: auto-pairing (full-width brackets become half-width by default), wrap-selection, closer skipping, empty-pair delete, and a popup over draft words, language tables, workspace files and model ids
 - [GT-610/dsh-workspace-organize](https://github.com/GT-610/dsh-workspace-organize) ⭐2 — Group DSH workspaces into named groups and browse group > workspace > session in the sidebar.
 - [Toximiner/dsh-tokmeter](https://github.com/Toximiner/dsh-tokmeter) ⭐2 — Live model decode speed (tok/s) pill for the DeepSeek Harness Web UI
 - [Rad-Weed/DSH-UI-Beautify](https://github.com/Rad-Weed/DSH-UI-Beautify) ⭐2 — DSH界面美化 · DSH UI Beautify —— 用于 DSH 的桌面壁纸 + 毛玻璃美化插件（零布局侵入、可逐字节回滚、自带诊断面板）
@@ -1022,6 +1023,8 @@
 - [YHHS203/dsh-better-standard](https://github.com/YHHS203/dsh-better-standard) ⭐2 — 更好的标准模式：DSH 输入与显示界面交互优化、可开关的指令面板
 - [weiyudubai/dsh-podcast-notes](https://github.com/weiyudubai/dsh-podcast-notes) ⭐2 — DeepSeek Harness 左侧栏插件：播客 RSS 追更、一键逐字稿、可编辑可高亮的专家访谈笔记
 - [MokoKing666/dsh-davinci-qing](https://github.com/MokoKing666/dsh-davinci-qing) ⭐2 — Tri-Mode + Color Node Lab DaVinci Resolve Studio 21.2.2 plugin for DeepSeek Harness (76 tools): per-node SetCDL, DRX skeleton library, live-updating DCTL nodes, opt-in GUI node hotkeys, CompoundClip/ProjectLibrary/RemoteRender, ImageBlock previews & 4-gate safety. 兼容 DSH 0.4.0-rc.1。
+- [Swcmb/dsh-ui-adapter](https://github.com/Swcmb/dsh-ui-adapter) ⭐1 — DSH plugin: merge the duplicate "上下文" tabs into one, replace dsh-context's sponsor card with a billion-context ledger switch, and feed the ledger into dsh-context's tokenUsage projection.
+- [r56661828-cloud/dsh-workspace-radar](https://github.com/r56661828-cloud/dsh-workspace-radar) ⭐1 — Session radar for the DSH Web GUI: sessions grouped by workspace with running/completed/failed states, unread marks kept on the host so they agree across browsers.
 - [XCNXNXNX/dsh-weekly-hot](https://github.com/XCNXNXNX/dsh-weekly-hot) ⭐1 — DSH Web UI 每周热门插件榜单侧栏面板：7/30/90 天飙升榜 + 社区精选主题榜，一键安装，零运行时依赖。| Weekly hot DSH plugin leaderboard sidebar for the DSH Web UI: 7/30/90-day trending + curated topic boards, one-click install, zero runtime deps.
 - [H2O-MERO/DeepSeek-Harness-GUI](https://github.com/H2O-MERO/DeepSeek-Harness-GUI) ⭐1 — DeepSeek Harness Web UI 的便携式 Electron 封装：免安装、数据保存在应用目录
 - [zhangkkkai/dsh-spec-panel](https://github.com/zhangkkkai/dsh-spec-panel) ⭐1 — 一个基于 dsh-better-sidebar 的 SDD（规范驱动开发，Spec-Driven Development）配套插件：在侧边栏提供一个 Spec 工作台，围绕 OpenSpec 的标准目录结构，让「先写规范 → 再实现 → 再验证」的流程一目了然、可操作。
@@ -1608,7 +1611,6 @@
 - [xmwengxing/dsh-sidebar-enhancement](https://github.com/xmwengxing/dsh-sidebar-enhancement) ⭐1 — DeepSeek Harness sidebar enhancement: file tree management (rename/create/upload/delete) + editable, savable document preview
 - [zhangyuzhangyu233/dsh-coderipple](https://github.com/zhangyuzhangyu233/dsh-coderipple) ⭐1 — Nine switchable code-art backgrounds for the DeepSeek Harness Web UI: ambient code field, whale, portraits (Alan Turing EN/ZH), 3D globe, earth-continent map, plus standalone WebGL2 live wallpapers.
 - [WH-kt/dsh-codexstyle-slide](https://github.com/WH-kt/dsh-codexstyle-slide) ⭐1 — Codex-style glowing reasoning-effort slider for the DeepSeek Harness composer · DSH 推理强度滑块（Codex 风格）
-- [mengge237/dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) ⭐1 — DSH Web 输入框的补全与编辑：括号引号自动配对（中文输入法的全角括号默认换半角）、选中即环绕、跳闭符、删空对；弹层给本文词 / 语言词表 / 工作区文件 / 模型名 ｜ Completion and editing for the DSH web composer: auto-pairing (full-width brackets become half-width by default), wrap-selection, closer skipping, empty-pair delete, and a popup over draft words, language tables, workspace files and model ids
 - [Oxygen-Wang/dsh-cursorlike-sidebar](https://github.com/Oxygen-Wang/dsh-cursorlike-sidebar) ⭐1 — Cursor-like right sidebar for DeepSeek Harness: file tree, editor, Git, terminal, side chat and Ctrl+L references.
 - [kjx-talesofai/dsh-plugin-session-palette](https://github.com/kjx-talesofai/dsh-plugin-session-palette) ⭐1 — Make Cmd+K open a Spotlight-style session palette instead of focusing the sidebar search box — with in-place renaming and up to three tags per session.
 - [Amir-Bazylkhanov/dsh-composer-prediction](https://github.com/Amir-Bazylkhanov/dsh-composer-prediction) ⭐1 — ChatGPT-style composer predictions for DeepSeek Harness: ghost-text next-message suggestions, Tab to accept, Esc to dismiss.
@@ -1897,7 +1899,6 @@
 - [tungloong/dsh-t3-inbox](https://github.com/tungloong/dsh-t3-inbox) ⭐1 — Attention-first, T3 Code–inspired inbox sidebar for DeepSeek Harness
 - [jyz48prsbr-netizen/dsh-gilded-sidebar](https://github.com/jyz48prsbr-netizen/dsh-gilded-sidebar) ⭐1 — 鎏金侧栏 / Gilded Sidebar —— DeepSeek Harness 主题皮肤，基于 black-gold-vip (MIT) 二次修改，侧栏文字鎏金色，纯 CSS。
 - [momoqiqi-qwq/dsh-session-top-new-plus](https://github.com/momoqiqi-qwq/dsh-session-top-new-plus) ⭐1 — DSH 会话总览 · 中文增强版：侧栏活动铃铛 + 会话悬浮条，运行中/未读/最近三段视图、侧栏定位、面板主题、右键书签。基于 cuijiajun/dsh-session-top-new 的社区二改。
-- [Swcmb/dsh-ui-adapter](https://github.com/Swcmb/dsh-ui-adapter) ⭐1 — DSH plugin: merge the duplicate "上下文" tabs into one, replace dsh-context's sponsor card with a billion-context ledger switch, and feed the ledger into dsh-context's tokenUsage projection.
 - [metaimagine/dsh-web-inspect](https://github.com/metaimagine/dsh-web-inspect) ⭐1 — Visual element inspector & inline comment pins for the DSH right-sidebar HTML preview: hover box model, click to comment on elements, auto-insert folded context chips.
 - [leonchan2840/dsh-quick-model-panel](https://github.com/leonchan2840/dsh-quick-model-panel) ⭐1 — DSH模型选择快捷面板：支持单次设置常用模型、排序、思考深度与启用智能体团队，以及设置固定配置。不必选一个跳一次。DSH Quick Model Panel: Pick and sort favorite models, set reasoning effort and Agent Teams, and save defaults—all in one place, without jumping between menus.
 - [Genesis-ly/dsh-self-built-plugins](https://github.com/Genesis-ly/dsh-self-built-plugins) ⭐1 — Adds a "Self-built plugins" tab to DSH Settings listing plugins installed through local link: specs, with runtime status and package facts.
@@ -6043,8 +6044,9 @@
 - [SuiNa233/petit-planet-flower-layout](https://github.com/SuiNa233/petit-planet-flower-layout) — Petit Planet flower hybridization layout calculator for DeepSeek Harness, with expected-yield optimization, manual layout comparison, and Monte Carlo simulation.
 - [waxwax0099/dsh-md-commands](https://github.com/waxwax0099/dsh-md-commands) — Markdown command library for DeepSeek Harness - define /commands in settings page, global profile dir, or project .dsh/commands, with live file watching
 - [Lendo527/dsh-sidebar-pin-keeper](https://github.com/Lendo527/dsh-sidebar-pin-keeper) — Remember which DSH sidebar panels you unpinned. Restores your pinned layout after every reload or desktop restart using the sidebar's own pin controls, so hidden panels stay in More and can be re-pinned normally.
+- [gintamamadao/dsh-session-spyglass](https://github.com/gintamamadao/dsh-session-spyglass) — Session Spyglass: a persistent session-status bubble for the DSH Web GUI with recent-session panel.
 
 ---
 
 
-*Generated on 2026-12-28 · 6034 plugins in this category*
+*Generated on 2026-12-28 · 6036 plugins in this category*

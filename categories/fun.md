@@ -581,6 +581,7 @@
 - [379385796-sys/dsh-sekai-simulator](https://github.com/379385796-sys/dsh-sekai-simulator) ⭐1 — 面向 DeepSeek Harness 的二次创作、Roleplay 与长期人物—世界统一推演引擎｜SEKAI Simulator v1.1.0 — World Simulation
 - [rhinewg/dsh-music-box](https://github.com/rhinewg/dsh-music-box) ⭐1
 - [kyumm-lucky/dsh-pixel-fish](https://github.com/kyumm-lucky/dsh-pixel-fish) ⭐1 — 深海鲸娘：DeepSeek Harness 的可配置全局像素桌宠，支持实时设置、互动陪伴、桌面捣蛋与自定义对白。
+- [LINNoot/dsh-pet-bridge](https://github.com/LINNoot/dsh-pet-bridge) ⭐1 — DeepSeek Harness Desktop 桌宠桥接插件：本机 TCP 事件驱动，提供侧边栏开关与自动启动
 - [mystery77777777/dsh-social-collector](https://github.com/mystery77777777/dsh-social-collector) ⭐1 — DeepSeek Harness (DSH) plugin: 58 social-media collection skills for Xiaohongshu, Douyin, Kuaishou, Bilibili, Weibo, Zhihu, WeChat and more.
 - [somebody-else-again/multicrawl-plugin](https://github.com/somebody-else-again/multicrawl-plugin) — DeepSeek Harness plugin for multi-platform content collection (Bilibili/Zhihu/Weibo/Douyin/Xiaohongshu/Kuaishou)
 - [x-cores/dsh-mine-game](https://github.com/x-cores/dsh-mine-game)
@@ -1089,7 +1090,6 @@
 - [traxinu/dsh-game-center](https://github.com/traxinu/dsh-game-center) — Retro game room for DSH: play SFC/NES/GBA/GB/GBC/MD/PS1/N64/NDS/SMS/GG games locally with bundled open-source emulator cores and homebrew samples
 - [fengbbs/dsh-bilibili-audio-mp3](https://github.com/fengbbs/dsh-bilibili-audio-mp3) — Extract audio or background music from public Bilibili videos and export to MP3/M4A for DeepSeek Harness / 从B站公开视频提取背景音乐或音频并导出为MP3或M4A的DSH插件
 - [youhuen/dsh-companion-suite](https://github.com/youhuen/dsh-companion-suite) — 桌边陪伴套件：为 DeepSeek Harness 整合桌宠、聊天与音乐陪听的开源套件
-- [LINNoot/dsh-pet-bridge](https://github.com/LINNoot/dsh-pet-bridge) — DeepSeek Harness Desktop 桌宠桥接插件：本机 TCP 事件驱动，提供侧边栏开关与自动启动
 - [554393109/dsh-capybara-pet](https://github.com/554393109/dsh-capybara-pet) — DeepSeek Harness 卡皮巴拉桌宠
 
 ---

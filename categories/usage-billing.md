@@ -4,7 +4,7 @@
 > Token usage, quotas, balances, and cost tracking.
 
 
-**1828 plugins**
+**1829 plugins**
 
 
 ---
@@ -1837,8 +1837,9 @@
 - [cly-dsh/dsh-api-quota](https://github.com/cly-dsh/dsh-api-quota) — A lightweight DSH plugin that shows DeepSeek API credit in the composer dock and tracks locally observed balance changes.
 - [aiy365/dsh-antigravity-quota-board](https://github.com/aiy365/dsh-antigravity-quota-board) — Antigravity quota board plugin for DeepSeek Harness: per-account Gemini and Claude 5-hour / weekly quota with reset countdowns (MIT)
 - [sc-Mars/dsh-vibe-tools](https://github.com/sc-Mars/dsh-vibe-tools) — DeepSeek Harness (DSH) 插件与小工具集合：开机自启（dsh-autostart-win）、经理模式（dsh-manager-preset，内置上下文估算、不依赖上下文洞察）、费用统计（dsh-cost-lens）等
+- [cyhano/ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) — Token usage dashboard for DeepSeek Harness: hourly ledger from Session logs, live metering, stacked trends, model rankings and drilldowns. Extracted from DS-Bot.
 
 ---
 
 
-*Generated on 2026-12-28 · 1828 plugins in this category*
+*Generated on 2026-12-28 · 1829 plugins in this category*

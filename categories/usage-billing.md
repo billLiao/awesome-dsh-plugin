@@ -1827,6 +1827,7 @@
 - [ac-c-cc/dsh-usage-ledger](https://github.com/ac-c-cc/dsh-usage-ledger) — DeepSeek Harness 插件：token 费用账本（底边栏本会话费用与逐轮明细、append-only JSONL、设置内总账本报表）
 - [yasin0324/dsh-usage-dock](https://github.com/yasin0324/dsh-usage-dock) — DSH 右下角用量与余额面板：默认展开，展示余额、消费、调用次数与 Token；空间不足时自动收起为圆形按钮。
 - [geda1901-hash/dsh-token-quota-footer](https://github.com/geda1901-hash/dsh-token-quota-footer) — DSH footer showing this conversation's token usage, the local all-session token total, and the DeepSeek account balance.
+- [cyhano/ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) — Token usage dashboard for DeepSeek Harness Web: rebuilds an hourly token ledger from Session logs and live auxiliary model calls into local SQLite, with today-hourly, 7-day, 30-day, 12-week, 12-month and custom ranges, model-stacked trends, cache hit rate, output tokens, call counts, model ranking, model/session drilldowns and a yearly activity heatmap; zh/en UI.
 
 ---
 

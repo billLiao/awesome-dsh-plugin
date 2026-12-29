@@ -7,11 +7,17 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from category_defs import README_CAT_ORDER, WEAK_SLUG  # noqa: E402
 
-# Load categorized data
-with open('/tmp/plugins_categorized.json') as f:
-    data = json.load(f)
-
 PROJECT_DIR = '/root/.nanobot/workspace/awesome-dsh-plugin'
+
+# Load categorized data (disk cache preferred; /tmp legacy fallback for compatibility)
+_cat_candidates = [
+    os.environ.get('DSH_CATEGORIZED_JSON'),
+    f'{PROJECT_DIR}/data/.cache/plugins_categorized.json',
+    '/tmp/plugins_categorized.json',
+]
+_cat_path = next(p for p in _cat_candidates if p and os.path.exists(p))
+with open(_cat_path, encoding='utf-8') as f:
+    data = json.load(f)
 
 cat_order = list(README_CAT_ORDER)
 

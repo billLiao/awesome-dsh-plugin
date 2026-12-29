@@ -45,10 +45,23 @@ def log(msg):
     LOG_LINES.append(msg)
 
 
+CHILD_AS_LIMIT = 1000 * 1024 * 1024  # 1000 MB virtual memory cap per child
+
+
+def _limit_child_memory():
+    """preexec_fn: keep runaway child scripts from thrashing the 2G host."""
+    try:
+        import resource
+        resource.setrlimit(resource.RLIMIT_AS, (CHILD_AS_LIMIT, CHILD_AS_LIMIT))
+    except Exception:
+        pass
+
+
 def run(cmd, timeout=600, cwd=REPO_DIR):
     try:
         r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True,
-                           timeout=timeout, shell=isinstance(cmd, str))
+                           timeout=timeout, shell=isinstance(cmd, str),
+                           preexec_fn=_limit_child_memory)
         return r.returncode, (r.stdout or "") + "\n" + (r.stderr or "")
     except subprocess.TimeoutExpired:
         return 124, "TIMEOUT"
@@ -108,7 +121,8 @@ def head_remote(retries=2):
 
 def step_fetch():
     log("抓取 dsh-plugin 仓库 …")
-    rc, out = run([sys.executable or "python3", "-u", "scripts/fetch_plugins.py"], timeout=1500)
+    rc, out = run([sys.executable or "python3", "-u", "scripts/fetch_plugins.py",
+                   "--workers", "6", "--max-refresh-seconds", "240"], timeout=1500)
     m = re.search(r"Fetched: (\d+) repos from API", out)
     fetched = int(m.group(1)) if m else -1
     total = -1
@@ -156,7 +170,8 @@ def step_market():
     """重建 site/index.json（DSH 插件市场索引源）。非致命：失败只记进摘要，不阻断同步。"""
     log("构建 DSH 插件市场索引 …")
     try:
-        rc, out = run([sys.executable or "python3", "-u", "scripts/build_market_index.py"], timeout=2400)
+        rc, out = run([sys.executable or "python3", "-u", "scripts/build_market_index.py",
+                       "--workers", "6", "--packument-workers", "4"], timeout=2400)
     except Exception as e:
         log(f"市场索引异常: {e}")
         return {"market": f"error {type(e).__name__}", "market_plugins": 0}

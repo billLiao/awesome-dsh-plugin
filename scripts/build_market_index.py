@@ -722,10 +722,12 @@ def save_cache(path, cache, stamp):
 
 
 def main():
+    from mem_guard import acquire
+    _mem_guard = acquire("build_market_index")
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="only probe the first N stale repos (debug)")
-    ap.add_argument("--workers", type=int, default=16, help="concurrency for /latest probes")
-    ap.add_argument("--packument-workers", type=int, default=16, help="concurrency for packument fetches")
+    ap.add_argument("--workers", type=int, default=6, help="concurrency for /latest probes")
+    ap.add_argument("--packument-workers", type=int, default=4, help="concurrency for packument fetches")
     ap.add_argument("--packument-ttl-hours", type=float, default=72.0,
                     help="refresh packuments of cached market plugins older than this TTL")
     ap.add_argument("--packument-refresh-cap", type=int, default=3000,
@@ -818,24 +820,28 @@ def main():
     phase1 = {}
     if stale:
         done = 0
+        batch_size = max(20, args.workers * 20)
         with concurrent.futures.ThreadPoolExecutor(args.workers) as pool:
-            futures = {pool.submit(probe_repo, e): e for e in stale}
-            for fut in concurrent.futures.as_completed(futures):
-                entry = futures[fut]
-                try:
-                    rec = fut.result()
-                except Exception as exc:
-                    rec = {"repo_updated": entry.get("updated_at", ""), "pkg": None,
-                           "why": "probe-error:" + type(exc).__name__}
-                probes[entry["full_name"]] = rec
-                cache[entry["full_name"]] = rec
-                if rec.get("pkg"):
-                    phase1[entry["full_name"]] = entry
-                done += 1
-                if done % 2000 == 0:
-                    print("  probe %d/%d (%.0fs)" % (done, len(stale), time.time() - t1), flush=True)
-                    if not args.limit and done % 6000 == 0:
-                        save_cache(args.cache, cache, datetime.now(TZ).strftime("%Y-%m-%dT%H:%M:%S%z"))
+            for start in range(0, len(stale), batch_size):
+                batch = stale[start:start + batch_size]
+                futures = {pool.submit(probe_repo, e): e for e in batch}
+                for fut in concurrent.futures.as_completed(futures):
+                    entry = futures[fut]
+                    try:
+                        rec = fut.result()
+                    except Exception as exc:
+                        rec = {"repo_updated": entry.get("updated_at", ""), "pkg": None,
+                               "why": "probe-error:" + type(exc).__name__}
+                    probes[entry["full_name"]] = rec
+                    cache[entry["full_name"]] = rec
+                    if rec.get("pkg"):
+                        phase1[entry["full_name"]] = entry
+                    done += 1
+                    if done % 2000 == 0:
+                        print("  probe %d/%d (%.0fs)" % (done, len(stale), time.time() - t1), flush=True)
+                        if not args.limit and done % 6000 == 0:
+                            save_cache(args.cache, cache, datetime.now(TZ).strftime("%Y-%m-%dT%H:%M:%S%z"))
+                del futures, batch  # cap pending Future objects to one batch
     print("phase1 /latest: %d candidates from %d repos (%.0fs)"
           % (len(phase1), len(stale), time.time() - t1), flush=True)
 
@@ -850,29 +856,33 @@ def main():
     pending = list(pending_map.values())
     if pending:
         done = 0
+        batch_size = max(20, args.packument_workers * 20)
         with concurrent.futures.ThreadPoolExecutor(args.packument_workers) as pool:
-            futures = {}
-            for item in pending:
-                if item[0] is None or item[1] is None:
-                    continue
-                futures[pool.submit(finish_repo, item[0], item[1])] = item[0]
-            for fut in concurrent.futures.as_completed(futures):
-                entry = futures[fut]
-                try:
-                    rec = fut.result()
-                except Exception as exc:
-                    prev = cache.get(entry["full_name"])
-                    if _has_full_pkg(prev):
-                        rec = prev
-                    else:
-                        rec = {"repo_updated": entry.get("updated_at", ""), "pkg": None,
-                               "why": "finish-error:" + type(exc).__name__}
-                cache[entry["full_name"]] = rec
-                done += 1
-                if done % 1000 == 0:
-                    print("  packument %d/%d (%.0fs)" % (done, len(pending), time.time() - t2), flush=True)
-                    if not args.limit:
-                        save_cache(args.cache, cache, datetime.now(TZ).strftime("%Y-%m-%dT%H:%M:%S%z"))
+            for start in range(0, len(pending), batch_size):
+                batch = pending[start:start + batch_size]
+                futures = {}
+                for item in batch:
+                    if item[0] is None or item[1] is None:
+                        continue
+                    futures[pool.submit(finish_repo, item[0], item[1])] = item[0]
+                for fut in concurrent.futures.as_completed(futures):
+                    entry = futures[fut]
+                    try:
+                        rec = fut.result()
+                    except Exception as exc:
+                        prev = cache.get(entry["full_name"])
+                        if _has_full_pkg(prev):
+                            rec = prev
+                        else:
+                            rec = {"repo_updated": entry.get("updated_at", ""), "pkg": None,
+                                   "why": "finish-error:" + type(exc).__name__}
+                    cache[entry["full_name"]] = rec
+                    done += 1
+                    if done % 1000 == 0:
+                        print("  packument %d/%d (%.0fs)" % (done, len(pending), time.time() - t2), flush=True)
+                        if not args.limit:
+                            save_cache(args.cache, cache, datetime.now(TZ).strftime("%Y-%m-%dT%H:%M:%S%z"))
+                del futures, batch
     print("phase2 packuments: %d candidates (%.0fs)" % (len(pending), time.time() - t2), flush=True)
 
     if PMV_OK:

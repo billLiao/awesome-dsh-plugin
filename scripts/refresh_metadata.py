@@ -109,7 +109,7 @@ def mark_search_verified(repo, item, now):
     repo["_404_count"] = 0
 
 
-def refresh_repos(repos, token="", budget=3500, max_seconds=420, workers=16,
+def refresh_repos(repos, token="", budget=3500, max_seconds=240, workers=6,
                   min_skip_age=3600, now=None, log=print):
     """Refresh `repos` (list of dicts) in place; returns list of removed repos and stats."""
     tok = _token(token)
@@ -185,9 +185,9 @@ def refresh_repos(repos, token="", budget=3500, max_seconds=420, workers=16,
                     if not fut.done():
                         fut.cancel()
                 break
+            del futs, chunk  # drop per-chunk futures/results before next batch
 
     removed = [r for r in repos if id(r) in removed_ids]
-    kept = [r for r in repos if id(r) not in removed_ids]
     stats["elapsed_s"] = round(time.time() - t0, 1)
     log(f"metadata refresh done: attempted={stats['attempted']} ok={stats['ok']} "
         f"404={stats['missing_first']} removed_404={stats['removed_404']} in {stats['elapsed_s']}s")
@@ -197,8 +197,8 @@ def refresh_repos(repos, token="", budget=3500, max_seconds=420, workers=16,
 def main():
     ap = argparse.ArgumentParser(description="Rotate-refresh REST metadata in data/raw shards")
     ap.add_argument("--budget", type=int, default=3500)
-    ap.add_argument("--max-seconds", type=int, default=420)
-    ap.add_argument("--workers", type=int, default=16)
+    ap.add_argument("--max-seconds", type=int, default=240)
+    ap.add_argument("--workers", type=int, default=6)
     args = ap.parse_args()
 
     raw_dir = RAW_DIR_DEFAULT

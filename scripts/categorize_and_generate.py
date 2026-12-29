@@ -12,21 +12,27 @@ from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dsh_classify import score_plugin, categorize  # noqa: E402
 from category_defs import NON_WEAK_SLUGS, CAT_INFO, WEAK_SLUG  # noqa: E402
-from fetch_plugins import dedupe_by_full_name  # noqa: E402
+from fetch_plugins import dedupe_by_full_name, compact_repo  # noqa: E402
 
 PROJECT_DIR = '/root/.nanobot/workspace/awesome-dsh-plugin'
-RAW_DIR = f'{PROJECT_DIR}/data/raw'
+RAW_DIR = os.environ.get('DSH_RAW_DIR') or f'{PROJECT_DIR}/data/raw'
+OUT_JSON = os.environ.get('DSH_CATEGORIZED_JSON') or f'{PROJECT_DIR}/data/.cache/plugins_categorized.json'
 
-# Load data from shards (fall back to /tmp/all_dsh_plugins.json if shards missing)
+# Load data from shards (fall back to /tmp/all_dsh_plugins.json if shards missing).
+# Compact each shard row on load so peak RSS stays ~140MB instead of ~540MB.
 repos = []
-if os.path.isdir(RAW_DIR):
+if os.path.isdir(RAW_DIR) and glob.glob(f'{RAW_DIR}/*/*.json'):
     for path in sorted(glob.glob(f'{RAW_DIR}/*/*.json')):
-        with open(path) as f:
-            repos.extend(json.load(f))
+        with open(path, encoding='utf-8') as f:
+            rows = json.load(f)
+        repos.extend(compact_repo(r) for r in rows)
+        del rows
     print(f"Loaded {len(repos)} repos from {RAW_DIR}")
 elif os.path.exists('/tmp/all_dsh_plugins.json'):
-    with open('/tmp/all_dsh_plugins.json') as f:
-        repos = json.load(f)
+    with open('/tmp/all_dsh_plugins.json', encoding='utf-8') as f:
+        rows = json.load(f)
+    repos = [compact_repo(r) for r in rows]
+    del rows
     print(f"Loaded {len(repos)} repos from /tmp/all_dsh_plugins.json")
 else:
     print("No data found (neither data/raw shards nor /tmp/all_dsh_plugins.json)")
@@ -128,6 +134,18 @@ for cat in _out_order:
             for r in categories[cat]
         ]
 
-with open('/tmp/plugins_categorized.json', 'w') as f:
+# Write to disk cache (not /tmp tmpfs RAM disk) and atomically replace.
+os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
+tmp_out = OUT_JSON + '.tmp'
+with open(tmp_out, 'w', encoding='utf-8') as f:
     json.dump(output, f, ensure_ascii=False, separators=(",", ":"))
-print("\nSaved to /tmp/plugins_categorized.json")
+os.replace(tmp_out, OUT_JSON)
+print(f"\nSaved to {OUT_JSON}")
+
+# Clean up legacy tmpfs intermediate once the canonical cache is written.
+legacy_tmp = '/tmp/plugins_categorized.json'
+if OUT_JSON != legacy_tmp and os.path.exists(legacy_tmp):
+    try:
+        os.remove(legacy_tmp)
+    except OSError:
+        pass

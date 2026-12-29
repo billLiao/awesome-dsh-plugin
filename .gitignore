@@ -18,3 +18,6 @@ package-lock.json
 # 市场索引写入中间文件
 site/index.json.tmp
 data/market-index-cache.json.tmp
+
+# 分类生成中间缓存（放磁盘而非 /tmp tmpfs 内存盘，不进 git）
+data/.cache/

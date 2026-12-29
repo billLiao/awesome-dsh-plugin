@@ -343,6 +343,8 @@ def run_variant(vname, cfg, base, strong, cur_cache, is_v2=True):
 
 
 def main():
+    from mem_guard import acquire
+    _mem_guard = acquire("classify_v2_dryrun")
     t0 = datetime.now()
     full_cfg = json.load(open(CAND_PATH, encoding="utf-8"))
     lite_cfg = json.load(open(LITE_CAND_PATH, encoding="utf-8"))

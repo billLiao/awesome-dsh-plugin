@@ -4,7 +4,7 @@
 > Plugins that enhance the DSH web/terminal user interface.
 
 
-**6092 plugins**
+**6091 plugins**
 
 
 ---
@@ -1194,7 +1194,6 @@
 - [zhibo0502/dsh-zipfix](https://github.com/zhibo0502/dsh-zipfix) ⭐1 — ZIP 中文文件名乱码修复器 · DeepSeek Harness 插件（5 个 agent 工具 + Web 侧边栏上传修复 / mojibake filename fixer）
 - [No1064/dsh-web-browser](https://github.com/No1064/dsh-web-browser) ⭐1 — DeepSeek Harness Desktop 的整页浏览器面板，支持多标签、地址栏、右键菜单、主页常用网址与 IndexedDB 浏览历史；只给人用，不向 AI 注册任何工具。 A full-page browser panel for DeepSeek Harness Desktop with tabs, an address bar, a context menu, a pinned homepage and IndexedDB history. Human-only: registers no AI-facing tools.
 - [LiXiao1949/dsh-flash-toolbox](https://github.com/LiXiao1949/dsh-flash-toolbox) ⭐1 — DSH 侧边栏刷机工具箱 V1.2：设备信息、软件管理、APK 安装、分辨率与 DPI、系统界面、电池模拟、动画调节、控机脚本、Shell 终端。双传输 ADB（本机 server 5037 / 直连 5555），四条后端按权限自动挑选，每条命令都真发到设备执行。开发者 李晓 · GitHub LiXiao1949 · QQ 1640444672
-- [9963KK/workbuddy-monitor](https://github.com/9963KK/workbuddy-monitor) ⭐1 — 实时监控 WorkBuddy 积分用量与免费用户 24h 窗口额度：输入框徽标 + 设置面板，支持多账号轮询与免费/付费识别（DSH 插件）
 - [ITxuezhe/dsh-skill-pilot](https://github.com/ITxuezhe/dsh-skill-pilot) ⭐1 — 输入框旁的技能面板：中文分类、搜索、按草稿实时推荐
 - [Kingzhoudk/dsh-code-viewer](https://github.com/Kingzhoudk/dsh-code-viewer) ⭐1 — DSH 插件：右侧边栏 CodeIDE —— 文件树、编辑器与 Git 图
 - [2189166478-bot/dsh-zh-cn](https://github.com/2189166478-bot/dsh-zh-cn) ⭐1 — DSH（DeepSeek Harness）插件界面汉化：离线中文词典 + DOM 翻译层，一键把已安装插件的英文界面换成中文
@@ -2004,6 +2003,7 @@
 - [suifeng3051/dsh-baidu-library](https://github.com/suifeng3051/dsh-baidu-library) ⭐1 — 天然兼容 DeepSeek Harness：在左侧栏管理你的「我的资料库」，随时记录和编辑 Markdown，预览 PDF / Office / HTML 文件，内容自动保存并同步百度网盘。内置模型工具让 Agent 随时加载资料库资料，上传、下载、读取也一路通畅。
 - [LukeYzb/dsh-search-switch-dyb](https://github.com/LukeYzb/dsh-search-switch-dyb) ⭐1 — Switched to fit better: a switch-controlled search and layout UI for DeepSeek Harness, including switches from other plugins — find in this chat or every chat by title, content or both with case, whole-word and regex options plus recent searches, fuzzy @ candidates, a draggable composer height, and left-aligned decision buttons.
 - [pfeak/dsh-netloss](https://github.com/pfeak/dsh-netloss) ⭐1 — Resident packet-loss pill above the DSH chat composer: samples up to four targets with the system ping and shows loss rate plus average RTT.DSH 丢包监测组件：通过系统 ping 命令对最多四个目标进行采样，并显示丢包率及平均往返时延 (RTT)。
+- [zhangmuchangqing/dsh-pstack-mode](https://github.com/zhangmuchangqing/dsh-pstack-mode) ⭐1 — psatck coding mode for DeepSeek Harness: engineering playbooks, independent verification, and on-demand UI design.
 - [unknown3310v0/dsh-markdown-enhanced-preview](https://github.com/unknown3310v0/dsh-markdown-enhanced-preview) ⭐1 — Enhanced Markdown preview for the DeepSeek Harness right sidebar: diagrams, outline, citation buttons, image lightbox, and a markstream-vue renderer switch.
 - [arfarfgit/dsh-session-colors](https://github.com/arfarfgit/dsh-session-colors) ⭐1 — Per-session colour marks for DeepSeek Harness: a sidebar colour bar and a composer-dock picker.
 - [HuangWeiLong-dot/dsh-workspace-fusion](https://github.com/HuangWeiLong-dot/dsh-workspace-fusion) ⭐1 — DeepSeek Harness workspace fusion: highly customisable sidebar tree + coding workbench + git worktree/branch management with GitHub-style labels
@@ -5458,7 +5458,6 @@
 - [fyx123fyx/dsh-restart-button](https://github.com/fyx123fyx/dsh-restart-button) — One-click client restart button for DSH Desktop on Windows. Backs up the current session, quits and relaunches the whole client on the default page.
 - [magic-tab-01/dsh-sidebar-todo](https://github.com/magic-tab-01/dsh-sidebar-todo)
 - [ZavionWang/dsh-seatmate](https://github.com/ZavionWang/dsh-seatmate) — Seatmate — pin any DSH session in the right sidebar
-- [zhangmuchangqing/dsh-pstack-mode](https://github.com/zhangmuchangqing/dsh-pstack-mode) — psatck coding mode for DeepSeek Harness: engineering playbooks, independent verification, and on-demand UI design.
 - [guiyuan77/dsh-todo](https://github.com/guiyuan77/dsh-todo) — 所有工作区共用一份待办和记事的轻量悬浮窗：支持全文预览、就地编辑、拖动缩放并记住位置、亮暗主题与实时刷新，内置 workspace_board 工具，零运行时依赖、无需构建。
 - [Codyerror/dsh-special-trace-ui](https://github.com/Codyerror/dsh-special-trace-ui) — Chat-bubble restyle of the DeepSeek Harness trajectory view — expanded thinking, folded tool calls, live timers, and a fluid full-width layout.
 - [laurence8023/dsh-infinite-genx-ui-hider](https://github.com/laurence8023/dsh-infinite-genx-ui-hider) — Hides UI contributed by Infinite Gen (IG) series plugins in DeepSeek Harness: badge, sidebar panel entry and View tabs.
@@ -6105,4 +6104,4 @@
 ---
 
 
-*Generated on 2026-12-29 · 6092 plugins in this category*
+*Generated on 2026-12-29 · 6091 plugins in this category*

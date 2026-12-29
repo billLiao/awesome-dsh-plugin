@@ -4,7 +4,7 @@
 > Persistent memory, knowledge bases, and context retention plugins.
 
 
-**1653 plugins**
+**1654 plugins**
 
 
 ---
@@ -681,6 +681,7 @@
 - [wkqian06/dsh-knowledgepalace](https://github.com/wkqian06/dsh-knowledgepalace) ⭐1 — A claim-anchored academic paper library and knowledge graph for evidence-backed research and writing.
 - [abckfc4/dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) ⭐1 — Local-first durable memory tracks for DSH: raw transcripts, facts with provenance, recall, diary, and optional semantic search.
 - [erlingmijiang/dsh-llm-wiki-plus](https://github.com/erlingmijiang/dsh-llm-wiki-plus) ⭐1 — LLM Wiki Plus — 可配置 Profile 的本地知识库引擎：断言即真相、本体即闸门，图谱从断言中生长。
+- [aA111111aa28/nightvoyage](https://github.com/aA111111aa28/nightvoyage) ⭐1 — 夜航 · 世界书：给 AI 装一个会记事、懂关系、能回放的海马体。空间记忆引擎 + DSH 插件 + Windows 桌面端 + Android 应用 + 世界书网站，全部开源。
 - [xiyu452/dsh-paper-kb](https://github.com/xiyu452/dsh-paper-kb) ⭐1 — DeepSeek Harness 插件：把论文雷达 paper-radar 的推荐沉淀为带独立工作区的本地知识库（SQLite FTS5 检索、全文节选、人工标注）
 - [World-false/dsh-essence](https://github.com/World-false/dsh-essence) ⭐1 — Slim preset for DeepSeek Harness: per-turn compression memory and on-demand history lookup
 - [Lyagren/dsh-lessons](https://github.com/Lyagren/dsh-lessons) ⭐1 — Captures tool failures, recalls approved lessons, and opens a dedicated Lessons page for review, incidents, and cleanup.
@@ -1258,7 +1259,6 @@
 - [SeptMorning/dsh-alice-memory](https://github.com/SeptMorning/dsh-alice-memory) — 为 Agent 提供持久的分层记忆，让 Harness 成为有记忆的 Harness。
 - [T1113047/ds-saver-dsh](https://github.com/T1113047/ds-saver-dsh) — Context cost console, local RAG index, memory tree, and token panel for DeepSeek Harness (DSH)
 - [MeliodasYa/dsh-k8s-hardener](https://github.com/MeliodasYa/dsh-k8s-hardener) — Zero-token Kubernetes & Compose workload security auditor: flags privileged containers, hostNetwork/hostPID/hostPath mounts, missing runAsNonRoot or allowPrivilegeEscalation:false, undropped Linux capabilities, missing CPU/memory limits, latest tags, and serviceAccount token mounts, plus a restricted manifest generator.
-- [aA111111aa28/nightvoyage](https://github.com/aA111111aa28/nightvoyage) — 夜航 · 世界书：给 AI 装一个会记事、懂关系、能回放的海马体。空间记忆引擎 + DSH 插件 + Windows 桌面端 + Android 应用 + 世界书网站，全部开源。
 - [wangzz719/dsh-memory](https://github.com/wangzz719/dsh-memory) — A Host-only DSH plugin that adds a persistent memory system to DeepSeek Harness
 - [xuanyuanchumo/dsh-anic-wiki](https://github.com/xuanyuanchumo/dsh-anic-wiki) — DSH plugin: evidence retrieval with citations + compiled Wiki (local, zero runtime dependencies, degradable, read-only React workbench)
 - [Asti-Z/dsh-plugins](https://github.com/Asti-Z/dsh-plugins) — Open-source plugins for DeepSeek Harness (DSH). 目前包含 dsh-memory-bank。
@@ -1662,8 +1662,9 @@
 - [Akazugi/dsh-memory-summary](https://github.com/Akazugi/dsh-memory-summary) — DeepSeek Harness 记忆摘要插件
 - [JevinNight/dsh-chatsift](https://github.com/JevinNight/dsh-chatsift) — 聊摘 ChatSift · DSH 插件，导入微信聊天记录，按专题提取信息、追溯原文，支持本地检索、导出和可选知识库同步。
 - [xiao-hu-spring/dsh-dsh-kordvane](https://github.com/xiao-hu-spring/dsh-dsh-kordvane) — 项目知识指北 (dsh-kordvane) — DeepSeek Harness 深度项目知识库插件：语义化 Wiki、Mermaid 交互图、全文搜索与受预算约束的 AI 上下文。
+- [Lbunc/dsh-hw-monitor](https://github.com/Lbunc/dsh-hw-monitor) — DSH 插件：在会话输入栏状态条以胶囊实时展示主机显卡专用/共享显存、GPU 占用率、核心繁忙与内存使用 a composer-dock pill showing the host GPU's dedicated/shared VRAM, GPU utilization, CPU core busy, and system memory usage
 
 ---
 
 
-*Generated on 2026-12-29 · 1653 plugins in this category*
+*Generated on 2026-12-29 · 1654 plugins in this category*

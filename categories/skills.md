@@ -4,7 +4,7 @@
 > Agent skill packs, SKILL.md collections, and skill managers.
 
 
-**1054 plugins**
+**1055 plugins**
 
 
 ---
@@ -1063,8 +1063,9 @@
 - [2060714395-pixel/nxmcd-skill](https://github.com/2060714395-pixel/nxmcd-skill) — NXMCD: practical Siemens NX Mechatronics Concept Designer (MCD) skill for DeepSeek Harness — rigid bodies, collision bodies, joints, position controls, signals, simulation sequences and C# RuntimeBehavior.
 - [xxgA717/dsh-workspace-skills](https://github.com/xxgA717/dsh-workspace-skills) — DeepSeek Harness plugin: manage workspace and user-level skills in marketplace-style tiles, with notes, workspace assignment, duplicate merging, and on-demand Chinese translation.
 - [haogooder/dsh-superpowers](https://github.com/haogooder/dsh-superpowers) — One install puts obra/superpowers into DeepSeek Harness: the 15 skills land in every session's skill catalog, and each session's first step carries the using-superpowers reminder once.
+- [okamoto53515606/secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) — AI-operated guest-checkout shop template: AWS CDK, Stripe Checkout, Aurora DSQL and dsh skills for storefront, catalog, orders, shipping and incidents.
 
 ---
 
 
-*Generated on 2026-12-29 · 1054 plugins in this category*
+*Generated on 2026-12-29 · 1055 plugins in this category*

@@ -1060,6 +1060,7 @@
 - [zcxshan/dsh-deai](https://github.com/zcxshan/dsh-deai) — De-AI Flavor：去 AI 味改写技能 + 零 LLM 中英 AI 味扫描器（DeepSeek Harness 插件）
 - [XiaoleC05/dsh-skills](https://github.com/XiaoleC05/dsh-skills) — DeepSeek Harness 技能库插件（Skills Console）：全局/项目双作用域技能管理，跨引擎统一盘点与按引擎开关。
 
+- [okamoto53515606/secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) — 基于 AWS（CDK、Lambda、Aurora DSQL）与 Stripe Checkout 的游客结账店铺模板：内置技能覆盖初始设置、店面、商品与库存、订单与退货、发货、营销与故障处理，没有管理画面。
 ---
 
 

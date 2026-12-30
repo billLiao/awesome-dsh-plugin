@@ -4,7 +4,7 @@
 > Agent skill packs, SKILL.md collections, and skill managers.
 
 
-**1055 plugins**
+**1058 plugins**
 
 
 ---
@@ -450,6 +450,8 @@
 - [yurfo/dsh-tidy-reply](https://github.com/yurfo/dsh-tidy-reply) ⭐1 — Clear answers. Traceable sources. A DeepSeek Harness plugin with bilingual Agent Skills and Markdown rules. 清晰回答 Pro
 - [AmitUpadhyay878/linkedin-agent-skill-harness](https://github.com/AmitUpadhyay878/linkedin-agent-skill-harness) ⭐1 — Eleven LinkedIn agent skills for DeepSeek Harness: posts, comments, replies, DMs, profile scoring, weekly plans, carousels, inbox triage, post audits, and humanizing drafts.
 - [xingxing-AI-WEB/dsh-fde-mentor](https://github.com/xingxing-AI-WEB/dsh-fde-mentor) ⭐1 — Thin DeepSeek Harness plugin bundling the fde-mentor Agent Skill: zero-to-FDE learning, project walkthrough, and evidence-driven optimization.
+- [duma520/dsh-skill-fast](https://github.com/duma520/dsh-skill-fast) ⭐1 — DSH 技能发现提速插件：并发读取 SKILL.md、跨会话内存缓存、跨重启磁盘缓存，并在技能文件变化时自动失效。
+- [duma520/dsh-skill-manager](https://github.com/duma520/dsh-skill-manager) ⭐1 — DSH 技能管理插件：在 DSH 内查看、搜索、多选把本地技能安全移入备份并原位恢复、导入本地技能，还能从 GitHub 技能源仓库在线安装/卸载技能，所有移出可恢复。
 - [Starfie1d1272/career-compass](https://github.com/Starfie1d1272/career-compass) — Cross-agent career exploration, campus recruitment tracking, and evidence-linked A4 resume workbench (Agent Skill + stdio MCP + local browser UI + CLI layout check + DSH plugin).
 - [tianLee-gitter/lt-dsh-skill-manager](https://github.com/tianLee-gitter/lt-dsh-skill-manager) — DSH 技能管理插件：在设置页管理 ~/.dsh/skills 的技能，支持多目录导入与 AI 名称解析（导入后可用 /name 引用）
 - [KeyboardPrince/dsh-skill-manager](https://github.com/KeyboardPrince/dsh-skill-manager) — DSH 设置界面中的技能管理器插件：可视化管理全局/项目级 Skill（导入、编辑、删除、启用/禁用 SKILL.md 目录）
@@ -1064,8 +1066,9 @@
 - [xxgA717/dsh-workspace-skills](https://github.com/xxgA717/dsh-workspace-skills) — DeepSeek Harness plugin: manage workspace and user-level skills in marketplace-style tiles, with notes, workspace assignment, duplicate merging, and on-demand Chinese translation.
 - [haogooder/dsh-superpowers](https://github.com/haogooder/dsh-superpowers) — One install puts obra/superpowers into DeepSeek Harness: the 15 skills land in every session's skill catalog, and each session's first step carries the using-superpowers reminder once.
 - [okamoto53515606/secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) — AI-operated guest-checkout shop template: AWS CDK, Stripe Checkout, Aurora DSQL and dsh skills for storefront, catalog, orders, shipping and incidents.
+- [misteel/OmicsDS](https://github.com/misteel/OmicsDS) — Local data asset manager for omics research: organize source datasets and reusable outputs, with a CLI, DSH plugin, and Agent skill.
 
 ---
 
 
-*Generated on 2026-12-29 · 1055 plugins in this category*
+*Generated on 2026-12-30 · 1058 plugins in this category*

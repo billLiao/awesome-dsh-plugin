@@ -4,13 +4,13 @@
 > Token usage, quotas, balances, and cost tracking.
 
 
-**1851 plugins**
+**1859 plugins**
 
 
 ---
 
-- [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) ⭐6607 — A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
-- [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) ⭐881 — Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.
+- [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) ⭐6622 — A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
+- [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) ⭐883 — Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.
 - [LarryE135/dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) ⭐452 — 降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance
 - [lili-luo/dsh-plugin-bundle](https://github.com/lili-luo/dsh-plugin-bundle) ⭐378 — 基于 DeepSeek Harness（DSH）的插件组合包。每个插件在独立子目录里，可以用 `path:` 单独安装。
 - [wssfk12138/dsh-damage-pulse](https://github.com/wssfk12138/dsh-damage-pulse) ⭐288 — DeepSeek Harness Token 余额监控插件：鲸鱼娘待机/扣费/复苏动画、峰谷计费、连续扣费飘字与会话费用统计。
@@ -21,7 +21,7 @@
 - [PolinniZhong/dsh-personal-center](https://github.com/PolinniZhong/dsh-personal-center) ⭐114 — DSH 个人配置:Token 用量统计 / 成本估算 / 自定义指令 / 外观全局字号 / 桌面宠物(含会话状态概览),纯本地不联网。Personal center for DSH: usage stats, cost estimation, custom instructions, global font size & desktop pet with session overview — all local & offline.
 - [dclichang2022/dsh-green-meter](https://github.com/dclichang2022/dsh-green-meter) ⭐101 — Desktop app for DeepSeek Harness with a live energy/carbon console: measure local GPU inference, estimate cloud APIs via published coefficients, alert on waste
 - [ArtlexYoung/dsh-super-code](https://github.com/ArtlexYoung/dsh-super-code) ⭐95 — 一个更快、更节省、更准确的 DeepSeek Harness 插编码件。在 SWE-bench Pro 最难的 100 道题中，回答耗时减少21.8%，每题token减少34.6%，正确率甚至增加了6.5%。A faster, more accurate, and more cost-effective DeepSeek Harness plug-in component. Among the 100 most difficult questions in SWE-bench Pro, the response time -21.8%, tokens per question -34.6%, and the accuracy rate even +6.5%.
-- [Wahwayhale/dsh-connect-doubao](https://github.com/Wahwayhale/dsh-connect-doubao) ⭐79 — 复用本机豆包桌面客户端的已登录态接入 DeepSeek Harness：对话、生图、额度看板（5 小时 / 周 / 活动赠送，实时显示还剩多少）。仅 Windows x64。
+- [Wahwayhale/dsh-connect-doubao](https://github.com/Wahwayhale/dsh-connect-doubao) ⭐84 — 复用本机豆包桌面客户端的已登录态接入 DeepSeek Harness：对话、生图、额度看板（5 小时 / 周 / 活动赠送，实时显示还剩多少）。仅 Windows x64。
 - [masknull/dsh-qoder-connect](https://github.com/masknull/dsh-qoder-connect) ⭐72 — 将 Qoder（国内版/国际版）以 PAT 接入 DeepSeek Harness —— 侧栏额度展示、上下文窗口切换、模型自由开关、每日自动签到。Qoder CN & Global models for DeepSeek Harness via PAT. 支持 DSH 0.2.1-rc.1+。
 - [feibi-mochi/deepseek-harness-control-center](https://github.com/feibi-mochi/deepseek-harness-control-center) ⭐70 — DeepSeek Harness control center for balance, usage, peak/off-peak pricing, encrypted multi-account switching, health checks, reminders, recharge, and session controls. / 余额、用量、峰谷计费、加密多账户、健康检查、提醒、充值与会话控制
 - [songoao25/dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar) ⭐68 — DeepSeek Harness (DSH) plugin: replaces the stats row under the composer with provider and model, balance or subscription quota, peak/off-peak pricing, and session spend.
@@ -80,6 +80,7 @@
 - [overact/dsh-statusline-plus](https://github.com/overact/dsh-statusline-plus) ⭐9 — Statusline for DeepSeek Harness Web: quotas, Git, context, API reference costs, Subagents and streaming speed
 - [MoonlitDropOfBlood/dsh-token-stats](https://github.com/MoonlitDropOfBlood/dsh-token-stats) ⭐9 — dsh的token消耗的统计插件
 - [tma1-ai/dsh-otel](https://github.com/tma1-ai/dsh-otel) ⭐9 — What a DeepSeek Harness run costs in tokens, money, and time. OpenTelemetry traces, metrics, and logs in GreptimeDB, with seven Grafana dashboards.
+- [QuaonY/dsh-mem-weave](https://github.com/QuaonY/dsh-mem-weave) ⭐8 — 忆织 MemWeave（dsh-mem-weave） —— 把记忆编织进人格（记忆 × 人格一体 DSH 插件）让 AI 记住你是谁、在做的项目、踩过的坑和答应过的事，开新会话不用重新认识你。记忆像人一样有轻重、会淡忘、能被唤醒，每轮只带上用得上的那部分，Token 用量也不会随着记忆增多而快速增长。改人格、改规则、处理冲突都由你决定，改错能撤销，数据全在本机。
 - [yoiizesdev-crypto/DSH-Balance-display](https://github.com/yoiizesdev-crypto/DSH-Balance-display) ⭐8 — DSH plugins
 - [Shaw529/dsh-token-saver](https://github.com/Shaw529/dsh-token-saver) ⭐8 — DeepSeek Harness plugin: aggressive token savings, no task-quality loss
 - [marisa-4219/deepseek-harness-quota-monitor](https://github.com/marisa-4219/deepseek-harness-quota-monitor) ⭐7 — DeepSeek Harness 多供应商额度监控插件：余额型 API 查询 + 限额型本地用量计量，侧边栏实时卡片 + 可视化配置。
@@ -91,7 +92,6 @@
 - [Andrew111888/dsh-plugin-balance](https://github.com/Andrew111888/dsh-plugin-balance) ⭐6 — DSH 插件：DeepSeek / OpenCode Go 额度悬浮窗 + DSH 会话 token 用量统计与官方峰谷价费用估算
 - [huanyuLv/dsh-balance-tide](https://github.com/huanyuLv/dsh-balance-tide) ⭐6 — DeepSeek Harness (DSH) Web 插件: 余额 + 峰谷计价潮汐提示。显示 DeepSeek 账户余额与本会话花费, 并在余额前提示当前峰/谷价格档位、距切换倒计时与使用建议。
 - [Rannist/balance-dsh](https://github.com/Rannist/balance-dsh) ⭐6 — DSH 插件：显示 DeepSeek 账户余额 + 会话 token/费用，含高峰/空闲计费
-- [QuaonY/dsh-mem-weave](https://github.com/QuaonY/dsh-mem-weave) ⭐6 — 忆织 MemWeave（dsh-mem-weave） —— 把记忆编织进人格（记忆 × 人格一体 DSH 插件）让 AI 记住你是谁、在做的项目、踩过的坑和答应过的事，开新会话不用重新认识你。记忆像人一样有轻重、会淡忘、能被唤醒，每轮只带上用得上的那部分，Token 用量也不会随着记忆增多而快速增长。改人格、改规则、处理冲突都由你决定，改错能撤销，数据全在本机。
 - [holosama212/dsh-rinko-nai](https://github.com/holosama212/dsh-rinko-nai) ⭐6 — 在 DeepSeek Harness (DSH) 里直接用 YesNAI（公益站 nai.rinko.ai / 主站 ynai.rinko.ai）出图的插件：原生 rinko_nai_image 工具 + 设置页（登录/余额/活动/图包/充值/画廊/流水/法术解析）+ 对话框悬浮球。
 - [GLFzr/dsh-opencode-go-quota](https://github.com/GLFzr/dsh-opencode-go-quota) ⭐6 — DSH 插件：OpenCode Go 额度圆环 —— 输入框模型选择器左侧的进度圆环，点击切换 5小时/每周/每月用量（OpenCode Go quota ring for DeepSeek Harness Web）
 - [dfkai/dsh-board](https://github.com/dfkai/dsh-board) ⭐6 — DeepSeek Harness 侧栏用量与成本面板：官方峰谷计价 · 1M 上下文 · 词勋段位 · 成就与热力图
@@ -682,6 +682,9 @@
 - [huangminxx/dsh-today-usage](https://github.com/huangminxx/dsh-today-usage) ⭐1 — DeepSeek Harness 插件：在 Web 侧边栏以万/亿单位展示今日模型 token 用量，并可展开查看按模型明细。
 - [dsh-foundry/dsh-nextcue](https://github.com/dsh-foundry/dsh-nextcue) ⭐1 — Next-message suggestions for DeepSeek Harness. Set custom rules, compare candidate scores, trace each draft to its sources, and track latency, token usage and adoption.
 - [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) ⭐1 — DSH BurnMap · DeepSeek Harness 哪个任务最慢、哪个最贵？按任务查耗时、Token 和估算费用。Explore timing, retries and token costs in Desktop, Web and dsh-TUI.
+- [maya-stark/dsh-youdao-llm-translator](https://github.com/maya-stark/dsh-youdao-llm-translator) ⭐1 — Unofficial Youdao large-model word-selection translation plugin for DeepSeek Harness, with a 10-minute cache and token usage.
+- [mailback4/dsh-deepseek-api-balance](https://github.com/mailback4/dsh-deepseek-api-balance) ⭐1 — DeepSeek Harness plugin: API balance, official top-up link, and a 14-day API call history bar chart.
+- [hqswyyds886/quota-nova](https://github.com/hqswyyds886/quota-nova) ⭐1 — QuotaNova — 多账号额度，一眼入神。DeepSeek Harness 的多账号额度可视化与优先调度插件：星环胶囊实时显示当前账号与剩余积分，星图面板一键切换优先账号。零凭据接触。
 - [lussey820/dsh-essentials-bundle](https://github.com/lussey820/dsh-essentials-bundle) — DSH (DeepSeek Harness) Web UI all-in-one essentials pack — a bundled collection, not a single-feature plugin: chat wallpaper / token usage stats / session manager / per-turn undo with artifact rollback / built-in file explorer & editor. Zero-dependency, inject-only, never overrides core.
 - [Anna-la/dsh-token-stat](https://github.com/Anna-la/dsh-token-stat) — DeepSeek Harness token 用量统计插件: 按模型/日期区分, 设置页看板, 数据目录在线更改
 - [Animal2404/dsh-axia-cachebilling](https://github.com/Animal2404/dsh-axia-cachebilling) — 虾算账：DSH 缓存账单插件 —— 上下文弹层实时算账（三档账单 + 真实事件计数 + Token 统计 + 实时汇率统一币种），价目目录自动填价（Open Code / Command Code / GLM / Kimi / MiniMax / MiMo）
@@ -1860,8 +1863,13 @@
 - [Winding20/dsh-token-studio](https://github.com/Winding20/dsh-token-studio) — DSH 高 DIY Token 与 DeepSeek 余额工作台：标题栏徽标、侧栏总览、Token 四段拆分、缓存命中、上下文占用、阈值与外观可配置。社区插件，非官方。A highly customizable DeepSeek Harness plugin for current-session token usage and DeepSeek official API balance, with a header badge, sidebar dashboard, cache/context metrics, thresholds, and extensive DIY settings.
 - [9liuyun9/DSH-moneycount](https://github.com/9liuyun9/DSH-moneycount) — Live session token and multi-provider cost meter for DeepSeek Harness with a clickable bottom-bar bill, tiered pricing, and background-refreshed DeepSeek balance.
 - [JerryZ97/dsh-smooth-balance](https://github.com/JerryZ97/dsh-smooth-balance) — DeepSeek 余额推送到 Smooth：把已登录的 DeepSeek 账户余额写入本地 JSON，供 Smooth 任务栏显示；无需 API Key、不调用模型、不消耗模型 token。 / Put your signed-in DeepSeek account balance on the Smooth taskbar through a local JSON file.
+- [yuyukawa1/dsh-health-usage](https://github.com/yuyukawa1/dsh-health-usage) — DSH health plugin: daily focused usage counter with a configurable limit and hourly / 20-minute break reminders.
+- [PCP-SHOP/dsh-a6api-cost](https://github.com/PCP-SHOP/dsh-a6api-cost) — DSH plugin: actual a6api spend — per chat, today, current month and total, reconciled against the a6api billing log.
+- [qqw410440-tech/dsh-go-agy-quota](https://github.com/qqw410440-tech/dsh-go-agy-quota) — DSH Go 原生反重力 (Antigravity / agy) 额度与快捷指令插件：输入框上方常驻 5h/周额度迷你进度条与一键压缩胶囊，双页签查看重置倒计时与常用指令 | Native AGY quota & command palette for DSH Go
+- [hqswyyds886/dsh-workbuddy-pill](https://github.com/hqswyyds886/dsh-workbuddy-pill) — ⚠️ Renamed to QuotaNova → https://github.com/hqswyyds886/quota-nova
+- [Alice-Marx/dsh-opencode-go-subscription](https://github.com/Alice-Marx/dsh-opencode-go-subscription) — DeepSeek Harness (DSH) plugin: use your OpenCode Go subscription — one-click key setup, provider profile and default model, 5h/weekly/monthly quota in Settings and under the composer.
 
 ---
 
 
-*Generated on 2026-12-30 · 1851 plugins in this category*
+*Generated on 2026-12-30 · 1859 plugins in this category*

@@ -4,23 +4,23 @@
 > Games, pets, entertainment, and playful plugins.
 
 
-**1108 plugins**
+**1117 plugins**
 
 
 ---
 
 - [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) ⭐7489 — DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物
-- [whiteguo233/OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) ⭐3980 — 你的全网内容推荐 Personal Agent：开源、跑在你自己电脑上，持续理解你，替你从 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台和任意网站找值得看的内容（支持 DeepSeek Harness 插件）。| Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms.
+- [whiteguo233/OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) ⭐3992 — 你的全网内容推荐 Personal Agent：开源、跑在你自己电脑上，持续理解你，替你从 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台和任意网站找值得看的内容（支持 DeepSeek Harness 插件）。| Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms.
 - [c1overzz/dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) ⭐1536 — DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) ⭐1149 — dsh-Openwrite：OpenWrite 的 DeepSeek Harness 小说创作插件，含统一创作 Agent、56 个小说工具、原生工作台与标准审稿 DAG
-- [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) ⭐965 — DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps
+- [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) ⭐972 — DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps
 - [daha1216/dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension) ⭐775 — DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。
 - [yejiming/MuseAI](https://github.com/yejiming/MuseAI) ⭐741 — 创建你的 AI 角色，进入你的故事世界。和角色聊天、冒险、穿书，让每一次互动都留下羁绊（支持 DeepSeek Harness 插件，欢迎使用）
 - [yyh-001/dsh-meme](https://github.com/yyh-001/dsh-meme) ⭐625 — DeepSeek Harness 表情包插件：输入框一键发图、文字 token 斗图、情绪主动发图、AI 自动学图，图库市场一键安装。 · Meme/sticker plugin for DeepSeek Harness: one-click picker in the composer, text-token memes, mood-driven sending, AI learns your images, marketplace packs.
 - [vlln/whale-girl](https://github.com/vlln/whale-girl) ⭐427 — DSH Web GUI 桌面宠物插件（QQ 宠物形态）：右下角悬浮、可拖拽/投喂/玩耍的积累型伙伴。
 - [zaofan-make/dsh-qqbot](https://github.com/zaofan-make/dsh-qqbot) ⭐295 — AI 统管 QQ 群组：审核放行、群发文件、沟通其余会话的ai! ;气氛组担当：表情包自动入库、AI 自己决定开口、多预设多人格轮班陪聊！； 远程办公：权限审批、提问卡片转发到 QQ。； 自定义互动按钮：AI 帮你轻松搭文字游戏,官机专属按钮卡片功能！ ；省 token 设计：群聊价值评分后才唤醒 AI，上下文自动压缩;结交朋友:群友画像,记忆注入；实现任意功能:提供扩展接口,示例扩展,向ai许愿！
 - [mochi-fish/dsh-fish](https://github.com/mochi-fish/dsh-fish) ⭐262 — DSH插件：养一个会自己刷b站会成长的agent：不通过面板配置，通过学习诞生人格。
-- [Sutera-Diffusus/dsh-whale-musume](https://github.com/Sutera-Diffusus/dsh-whale-musume) ⭐243 — DeepSeek Harness 桌宠：元气鲸鱼娘，45 项成就、3 个小游戏、跨端存档迁移；按工具类型切换工作姿态，桌面端与旧版 Web 双端支持（desktop pet / mascot，local-first）
+- [Sutera-Diffusus/dsh-whale-musume](https://github.com/Sutera-Diffusus/dsh-whale-musume) ⭐244 — DeepSeek Harness 桌宠：元气鲸鱼娘，45 项成就、3 个小游戏、跨端存档迁移；按工具类型切换工作姿态，桌面端与旧版 Web 双端支持（desktop pet / mascot，local-first）
 - [Ayase34/gal-view](https://github.com/Ayase34/gal-view) ⭐223 — 把dsh会话界面切换成galgame游戏界面的插件
 - [universe-st/dsh-game-material-master](https://github.com/universe-st/dsh-game-material-master) ⭐212 — dsh游戏素材大师插件。接入seedream生图模型和minimax视频生成模型，可生成各种游戏素材。
 - [thawline/dsh-memewiki](https://github.com/thawline/dsh-memewiki) ⭐168 — 梗百科：6792 条梗/黑话词库，自动查梗并注入上下文，不让模型硬猜。支持一键下载社区最新词库、提交新梗，与社区共创。
@@ -31,10 +31,10 @@
 - [louke6572/dsh-Dfy](https://github.com/louke6572/dsh-Dfy) ⭐105 — DeepSeek Harness (DSH) all-in-one plugin: balance whale widget, 106-clip transparent desktop pet, QQ message card via SnowLuma, Bilibili interaction, local redacted memory. 一个 DSH 插件：小鲸鱼余额挂件 + 桌宠 + QQ 消息卡 + B站 + 双向脱敏记忆；数据只存本机。
 - [Awu12277/dsh-stock-watch](https://github.com/Awu12277/dsh-stock-watch) ⭐89 — A股自选股实时行情盯盘插件 - DeepSeek Harness Web 右上角可折叠弹窗
 - [A8Chann/dsh-pet-live2d](https://github.com/A8Chann/dsh-pet-live2d) ⭐86 — DSH Web GUI 的 Live2D 桌宠插件：可拖动、跟随鼠标、跟着会话状态换动作与表情，右键面板可换装
-- [Britneycode/dsh-fish-soul](https://github.com/Britneycode/dsh-fish-soul) ⭐82 — 鱼 · 单角色人格与按人记忆：可纠正、有印象、能导入旧聊天记录，日程自走与主动开口；直连 SnowLuma 收发 QQ（群默认拒绝，要列白名单或开「所有群」才回；没发出去的回复排队重发），B站 / 抖音小号私信与自己刷视频；按功能选模型并统计用量花费，能听会说 QQ 语音、收藏表情包、学群里的梗，每周记忆存档与可选周记，可选上网查。DSH 插件（单角色 feiyu）
+- [Britneycode/dsh-fish-soul](https://github.com/Britneycode/dsh-fish-soul) ⭐83 — 鱼 · 单角色人格与按人记忆：可纠正、有印象、能导入旧聊天记录，日程自走与主动开口；直连 SnowLuma 收发 QQ（群默认拒绝，要列白名单或开「所有群」才回；没发出去的回复排队重发），B站 / 抖音小号私信与自己刷视频；按功能选模型并统计用量花费，能听会说 QQ 语音、收藏表情包、学群里的梗，每周记忆存档与可选周记，可选上网查。DSH 插件（单角色 feiyu）
 - [NorthGateChat/dsh-think-game](https://github.com/NorthGateChat/dsh-think-game) ⭐82 — Inline mini-game arcade for DSH streaming reasoning / 流式思考下方的轻量小游戏（7 款游戏，自动暂停/淡出，可继续上一局）
-- [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) ⭐78 — DSH Explore by Beacon AI Labs is an interactive AI project gallery. Play games, explore 3D scenes and try dashboards at dshapp.ai, or use the optional DeepSeek Harness plugin to find and remix projects in chat.
-- [huangziyuan-general/dsh-novel-forge](https://github.com/huangziyuan-general/dsh-novel-forge) ⭐77 — AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH).
+- [huangziyuan-general/dsh-novel-forge](https://github.com/huangziyuan-general/dsh-novel-forge) ⭐80 — AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH).
+- [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) ⭐80 — DSH Explore by Beacon AI Labs is an interactive AI project gallery. Play games, explore 3D scenes and try dashboards at dshapp.ai, or use the optional DeepSeek Harness plugin to find and remix projects in chat. 打开 DSH Explore 的 AI作品库，直接在浏览器里试玩 AI游戏、探索 3D 场景或操作数据看板。想做自己的互动作品？从创作模板开始，或选装插件，在对话中查找和改编作品。
 - [so1lab/so1_dafeiyu](https://github.com/so1lab/so1_dafeiyu) ⭐77 — 桌面趣味交互扩展 · 让你的桌宠真正参与桌面上发生的事情。为 dsh-pet 增加丰富的桌面趣味交互能力。让桌宠能够感知鼠标、文件、窗口和消息，通过动作、表情、语言与真实桌面产生互动。保留原有角色与性格设置，支持用户自由搭配玩法和动作。
 - [Gin-7/dsh-pet-remielle](https://github.com/Gin-7/dsh-pet-remielle) ⭐68
 - [xiaoshihou514/dsh-desktop-pet](https://github.com/xiaoshihou514/dsh-desktop-pet) ⭐65 — DeepSeek Harness：鲸鱼娘桌宠！
@@ -85,11 +85,12 @@
 - [Tisitan/dsh-live2d-companion](https://github.com/Tisitan/dsh-live2d-companion) ⭐16 — Live2D 监控面板・看板娘桌宠 for DeepSeek Harness
 - [drliuhuan/dsh-plugin-vrmpet3d](https://github.com/drliuhuan/dsh-plugin-vrmpet3d) ⭐16 — DeepSeek Harness 的 VRM 3D 桌宠插件：任务状态联动、独立悬浮窗、模型动作、部位互动与 AI 碎碎念。
 - [Tkingxiao/dsh-novel-solo](https://github.com/Tkingxiao/dsh-novel-solo) ⭐15 — DeepSeek Harness 的「单核写作」插件：面向量化小模型做了充分的工具瘦身与输出加固，适合在本机用本地模型跑长篇小说流水线。
+- [JERRY-hub26/dsh-claude-pet](https://github.com/JERRY-hub26/dsh-claude-pet) ⭐15 — 一只住在 DeepSeek Harness 里的 Claude 桌宠。她陪你工作，偶尔也骗你一下：打开默认关闭的「账号暂停彩蛋」，双击右键菜单里的「查看余额」，她会忽然被停用——苹果风暂停页完全在本地虚构，不碰真实账户，Sign out 或 Esc 就能回来；单击仍是真正的余额查询。三种形象、三套动作、可调液体玻璃、弹簧拖拽，最小化后仍留在桌面。
 - [watersxya/dsh-novel-forge](https://github.com/watersxya/dsh-novel-forge) ⭐14 — AI 编译纯文本小说工作台 for DSH：大纲导入、道藏/大世界设定、卷与章节规划、逐章 AI 生成 3000-4000 字、九维审稿、全书质检、全本导出。AI novel writing workbench (text-only).
 - [nzl153/dsh-pet-whale](https://github.com/nzl153/dsh-pet-whale) ⭐14 — 桌宠小鲸鱼：DSH（DeepSeek Harness）桌宠插件，桌面端和网页端都能用，随 agent 状态切换动画，纯 DOM 零依赖
-- [JERRY-hub26/dsh-claude-pet](https://github.com/JERRY-hub26/dsh-claude-pet) ⭐14 — DeepSeek Harness 桌宠：Q 版/青年版/成年版三种形象，各带眨眼、举放大镜思考、握羽毛笔书写；设置页和碎碎念气泡有可调玻璃质感，最小化后仍留在桌面；拖动带弹簧跟随和惯性。
 - [Debuger-114514/dsh-bili-jar](https://github.com/Debuger-114514/dsh-bili-jar) ⭐14 — DSH 插件：右下角一只罐子，按你的兴趣轴去 B站 搜片、按互动率筛、让大模型当策展人挑五条并写理由
 - [wanderer-yk/dsh-xueqiu](https://github.com/wanderer-yk/dsh-xueqiu) ⭐14 — 雪球股票行情面板 (Xueqiu stock market panel) — DeepSeek Harness 免登录 A股/港美股实时行情、K线/分时、热榜、搜索，6 个 Agent 工具对话内看盘。A login-free stock quotes & candlestick charts panel for DeepSeek Harness. 一行命令安装，免 API Key。
+- [LinXueyuanStdio/dsh-invest](https://github.com/LinXueyuanStdio/dsh-invest) ⭐14 — 一句话，让 DeepSeek Harness 创造财富。开源 AI 投资工作台，覆盖 A 股、港股、美股、期货、加密货币、预测市场、日股、韩股、基金等。集全球行情、智能选股、K 线图表、自动盯盘、量化回测与策略交易于一体。数据本地存储，模型自由选择，插件自由扩展。｜An open-source AI investment workbench for DeepSeek Harness (DSH). Screen stocks, chart global markets, track your portfolio, backtest strategies, and automate trades.
 - [liceses/dsh-memes-reply](https://github.com/liceses/dsh-memes-reply) ⭐13 — DSH 插件：蓝色大肥鱼表情包回复 —— 模型按语境在回复里贴一张会动的大肥鱼，支持设置页预览墙与下一轮指定
 - [yuna78/dsh-plugin-yushe](https://github.com/yuna78/dsh-plugin-yushe) ⭐13 — 鱼社（dafeiyu / 大肥鱼）：点几下，就能养一条自己的大肥鱼。DSH 插件，可视化引导、一键配置，孵一条会聊天、会成长、会去 B站学习的 AI 鱼
 - [redfox-data/redfox-community-dsh](https://github.com/redfox-data/redfox-community-dsh) ⭐13 — The official bundle plugin package of DSH (DeepSeek Harness) from RedFoxHub（红狐数据）: Over 100 social media data skills (Douyin / Xiaohongshu / Kuaishou / Bilibili / Official Accounts / Video Accounts / Weibo / YouTube / TikTok, etc.), installed in the native DSH skill format with just one click.
@@ -209,7 +210,6 @@
 - [xs-java2ai/niulai-pet](https://github.com/xs-java2ai/niulai-pet) ⭐4 — 牛来A股桌宠 (Electron + DSH bundle)
 - [botaochen840-lgtm/fatfish-pet-smart-companion](https://github.com/botaochen840-lgtm/fatfish-pet-smart-companion) ⭐4 — FatFish Pet Smart Companion - 自包含智能桌面桌宠（改编自 whale-girl），下载即用，可选真连 DeepSeek Harness
 - [fiven577/dsh-whale-widget-sankou](https://github.com/fiven577/dsh-whale-widget-sankou) ⭐4 — DSH 小鲸鱼余额挂件·三口皮肤版 —— 基于 MeteorNOX/DeepSeek-Balance-Whale-Widget（MIT）的修改版：自定义桌宠“三口”形象/语音/不同状态动画，含余额提醒与菜单修复
-- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) ⭐4 — 鲸迹 · Whale Trail | 在 DeepSeek Harness 里养一片自己的海。和 Agent 对话，点亮徽章、解锁 160 种海洋生物，生成年度航海护照。A local-first pixel aquarium, virtual pet and year in review for DeepSeek Harness.
 - [Chuzhj/whale-pet](https://github.com/Chuzhj/whale-pet) ⭐4 — deepseek鲸鲸桌宠，不是dsh插件，但是能管理dsh任务，依托于飞书进行远程任务控制
 - [AirPineApplea/feiyu-chat-companion](https://github.com/AirPineApplea/feiyu-chat-companion) ⭐4 — 给 DeepSeek Harness 的桌面桌宠：一只住在屏幕上的鲸鱼娘，会自己开口、能右键问一句。一句话 0.1 分。
 - [xianyujianren/dsh-daifeiyu-pack](https://github.com/xianyujianren/dsh-daifeiyu-pack) ⭐4 — 大肥鱼套装：DeepSeek Harness 开机动画 + P.R.T.S. 主题 + 蓝色大肥鱼桌宠，一条命令装齐（含预设配置）
@@ -269,6 +269,8 @@
 - [ShanJun-pro-max/dsh-novel-workbench](https://github.com/ShanJun-pro-max/dsh-novel-workbench) ⭐3 — DeepSeek Harness 的一页式小说创作工作台：开新章给方向、候选稿抽卡、剧情总结带索引、别称识别、情节体检、偏好档案按类型跨书继承
 - [Cck423/dsh-persona-dafeiyu-solo](https://github.com/Cck423/dsh-persona-dafeiyu-solo) ⭐3 — DeepSeek Harness 单人设插件：只内置「大肥鱼」一条人设，正文独立成 persona.md，改完下一个请求就生效，不用重启。
 - [darlingsakurua/dsh-novels](https://github.com/darlingsakurua/dsh-novels) ⭐3 — DSH小说插件
+- [PerryLink/dsh-realty-calc](https://github.com/PerryLink/dsh-realty-calc) ⭐3 — Deterministic Chinese real-estate transaction tax, combined LPR+housing-fund mortgage, prepayment vs investment opportunity-cost, and rental yield calculator using BigInt cents for DeepSeek Harness.
+- [PerryLink/dsh-quiz-forge](https://github.com/PerryLink/dsh-quiz-forge) ⭐3 — Local question bank parser, constraint-based exam assembler, objective grader, and weak-topic diagnostician for DSH
 - [zmm863-commits/dsh-dice-game](https://github.com/zmm863-commits/dsh-dice-game) ⭐2 — 🎲 Dice Battle (骰子大作战) — classic dice game collection for DSH web GUI: Liar's Dice, Red Dots, Red/Blue, Big/Small, Odd/Even, Straight. Single vs AI + PeerJS online. Bilingual zh/en.
 - [yvhcel888/slide-gauge-pygame](https://github.com/yvhcel888/slide-gauge-pygame) ⭐2 — 滑动测量仪 pygame 原版：拖动角色显示状态，边界彩蛋 · DSH 插件的源游戏
 - [l359199387/dsh-pet-enhance](https://github.com/l359199387/dsh-pet-enhance) ⭐2 — 给 dsh-pet 的增强插件：能闲聊、能看屏干活、能口述带教并写入本机技能。
@@ -368,6 +370,7 @@
 - [PandaAB/dsh-diet](https://github.com/PandaAB/dsh-diet) ⭐2 — 基于抖音零重力R哥“傻瓜公式”的 DeepSeek Harness 每日减脂饮食记录插件
 - [Daaaaavid-zhou/dsh-Mac-island](https://github.com/Daaaaavid-zhou/dsh-Mac-island) ⭐2 — macOS dynamic island as a DSH plugin: music control, scrolling lyrics, drag-to-AirDrop, calendar, weather, and live DSH task progress in the notch.
 - [loveplana/dsh-game-mentor](https://github.com/loveplana/dsh-game-mentor) ⭐2 — help create your new game
+- [liwuhou/dsh-plugin-pet-cursor](https://github.com/liwuhou/dsh-plugin-pet-cursor) ⭐2 — Dual-mode desktop pet cursor plugin (7 pets, Agent state sync & laser play mode) for DeepSeek Harness Desktop
 - [yuchengpersonal/dsh-awa-bloub-alive](https://github.com/yuchengpersonal/dsh-awa-bloub-alive) ⭐2 — A Bloub desktop pet for DeepSeek Harness, driven by real Agent events and rendered with the official Bloub WebGL player.
 - [liweitan2046-cyber/dsh-bili-lesson](https://github.com/liweitan2046-cyber/dsh-bili-lesson) ⭐1 — 星火课堂 — DSH 插件：B 站少儿科普片库 + 每周排片 + 课卡答题 + 错题本 + 勋章盲盒 + 家长锁 | Spark Classroom — a DSH plugin for curated Bilibili learning: weekly schedule, quiz cards, mistakes review, medals, parent lock
 - [XiaoMao-yty/dsh-netease-music](https://github.com/XiaoMao-yty/dsh-netease-music) ⭐1 — 网易云音乐 DSH 插件：单曲/MV/歌词/笔记/歌手/图片抓取，歌单管理，以及 AI 私人电台策展。零 npm 依赖。
@@ -399,6 +402,7 @@
 - [zeudh/dsh-ticker-overlay](https://github.com/zeudh/dsh-ticker-overlay) ⭐1 — Always-on-top ticker for DeepSeek Harness: watch a running session, type into it and stop it from anywhere, even when the harness window is buried under a fullscreen game.
 - [yuanmu8/dsh-yuanmu-douyin-workbench](https://github.com/yuanmu8/dsh-yuanmu-douyin-workbench) ⭐1 — 抖音运营工作台 · DeepSeek Harness 插件：侧边栏面板，扫码登录抖音开放 CLI，作品/收藏数据、文稿查看，一键把拆解/热点/对标/复盘任务交给 huashu-douyin-kit 会话
 - [NoNameLeGo/dsh-stock-pet](https://github.com/NoNameLeGo/dsh-stock-pet) ⭐1 — 侧栏三市场实时行情 + 让 dsh-pet 的大肥鱼模拟炒股（纯娱乐模拟盘，无真实交易）
+- [endhellfox/minghu-novel-workshop](https://github.com/endhellfox/minghu-novel-workshop) ⭐1 — DeepSeek Harness (DSH) 插件：本地 TXT 小说润色与 OC 扮演对话工具，支持设定卡、上下文选择与 diff 润色。
 - [sublatesublate-design/deepseek-whale-pet](https://github.com/sublatesublate-design/deepseek-whale-pet) ⭐1 — Independent DeepSeek Harness whale pet plugin with Electron Desktop companion example
 - [Retr67/dsh-desk-pet-yami](https://github.com/Retr67/dsh-desk-pet-yami) ⭐1 — DSH 桌面宠物插件 — 金色暗影 Yami（To Love-Ru）皮肤版。非营利，仅供学习交流，侵权请联系下架。
 - [dfzjb/whalemaid-desktop-pet](https://github.com/dfzjb/whalemaid-desktop-pet) ⭐1 — 像素风蓝发鲸鱼女仆桌面宠物 · DSH Agent 桌面入口 · Electron + TypeScript
@@ -586,18 +590,16 @@
 - [kyumm-lucky/dsh-pixel-fish](https://github.com/kyumm-lucky/dsh-pixel-fish) ⭐1 — 深海鲸娘：DeepSeek Harness 的可配置全局像素桌宠，支持实时设置、互动陪伴、桌面捣蛋与自定义对白。
 - [LINNoot/dsh-pet-bridge](https://github.com/LINNoot/dsh-pet-bridge) ⭐1 — DeepSeek Harness Desktop 桌宠桥接插件：本机 TCP 事件驱动，提供侧边栏开关与自动启动
 - [mystery77777777/dsh-social-collector](https://github.com/mystery77777777/dsh-social-collector) ⭐1 — DeepSeek Harness (DSH) plugin: 58 social-media collection skills for Xiaohongshu, Douyin, Kuaishou, Bilibili, Weibo, Zhihu, WeChat and more.
-- [liwuhou/dsh-plugin-pet-cursor](https://github.com/liwuhou/dsh-plugin-pet-cursor) ⭐1 — Dual-mode desktop pet cursor plugin (7 pets, Agent state sync & laser play mode) for DeepSeek Harness Desktop
 - [Miguel156/dsh-blupy](https://github.com/Miguel156/dsh-blupy) ⭐1 — Blupy — a little blue whale buddy for DeepSeek Harness. Inspired by busy-clawd, not a copy.
 - [jia-silence/dsh-pet-harness](https://github.com/jia-silence/dsh-pet-harness) ⭐1 — DSH plugin: connect the dsh-pet desktop pet through its HTTP API and extension points - nine tools, reverse wake-ups, journal, reminders, QQ check-ins, and a settings UI. No fork.
 - [Dawn-zZ/dsh-pet-reminder](https://github.com/Dawn-zZ/dsh-pet-reminder) ⭐1 — 给 dsh-pet 加喝水提醒和久坐提醒的 DSH 插件：通过 dsh-pet 公开接口指挥动作、气泡与位置，设置页含今日小结与体检。
 - [Jokersama2021/MyNur-DSH](https://github.com/Jokersama2021/MyNur-DSH) ⭐1 — DeepSeek Harness plugin for building offline signal games and local EEG applications with MyNur. Includes Python examples and optional LSL input.
-- [PerryLink/dsh-realty-calc](https://github.com/PerryLink/dsh-realty-calc) ⭐1 — Deterministic Chinese real-estate transaction tax, combined LPR+housing-fund mortgage, prepayment vs investment opportunity-cost, and rental yield calculator using BigInt cents for DeepSeek Harness.
-- [PerryLink/dsh-quiz-forge](https://github.com/PerryLink/dsh-quiz-forge) ⭐1 — Local question bank parser, constraint-based exam assembler, objective grader, and weak-topic diagnostician for DSH
 - [yuli032/dsh-pet-chisa](https://github.com/yuli032/dsh-pet-chisa) ⭐1 — Wuthering Waves Chisa themed DSH desktop pet plugin (fan-made fork of PC2005-cloud/dsh-pet, MIT)
 - [Prospect0430/dsh-quiz-draft](https://github.com/Prospect0430/dsh-quiz-draft) ⭐1 — 随堂点答 (Quiz Draft) — Interactive quiz cards for DeepSeek Harness: single/multiple choice, true/false, per-blank fill-in, grading colors, accuracy by type, and TXT/MD export.
 - [124504984/dsh-bili-radio](https://github.com/124504984/dsh-bili-radio) ⭐1 — 在 DeepSeek Harness 内嵌免费音频电台：听音乐、小说、相声、小品，给枯燥的工作添一丝乐趣，横扫疲惫，重整旗鼓
 - [xujingchen1996/dsh-liuyao-oracle](https://github.com/xujingchen1996/dsh-liuyao-oracle) ⭐1 — 六爻占卜插件 for DeepSeek Harness（DSH）｜拟真通宝、Agent Teams、金色卦录与古旧金卷
 - [xxyloker/DSH-music-plus](https://github.com/xxyloker/DSH-music-plus) ⭐1 — Retro classic music player for DeepSeek Harness (DSH), embedded in the left sidebar. Supports MP3, WMA, WAV, AAC and FLAC.
+- [huangminxx/dsh-companion-pet](https://github.com/huangminxx/dsh-companion-pet) ⭐1 — DeepSeek Harness 桌宠插件：随会话活动切换动画与气泡，在 Windows DSH Desktop 上以透明置顶悬浮窗显示。
 - [somebody-else-again/multicrawl-plugin](https://github.com/somebody-else-again/multicrawl-plugin) — DeepSeek Harness plugin for multi-platform content collection (Bilibili/Zhihu/Weibo/Douyin/Xiaohongshu/Kuaishou)
 - [x-cores/dsh-mine-game](https://github.com/x-cores/dsh-mine-game)
 - [iypavlov/dsh-cat-pet](https://github.com/iypavlov/dsh-cat-pet)
@@ -676,7 +678,6 @@
 - [c137650/dsh-game-studio](https://github.com/c137650/dsh-game-studio) — DSH Game Studio workbench plugin: staged game dev workflow, session binding, tool module gateway, prompt library (DeepSeek Harness)
 - [ccaipp/dsh-pudding-pet](https://github.com/ccaipp/dsh-pudding-pet) — 布丁 · DSH 桌面宠物插件：跟着会话状态变表情的英短银渐层（MIT）
 - [Lh1314-China/douyin-tide](https://github.com/Lh1314-China/douyin-tide) — 抖音潮（douyin-tide）—— 把抖音接进 DeepSeek Harness：搜索、作品详情、评论、博主、发现流、CDP 图文/视频发布（默认干跑）、巡检历史/记忆/日记、风控熔断与会话唤醒；专用 Edge profile + 端口 9344，零 npm 依赖。
-- [endhellfox/minghu-novel-workshop](https://github.com/endhellfox/minghu-novel-workshop) — DeepSeek Harness (DSH) 插件：本地 TXT 小说润色与 OC 扮演对话工具，支持设定卡、上下文选择与 diff 润色。
 - [zijian6332/dsh-vocab](https://github.com/zijian6332/dsh-vocab) — 在 DeepSeek Harness 对话旁背单词。拖动小窗，按键刷词或四选一，FSRS 自动安排复习。内置词汇量测评，进度保存在本机。
 - [Crazyjosens/dsh-plugin-novel-materials](https://github.com/Crazyjosens/dsh-plugin-novel-materials) — 为 DeepSeek Harness 打造的右侧边栏小说素材库插件：积累、筛选、抽取拆书素材卡，并把导入的 TXT 拆解成全书大纲 / 卷级套路 / 场景三层卡片与可复用的写作 skill。
 - [alexcarterio/deepseek-whale-pet](https://github.com/alexcarterio/deepseek-whale-pet) — A transparent whale desktop pet for DeepSeek users: DSH session notifications, voice announcements, balance lookup, and phone push
@@ -1117,8 +1118,16 @@
 - [yanshi121/dsh-xiu-shen-yang-xing](https://github.com/yanshi121/dsh-xiu-shen-yang-xing) — 修身养性：DeepSeek Harness 摸鱼修仙插件。左侧栏入口，挂机自动修炼，任务经验双倍，任务完成触发奇遇，附带修仙日历。
 - [Yeat/dsh-plugin-sheng-game](https://github.com/Yeat/dsh-plugin-sheng-game) — SHENG Game · 小笙 | DeepSeek Harness 游戏助手控制插件：用 /game 管理桌面端，按授权看画面、语音问答、复盘。Windows x64 game companion for DeepSeek Harness Web. MIT plugin; separate closed-source Core.
 - [xiaohuaye1/dsh-steam-library](https://github.com/xiaohuaye1/dsh-steam-library) — DeepSeek Harness 的 Steam 游戏助手，查询游戏库、时长、成就、好友、愿望单和多地区现价。
+- [JINLUOSHIJIN/dsh-GameArtUnity](https://github.com/JINLUOSHIJIN/dsh-GameArtUnity) — Game-art prompt workbench for DeepSeek Harness: project visual DNA, 15 asset recipe types, four production modes, asset library, prompt-pack export and five agent tools. Does not bundle an image model.
+- [lxin97/dsh-pet-stock](https://github.com/lxin97/dsh-pet-stock) — Windows desktop whale-girl pet for DeepSeek Harness: double-click pops up the latest Shanghai Composite Index level; single-click restores a minimized or background DSH window while keeping it maximized/full-screen.
+- [3671654063/dsh-deepseekfish](https://github.com/3671654063/dsh-deepseekfish) — DeepSeek 鱼缸：在新会话页养一群鲸鱼，支持自定义鱼图、游动姿态、背景、数量与大小、鼠标避让、喂食彩蛋，并附 fish setting 设置页。
+- [so1lab/dsh-so1mate](https://github.com/so1lab/dsh-so1mate) — 守一桌伴 · 用 DeepSeek Harness 的模型和 3D 桌宠对话、联网查询与语音互动 | So1Mate 3D desktop companion for DSH on Windows
+- [tangbendad/dsh-corgi-desk-pets](https://github.com/tangbendad/dsh-corgi-desk-pets) — Two draggable corgi desk pets for DeepSeek Harness: type to sway, idle to rest, wake from a sleepy black silhouette.
+- [aoye516/gamer-agent](https://github.com/aoye516/gamer-agent) — System 2 plans, System 1 acts on feedback. A framework for long-running AI agents with a DeepSeek Harness game mode, a bilingual paper and live gameplay.
+- [Offtt/dsh-media-library](https://github.com/Offtt/dsh-media-library) — DSH 插件：我的影视库——海报墙搜索（JustWatch/B站，免 Key）、AI 联网搜源真实磁力（Tracker 实测做种）、追番自动跟新、豆瓣短评与备份
+- [achen919/dsh-plugin-freljord-mumble](https://github.com/achen919/dsh-plugin-freljord-mumble) — A tiny entertainment plugin that occasionally slips Freljord-melody nonsense catchphrases into DeepSeek Harness replies or model-visible user messages.
 
 ---
 
 
-*Generated on 2026-12-31 · 1108 plugins in this category*
+*Generated on 2026-12-31 · 1117 plugins in this category*

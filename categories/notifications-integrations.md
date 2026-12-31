@@ -4,20 +4,20 @@
 > WeChat, Telegram, IM bridges, desktop notifications, and external integrations.
 
 
-**1625 plugins**
+**1630 plugins**
 
 
 ---
 
-- [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) ⭐11203 — A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
+- [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) ⭐11210 — A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
 - [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) ⭐4255 — 通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和WhatsApp）。 Connect IM bots to DeepSeek Harness via QR code or credentials (9 channels).
-- [aureth-labs/dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) ⭐893 — 运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。
+- [aureth-labs/dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) ⭐897 — 运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。
 - [tencent-connect/dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot) ⭐701 — 让 QQ Bot 接入 DeepSeek Harness（dsh）的官方插件
 - [xcisxc29/dsh-wechat](https://github.com/xcisxc29/dsh-wechat) ⭐464 — WeChat channel for DeepSeek Harness
 - [YUsaltyfish/dsh-onebot-qq](https://github.com/YUsaltyfish/dsh-onebot-qq) ⭐325 — DeepSeek Harness 的原生 QQ 机器人插件：微内核 + 子插件，Linux/Windows 通用。收消息、发图、生图、发表情，装完就能聊。此项目为个人因需求爱好，人力设计方案AI构建代码的插件，所以bug和不够合理的地方有许多，发出来仅为学习和分享
 - [wenbin-wb/dsh-bridge](https://github.com/wenbin-wb/dsh-bridge) ⭐272 — 🚀 DeepSeek Harness 多通道远程访问与安全守护插件 | 局域网扫码直连、Cloudflare / 自建公网隧道、微信 / QQ / 飞书 / Telegram 机器人全生命周期对话 | 内置全协议访问安全认证、后台防篡改与容灾保命体系
 - [weijiafu14/pi2dsh](https://github.com/weijiafu14/pi2dsh) ⭐226 — Bridge the Pi and DeepSeek Harness ecosystems: one Pi Host ABI runs unmodified Pi extensions as native DSH plugins. 打通 Pi 与 DSH 生态。
-- [chromoany/dsh-notify-me](https://github.com/chromoany/dsh-notify-me) ⭐212 — DSH 桌面消息提醒插件 / desktop notification and message alerts for DeepSeek Harness web：需要你操作（可操作提醒）与回复完成提醒，系统通知+提示音+标签页标题，设置页开关 + 中英通知语言
+- [chromoany/dsh-notify-me](https://github.com/chromoany/dsh-notify-me) ⭐222 — DSH 桌面消息提醒插件 / desktop notification and message alerts for DeepSeek Harness web：需要你操作（可操作提醒）与回复完成提醒，系统通知+提示音+标签页标题，设置页开关 + 中英通知语言
 - [Yuuyuko-uu/dsh-qq-link](https://github.com/Yuuyuko-uu/dsh-qq-link) ⭐198 — 通到 QQ：DSH 里的 AI 伙伴和 QQ 双向互通 —— 它说完话自动发到 QQ，你在 QQ 说的话自动转进 DSH（走 OneBot 11 HTTP，NapCat / SnowLuma 都行）
 - [GDWhisper/dsh-ntr](https://github.com/GDWhisper/dsh-ntr) ⭐176 — 让你的Deepseek harness成为一个统一的agent入口，轻松接入codebuddy、claude code、opencode、qoder、codex、Antigravity | Make your Deepseek harness a unified agent gateway for easy integration with CodeBuddy, Claude Code, OpenCode, Qoder, and more.
 - [Tyan66666/billion-context-dsh](https://github.com/Tyan66666/billion-context-dsh) ⭐171 — Model-driven context management (Active Context Pruning / ACP) for the DeepSeek Harness — the model decides when and what to compress. Ported from billion-context-pi (ranxianglei); acp-kernel reused verbatim. CompactionEngine backend with compress/decompress/search_context/acp_status tools.
@@ -206,7 +206,7 @@
 - [wzn16/dsh-task-capsule](https://github.com/wzn16/dsh-task-capsule) ⭐4 — DeepSeek Harness 插件：会话任务胶囊 + 任务账本 + 完成/等待提醒（等待耗时统计、项目筛选、可选 webhook；通知收件箱/每日摘要/插件投递为默认关闭的实验功能）。A task capsule and ledger for DSH sessions.
 - [suveng/dsh-plugin-feishu](https://github.com/suveng/dsh-plugin-feishu) ⭐4 — DSH（DeepSeek Harness）插件：把 dsh 会话接进飞书 / Lark 长连接，回复以流式卡片回写
 - [xrzhai/dsh-plugin-wechat](https://github.com/xrzhai/dsh-plugin-wechat) ⭐4 — 在微信里随时使唤你的 DeepSeek Harness（大肥鱼 🐳）：微信派活、互传本机文件、后台子任务汇报、遥控桌面其他 DSH 会话 | Control DeepSeek Harness (DSH) anytime from WeChat
-- [bamboosir1109/dsh-lanya](https://github.com/bamboosir1109/dsh-lanya) ⭐4 — 可扩展的 DSH QQ 角色集成包 · NapCatQQ / SnowLuma 双后端 · B站浏览、评论与回复 · GPT-SoVITS 语音 · 可塑记忆与日记 · 自主活动与本地控制台（开发预览，组件需配置）
+- [bamboosir1109/dsh-lanya](https://github.com/bamboosir1109/dsh-lanya) ⭐4 — 可扩展的 DeepSeek Harness QQ 角色集成包 · NapCatQQ / SnowLuma 双后端 · B 站互动 · GPT-SoVITS 语音 · 可塑记忆与日记 · 自主活动 · Android 与 Office · Persona 只读报告 · Windows 安装包
 - [Astral-Yang/dsh-bark-push](https://github.com/Astral-Yang/dsh-bark-push) ⭐4 — DeepSeek Harness 通知插件：支持 Bark、Gotify、ntfy、PushDeer、Server酱、PushPlus、额外 Bark 与自定义 Webhook，以及独立浏览器通知；覆盖回复、审批、选择提醒，支持工作区/会话静音和现代化设置页。
 - [baojingyu/dsh-superagent-multi-channel](https://github.com/baojingyu/dsh-superagent-multi-channel) ⭐4 — DSH Multi-channel Superagent: supports GitLab, Yunxiao Projex, WeChat, DingTalk and WeCom, multiple instances per channel｜DSH 多渠道超级智能体：对接 GitLab、云效项目、微信、钉钉、企业微信，单渠道支持多实例
 - [STARDUSTLC666/dsh-slack](https://github.com/STARDUSTLC666/dsh-slack) ⭐4 — 在 DeepSeek Harness 中查看 Slack 频道和讨论串，回复消息、上传文件、发送任务通知。可选用 Socket Mode 接收新消息。
@@ -442,6 +442,7 @@
 - [little-yuxi/xiaoyu-bot](https://github.com/little-yuxi/xiaoyu-bot) ⭐1 — 小鱼机器人 XiaoyuBot — 米游游戏插件优先的开源 QQ 群插件平台（可自托管、插件化；根包也可作为 DSH 插件一键安装）
 - [173787247/dsh-wsl-obsidian](https://github.com/173787247/dsh-wsl-obsidian) ⭐1 — DeepSeek Harness WSL bridge to a Windows Obsidian vault (status/open/read/write/search).
 - [XiangXiaoYuan5254/dsh-jingjing](https://github.com/XiangXiaoYuan5254/dsh-jingjing) ⭐1 — 鲸鲸：住在 DeepSeek Harness 里的一整个她。QQ 聊天、人设与记忆、心情、作息、主动找你、自己刷 B 站和上网、写日记，和「大肥鱼的家」连在一起。
+- [PerryLink/dsh-pkm](https://github.com/PerryLink/dsh-pkm) ⭐1 — Multi-PKM vault bridge (Obsidian, SiYuan, Logseq, Notion) for DeepSeek Harness: optimistic-lock SHA-256 diff patching, .conflict.md branch safety, wikilink backlink sync, and realpath vault guards.
 - [thuang3316/dsh-live-notify](https://github.com/thuang3316/dsh-live-notify) ⭐1 — DSH plugin for live notification
 - [67-68/dsh-music-alert](https://github.com/67-68/dsh-music-alert) ⭐1
 - [zbxzbx98/dsh-peak-alert](https://github.com/zbxzbx98/dsh-peak-alert) ⭐1 — DeepSeek 峰谷定价提示插件（DSH Web 客户端插件，纯前端，无后端依赖）
@@ -671,7 +672,7 @@
 - [NormalAorii/dsh-plugin-lol-mayhem](https://github.com/NormalAorii/dsh-plugin-lol-mayhem) ⭐1 — DeepSeek Harness native plugin — LoL ARAM: Mayhem (海克斯大乱斗) QQ assistant: 13 tools for Top6 augments with mechanism notes, best builds, trios, tier list, PNG cards. Data: aramgg official client API.
 - [SenuMirai/dsh-whale-wechat](https://github.com/SenuMirai/dsh-whale-wechat) ⭐1 — 把 DSH 的陪伴角色接进微信：会 @ 人、会引用、会发语音，后台发送不抢焦点
 - [harienlook/dsh-notify-bridge](https://github.com/harienlook/dsh-notify-bridge) ⭐1 — DeepSeek Harness plugin: native desktop notifications plus Discord bot forwarding for approvals, scheduled tasks, todo digests, goal notices and token usage.
-- [KeS1Ke/reminder-dsh](https://github.com/KeS1Ke/reminder-dsh) ⭐1 — Windows completion and approval toasts, quick replies, and an optional taskbar badge for DeepSeek Harness · DSH 的 Windows 完成与审批通知、通知内回复和可选任务栏角标
+- [KeS1Ke/reminder-dsh](https://github.com/KeS1Ke/reminder-dsh) ⭐1 — Windows completion and approval toasts, quick replies, and an optional taskbar badge for DeepSeek Harness
 - [Ruacha00/dsh-popnotify](https://github.com/Ruacha00/dsh-popnotify) ⭐1 — Session-completion reminders for DeepSeek Harness: sidebar bell, system notification, in-app toast and chime.
 - [Kcx520/dsh-plugins](https://github.com/Kcx520/dsh-plugins) ⭐1 — A set of local plugins for DeepSeek Harness: ask-always, pause-resume, peak-guard, comfyui, project-manager, pet-bridge.
 - [cube-ai/dsh-feishu-client](https://github.com/cube-ai/dsh-feishu-client) ⭐1 — DSH飞书客户端：1）用户（人）通过本插件提供UI访问远端智能体；2）本地DSH通过调用本插件提供工具访问远端智能体。支持的远端智能体包括且不限于：DSH、OpenClaw、WorkBuddy、Weknora等等。
@@ -690,6 +691,8 @@
 - [onblog/dsh-exchange-mail](https://github.com/onblog/dsh-exchange-mail) ⭐1 — Exchange (EWS) + IMAP/SMTP mailbox for DeepSeek Harness — provider presets, multiple accounts, sidebar client and agent CLI. · 支持 QQ/Gmail 等通用邮箱与多账号切换
 - [Dax233/dsh-desktop-notify](https://github.com/Dax233/dsh-desktop-notify) ⭐1 — DeepSeek Harness plugin: native Windows toast notifications with a built-in ciallo sound.
 - [dljdljdlj/dsh-opencode-free-bridge](https://github.com/dljdljdlj/dsh-opencode-free-bridge) ⭐1 — Bridge DeepSeek Harness (DSH) to a locally running OpenCode desktop app for keyless free models. Requires OpenCode on the same machine; supports SSE streaming, image input for vision-capable models, and prompt-based DSH tool calling.
+- [PerryLink/dsh-mailgate](https://github.com/PerryLink/dsh-mailgate) ⭐1 — Multi-protocol IMAP/SMTP/JMAP email bridge and .eml evidence archiver for DeepSeek Harness: supports 163/126/QQ IMAP ID handshake, dsh-keyseam auth, dsh-mask outbound scanning, and Fail-Closed approval on mail_send.
+- [PerryLink/dsh-cal](https://github.com/PerryLink/dsh-cal) ⭐1 — CalDAV and ICS calendar bridge for DeepSeek Harness: built-in CLDR Windows-to-IANA timezone mapping, free/busy queries, and 4-gate protection against accidental external-attendee event deletion.
 - [WyattJHayes/dsh-feishu-channel](https://github.com/WyattJHayes/dsh-feishu-channel) ⭐1
 - [dearacknowl/dsh-tavern-knock-knock](https://github.com/dearacknowl/dsh-tavern-knock-knock) ⭐1 — DSH Tavern 长局后续提醒插件：记录约定、托办与来信，到时间提醒正文
 - [xkzdwb/DSH-ApproveByEmail-WhenApprovalNeeded](https://github.com/xkzdwb/DSH-ApproveByEmail-WhenApprovalNeeded) ⭐1 — DSH 邮件通道：审批与提问请求发到邮箱，回「同意/拒绝」或「1. 2」即可放行或作答；零依赖 cordis 插件
@@ -767,6 +770,7 @@
 - [ye-zi-ming/dsh-backstitch](https://github.com/ye-zi-ming/dsh-backstitch) ⭐1 — 回形针 · DeepSeek Harness 的 AI 协作教练。改写提示词，提醒你何时补充、纠偏或等待。 A coach for clearer prompts, timely feedback and fewer retries in DSH. macOS · Windows
 - [ZHAOPENGqin/dsh-red-point](https://github.com/ZHAOPENGqin/dsh-red-point) ⭐1 — dsh小红点插件,再也不会错过提示啦
 - [Eiwamiao/dsh-notify-hao](https://github.com/Eiwamiao/dsh-notify-hao) ⭐1 — 在DeepSeek Harness中实现像Codex、Grok那样的任务完成弹窗通知！提示音、系统弹窗、重复提醒与静音时段。 · Notification sounds and alerts for DeepSeek Harness.
+- [PerryLink/dsh-issues](https://github.com/PerryLink/dsh-issues) ⭐1 — Unified engineering issue-tracker bridge (Jira, Linear, ZenTao, Plane) for DeepSeek Harness: canonical status normalization, MR/PR bidirectional linking, dsh-keyseam auth, and 3-layer read-only write protection.
 - [NateYip/dsh-acp-switch](https://github.com/NateYip/dsh-acp-switch) ⭐1 — 在 DeepSeek Harness 中连接和切换本机 ACP Agent
 - [sysusicily/dsh-cloudoc](https://github.com/sysusicily/dsh-cloudoc) ⭐1 — ☁️ Type # in DeepSeek Harness to browse, cite & read Tencent Docs, WPS KDocs, and Feishu Docs on demand — no business license required.
 - [Heartfilia/dsh-wecom-bothub](https://github.com/Heartfilia/dsh-wecom-bothub) ⭐1
@@ -776,6 +780,9 @@
 - [z995569/dsh-windows-toast](https://github.com/z995569/dsh-windows-toast) ⭐1 — Native Windows toast notifications for DeepSeek Harness — one notice per task, silence during goal auto-continuation.
 - [aidc-lab/dsh-my-email](https://github.com/aidc-lab/dsh-my-email) ⭐1 — Turn your personal mailbox into an AI inbox inside DeepSeek Harness: a complete, restrained email client plus AI triage and drafting with visible evidence.
 - [PerryLink/dsh-pan-bridge](https://github.com/PerryLink/dsh-pan-bridge) ⭐1 — Cross-platform thin facade for Baidu/Quark/123Pan with 50MB on-demand pull gate and approval-guarded uploads for DSH
+- [Hayaweh/dsh-emotes](https://github.com/Hayaweh/dsh-emotes) ⭐1 — Pepe, peepo and other 7TV emotes in DeepSeek Harness chats, like on Discord
+- [Zeroalpha-cn/dsh-task-toast-summary](https://github.com/Zeroalpha-cn/dsh-task-toast-summary) ⭐1 — 为 DeepSeek Harness 桌面版提供任务摘要、提问与授权提醒，点击通知直达对应会话。Windows toast alerts for DSH: summaries, pending questions/approvals, click-to-open chats.
+- [huajiany62-oss/yuhuajian-exam-helper](https://github.com/huajiany62-oss/yuhuajian-exam-helper) ⭐1 — 雨椛间答题助手：DSH Go 用的独立答题插件，支持选择题与文字题、顶部通知、剪贴板复制与本地题库（MIT）。
 - [rsagacom/dsh-ajw](https://github.com/rsagacom/dsh-ajw) — DS安甲网 (ds.ajw.cn) · 为你的 DeepSeek Harness 机器人 安装上所需功能的装甲吧 — 每日聚合 DeepSeek Harness / DSH 插件生态开源项目
 - [LJH-snow/dsh-tool-feishu](https://github.com/LJH-snow/dsh-tool-feishu)
 - [LJH-snow/dsh-tool-discord](https://github.com/LJH-snow/dsh-tool-discord) — Discord REST tools for DeepSeek Harness: communities, channels, messages, search, and moderated reactions
@@ -791,7 +798,6 @@
 - [zwb0707/dsh-companion](https://github.com/zwb0707/dsh-companion) — dsh陪伴：为 DeepSeek Harness 做的本地人格运行时插件（记忆、心情、护栏、主动开口、QQ 网关、51 个工具）
 - [lovams/dsh-companion-qqbot](https://github.com/lovams/dsh-companion-qqbot) — 适配官方 QQ Bot 的 DSH 伴侣预设插件，给 DSH 加一个有人设、有记忆、会随好感变化的聊天角色，可选合成语音。
 - [LeoGoat2004/dsh-memorax-qq-bridge](https://github.com/LeoGoat2004/dsh-memorax-qq-bridge) — A DeepSeek Harness plugin that binds each QQ group served by dsh-qqbot to its own MemoraX project through a project-scoped API key.
-- [PerryLink/dsh-pkm](https://github.com/PerryLink/dsh-pkm) — Multi-PKM vault bridge (Obsidian, SiYuan, Logseq, Notion) for DeepSeek Harness: optimistic-lock SHA-256 diff patching, .conflict.md branch safety, wikilink backlink sync, and realpath vault guards.
 - [jeffcwj/dsh-sounds](https://github.com/jeffcwj/dsh-sounds) — 给dsh添加opencode同款提示音和通知
 - [wumu-366/dsh-notify](https://github.com/wumu-366/dsh-notify)
 - [1210316560/dsh-lark-bridge](https://github.com/1210316560/dsh-lark-bridge)
@@ -1379,8 +1385,6 @@
 - [Ronin0917/dsh-workbuddy-bridge-console](https://github.com/Ronin0917/dsh-workbuddy-bridge-console) — Self-contained WorkBuddy bridge console for DeepSeek Harness: multi-account login, quota tracking and credit bills.
 - [yeeeverly-byte/eve-antigravity-acp](https://github.com/yeeeverly-byte/eve-antigravity-acp) — Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp 2.4.0 (agy 1.6.0, MCP preload gate, SWR quota) with offline MCP doctor
 - [justsosoG/dsh-smart-notifier](https://github.com/justsosoG/dsh-smart-notifier) — Cross-platform desktop notifications for DeepSeek Harness (Windows + macOS), with automatic permission checks and guided authorization.
-- [PerryLink/dsh-mailgate](https://github.com/PerryLink/dsh-mailgate) — Multi-protocol IMAP/SMTP/JMAP email bridge and .eml evidence archiver for DeepSeek Harness: supports 163/126/QQ IMAP ID handshake, dsh-keyseam auth, dsh-mask outbound scanning, and Fail-Closed approval on mail_send.
-- [PerryLink/dsh-cal](https://github.com/PerryLink/dsh-cal) — CalDAV and ICS calendar bridge for DeepSeek Harness: built-in CLDR Windows-to-IANA timezone mapping, free/busy queries, and 4-gate protection against accidental external-attendee event deletion.
 - [tianzaidangshi/dsh-wechat-sidecar](https://github.com/tianzaidangshi/dsh-wechat-sidecar) — Windows-only bridge + sidebar dock between WeChat 4.x desktop and DeepSeek Harness (DSH >= 0.3.0-rc.4). Routes A/B group messages to DSH sessions, returns C replies, and surfaces allowed chats in a dock. Self-hosted, config-driven; requires wechatauto.
 - [Yu97701/dsh-reply-notify](https://github.com/Yu97701/dsh-reply-notify) — DSH 对话提醒：回复完成、出错、提问、权限提醒，支持系统通知与应用内样式、14 种音效、自定义音频、Webhook 推送、静音时段、应用内直接审批，并支持与 dsh-cost-meter 联动显示本轮费用。
 - [lidgen360/dsh-tg-line-status](https://github.com/lidgen360/dsh-tg-line-status) — Плагин DeepSeek Harness: виджет связи Telegram-линии моста в подвале сайдбара.
@@ -1594,7 +1598,6 @@
 - [Liziyu352/dsh-global-todo-connector](https://github.com/Liziyu352/dsh-global-todo-connector) — DSH plugin: a YAML-defined connector platform that maps external todo systems (Feishu / DingTalk / TaskWarrior / REST) onto dsh-global-todo
 - [visiter911/dsh-wanwu-hulian](https://github.com/visiter911/dsh-wanwu-hulian) — 万物互联 — DeepSeek Harness 电脑端远控插件：LAN 桥接 + 实验性 UDP P2P 直连
 - [mindydora8023-prog/dsh-plugin-task-radar](https://github.com/mindydora8023-prog/dsh-plugin-task-radar) — DSH 插件：页内通知、Windows Toast、静音时段与通用 webhook。
-- [PerryLink/dsh-issues](https://github.com/PerryLink/dsh-issues) — Unified engineering issue-tracker bridge (Jira, Linear, ZenTao, Plane) for DeepSeek Harness: canonical status normalization, MR/PR bidirectional linking, dsh-keyseam auth, and 3-layer read-only write protection.
 - [MeliodasYa/dsh-dmarc-doctor](https://github.com/MeliodasYa/dsh-dmarc-doctor) — Zero-token email authentication & transport auditor: flags permissive SPF +all or ?all records, SPF strings exceeding the 10-DNS-lookup RFC 7208 limit, DMARC p=none or pct<100 policies, SMTP transports with rejectUnauthorized:false or missing DKIM signing, and weak/test DKIM keys, plus an SPF/DMARC DNS record generator.
 - [fadhriza/dsh-plugin](https://github.com/fadhriza/dsh-plugin) — DeepSeek Harness plugin source, including the DeepSeek in Chrome bridge.
 - [lidgen360/dsh-contacts](https://github.com/lidgen360/dsh-contacts) — Плагин DeepSeek Harness: база контактов из Telegram-чатов — метки, заметки, поиск, фильтры и инструмент для агента.
@@ -1634,8 +1637,10 @@
 - [Autumn-leaves-myn/dsh-world-qq](https://github.com/Autumn-leaves-myn/dsh-world-qq) — AuraBot 风格的 QQ OneBot v11 通道，接到 dsh-world 的世界会话上：人格、记忆、日记、VA-CfC 和工具仍然由 dsh-world 负责，QQ 传输、群聊图片、语音转写和发送由本插件负责。
 - [hiwujie/dsh-flash-mail](https://github.com/hiwujie/dsh-flash-mail) — Exchange (EWS) + IMAP/SMTP mailbox for DeepSeek Harness — secondary-development fork of onblog/dsh-exchange-mail (AGPL-3.0-only)
 - [Lesky-jun/wechat-db-decrypt-plugin](https://github.com/Lesky-jun/wechat-db-decrypt-plugin) — DeepSeek Harness plugin: decrypt your own local Linux WeChat 4.x database and query/export chat records.
+- [ChenXingLing/Meanwhile](https://github.com/ChenXingLing/Meanwhile) — 此间·Meanwhile：面向DSH AuraBot QQ聊天机器人的自主生活整合「在你与我交谈的间隙，生活从未停止」
+- [fishtofish/dsh-wechat-lite](https://github.com/fishtofish/dsh-wechat-lite) — 个人微信 ClawBot 桥接 DeepSeek Harness：支持文字、图片、文件双向收发、微信端审批与提问、数字菜单切换工作区/会话。
 
 ---
 
 
-*Generated on 2026-12-30 · 1625 plugins in this category*
+*Generated on 2026-12-31 · 1630 plugins in this category*

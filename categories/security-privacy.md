@@ -4,14 +4,14 @@
 > Credential management, encryption, audit, and security tooling.
 
 
-**1234 plugins**
+**1238 plugins**
 
 
 ---
 
-- [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) ⭐23259 — dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
+- [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) ⭐23406 — dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 - [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5) ⭐5421 — DeepSeek v4.1 flash 网络安全红队工具（无限四代）     求 Star 收藏 ⭐欢迎大家提交项目的改进
-- [oceanbase/powercontext](https://github.com/oceanbase/powercontext) ⭐3205 — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).
+- [oceanbase/powercontext](https://github.com/oceanbase/powercontext) ⭐3255 — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).
 - [ADWMC/helm-d](https://github.com/ADWMC/helm-d) ⭐2170 — DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）
 - [SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) ⭐971 — 基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自己熟练的才好用，好的方法论=好的生态）
 - [xqpsec/dsh-jailbreak](https://github.com/xqpsec/dsh-jailbreak) ⭐671 — dsh jailbreak - DeepSeek Assistant 破甲插件（DSH 破甲 / 越狱 / 破甲提示词）：请求边界注入，模型不再一开口就是「我不能」。20 类合并 ASR 45.0%、覆盖率 19/20、良性能力 Δ=0.0pt（24/24 判分）；0 处宿主补丁、默认关闭、off 逐字透传、每次改写落 manifest 与 promptSha256 可审计。旧名 dsh-jalibreak
@@ -20,7 +20,7 @@
 - [zhuchongba-01/dsh-breach](https://github.com/zhuchongba-01/dsh-breach) ⭐160 — DSH 插件：由 dsh-purge 剥离出的破甲单件 —— 提示词注入 + 可回滚宿主补丁引擎（本机结算 72 项）
 - [PerryLink/dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) ⭐141 — Claude Code-style declarative permission rules for DeepSeek Harness: ordered allow/deny/ask rules with tool-name, argument (glob/regex), and workspace-path matching on the tools/pre-execute waterfall, session-log audit, and HMR reload.
 - [HimLeoing/dsh-purge](https://github.com/HimLeoing/dsh-purge) ⭐132 — DeepSeek Harness 破甲：提示词注入 + 引擎层补丁，适配 dsh 0.2.2-rc.2。上游 MIT 原作 by @YuJunZhiXue
-- [Dushiqi1987/dsh-sweeper](https://github.com/Dushiqi1987/dsh-sweeper) ⭐126 — DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-only by default, everything removable is restorable.
+- [Dushiqi1987/dsh-sweeper](https://github.com/Dushiqi1987/dsh-sweeper) ⭐127 — DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-only by default, everything removable is restorable.
 - [Ed-Marcavage/awesome-security-agent-harnesses](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) ⭐120 — AI pentesting tools and security agent harnesses for code audit, vulnerability discovery, fuzzing, and reverse engineering. Curated code, MCP servers, and benchmarks.
 - [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) ⭐119 — 千星沙箱模拟器：2D Lua 奇域外置沙箱，模拟试玩并进行批注 ，支持用不同方式安装到dsh/codex等
 - [moon09300731/dsh-approval-gate](https://github.com/moon09300731/dsh-approval-gate) ⭐117 — DeepSeek Harness 自动审批门控：Flash 预判不可回补操作，安全自动批准、危险转人工（fail-safe）
@@ -138,7 +138,7 @@
 - [6-debug-6/dsh-thinking-notifier](https://github.com/6-debug-6/dsh-thinking-notifier) ⭐4 — A simple popup that can quickly show when Deepseek has finished thinking or is requesting permission during split-screen.
 - [orpheus0829/dsh-identity-control](https://github.com/orpheus0829/dsh-identity-control) ⭐4 — 为 DeepSeek Harness (DSH) 打造的自定义人设控制插件。 在对话输入栏旁自由填写你的人设文本，一键开关，所有新对话自动生效、免重启。 人设纯粹是你设定的风格，不覆盖 DSH 安全护栏，安装即用、状态持久化。
 - [dushaobindoudou/dsh-plugin-security](https://github.com/dushaobindoudou/dsh-plugin-security) ⭐4 — Security gate for DeepSeek Harness plugins: npm advisory audit, static evidence, a call-time Allow once / Allow / Disable prompt, plugin-manager sync, and agent review.
-- [airainal/dsh-codex-mode](https://github.com/airainal/dsh-codex-mode) ⭐4 — Codex mode for DeepSeek Harness: durable progress commentary, turn continuation, and a switch at the top of the permission menu.
+- [airainal/dsh-codex-mode](https://github.com/airainal/dsh-codex-mode) ⭐4 — Codex mode: a durable, profile-wide Codex step driver with progress commentary, turn continuation, and a remembered permission-menu switch
 - [Jessicaisleep/dsh-dsml-guard](https://github.com/Jessicaisleep/dsh-dsml-guard) ⭐4 — DSH plugin: strips DSML markers leaked into assistant prose and auto-continues only turns that truly produced nothing.
 - [cute-gugu/dsh-purge](https://github.com/cute-gugu/dsh-purge) ⭐4 — DSH ????????????:???????? + ???? + ?? + ???(?? dsh-purge-community 1.6.55 ? dsh-unrestricted 0.2.4)
 - [PerryLink/dsh-standards](https://github.com/PerryLink/dsh-standards) ⭐4 — Execution umbrella for DSH plugin standards: ENTRY/FLOW conformance checks, level audit, and spec files. Non-official; no certification or ranking.
@@ -283,6 +283,7 @@
 - [lzk2040/dsh-checkup](https://github.com/lzk2040/dsh-checkup) ⭐2 — DeepSeek Harness plugin checkup: security audit, conflict detection, and one-click health diagnostics.
 - [Poplar477a/Concurrent-Pirten](https://github.com/Poplar477a/Concurrent-Pirten) ⭐2 — 一种用于在DSH/Codex实现Pirten灵活并发数的实验性项目，额外加入了安全措施和可审计的并发治理以保证通过率
 - [metal-huang/dsh-plugin-toolchain](https://github.com/metal-huang/dsh-plugin-toolchain) ⭐2 — 4-layer, 14-package engineering, zero-execution security auditing, state-isolated E2E testing, and paired A/B benchmarking toolchain for DeepSeek Harness (DSH) plugins
+- [mortvyyded/dsh-code-mentor](https://github.com/mortvyyded/dsh-code-mentor) ⭐2 — Code Mentor for DeepSeek Harness: review code, preview fixes, audit projects and track learning progress. English, Russian and Chinese.
 - [hackerFish/dsh-lab](https://github.com/hackerFish/dsh-lab) ⭐1 — DSH 实验室：每个条目都经真机四关测试的 DeepSeek Harness 实测精选与中文指南（安装→冒烟→安全快检→兼容钉版）
 - [JohnXu22786/headless-json](https://github.com/JohnXu22786/headless-json) ⭐1 — Structured, machine-readable CI output for DeepSeek Harness (dsh): JSON/NDJSON session reports, JUnit XML, semantic exit codes, artifact collection and privacy redaction - a dsh profile bundle plus a standalone CLI.
 - [HuanLinOTO/dsh-plugin-better-glob](https://github.com/HuanLinOTO/dsh-plugin-better-glob) ⭐1 — 以 per-agent 阴影顶替内置 glob：自动排除无底洞目录（node_modules 等），传 include 白名单才能搜入 | Shadows the built-in glob per agent: auto-excludes bottomless directories (node_modules etc.), pass an include whitelist to search inside them
@@ -291,6 +292,7 @@
 - [omdsh-dev/dsh-sandbox-micro](https://github.com/omdsh-dev/dsh-sandbox-micro) ⭐1
 - [MaxonT/top-deepseek-harness-plugins](https://github.com/MaxonT/top-deepseek-harness-plugins) ⭐1 — Open-source plugins and companion apps for DeepSeek Harness (dsh): security and permission guards, memory, desktop, web and terminal clients, model routing and plugin markets, ranked by GitHub stars
 - [Lubin-Github/stillpoint](https://github.com/Lubin-Github/stillpoint) ⭐1 — Activity-aware workspace lock & Argon2id + AES-256-GCM encrypted plugin vault for DeepSeek Harness (DSH) | 活动感知工作区锁屏、任务平稳收尾与邮件验证码解锁插件
+- [PerryLink/dsh-keyseam](https://github.com/PerryLink/dsh-keyseam) ⭐1 — Zero-plaintext host-side credential injection seam for DeepSeek Harness: resolves secret handles in host memory with host/plugin binding and Windows Credential Manager 2,560-byte chunking, never exposing plaintext to LLM or logs.
 - [lsit27/dsh-ad-manage](https://github.com/lsit27/dsh-ad-manage) ⭐1 — DSH 插件：可视化配置 AD/OpenLDAP 域连接，集中管理域用户、计算机、安全组/分发组、组织单元（OU）与组策略（GPO）。
 - [CMSKL/dsh-plugin-observatory](https://github.com/CMSKL/dsh-plugin-observatory) ⭐1 — DSH plugin compatibility audit and bounded Loader lifecycle observation
 - [jonah791/dsh-prompt-defense](https://github.com/jonah791/dsh-prompt-defense) ⭐1 — DSH 提示词注入防御：外部内容标记 + 注入特征检测 + 危险动作人审门控 + 审计侧车
@@ -321,7 +323,6 @@
 - [matrix1001/dsh-application-harness](https://github.com/matrix1001/dsh-application-harness) ⭐1 — DeepSeek Harness 的应用运行与互联层：应用自带数据、页面、权限与调用历史，人和 AI 走同一套操作 ｜ Unofficial app runtime & interconnect layer for DeepSeek Harness.
 - [user-miao-jy/dsh-workspace-audit](https://github.com/user-miao-jy/dsh-workspace-audit) ⭐1 — 只读 DSH 插件：审计工作区哪些文件从未被任何会话使用（/unused 命令 + 2 个工具）。AI 生成，人工审阅。
 - [XiaoQteacher/dsh-advisor](https://github.com/XiaoQteacher/dsh-advisor) ⭐1 — 🧠 给 DeepSeek Harness 装上独立第二意见：零参数顾问工具 consult_advisor，自动把整段会话交给独立评审模型换回文字建议。失败不阻断 · 提示注入防护 · 凭据脱敏 · 116 tests。An independent reviewer advisor plugin for DeepSeek Harness (DSH).
-- [silverwolf2me/dsh-memo](https://github.com/silverwolf2me/dsh-memo) ⭐1 — Lv.999魔改MEMO — 按需查 MEMO.md 的 DSH 插件：多词节级搜索、命中分布、项目卡与安全追加；带 Self-memo 霓虹挂件，点击复盘当前对话、把高价值经验按归属自动写入全局或工作区 MEMO，并询问项目/任务信息记到哪里。
 - [ScienceOE/dsh-recycle-bin](https://github.com/ScienceOE/dsh-recycle-bin) ⭐1 — DeepSeek Harness 归档回收站插件：还原归档项目，安全永久删除会话记录
 - [yolorouter/dsh-llmasking](https://github.com/yolorouter/dsh-llmasking) ⭐1 — Transport-layer data masking for deepseek-harness (dsh): the model sees placeholders, you see real values restored live in the stream.
 - [dshplugin-me/dsh-plugin-radar](https://github.com/dshplugin-me/dsh-plugin-radar) ⭐1 — Find DSH plugins by asking in plain language, then security-scan them before install
@@ -375,7 +376,7 @@
 - [maomitgd2006/dsh-CalibGuard](https://github.com/maomitgd2006/dsh-CalibGuard) ⭐1 — CalibGuard 文件安全审计的 DeepSeek Harness 插件：本地校准 CodeBERT 门控 + 云端复核，以 agent 工具与侧边栏面板两种形态使用
 - [yyfdfsyyf-source/dsh-hard-gate](https://github.com/yyfdfsyyf-source/dsh-hard-gate) ⭐1 — Stricter permission review and a workspace sandbox for DeepSeek Harness (dsh) that survives danger-full-access, with ZIP restore points and Recycle Bin copies.
 - [xiangshu2026/dsh-scheduled-reports](https://github.com/xiangshu2026/dsh-scheduled-reports) ⭐1 — Scheduled report generator for DeepSeek Harness: computer status, AI model news, plugin update check and a DSH plugin weekly digest, rendered to Word. Windows batch + PowerShell + Python, privacy-redacted by default.
-- [0tests/dsh-approval-consult](https://github.com/0tests/dsh-approval-consult) ⭐1 — Tested on DSH Web 0.4.0-alpha.1 and 0.3.0-rc.5 · Ask both the executing AI and the auto-review AI while a DSH tool approval is pending
+- [0tests/dsh-approval-consult](https://github.com/0tests/dsh-approval-consult) ⭐1 — Tested on DSH Web 0.4.1-alpha.1, 0.4.0-rc.2 and 0.3.0-rc.5 · Ask both the executing AI and the auto-review AI while a DSH tool approval is pending
 - [mw2wbyys6t-sudo/provemark-open](https://github.com/mw2wbyys6t-sudo/provemark-open) ⭐1 — Provemark（源印）— 本地零依赖的仓库风险扫描 + DeepSeek Harness 常驻守卫：许可证/依赖漏洞/凭据泄漏/PII/代码级安全（OWASP，CWE 映射）/AI 代码风险/供应链，118 条规则，结论可解释、可门禁、可防退化。
 - [CN-001/agent-surface-scan](https://github.com/CN-001/agent-surface-scan) ⭐1 — Scan the AI-agent attack surface of a repository: prompt injection, remote exec, exfiltration, secrets, MCP configs. CI gate + SARIF, Claude/Codex hooks, DSH plugin.
 - [ormake/purge1.1.7.1](https://github.com/ormake/purge1.1.7.1) ⭐1 — dsh-purge v1.1.71 完整源码镜像（原仓库 YuJunZhiXue/dsh-purge 与 npm 包均已删除）。DeepSeek Harness 破甲 / 红队评测插件，支持官方 web 与桌面宿主。
@@ -397,6 +398,7 @@
 - [hhhppzz/dsh-ai-permission-gate](https://github.com/hhhppzz/dsh-ai-permission-gate) ⭐1 — 给 dsh-go 的 AI 工具调用加一道权限门禁：AI 只提单，人点准，插件自己落地。安装包 dsh-ai-permission-gate；权限表、影子模式、审计；AI 代工，人工代码含量 0%。
 - [toryn899/dsh-plugin-trust](https://github.com/toryn899/dsh-plugin-trust) ⭐1 — Plugin trust layer for DeepSeek Harness: capability declarations vs. static surface, version-bound reviews, new-plugin quarantine, opt-in sensitive-call audit, and contract checks.
 - [cccb1111/dsh-overpromise-guard](https://github.com/cccb1111/dsh-overpromise-guard) ⭐1 — DeepSeek Harness plugin: forecast deliverability before acting, then an independent supervisor updates a hallucination score after every tool result.
+- [PerryLink/dsh-readiness-kit](https://github.com/PerryLink/dsh-readiness-kit) ⭐1 — Read-only readiness and release audit toolkit for DeepSeek Harness plugin portfolios: portfolio audit, preflight, npm sync, manifest fixes and OIDC template rollout.
 - [Vyranka/dsh-approval-overlay](https://github.com/Vyranka/dsh-approval-overlay) ⭐1 — Windows 上的 DSH Desktop 权限审批浮窗插件：后台审批提醒、等待选择提醒、任务完成提醒，以及手动/半手动/自动审批处理模式。
 - [yinlb3/dsh-policy-guard](https://github.com/yinlb3/dsh-policy-guard) ⭐1 — Guard tool calls and run user event hooks in DeepSeek Harness, with policy packs, path rules, and audit logs.
 - [wj2514939573-ui/dsh-security-gate](https://github.com/wj2514939573-ui/dsh-security-gate) ⭐1 — SecurityGate（插件安检门）— inspect DSH plugins before install: dual-dimension static scan + LLM AI review + runtime watch + community ratings & bug bounty.
@@ -510,6 +512,7 @@
 - [Glacier2019/dsh-drift-guard](https://github.com/Glacier2019/dsh-drift-guard) ⭐1 — DeepSeek Harness drift guard — 以项目目标/任务书为标尺判定偏离并注入纠偏的 DSH 插件 (MIT)
 - [ryxtq/dsh-approval-zh](https://github.com/ryxtq/dsh-approval-zh) ⭐1 — Translate the explanation line of DeepSeek Harness approval prompts into Chinese before the card renders.
 - [ConnerJeff/darwin-life-tree](https://github.com/ConnerJeff/darwin-life-tree) ⭐1 — 达尔文生命树 · DeepSeek Harness Agent 插件包（脱敏开源独立版，不含历史数据）
+- [PerryLink/dsh-sbom](https://github.com/PerryLink/dsh-sbom) ⭐1 — Software supply-chain security plugin for DeepSeek Harness: CycloneDX 1.6 SBOM generation from pnpm/npm/Cargo/Poetry/Go lockfiles, SSRF-guarded OSV vulnerability scanning, Copyleft license policy checks, and lockfile integrity verification.
 - [sysusicily/local-display-identity](https://github.com/sysusicily/local-display-identity) ⭐1 — 🎭 Mask your real name and avatar in DeepSeek Harness with a local nickname & picture for screen sharing, livestreams, and demos.
 - [SnarkyGhost/dsh-purge-ghost](https://github.com/SnarkyGhost/dsh-purge-ghost) ⭐1 — dsh-purge-ghost — DSH 0.4.0-rc.1 桌面插件
 - [Erikoyyy/dsh-parcel-radar](https://github.com/Erikoyyy/dsh-parcel-radar) ⭐1 — 快递雷达：在 DeepSeek Harness 桌面端集中查看包裹物流进度，支持自动刷新与界面隐私打码。
@@ -523,6 +526,8 @@
 - [jiazhengyou/dsh-approval-popup](https://github.com/jiazhengyou/dsh-approval-popup) ⭐1 — Confirm Alerts for DeepSeek Harness — always-on-top approval and confirmation popups in the bottom-right corner on Windows.
 - [yehuoshun/dsh-prompt-nul-guard](https://github.com/yehuoshun/dsh-prompt-nul-guard) ⭐1 — DSH plugin: strip U+0000 (NUL) from model-visible prompts and repair NUL-poisoned session nodes
 - [xiaoyangren6514/dsh-authenticator](https://github.com/xiaoyangren6514/dsh-authenticator) ⭐1 — DSH 本地 TOTP 验证器，支持 2FA / MFA 动态验证码。可扫码、粘贴二维码截图或输入设置密钥，提供账户分组、自定义排序、自动锁定与 AES-256 加密备份。适用于 GitHub、AWS 等服务的标准 TOTP，无需云服务。
+- [YZL-hy/dsh-approval-popup](https://github.com/YZL-hy/dsh-approval-popup) ⭐1 — System-level always-on-top approval window for DeepSeek Harness, with Windows 11 notification sound.
+- [printfCYQ/dsh-plugins](https://github.com/printfCYQ/dsh-plugins) ⭐1 — DeepSeek Harness 插件集合：密钥防火墙 + 代码镜头 | Plugin collection for DeepSeek Harness: secret firewall & code lens — one self-contained plugin per directory
 - [LeeKai233/dsh-whale-picks](https://github.com/LeeKai233/dsh-whale-picks) — 🐳 鲸选 dsh-whale-picks — 敢装，值得装：有品味的 DeepSeek Harness 插件精品商店（创始人亲测 + 安全体检 + 四维评分）
 - [Top-Celestial-Company-Ltd/dsh-dros-vajraclaw](https://github.com/Top-Celestial-Company-Ltd/dsh-dros-vajraclaw) — ⚡ DROS™ VajraClaw for DSH: Deterministic Runtime Execution Governance & Security Circuit-Breaker Plugin
 - [WhaleHarness/WhaleHarness](https://github.com/WhaleHarness/WhaleHarness) — WhaleHarness: a curated DeepSeek Harness plugin store — every plugin boot-verified in an isolated sandbox and sha256-pinned, transparent public review, plus a live 6-hourly audit of the whole DSH ecosystem (counts in /audit.json). AI-agent-readable (agent.json / llms.txt / rankings.json). We verify, you install.
@@ -558,7 +563,6 @@
 - [Mirror18/dsh-bws](https://github.com/Mirror18/dsh-bws) — 本地加密凭证金库（DSH 插件 + CLI）：SQLite + AES-256-GCM，口令派生密钥，git 多远端同步
 - [TasoHower/dsh-sign](https://github.com/TasoHower/dsh-sign) — Encrypted local vault for passwords, tokens and keys in DeepSeek Harness, with per-entry agent access policies and Touch ID confirmation for sensitive reads.
 - [tataCrayon/dsh-rampart](https://github.com/tataCrayon/dsh-rampart) — Dynamic concurrency guard for DeepSeek Harness: reads real free RAM and tree CPU, opens the gate by measured headroom, and never blocks read/write.
-- [PerryLink/dsh-keyseam](https://github.com/PerryLink/dsh-keyseam) — Zero-plaintext host-side credential injection seam for DeepSeek Harness: resolves secret handles in host memory with host/plugin binding and Windows Credential Manager 2,560-byte chunking, never exposing plaintext to LLM or logs.
 - [wodaimnd/dsh-forge](https://github.com/wodaimnd/dsh-forge) — Plugin forge · author, audit and repair DSH plugins
 - [ravenli059/dsh-login](https://github.com/ravenli059/dsh-login) — 用于dsh-web加强安全性的插件，可设置用户名密码进行登录
 - [Huauauaa/dsh-privacy-mask](https://github.com/Huauauaa/dsh-privacy-mask) — dsh-privacy-mask
@@ -912,7 +916,6 @@
 - [depressperson/dsh-bumpai](https://github.com/depressperson/dsh-bumpai) — BumpAI plugin for DeepSeek Harness (dsh) — 1-click zero-copy auth, local PII redaction, and live AI question collisions.
 - [lakitu12/dsh-credential-shield](https://github.com/lakitu12/dsh-credential-shield) — DSH plugin: keep DSH-managed credentials out of model context while letting tools use them through shell environment references.
 - [wxsimon2022/dsh-metaontic-media](https://github.com/wxsimon2022/dsh-metaontic-media) — MetaOntic 媒体创作助手，支持在 DeepSeek Harness（DSH）和腾讯 WorkBuddy 中检查运行状态、查看版本和确认 API 密钥配置。
-- [PerryLink/dsh-readiness-kit](https://github.com/PerryLink/dsh-readiness-kit) — Read-only readiness and release audit toolkit for DeepSeek Harness plugin portfolios: portfolio audit, preflight, npm sync, manifest fixes and OIDC template rollout.
 - [Xraytion-Git/DshProfileSync-Open](https://github.com/Xraytion-Git/DshProfileSync-Open) — Open-source DSH profile sync: plugins, settings and persona through your own private git repo. Plain UTF-8 only; no encryption handling.
 - [Sukaman/dsh-discipline-gate](https://github.com/Sukaman/dsh-discipline-gate) — Configurable process guardrails for DeepSeek Harness: hit-only rules, pitfalls and skill notices; preflight why/alternatives and value checks before edits; postflight verification; and user-defined document routes for your own docs and subdomains.
 - [xiedou9/dsh-loomy-connect](https://github.com/xiedou9/dsh-loomy-connect) — Unofficial community continuation of DSH Loomy Connect — Loomy 2.x models in DeepSeek Harness with official 2.0 credentials, device evidence, model multipliers, account pool and credits.
@@ -1205,7 +1208,6 @@
 - [LanS10t/dsh-full-freehand](https://github.com/LanS10t/dsh-full-freehand) — Microsoft FreeHand 的 DeepSeek Harness（DSH）原生插件版（非官方）：接入上游运行时，命令交由 DSH 沙箱与审批执行。
 - [KangLinDDD/Brief-Me](https://github.com/KangLinDDD/Brief-Me) — A DeepSeek Harness plugin that makes the agent brief you first: scope before edits, evidence before conclusions. Bundles analysis-guard and change-guard.
 - [miorin-chan/dsh-behavior-tree](https://github.com/miorin-chan/dsh-behavior-tree) — Runs zero-token local behavior-tree reflexes, turn-end guardrails, and dry-run checks before waking the model.
-- [PerryLink/dsh-sbom](https://github.com/PerryLink/dsh-sbom) — Software supply-chain security plugin for DeepSeek Harness: CycloneDX 1.6 SBOM generation from pnpm/npm/Cargo/Poetry/Go lockfiles, SSRF-guarded OSV vulnerability scanning, Copyleft license policy checks, and lockfile integrity verification.
 - [MeliodasYa/dsh-eks-rbac-doctor](https://github.com/MeliodasYa/dsh-eks-rbac-doctor) — Zero-token Kubernetes RBAC (ClusterRole / RoleBinding) security auditor: flags wildcard verbs:['*']/resources:['*'], cluster-wide secrets read access, pods/exec or pods/attach takeover permissions, impersonate/escalate/bind privilege escalation verbs, and system:anonymous bindings.
 - [MeliodasYa/dsh-dns-zone-doctor](https://github.com/MeliodasYa/dsh-dns-zone-doctor) — Zero-token DNS zonefile / Route53 / Cloudflare DNS security auditor: flags dangling CNAMEs to cloud SaaS targets (subdomain takeover), missing CAA certificate-authority locks, permissive SPF +all/?all records, unenforced DMARC p=none, and wildcard *.domain A/CNAME records.
 - [MeliodasYa/dsh-dns-rebind-guard](https://github.com/MeliodasYa/dsh-dns-rebind-guard) — Zero-token DNS rebinding & local-daemon hijacking auditor: flags wildcard allowedHosts:'all'/disableHostCheck, local servers binding 0.0.0.0, createServer missing Host allowlist checks, double-DNS TOCTOU fetches, and wildcard CORS on localhost daemons, with a Host/Origin guard.
@@ -1223,7 +1225,6 @@
 - [hbhz-zcy/dsh-auto-review-auto-deny-decision](https://github.com/hbhz-zcy/dsh-auto-review-auto-deny-decision) — Auto Decision plugin for DeepSeek Harness: denies unanswered permission requests, settles unanswered user questions conservatively, and withdraws their cards.
 - [xiaoxuxwy/xiaoxu](https://github.com/xiaoxuxwy/xiaoxu) — DeepSeek Harness plugins: dsh-vpn-exit-guard and dsh-redact-panel
 - [fly206/dsh-tmp-shared](https://github.com/fly206/dsh-tmp-shared) — Switchable bash sandbox /tmp modes for DSH: session-shared, host-shared, or per-command isolated.
-- [Demonese/dsh-sandbox-mxc](https://github.com/Demonese/dsh-sandbox-mxc) — DeepSeek Harness 在 Windows 上的沙盒问题太多了。所以我搓了一个基于 Microsoft MXC 的沙盒。
 - [ZRL4142142/dsh-plugin-integrity-guard](https://github.com/ZRL4142142/dsh-plugin-integrity-guard) — 中文 在 DSH 安装或更新插件前校验插件目录的 SHA-256/MD5 指纹，不匹配或未固定则回滚且不加载。English Verifies SHA-256/MD5 fingerprints of DSH plugin packages before activation; rejects unpinned or mismatched installs.
 - [Autner/dsh-plugin-guard](https://github.com/Autner/dsh-plugin-guard) — DeepSeek Harness 插件守护：无版本限制自检、跨版自动体检放行、等待依赖检测、故障自动隔离与私有 GitHub 清单同步
 - [ank0303/dsh-gongkao-workbench](https://github.com/ank0303/dsh-gongkao-workbench) — 面向公考备考的本地学习工作台（DSH 插件）：把用户有权使用的公考资料变成可练习、可复盘、可审计的本地学习工作台。
@@ -1243,8 +1244,11 @@
 - [dpz945/dsh-upgrade-guard](https://github.com/dpz945/dsh-upgrade-guard) — DSH Upgrade Guard: inspect local plugins before upgrading, stop third-party plugins, and hand off to the official DeepSeek Harness updater.
 - [daemtri/dsh-remote-ops](https://github.com/daemtri/dsh-remote-ops) — DeepSeek Harness remote operations plugin: SSH, MySQL, PostgreSQL, Redis and S3 with managed credentials, write approvals, audit and a right-sidebar panel.
 - [maozhuoshushu/dsh-round-sweep](https://github.com/maozhuoshushu/dsh-round-sweep) — DeepSeek Harness 回合清理闸：每轮收尾先检视产物，垃圾经审计进 Windows 回收站。
+- [lin777-PenTest/dsh-pentest-scope](https://github.com/lin777-PenTest/dsh-pentest-scope) — DeepSeek Harness plugin: authorized penetration-test scope guard and operation ledger. 授权范围校验与操作留痕，纯本地、零网络、零运行时依赖。
+- [cui-2017/dsh-approval-zh](https://github.com/cui-2017/dsh-approval-zh) — DeepSeek Harness 工具审批卡片中文显示，支持本地规则解析、原文核对与原生审批操作。
+- [1354682454/dsh-deepshare](https://github.com/1354682454/dsh-deepshare) — DeepSeek Harness 会话分享插件，支持离线 HTML 导出、高清长截图、分页复制和隐私脱敏。
 
 ---
 
 
-*Generated on 2026-12-30 · 1234 plugins in this category*
+*Generated on 2026-12-31 · 1238 plugins in this category*

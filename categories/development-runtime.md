@@ -4,14 +4,14 @@
 > Plugin managers, SDKs, CLIs, desktop wrappers, and developer tooling.
 
 
-**2384 plugins**
+**2390 plugins**
 
 
 ---
 
-- [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) ⭐38342 — 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
-- [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) ⭐19291 — DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版
-- [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) ⭐15723 — The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
+- [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) ⭐38399 — 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
+- [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) ⭐19295 — DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版
+- [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) ⭐15784 — The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
 - [Ebony-Vinyl/EAC-Desktop](https://github.com/Ebony-Vinyl/EAC-Desktop) ⭐4132 — Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存
 - [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) ⭐3757 — DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.
 - [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) ⭐3065 — Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.
@@ -25,10 +25,10 @@
 - [ccch1mneyyy/working-activity](https://github.com/ccch1mneyyy/working-activity) ⭐629 — Lively Working-line extension for pi CLI and DSH
 - [dshplugin/dsh-plugin-hub](https://github.com/dshplugin/dsh-plugin-hub) ⭐618 — DSH Plugin 插件市场 - DeepSeek Harness Plugin Market (DSH) 下载与安装 · 插件大全
 - [LivXue/dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop) ⭐615 — The most comprehensive DeepSeek Harness plugin market — refreshed daily, sourced across the Internet, reviewed before publishing.
-- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) ⭐508 — SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.
-- [polang233/dsh-plugin-index](https://github.com/polang233/dsh-plugin-index) ⭐477 — Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场
-- [xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) ⭐469 — DeepSeek Harness (DSH) backup & restore plugin — export, import, migrate and sync your complete DSH configuration, plugins, MCP servers, skills and workspace. One-click migration to another machine.
-- [imsai-sh/awesome-deepseek-harness-plugins](https://github.com/imsai-sh/awesome-deepseek-harness-plugins) ⭐441 — DeepSeek Harness plugin store, marketplace and hub — 11,000+ dsh plugins with search, rankings, install commands and a free public API. DeepSeek Harness 插件市场 / 插件商店：自动收集与格式校验，免费搜索 API。deepseek1024.com
+- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) ⭐510 — SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.
+- [polang233/dsh-plugin-index](https://github.com/polang233/dsh-plugin-index) ⭐484 — Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场
+- [xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) ⭐473 — DeepSeek Harness (DSH) backup & restore plugin — export, import, migrate and sync your complete DSH configuration, plugins, MCP servers, skills and workspace. One-click migration to another machine.
+- [imsai-sh/awesome-deepseek-harness-plugins](https://github.com/imsai-sh/awesome-deepseek-harness-plugins) ⭐443 — DeepSeek Harness plugin store, marketplace and hub — 11,000+ dsh plugins with search, rankings, install commands and a free public API. DeepSeek Harness 插件市场 / 插件商店：自动收集与格式校验，免费搜索 API。deepseek1024.com
 - [hikariming/dshfind](https://github.com/hikariming/dshfind) ⭐434 — DSH (DeepSeek Harness) 原理学习、插件市场与最佳实践 · Learn DSH principles, plugin marketplace & best practices
 - [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae) ⭐394 — Connect locally signed-in Trae models to DeepSeek Harness with a read-only credits overview.
 - [lxj5820/dsh-boot-animation](https://github.com/lxj5820/dsh-boot-animation) ⭐386 — DSH plugin: replaces the kernel boot page with a full-window video clip, then dissolves into the app. 中文说明见 MANUAL.md
@@ -1208,6 +1208,7 @@
 - [WLXB-GC7/dsh-SoulEval](https://github.com/WLXB-GC7/dsh-SoulEval) ⭐1 — SoulEval for DeepSeek Harness — evidence-gated plugin diagnostics, a 110-plugin catalog, loadouts, soul cards, and a 5-file backup fuse.
 - [duma520/dsh-startup-doctor](https://github.com/duma520/dsh-startup-doctor) ⭐1 — DSH 启动体检插件：启动后在后台测量冷启动各阶段耗时，读取启动计时日志找出慢 MCP 连接与慢插件、巡检过大的插件目录，输出中文诊断报告与建议，不联网、不改配置。
 - [duma520/dsh-auto-upgrade](https://github.com/duma520/dsh-auto-upgrade) ⭐1 — DSH 桌面端自动升级插件：官方 feed 检查 → 三重校验 → 备份 → 静默安装 → 重启 → 升级 CLI 与官方插件 → 终验，支持一键回滚
+- [johnson-learn/learn.dpharness.tasklist](https://github.com/johnson-learn/learn.dpharness.tasklist) ⭐1 — deepseek harness tasklist
 - [ShiraGawaAnri/dsh-at-mention](https://github.com/ShiraGawaAnri/dsh-at-mention) — DSH 配置档插件(profile bundle):像 Claude Code / Codex Desktop 一样,在输入框输入 `@` 提及**当前会话所在工作区**的文件/目录,支持带优先级的模糊搜索与键盘补全。
 - [wave-av/wave-runtime-registry](https://github.com/wave-av/wave-runtime-registry) — WAVE's curated index of the agent-harness plugin ecosystem — measured stars + WAVE verdicts per entry. Public, CI-gated.
 - [Jesse-njx/dsh-plugin-manager-registry](https://github.com/Jesse-njx/dsh-plugin-manager-registry) — @dsh-pm/registry — discover dsh plugins by merging the awesome-dsh-plugin list, GitHub dsh-plugin-topic search, and npm keyword search into one deduped, offline-tolerant registry (the discovery engine of dsh pm)
@@ -2393,8 +2394,13 @@
 - [DearVampire/dsh-kernel-update](https://github.com/DearVampire/dsh-kernel-update) — Check for a newer dsh kernel from the sidebar footer and upgrade it in place: only changed packages are downloaded, the switch is one atomic pointer write, and a failed health check rolls back to the previous tree.
 - [niyd1234/dsh-desktop-task-notifier](https://github.com/niyd1234/dsh-desktop-task-notifier) — A crafted desktop completion card for DeepSeek Harness tasks on Windows. Shows when DSH is in the background; click to open the session; sound on by default.
 - [shipyard-products/dsh-profile-backup-rollback-and-cloud-sync](https://github.com/shipyard-products/dsh-profile-backup-rollback-and-cloud-sync) — XWorkmate DSH plugin for profile snapshot backup, plugin list/version import-export, state rollback, and multi-account cloud sync
+- [Tangzhou572/dsh-cg-appreciation](https://github.com/Tangzhou572/dsh-cg-appreciation) — cg鉴赏：DSH 启动动画 + 侧栏随时看 CG 的非官方个人魔改版（基于 lxj5820/dsh-boot-animation 0.1.0，能用就不更新，建议支持原作者）
+- [winner88666666/dsh-auto-restart](https://github.com/winner88666666/dsh-auto-restart) — Adds a restart button to the top-right title bar of the Windows desktop app. 为 Windows 桌面版右上角标题栏添加一键重启按钮。
+- [AsukaYaka/dsh-go-codex-switch](https://github.com/AsukaYaka/dsh-go-codex-switch) — DSH Go 原生界面的 Codex CLI 切换插件：一键切换 API Key 档位与模型、粘贴 config.toml 自动识别、切换默认上下文窗口、检测更新 Codex（仅支持 dsh-go，仅适用于 Codex CLI）
+- [luyu-go/dsh-index-dedupe](https://github.com/luyu-go/dsh-index-dedupe) — Aggregate, deduplicate and locally serve DSH plugin-market indexes with fast README and icon loading.
+- [wyy542719087-web/dsh-fatfish-guard](https://github.com/wyy542719087-web/dsh-fatfish-guard) — 肥鱼魔王护 · Fatfish Guard | Windows plugin for DeepSeek Harness (DSH) Creator mode. 插件启停存档、风险二次确认和离线救援。Activation history, risk confirmation and offline undo.
 
 ---
 
 
-*Generated on 2026-12-30 · 2384 plugins in this category*
+*Generated on 2026-12-31 · 2390 plugins in this category*

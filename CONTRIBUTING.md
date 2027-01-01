@@ -42,7 +42,7 @@ If the entry already exists in the wrong category, open an issue instead.
 
 If your plugin is published to npm and its `package.json` declares `dsh.bundle` (with a `patch` file path or list) and a `repository` field pointing back at your GitHub repo, the sync picks it up automatically and lists it in [index.json](https://billliao.github.io/awesome-dsh-plugin/index.json) (the DSH plugin market index source) — no PR needed.
 
-- Package name must match the repo name (lowercased), e.g. repo `owner/dsh-foo` → npm package `dsh-foo`
+- For `owner/dsh-foo`, the sync checks `dsh-foo` first. If it is missing or unrelated, the sync also checks `@owner/dsh-foo` (lowercase) in bounded batches. For this fallback, the repository's root `package.json` must declare that scoped name and a public DSH bundle. Discovery may take several syncs.
 - Package must not be `private` and the listed version must not be deprecated
 - GitHub repo still needs the `dsh-plugin` topic to appear in the category lists
 

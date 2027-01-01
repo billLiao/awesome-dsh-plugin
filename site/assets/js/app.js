@@ -13,6 +13,7 @@
   var FLAG_ARCHIVED = 1;
   var FLAG_INSTALLABLE = 2;
   var FLAG_CUSTOM_URL = 4;
+  var FLAG_SCOPED = 8;
 
   /* ---------- i18n ---------- */
 
@@ -246,6 +247,7 @@
       _date: "",
       _arch: (flags & FLAG_ARCHIVED) !== 0,
       _inst: (flags & FLAG_INSTALLABLE) !== 0,
+      _scoped: (flags & FLAG_SCOPED) !== 0,
       _name: name,
       _owner: owner,
       _repo: repo,
@@ -476,6 +478,7 @@
 
   function matchToken(p, t) {
     var tk = t.tk, best = 0, hit = false;
+    if (p._scoped && tk === "@" + p._name) return 60;
     if (p._repo === tk) { hit = true; best = 60; }
     var repoMatch = t.short ? (t.re.test(p._repo) || t.re.test(p._name)) : (p._repo.indexOf(tk) !== -1 || p._name.indexOf(tk) !== -1);
     if (repoMatch) { hit = true; if (best < 22) best = 22; if (getRw(p).has(tk) && best < 40) best = 40; }

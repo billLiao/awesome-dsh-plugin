@@ -4,7 +4,7 @@
 > Agent skill packs, SKILL.md collections, and skill managers.
 
 
-**1070 plugins**
+**1072 plugins**
 
 
 ---
@@ -12,7 +12,7 @@
 - [CallMeGuLab/dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) ⭐1867 — 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
 - [MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) ⭐701 — DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH
 - [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) ⭐670 — Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.
-- [FeatherHunter/dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) ⭐496 — 🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗
+- [FeatherHunter/dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) ⭐497 — 🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗
 - [techflag/workdsh](https://github.com/techflag/workdsh) ⭐383 — A WorkBuddy-style desktop workspace powered by the DSH plugin ecosystem. WorkDSH manages projects, assets, experts, skills and connectors locally on desktop. All features are extensible via DeepSeek Harness plugins. Local-first, open ecosystem.
 - [zhaoolee/notes](https://github.com/zhaoolee/notes) ⭐365 — 开源版锤子便签，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持多租户，一键生成公众号格式，支持导出便签为图片
 - [LayneChai/superpowers-dsh](https://github.com/LayneChai/superpowers-dsh) ⭐179 — Superpowers skills for DeepSeek Harness: TDD, debugging, planning, and collaboration skills adapted from obra/superpowers
@@ -26,7 +26,7 @@
 - [xiaotianya14/apk-reverse-skill](https://github.com/xiaotianya14/apk-reverse-skill) ⭐65 — 手机版逆向skill —— Android APK 逆向研究技能包：解包、反编译、安全审计、补丁重签、真机验证；跑在 DSH Go 手机版，工具链按需下载。
 - [vlln/plugin-registry](https://github.com/vlln/plugin-registry) ⭐60 — DSH 插件生态基建：薄控制台（浏览器面板管理官方 repository 插件，0 patch）+ make-dsh-plugin skill 官方插件开发引导
 - [aa2246740/dsh-skillhub](https://github.com/aa2246740/dsh-skillhub) ⭐56 — DSH manager for user Skills already on disk in Agent home and DSH home
-- [Imzl-zl/dsh-toolbox-ui](https://github.com/Imzl-zl/dsh-toolbox-ui) ⭐53 — Toolbox panel for DeepSeek Harness Web: MCP manager (tools & JSON Schema, market, import, workspace copy) and skills manager (scopes & shadowing, enable/disable, model auto-invocation, skillhub.cn market).
+- [Imzl-zl/dsh-toolbox-ui](https://github.com/Imzl-zl/dsh-toolbox-ui) ⭐54 — Toolbox panel for DeepSeek Harness Web: MCP manager (tools & JSON Schema, market, import, workspace copy) and skills manager (scopes & shadowing, enable/disable, model auto-invocation, skillhub.cn market).
 - [cheshireez/dsh-skill-hub](https://github.com/cheshireez/dsh-skill-hub) ⭐52 — dsh Web GUI 技能中枢：浏览/搜索全部本地技能、按技能或分组启停；安装前审计拦截隐藏字符与管道执行、一键修 frontmatter；内置 GitHub 市场（commit 钉住来源）、本地改动检测、跨 agent 导入、可恢复回收站。 dsh web GUI skill hub: browse/search all local skills, per-skill/group toggles, install-time audit (hidden chars, pipe-to-shell), GitHub market with commit pins, local-edit detection, cross-agent import, restorable trash.
 - [weibaohui/skills-management](https://github.com/weibaohui/skills-management) ⭐50 — DeepSeek Harness 插件：技能市场——安装/删除/详情 API + 管理界面
 - [taxueseek/plugin-fast-adapt](https://github.com/taxueseek/plugin-fast-adapt) ⭐50 — Keep DSH plugins working across host upgrades: reads official upgrade guides directly, scans plugin code for breaking changes, smoke-tests in memory, scaffolds five plugin forms. Agent-native skill, zero dependencies
@@ -40,6 +40,7 @@
 - [YanKaFei/art-aesthetic-vault-2.0](https://github.com/YanKaFei/art-aesthetic-vault-2.0) ⭐33 — A visual style library that turns art movements, drawing styles, film looks and camera recipes into composable prompt layers. Obsidian + CLI + DSH Skill.
 - [liustack/pptwise](https://github.com/liustack/pptwise) ⭐33 — A real PowerPoint, not HTML. Tell your AI what to cover and pptwise builds an editable deck on your own machine. Agent skill + DSH plugin, no account and no API key to render. | 真正的 PPT，不是 HTML。跟 AI 说要讲什么，pptwise 在你自己电脑上做出一份能改的 PPT。Agent skill + DSH 插件，不用注册，渲染不用 API key。
 - [w1251788888-web/moxi-drama-studio](https://github.com/w1251788888-web/moxi-drama-studio) ⭐32 — 墨戏生花 · Moxi｜跑在 DeepSeek Harness 上的短剧创作工作台（源码公开 · 个人非商业免费；商业使用需联系作者授权）：无限画布 + 管理后台 + 规则包 + 技能。一句话故事 → 30 集剧本 → 确定性检查 → 可拍性签收 → 人工放行 → 导出 docx，数据全存本机。A source-available short-drama workbench for DeepSeek Harness.
+- [thePlannerIvan/planners-form](https://github.com/thePlannerIvan/planners-form) ⭐28 — 在 DeepSeek Harness 设置中勾选 Skill，安装并更新所需的配套工具。
 - [Sivan757/dsh-agent-plugins-market](https://github.com/Sivan757/dsh-agent-plugins-market) ⭐28 — Skills and extensions manager for DeepSeek Harness (DSH). Install Claude Code, Codex, Cursor and Kimi plugin repositories as they are, without waiting for a DSH port.
 - [gongyijie85/dsh-ponytail](https://github.com/gongyijie85/dsh-ponytail) ⭐26 — Ponytail, lazy senior dev mode, for DeepSeek Harness: 6 skills adapted from DietrichGebert/ponytail (MIT)
 - [Kaiji-Z/dsh-plugin-lookatstudy](https://github.com/Kaiji-Z/dsh-plugin-lookatstudy) ⭐26 — dsh community plugin: turn any markdown/folder/GitHub learning repo into a guided AI-tutor course (gated skill tree, BKT mastery, SM-2 reviews) inside DeepSeek Harness
@@ -64,6 +65,7 @@
 - [summersummer-liu/dsh-swiss-grid](https://github.com/summersummer-liu/dsh-swiss-grid) ⭐13 — Swiss grid design plugin for DeepSeek Harness — compute 版心, columns, baseline and type scale, then build print-ready SVG-to-PDF posters with a grid-overlay proof.
 - [darker2016/WorkbuddySkillGroups4DSH](https://github.com/darker2016/WorkbuddySkillGroups4DSH) ⭐12 — WorkBuddy 专家团 Skill 开源包 → DeepSeek Harness (dsh) 插件式 skillgroups 包：44 个多角色专家团队 SKILL.md bundle，支持 ~/.dsh/skills 安装与 Cordis 插件注册。WorkBuddy expert-team skill groups repackaged as a DeepSeek Harness plugin skillgroups pack (44 SKILL.md bundles).
 - [montersy123/dsh-skill-market](https://github.com/montersy123/dsh-skill-market) ⭐12 — Browse, search and install SkillHub skills inside DeepSeek Harness. / 在 DeepSeek Harness 内浏览、搜索并安装 SkillHub 技能。
+- [vecnode/dsh-ade](https://github.com/vecnode/dsh-ade) ⭐12 — vn-code: OSS Agent IDE for professional Engineering and Design. 41 Plugins 69 skills.
 - [peiqi10086/dsh-skills-market](https://github.com/peiqi10086/dsh-skills-market) ⭐11 — DSH（DeepSeek Harness）Skills 管理 + SkillHub 商城插件：侧边栏面板管理本地 skills（用户级/工作区项目级/内置只读），搜索并一键安装 SkillHub 公开技能，附模型工具 dsh_skillhub_search。
 - [w2112515/dsh-plugin-development](https://github.com/w2112515/dsh-plugin-development) ⭐11 — Portable Agent Skill for developing and auditing DeepSeek Harness plugins, with an optional profile-installable DSH bundle adapter.
 - [xiaoxiaosrm/dsh-mattpocock-skills](https://github.com/xiaoxiaosrm/dsh-mattpocock-skills) ⭐11 — Unofficial DSH port of mattpocock/skills — Engineering (18) + Productivity (7) skills as a DeepSeek Harness bundle plugin. MIT, © Matt Pocock. Star the upstream repo!
@@ -398,7 +400,7 @@
 - [cloveraicomputer-byte/dsh-jetson-device](https://github.com/cloveraicomputer-byte/dsh-jetson-device) ⭐1 — 一个 DeepSeek Harness 插件包，将 14 个 NVIDIA jetson-device-skills 注册为一等 agent 技能，覆盖 NVIDIA Jetson 的设备运行时侧工作流，涵盖设备诊断、内存审计、headless 模式、LLM 服务与基准测试、包选择、视频编解码全流程。
 - [GongYuanCaiJi/dsh-baoyu-skills](https://github.com/GongYuanCaiJi/dsh-baoyu-skills) ⭐1 — 宝玉技能库（移植自 JimLiu/baoyu-skills）
 - [loglixiaobu/dsh-launchlight](https://github.com/loglixiaobu/dsh-launchlight) ⭐1 — LaunchLight · Evidence-grounded launch studio for DSH plugins and skills
-- [xiaciyiding24/dsh-viral-radar](https://github.com/xiaciyiding24/dsh-viral-radar) ⭐1 — Cross-platform viral content radar skill bundle for DeepSeek Harness (DSH). 全平台爆款内容监控雷达技能包。
+- [xiaciyiding24/dsh-viral-radar](https://github.com/xiaciyiding24/dsh-viral-radar) ⭐1 — 全网爆款内容雷达插件｜跨平台扫描热点、评分、拆解爆款逻辑并生成可复刻的选题与模板。Cross-platform viral content radar skill bundle for DeepSeek Harness (DSH): scan 13 Chinese platforms, score trends, tear down hits and replicate them. DSH plugin · MIT.
 - [pengqian1/dsh-skill-organizer](https://github.com/pengqian1/dsh-skill-organizer) ⭐1 — DeepSeek Harness 技能整理器：/ 菜单中文化、分类、隐藏/停用、调用统计与 AI 整理
 - [Reamory/dsh-recording-to-minutes](https://github.com/Reamory/dsh-recording-to-minutes) ⭐1 — 把会议录音整理成文字稿和公文格式会议纪要的 DeepSeek Harness 技能包（Whisper 本地转写）
 - [huanweide/dsh-prompt-forge](https://github.com/huanweide/dsh-prompt-forge) ⭐1 — DSH 提示词锻炉 v0.4.2：忠于原话，真正术语化，增强不膨胀。术语与增强两档都参考 xAI 土豆姐（poteto）的 reframe skill；取消固定字数硬上限，按原话长度动态防膨胀——57 字符原话实测增强最长 167 字符，556 字符长原话正常保留全部要点，不拒绝不截断。
@@ -544,7 +546,7 @@
 - [Naruto-q/homo-lumo-orbital](https://github.com/Naruto-q/homo-lumo-orbital) — HOMO/LUMO orbital visualization skill and DSH plugin: Multiwfn cubes, VMD isosurfaces, shared energy-axis figures
 - [chunnim1/dsh-blogger-lora-dataset](https://github.com/chunnim1/dsh-blogger-lora-dataset) — DSH bundle plugin that ships the blogger-lora-dataset skill: turn a blogger's text posts into a 100+ round LoRA/SFT dialogue dataset (OpenAI messages JSONL) without downloading media.
 - [HaoDavis/dsh-skill-tags](https://github.com/HaoDavis/dsh-skill-tags) — Skill tags for DeepSeek Harness — group global skills into reusable tag sets, let each Workspace and each new conversation use only its own group, and search, install or remove skills from skills.sh.
-- [dinhdev666/dsh-superpowers](https://github.com/dinhdev666/dsh-superpowers) — DeepSeek Harness bundle that ships the obra/superpowers skill set as a host-level catalog, opens every session with the using-superpowers bootstrap, and hosts this project's own DSH skills.
+- [dinhdev666/dsh-superpowers](https://github.com/dinhdev666/dsh-superpowers) — DeepSeek Harness bundle that ships a host-level skill catalog combining obra/superpowers, 27 DSH-adapted mattpocock/skills engineering and productivity skills, and this project's own DSH skills, and opens every session with the using-superpowers bootstrap.
 - [fengjiehzi/dsh-skills-repo](https://github.com/fengjiehzi/dsh-skills-repo) — 技能档案库：DeepSeek Harness 左侧栏的 3D 技能书架，支持分类筛选、搜索、详情阅读、启用开关和加入新会话。
 - [TAKAKI753-alone/raw-to-social](https://github.com/TAKAKI753-alone/raw-to-social) — Export selected large RAW photos to social-ready 2048 px sRGB JPEGs (camera-embedded JPEG, no Lightroom, no upload) for WeChat, Weibo, Xiaohongshu, Instagram and X. DSH skill plugin + SKILL.md bundle; Sony ARW tested.
 - [csdadd/dsh-dynamic-skills](https://github.com/csdadd/dsh-dynamic-skills) — Dynamic skills for DeepSeek Harness (DSH): render machine-local values into SKILL.md at session time.
@@ -917,7 +919,6 @@
 - [TSH009/dsh-strong-shot-prompt](https://github.com/TSH009/dsh-strong-shot-prompt) — Control-first shot-prompt skill for DeepSeek Harness with a frame-accurate timeline calculator and a pre-delivery control audit.
 - [kleinklein0824/dsh-prose-checkup](https://github.com/kleinklein0824/dsh-prose-checkup) — A local-first DeepSeek Harness plugin: Chinese prose checkup, rewrite briefs, and the bundled zh-de-ai-writing skill.
 - [hjyya/dsh-breath-show](https://github.com/hjyya/dsh-breath-show) — Show third-party DSH plugin, tool and skill invocations as Demon Slayer style breath forms.
-- [dinhdev666/dsh-taste](https://github.com/dinhdev666/dsh-taste) — DSH Taste is a DeepSeek Harness plugin for the taste-skill design skill: the vendored skill and its checkers ship inside the package, Plugin Manager metadata covers every DSH language, and the project's own features grow beside the port.
 - [Rocket-bw/dsh-skill-iteration](https://github.com/Rocket-bw/dsh-skill-iteration) — Improve DeepSeek Harness skills through user feedback and isolated comparison runs.
 - [ftjvts89t4-sys/dsh-vesper-skills](https://github.com/ftjvts89t4-sys/dsh-vesper-skills) — Categorized skill library for Vesper (DSH prompt workbench): AboutSecurity skills (33 categories), reference data, general/redteam/pentest skill bundles.
 - [glimmer-hey/skill-center](https://github.com/glimmer-hey/skill-center) — 技能中心：内置 69 个本地化 open-pstack 技能的 DeepSeek Harness 可视化技能管理插件
@@ -1079,8 +1080,9 @@
 - [Shan-Yue/dsh-skill-manager](https://github.com/Shan-Yue/dsh-skill-manager)
 - [hutiy001/dsh-skill-sw-drawing-workbench](https://github.com/hutiy001/dsh-skill-sw-drawing-workbench) — SW工作台（SolidWorks 2024 装配体自动化）DeepSeek Harness 全局技能插件
 - [wangziyi6/dsh-skill-guide](https://github.com/wangziyi6/dsh-skill-guide)
+- [zpenn-be/dsh-operation-bootstrap](https://github.com/zpenn-be/dsh-operation-bootstrap) — A DSH plugin that installs the operation-bootstrap skill for creating operation-be style Spring Boot monolith projects.
 
 ---
 
 
-*Generated on 2027-01-01 · 1070 plugins in this category*
+*Generated on 2027-01-01 · 1072 plugins in this category*

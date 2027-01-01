@@ -4,12 +4,12 @@
 > Curated collections and awesome lists of DSH plugins.
 
 
-**84 plugins**
+**85 plugins**
 
 
 ---
 
-- [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) ⭐27350 — A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
+- [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) ⭐27362 — A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
 - [0xsline/awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) ⭐1457 — DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh-plugin topic.
 - [bruc3van/awesome-dsh-plugin-pro](https://github.com/bruc3van/awesome-dsh-plugin-pro) ⭐553 — DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选，驱动 DSH Market Pro 市场与发现页。Reviewed DSH plugin market directory & Discover feed — topic-spam filtered, daily updated.
 - [Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins](https://github.com/Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins) ⭐539 — Curated DeepSeek Harness (DSH) plugins, extensions, tools, skills, clients, runtimes, integrations, and verified references — English and Chinese.
@@ -93,8 +93,9 @@
 - [w56dw/dsh-plugin-butler](https://github.com/w56dw/dsh-plugin-butler) — Plugin Butler for DeepSeek Harness — live catalog of installed plugins plus automatic per-request routing hints. 插件管家：自动维护插件目录、每次请求匹配候选插件。
 - [ZRL4142142/dsh-plugin-trove](https://github.com/ZRL4142142/dsh-plugin-trove) — DSH 插件宝库：精选的 DeepSeek Harness（Cordis）插件索引，可作为自定义插件索引源。A curated DSH plugin index (format 1).
 - [yegetables/dsh-plugin-index-worker](https://github.com/yegetables/dsh-plugin-index-worker) — 把 deepseek-harness-plugin.com 社区插件目录转换为 DSH 发现页 format 1 索引的 Cloudflare Worker（Workers KV、访问触发后台刷新、TTL 12h、自动补齐安装元数据）
+- [Huxavier666/brandcraft](https://github.com/Huxavier666/brandcraft) — Zero-slop, brand-grade universal web design plugin for Antigravity, DeepSeek Harness (DSH), Claude Code, Cursor & Codex: 12 iconic brand systems, CJK typography calibration, and 32-rule deterministic sloplint.
 
 ---
 
 
-*Generated on 2027-01-01 · 84 plugins in this category*
+*Generated on 2027-01-01 · 85 plugins in this category*

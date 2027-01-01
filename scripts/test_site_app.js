@@ -20,7 +20,7 @@ function makeFixture() {
     mk(`org-b/plugin-${String(i).padStart(3, "0")}`, `beta plugin ${i}`, i, (i % 28) + 1, 1, ["dsh-plugin"], 0);
   }
   // Special search/sort/badge fixtures in cat-b (stars chosen to challenge relevance order):
-  mk("org-c/ui", "exact repo name", 5, 10, 1, ["other"], 3);            // flags 1|2 = archived + installable
+  mk("org-c/ui", "exact repo name", 5, 10, 1, ["other"], 11);           // archived + installable + scoped
   mk("org-c/ui-panel", "repo word match", 4, 11, 1, ["other"], 0);
   mk("org-c/zzwidget", "widget tool", 3000, 12, 1, ["ui"], 0);
   mk("org-c/zzdesc", "a ui helper", 4000, 13, 1, ["other"], 0);
@@ -340,6 +340,14 @@ function assert(cond, msg) {
 
     await t.typeSearch("custom-link");
     assert(t.els.grid.innerHTML.includes('href="https://example.com/custom"'), "custom url flag 4 decodes custom URL");
+  }
+
+  {
+    const t = await bootWith("?q=%40Org-C%2Fui&installable=1");
+    assert(cardCount(t.els.grid) === 1 && t.els.grid.innerHTML.includes("github.com/org-c/ui\""),
+      "scoped package query finds its verified repository");
+    await t.typeSearch("@org-a/plugin-010");
+    assert(cardCount(t.els.grid) === 0, "unscoped package has no implied scoped alias");
   }
 
   // 7. installable filter + URL sync + clear reset

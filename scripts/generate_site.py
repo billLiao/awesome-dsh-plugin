@@ -14,7 +14,7 @@ Outputs (regenerated locally and in CI by scripts/generate_site.py):
 Compact row layout (array positions fixed, decoded in site/assets/js/app.js):
   [0]=full_name  [1]=description  [2]=stars  [3]=updated epoch seconds (int)
   [4]=category index into meta.categories  [5]=topics (<=6)
-  [6]=flags bitmask: 1=archived, 2=in DSH market index (installable), 4=custom url
+  [6]=flags bitmask: 1=archived, 2=in DSH market index (installable), 4=custom url, 8=scoped @owner/repo
   [7]=custom url (only present when flag 4 set and differs from github.com/<full_name>)
 """
 import datetime
@@ -35,6 +35,7 @@ MAX_TOPICS = 6
 FLAG_ARCHIVED = 1
 FLAG_INSTALLABLE = 2
 FLAG_CUSTOM_URL = 4
+FLAG_SCOPED = 8
 WEAK_SLUG = "weakly-related"
 KEEP_DATA_FILES = {"meta.json", "catalog.json", "weakly-related.json"}
 
@@ -58,7 +59,7 @@ def _epoch(iso_str):
 def load_market_index():
     """Return (market_plugins_count, repo_keys_set) from site/index.json if present.
 
-    repo_keys_set holds lowercase full_name values matched from title.en and
+    repo_keys_set holds scoped npm names and lowercase full_name values matched from title.en and
     repository.url so card full_name/url can be matched without fetching index.json.
     """
     if not os.path.exists(MARKET_SRC):
@@ -71,6 +72,9 @@ def load_market_index():
         for p in plugins:
             if not isinstance(p, dict):
                 continue
+            name = p.get("name")
+            if isinstance(name, str) and name.startswith("@"):
+                keys.add(name)
             t = p.get("title")
             if isinstance(t, dict) and isinstance(t.get("en"), str):
                 v = t["en"].strip().lower()
@@ -124,6 +128,8 @@ def main() -> int:
                 flags |= FLAG_ARCHIVED
             if fn.lower() in market_keys or url.lower().rstrip("/").replace("https://github.com/", "") in market_keys:
                 flags |= FLAG_INSTALLABLE
+                if "@" + fn.lower() in market_keys:
+                    flags |= FLAG_SCOPED
                 if slug != WEAK_SLUG:
                     installable_count += 1
             row = [

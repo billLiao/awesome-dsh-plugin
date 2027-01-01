@@ -8,6 +8,9 @@ back at the repo, then emit that version's `publishTimestamp` (from the packumen
 `time` map) and `engines.dsh` (manifest engines.dsh / dsh.engines.dsh /
 peerDependencies["@deepseek-ai/dsh"], whichever exists and looks like a semver range).
 
+When the bare name is absent or unrelated, a bounded pass also checks @owner/repo.
+Both the repository's root package.json and the npm metadata must agree.
+
 Incremental: data/market-index-cache.json is keyed by repo full_name + GitHub
 `updated_at`, so a daily run only re-probes repos whose metadata changed.
 First full run ≈ 35–45 min (≈38k /latest probes + ≈8k packuments at 16/8 workers);
@@ -39,6 +42,7 @@ import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone, timedelta
+from itertools import islice
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(SCRIPT_DIR)
@@ -405,6 +409,40 @@ def _has_full_pkg(rec):
     return bool(rec and isinstance(rec.get("pkg"), dict) and rec["pkg"].get("version"))
 
 
+def resolve_scoped(entries, cache, workers, cap):
+    """Backfill definitive misses incrementally, including pre-existing negative cache hits."""
+    def eligible(entry):
+        fn = entry["full_name"]
+        rec = cache.get(fn) or {}
+        return (not rec.get("pkg") and not rec.get("scoped_checked")
+                and rec.get("why") in ("404", "repo-mismatch", "no-bundle", "private")
+                and len(fn) < 214 and PACKAGE_NAME.fullmatch("@" + fn.lower()))
+
+    def resolve(entry):
+        fn = entry["full_name"]
+        candidate = {"repo_updated": entry.get("updated_at", ""), "pkg": {"name": "@" + fn.lower()}}
+        try:
+            return finish_repo(entry, candidate)
+        except Exception as exc:
+            # As in phase 2, isolate bad inputs. Leave the miss eligible for retry.
+            print("! scoped probe %s failed: %s" % (fn, type(exc).__name__), flush=True)
+            return None
+
+    pending = list(islice(filter(eligible, entries), max(0, cap)))
+    if not pending:
+        return
+    with concurrent.futures.ThreadPoolExecutor(workers) as pool:
+        for entry, result in zip(pending, pool.map(resolve, pending)):
+            if not result:
+                continue
+            fn = entry["full_name"]
+            if result.get("pkg"):
+                cache[fn] = result
+            elif result["why"] == "packument-404" or not result["why"].startswith(("packument-", "root-")):
+                # Preserve the original reason. Retry transport errors next sync.
+                cache[fn]["scoped_checked"] = True
+
+
 def finish_repo(entry, record):
     """Second phase: fetch packument, keep package gate identical, extract all versions."""
     full_name = entry["full_name"]
@@ -412,13 +450,18 @@ def finish_repo(entry, record):
     prev_pkg = record.get("pkg") if isinstance(record.get("pkg"), dict) else None
     prev_good = prev_pkg if prev_pkg and prev_pkg.get("version") else None
     name = prev_pkg["name"] if prev_pkg and prev_pkg.get("name") else entry["full_name"].partition("/")[2].lower()
-    packument, why = fetch_json("%s/%s" % (REGISTRY, name), attempts=4)
+    scoped = name.startswith("@")
+    if scoped and (name != "@" + full_name.lower() or not PACKAGE_NAME.fullmatch(name)):
+        return {"repo_updated": record["repo_updated"], "pkg": None, "why": "name"}
+    packument, why = fetch_json("%s/%s" % (REGISTRY, name.replace("/", "%2f")), attempts=4)
     if packument is None:
         # On transient packument failure during a TTL refresh keep the previous good pkg.
-        if prev_good is not None:
+        if prev_good is not None and (not scoped or why != "404"):
             return {"repo_updated": record.get("repo_updated", ""), "pkg": prev_good,
                     "why": record.get("why", "")}
         return {"repo_updated": record.get("repo_updated", ""), "pkg": None, "why": "packument-" + str(why)}
+    if not isinstance(packument, dict) or (scoped and packument.get("name") != name):
+        return {"repo_updated": record["repo_updated"], "pkg": None, "why": "bad-manifest"}
     dist = packument.get("dist-tags") if isinstance(packument.get("dist-tags"), dict) else {}
     version = pick_version(packument, dist.get("latest") if isinstance(dist, dict) else None)
     if not version:
@@ -433,6 +476,24 @@ def finish_repo(entry, record):
     slug, directory = repo_slug(manifest.get("repository"))
     if slug != full_name.lower():
         return {"repo_updated": record["repo_updated"], "pkg": None, "why": "repo-mismatch"}
+    if scoped:
+        # A registry entry can claim any GitHub URL. Require the reverse link too.
+        if manifest.get("name") != name or version != dist.get("latest"):
+            return {"repo_updated": record["repo_updated"], "pkg": None, "why": "bad-latest"}
+        root, why = fetch_json("https://raw.githubusercontent.com/%s/HEAD/package.json" % full_name)
+        if root is None and why != "404":
+            if prev_good:
+                return record
+            return {"repo_updated": record["repo_updated"], "pkg": None, "why": "root-" + str(why)}
+        if (not isinstance(root, dict) or root.get("name") != name
+                or root.get("private") is True or bundle_patch(root) is None):
+            return {"repo_updated": record["repo_updated"], "pkg": None, "why": "repository-mismatch"}
+        # Ignore historical versions belonging to a different repository.
+        packument = dict(packument, versions={
+            v: m for v, m in packument["versions"].items()
+            if isinstance(m, dict) and m.get("name") == name and bundle_patch(m)
+            and repo_slug(m.get("repository"))[0] == slug
+        })
     time_map = packument.get("time") if isinstance(packument.get("time"), dict) else {}
     ts = _parse_time(time_map.get(version))
     if ts is None:
@@ -732,6 +793,8 @@ def main():
                     help="refresh packuments of cached market plugins older than this TTL")
     ap.add_argument("--packument-refresh-cap", type=int, default=3000,
                     help="max TTL packument refreshes per run (oldest packument_at first)")
+    ap.add_argument("--scoped-cap", type=int, default=1000,
+                    help="max additional scoped package probes per run (0 disables discovery)")
     ap.add_argument("--refresh-all", action="store_true", help="ignore the cache")
     ap.add_argument("--no-validate", action="store_true", help="skip the official validator gate")
     ap.add_argument("--out", default=None)
@@ -885,6 +948,7 @@ def main():
                 del futures, batch
     print("phase2 packuments: %d candidates (%.0fs)" % (len(pending), time.time() - t2), flush=True)
 
+    resolve_scoped(stale if args.limit else entries, cache, args.packument_workers, args.scoped_cap)
     if PMV_OK:
         apply_prepared_versions(cache, entries, stats)
 

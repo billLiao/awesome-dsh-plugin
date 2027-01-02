@@ -4,14 +4,14 @@
 > Token usage, quotas, balances, and cost tracking.
 
 
-**1894 plugins**
+**1901 plugins**
 
 
 ---
 
 - [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) ⭐6626 — A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
 - [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) ⭐894 — Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.
-- [LarryE135/dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) ⭐470 — 降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance
+- [LarryE135/dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) ⭐472 — 降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance
 - [lili-luo/dsh-plugin-bundle](https://github.com/lili-luo/dsh-plugin-bundle) ⭐379 — 基于 DeepSeek Harness（DSH）的插件组合包。每个插件在独立子目录里，可以用 `path:` 单独安装。
 - [wssfk12138/dsh-damage-pulse](https://github.com/wssfk12138/dsh-damage-pulse) ⭐288 — DeepSeek Harness Token 余额监控插件：鲸鱼娘待机/扣费/复苏动画、峰谷计费、连续扣费飘字与会话费用统计。
 - [Ychris12138/dsh-usage-stats](https://github.com/Ychris12138/dsh-usage-stats) ⭐204 — Provider balances, subscription quotas, and token-usage analytics for the DeepSeek Harness Web GUI (dsh web).
@@ -65,11 +65,11 @@
 - [PerryLink/dsh-budget](https://github.com/PerryLink/dsh-budget) ⭐13 — Cost governance for DeepSeek Harness: token/cost metering per model, session and day, budget caps with threshold alerts and over-limit policies, carbon footprint estimation, per-model latency benchmarks, a Settings budget tab, and the /budget command. Maintenance status: FROZEN since 2026-10-05.
 - [TwotwoPiggy/dsh-balance](https://github.com/TwotwoPiggy/dsh-balance) ⭐13 — dsh余额插件. A DeepSeek Harness plugin for real-time token tracking and highly accurate session cost estimation, featuring dynamic peak/off-peak pricing support.
 - [gehennawu/dsh-service](https://github.com/gehennawu/dsh-service) ⭐13 — DSH Web 一站式运维面板：模型配置与子代理路由、用量与额度查询、会话与备份管理、健康诊断及安全重启。｜All-in-one operations panel for DSH Web: model configuration & subagent routing, usage & quotas, sessions & backups, health diagnostics & safe restart.
+- [YunaAloft/dsh-rtk-workbench](https://github.com/YunaAloft/dsh-rtk-workbench) ⭐12 — 用 rtk 降低 DSH 工具输出的 token 开销：改写命令、压缩输出、节省看得见。 ｜ Cuts the token cost of tool output in DeepSeek Harness with rtk — rewrite commands, compress output, see the savings.
 - [lanlandeli/dsh-usage-stats](https://github.com/lanlandeli/dsh-usage-stats) ⭐12 — DeepSeek Harness 使用统计插件｜Token 总量与构成、7/30 天趋势、年度活跃热力图、模型占比、工作区/任务筛选、CSV/JSON 导出
 - [LeemanCheung/dsh-token-usage](https://github.com/LeemanCheung/dsh-token-usage) ⭐12 — Persistent token usage records and dashboard for DeepSeek Harness
 - [LingMowen/dsh-magpie-hub](https://github.com/LingMowen/dsh-magpie-hub) ⭐11 — DeepSeek Harness 插件：在 DSH 进程内直接运行 magpie 供应商插件（登录 / 模型目录 / 请求转发 / 额度 / 签到 / 商店），桌面与手机共用一套面板
 - [nickkkkkk123123/dsh-whale-girl](https://github.com/nickkkkkk123123/dsh-whale-girl) ⭐11 — 鲸鱼娘·灵动挂件 — 会卖萌、会记账、会弹跳的 DSH 桌面挂件插件（余额/用量/上下文/峰谷/右键菜单/拖动甩抛）
-- [YunaAloft/dsh-rtk-workbench](https://github.com/YunaAloft/dsh-rtk-workbench) ⭐11 — 用 rtk 降低 DSH 工具输出的 token 开销：改写命令、压缩输出、节省看得见。 ｜ Cuts the token cost of tool output in DeepSeek Harness with rtk — rewrite commands, compress output, see the savings.
 - [Xenia0922/dsh-opencode-go-usage](https://github.com/Xenia0922/dsh-opencode-go-usage) ⭐11 — DeepSeek Harness 插件:OpenCode Go 用量与花费悬浮仪表盘(配额、逐请求成本、模型/来源分布)
 - [bpc-oss/dsh-web-billing](https://github.com/bpc-oss/dsh-web-billing) ⭐11 — RMB/USD token-billing plugin for DeepSeek Harness (dsh web): official-policy auto pricing with peak/off-peak hours, per-message ledger, account balance, locale-driven currency display. 人民币/美元 token 计费插件
 - [Plocr/dsh-commandcode](https://github.com/Plocr/dsh-commandcode) ⭐10 — Command Code for DSH｜将 Command Code 的 GOAT / Pro / Max 订阅接入 DeepSeek Harness。支持模型同步与精选、推理档位、真实用量与额度提醒、dsh-go 精简原生用量面板与原生档位控制、ZDR 开关、联网搜索、宿主插件管理更新及 GitHub 只读后备检查。
@@ -125,6 +125,7 @@
 - [GaoHu1997/dsh-token-total](https://github.com/GaoHu1997/dsh-token-total) ⭐5 — DSH token 用量统计看板与会话树用量分析插件
 - [playinginzzz/Fairy-DSH-compat](https://github.com/playinginzzz/Fairy-DSH-compat) ⭐5 — DSH Desktop 跨内核兼容版 Fairy 插件套件（视觉 / HDD 主题 / 朗读 / 余额）。基于孤舟版 v0.3.8（原作者 橙汁本色，上游 Guzhou2002）追加 18 个内核兼容提交，适配 dsh 0.1.5-rc.1 → 0.2.0-rc.2（DSH Desktop 2.0.9 / 2.0.17 实测），feature-detection 双内核兼容。一键安装见 Releases。
 - [tyche66/DSH-money-view](https://github.com/tyche66/DSH-money-view) ⭐5 — DeepSeek Harness 社区插件：在侧栏实时显示 API 余额、每日基准与剩余进度，按官方缓存节奏智能查询，密钥不进前端。
+- [42586152/dsh-task-sweep](https://github.com/42586152/dsh-task-sweep) ⭐5 — DSH plugin: folds finished steps' tool results and code out of each request to shrink context and cut token cost. Originals spilled to disk and re-readable. Observe mode by default.
 - [KIDLi1412/dsh-session-cost](https://github.com/KIDLi1412/dsh-session-cost) ⭐5 — DSH web plugin: conversation status bar with per-session token cost estimate (per-model CNY pricing) and live DeepSeek API balance; display mode configurable (standalone bar or merged into the stats line).
 - [GLFzr/dsh-opencode-go-quota](https://github.com/GLFzr/dsh-opencode-go-quota) ⭐5 — DSH 插件：OpenCode Go 额度圆环 —— 输入框模型选择器左侧的进度圆环，点击切换 5小时/每周/每月用量（OpenCode Go quota ring for DeepSeek Harness Web）
 - [SoDaZilla-zzz/dsh-liquid-glass-balance-card](https://github.com/SoDaZilla-zzz/dsh-liquid-glass-balance-card) ⭐5 — Draggable liquid-glass DeepSeek API balance card plugin for DeepSeek Harness (DSH) web GUI / DSH ??????? DeepSeek ??????
@@ -192,7 +193,6 @@
 - [yuye05/dsh-monitor](https://github.com/yuye05/dsh-monitor) ⭐3 — Windows 桌面悬浮窗，实时显示 DeepSeek 官方用量（余额/今日消费/模型 Tokens/请求数）+  本地缓存命中统计
 - [LoveDoLove/dsh-token-saver](https://github.com/LoveDoLove/dsh-token-saver) ⭐3 — DeepSeek Harness plugin for token efficiency. Trims oversized tool output, folds grep results, and adds optional RTK compaction, prompt shaping, and local responses.
 - [xiao2236/dsh-kon-fee-widget](https://github.com/xiao2236/dsh-kon-fee-widget) ⭐3 — DSH 的《轻音少女》部费挂件：茶桌 + 五人 + 余额 / 峰谷 / 今天花费 / 每轮消耗，带双击彩蛋与中日台词
-- [42586152/dsh-task-sweep](https://github.com/42586152/dsh-task-sweep) ⭐3 — DSH plugin: folds finished steps' tool results and code out of each request to shrink context and cut token cost. Originals spilled to disk and re-readable. Observe mode by default.
 - [jiamuAi/dsh-token-usage](https://github.com/jiamuAi/dsh-token-usage) ⭐3 — DSH Token 用量统计面板（Codex 风格）：全实例 Token 消耗汇总 + 活动热力图。
 - [Cheng-cheng9669/dsh-cache-precision](https://github.com/Cheng-cheng9669/dsh-cache-precision) ⭐3 — DSH client plugin: render the built-in session cache-hit percentage with three decimal places.
 - [Wanbinyu/dsh-billing](https://github.com/Wanbinyu/dsh-billing) ⭐3 — Local per-model cost, token usage, and session quota plugin for DeepSeek Harness
@@ -733,6 +733,7 @@
 - [hai9740/dsh-pitwall](https://github.com/hai9740/dsh-pitwall) ⭐1 — Session board for DeepSeek Harness: a floating board beside the session sidebar — who is running, who needs you, who failed, token usage and context pressure.
 - [OIPQT/dsh-usage-ledger](https://github.com/OIPQT/dsh-usage-ledger) ⭐1 — 可以查看你在DSH的每一个工作界面的token花费和money花费。并且可以查看每一次对话的花费，还可以切换花费币种和实时查看汇率。
 - [Camelia163/dsh-aliyun-credit](https://github.com/Camelia163/dsh-aliyun-credit) ⭐1 — DeepSeek Harness 插件：阿里云余额与账单、用量对账、峰谷/节假日、models.dev 模型计价与多机用量合并
+- [fuleiwww-ctrl/dsh-agent-quota](https://github.com/fuleiwww-ctrl/dsh-agent-quota) ⭐1 — Standalone multi-provider balance and quota dock for DeepSeek Harness with model-aware healthy character portraits.
 - [kevinvane/dsh-today-spend](https://github.com/kevinvane/dsh-today-spend) ⭐1 — DeepSeek Harness 插件：按北京时间统计模型调用花费，支持预算、缓存命中、峰谷拆分、会话归因与导出。
 - [3parr0w/dsh-plugins](https://github.com/3parr0w/dsh-plugins) ⭐1 — DeepSeek Harness (DSH) plugins: Persian/RTL UI, off-peak pricing badge, MCP tool access gate, free OpenRouter QA models, and token usage analytics.
 - [MrFaruk0/dsh-usage](https://github.com/MrFaruk0/dsh-usage) ⭐1 — Codex and Antigravity usage, limits, and reset credits inside DeepSeek Harness.
@@ -797,6 +798,10 @@
 - [camik86/dsh-astra-receipt](https://github.com/camik86/dsh-astra-receipt) ⭐1 — 会话小票：在 DeepSeek Harness 会话中用可配置单价汇总模型与子代理的 Token 用量并估算费用。仅从 GitHub 安装。
 - [AlexandrovskiyYu/deepseek-rub-cost](https://github.com/AlexandrovskiyYu/deepseek-rub-cost) ⭐1 — DeepSeek spend and balance in RUB for DSH: CBR CNY/USD rates, signed-in account balance, session cost, and a composer panel for reconciliation.
 - [LJK0890/dsh-effort-slider](https://github.com/LJK0890/dsh-effort-slider) ⭐1 — DSH 推理强度滑杆：模型原生档位、Max/Ultra 分档、按 provider 注入行为提示词及 Fast 开关；不增加额度或模型真实能力。
+- [EA-Studio-SHARK/fuel-free](https://github.com/EA-Studio-SHARK/fuel-free) ⭐1 — Free, open-source usage and cost management for DeepSeek Harness. Local usage insights, optional tool-output controls and BYOK routing.
+- [zzcQAQ/dsh-usage-insights](https://github.com/zzcQAQ/dsh-usage-insights) ⭐1 — Usage and balance overview for DeepSeek Harness: context composition, a three-column session cost ring, account balance, today's local spend, Liang Wenfeng/Liang Wengu status, and compaction count.
+- [Tatsugai/dsh-packycode-usage](https://github.com/Tatsugai/dsh-packycode-usage) ⭐1 — PackyCode usage dashboard plugin for DeepSeek Harness (DSH): balance, spend, requests and model analytics.
+- [rommanssur-dot/dsh-chat-spend](https://github.com/rommanssur-dot/dsh-chat-spend) ⭐1 — Estimated DeepSeek chat spending in Chinese yuan or Russian rubles in the DSH session header, with a token and model breakdown.
 - [JoblessJoe/deep-toolbox](https://github.com/JoblessJoe/deep-toolbox) — dsh plugin: which tools your agents use, which fail, and what each costs in every request
 - [PlusQi/dsh-tokstats](https://github.com/PlusQi/dsh-tokstats) — token 花在哪一目了然：tokstats 跨会话用量统计（模型与工作区排行）、tokprev 发送前 token 预告、promptopt 草稿结构化整理。
 - [lussey820/dsh-essentials-bundle](https://github.com/lussey820/dsh-essentials-bundle) — DSH (DeepSeek Harness) Web UI all-in-one essentials pack — a bundled collection, not a single-feature plugin: chat wallpaper / token usage stats / session manager / per-turn undo with artifact rollback / built-in file explorer & editor. Zero-dependency, inject-only, never overrides core.
@@ -1685,7 +1690,6 @@
 - [gaoliang/dsh-vercel-token-pass](https://github.com/gaoliang/dsh-vercel-token-pass) — Vercel Token Pass meter for the DeepSeek Harness Web and Desktop composer — monthly and 5-hour allowances with compact and full readings.
 - [xierangdong-tech/dsh-ccgui-plus](https://github.com/xierangdong-tech/dsh-ccgui-plus) — Unofficial fork of dsh-ccgui for DeepSeek Harness: switch CLI executor mid-session with a handoff card, refresh model catalog, token usage report
 - [zws20070309/dsh-token-heatmap](https://github.com/zws20070309/dsh-token-heatmap) — DSH 插件：在「账号与余额」页下半部分显示最近 26 周的 token 用量热力图
-- [fuleiwww-ctrl/dsh-agent-quota](https://github.com/fuleiwww-ctrl/dsh-agent-quota) — Standalone multi-provider balance and quota dock for DeepSeek Harness with model-aware healthy character portraits.
 - [HeZaoCha-DSH/dsh-plugin-token-governor](https://github.com/HeZaoCha-DSH/dsh-plugin-token-governor) — DeepSeek Harness (DSH) open-source plugin: Token governance, semantic slicing, zero-LLM pruning, and built-in BI savings dashboard (npm: dsh-token-governor).
 - [Kathris612/dsh-View-balance](https://github.com/Kathris612/dsh-View-balance) — A compact DeepSeek Harness plugin that shows DeepSeek account balance and estimated lifetime spend in the composer dock.
 - [Leeero/dsh-tokenhub-usage](https://github.com/Leeero/dsh-tokenhub-usage) — DeepSeek Harness bundle: Tencent Cloud TokenHub plan usage and per-model credit prices
@@ -1880,7 +1884,7 @@
 - [BoomKaca/dsh-pocket-money](https://github.com/BoomKaca/dsh-pocket-money) — Pocket Money: DeepSeek balance, peak/off-peak pricing and conversation cost for DeepSeek Harness.
 - [nihaomengi/dsh-agent-usage-panel](https://github.com/nihaomengi/dsh-agent-usage-panel) — Agent Usage Panel for DeepSeek Harness · 按项目、对话、子任务和请求查看 Token、缓存和模型费用，查询钱包与平台额度。Per-model costs, request details, balances, currency conversion and daily pricing updates.
 - [Scales-L/dsh-codexserver-cost-bridge](https://github.com/Scales-L/dsh-codexserver-cost-bridge) — DeepSeek Harness 插件：把 Codex App Server 原生 token 用量接入 dsh-cost-meter 外部用量、会话「Codex 用量」页签与 dsh-pet 余额服务商
-- [Boundless-Walker/dsh-token-statistics](https://github.com/Boundless-Walker/dsh-token-statistics) — 在 DSH NEXT 中查看 DeepSeek 开放平台 API Token 用量、花费与每日趋势（由 deepseekV4.1f 制作；不兼容 DSH NEXT 旧版本）
+- [Boundless-Walker/dsh-token-statistics](https://github.com/Boundless-Walker/dsh-token-statistics) — 在 DSH NEXT 中查看 DeepSeek 开放平台 API Token 用量、花费与每日趋势（由 Boundless Walker 制作；不兼容 DSH NEXT 旧版本）
 - [buyaofangqi/dsh-opendesign-hub](https://github.com/buyaofangqi/dsh-opendesign-hub) — DeepSeek Harness 插件：接入 OpenDesign 模型，管理多个订阅账号与 5 小时 / 7 日额度。
 - [5fffx/dsh-usage-hub](https://github.com/5fffx/dsh-usage-hub) — DSH 用量中心 · 本地 Token 统计、模型用量趋势及 DeepSeek、Kimi、阶跃星辰、MiniMax 余额查询。
 - [lengsukq/dsh-vault](https://github.com/lengsukq/dsh-vault) — DSH Console：DSH 用量统计、局域网 / EasyTier 互联与加密备份恢复插件
@@ -1900,11 +1904,14 @@
 - [iStarryDust/dsh-workbuddy-suite](https://github.com/iStarryDust/dsh-workbuddy-suite) — WorkBuddy and Doubao integration for DeepSeek Harness: model access, daily check-in, growth automation, and quota dashboards.
 - [tiata78/dsh-token-slim](https://github.com/tiata78/dsh-token-slim) — DeepSeek Harness (dsh) token-saving plugin: reversible tool-output slimming, cross-turn dedupe, real usage ledger and a 0.1 CNY / 100M tokens target dashboard.
 - [py473/cysuo-quota](https://github.com/py473/cysuo-quota) — DSH 插件：在左侧栏登录账号上方显示词元所（cysuo.com）余额，并按北京时间标注高峰 / 低谷时段
-- [ssfly33/dsh-adaption-connect](https://github.com/ssfly33/dsh-adaption-connect) — Adaption provider for DeepSeek Harness: pool several Adaption API keys behind one provider with automatic quota/rate-limit failover, reasoning levels and usage estimates.
+- [ssfly33/dsh-adaption-connect](https://github.com/ssfly33/dsh-adaption-connect) — Adaption provider for DeepSeek Harness: pool several Adaption API keys behind one provider, with built-in LRU placement, automatic quota/rate-limit failover, shared-limit breaker, request smoothing, batch probes, usage estimates and an optional sing-box proxy node pool.
 - [Sanshui258/dsh-bailian-credits](https://github.com/Sanshui258/dsh-bailian-credits) — DeepSeek Harness plugin: Alibaba Cloud Bailian Token Plan Credits, today's usage and reset date in the conversation bar.
 - [yaoxh-git/dsh-charge-overlay](https://github.com/yaoxh-git/dsh-charge-overlay) — A floating live DeepSeek account balance overlay for DeepSeek Harness (DSH).
+- [Pycnonotidae/dsh-token-whisper](https://github.com/Pycnonotidae/dsh-token-whisper) — Gentle token-saving reminders and confirmed image hibernation for DeepSeek Harness (DSH) agents.
+- [XQHAAHQX/dsh-balance-ring](https://github.com/XQHAAHQX/dsh-balance-ring) — Balance Ring for DeepSeek Harness: your DeepSeek API balance as a ring in the left sidebar.
+- [zft1145/dsh-go-token-statistics](https://github.com/zft1145/dsh-go-token-statistics) — dsh-go 手机 App 原生插件：Token 用量统计、用时与 DeepSeek 官方 API 价估算
 
 ---
 
 
-*Generated on 2027-01-02 · 1894 plugins in this category*
+*Generated on 2027-01-02 · 1901 plugins in this category*

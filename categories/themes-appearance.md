@@ -4,16 +4,16 @@
 > Skins, themes, and appearance customization for DSH.
 
 
-**1342 plugins**
+**1348 plugins**
 
 
 ---
 
-- [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) ⭐11773 — 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。
+- [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) ⭐11832 — 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。
 - [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) ⭐3232 — Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。
-- [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) ⭐959 — Claude Code Desktop theme for DeepSeek Harness｜ 为 DeepSeek Harness 复刻 Claude Code Desktop 风格与交互体验的主题插件
+- [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) ⭐960 — Claude Code Desktop theme for DeepSeek Harness｜ 为 DeepSeek Harness 复刻 Claude Code Desktop 风格与交互体验的主题插件
 - [kingOfSoySauce/dsh-liang-skin](https://github.com/kingOfSoySauce/dsh-liang-skin) ⭐432 — DeepSeek Harness 滑动变阻器皮肤
-- [webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) ⭐425 — DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA.
+- [webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) ⭐427 — DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA.
 - [d-dev0101/open-sea-skin](https://github.com/d-dev0101/open-sea-skin) ⭐405 — 🌊 DeepSeek Harness 海洋皮肤与动态主题 | Real-time ocean theme with adjustable waves, sunset & glass opacity. DSH plugin + Chrome/Edge extension; keeps your new-tab homepage.
 - [kingOfSoySauce/dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) ⭐363 — 浏览、搜索、安装并管理 DSH 皮肤
 - [RevolutionLA/dsh-dream-skin](https://github.com/RevolutionLA/dsh-dream-skin) ⭐300 — DeepSeek Harness 换肤 / 壁纸 / 主题包插件 (dsh-plugin) — 8 套 Mirage 主题、每用户强调色、壁纸2.0、主题包导入导出/分享链接、收藏与随机，纯原生 token 系统实现。
@@ -35,8 +35,8 @@
 - [berhbro/dsh-cyrene-theme](https://github.com/berhbro/dsh-cyrene-theme) ⭐65 — Cyrene theme dsh plugin. Contributions are welcome!
 - [HeiGeAi/deepseek-harness-skin](https://github.com/HeiGeAi/deepseek-harness-skin) ⭐64 — DeepSeek Harness 换肤系统：21 套内置皮肤 + 一张图生成整套配色的自定义皮肤。数据源驱动，保对比度推导，构建期校验可读性。
 - [Ewnscat-ya/dsh-client-ui-skin-denia](https://github.com/Ewnscat-ya/dsh-client-ui-skin-denia) ⭐58 — DeepSeek Harness Web GUI 皮肤 · 鸣潮·达妮娅(Denia)主题「虚无之泡」。双形态亮/暗、侧边立绘、可修改的玻璃卡片、浮动泡泡粒子、锁链边框。
+- [Theflowyears/dsh-arknights-theme](https://github.com/Theflowyears/dsh-arknights-theme) ⭐58 — Arknights theme pack for the DeepSeek Harness Web GUI: wallpapers with saturation-driven edge blur, an acrylic sidebar, and a one-click wallpaper picker.
 - [zuoyunlai/dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) ⭐57 — 在聊天框里一句话生成整套 DSH 配色：12 套内置主题 + 12 套风格预设 + 自定义编辑器（取色 / AI 生成），纯本地 token 注入，界面支持 8 种语言
-- [Theflowyears/dsh-arknights-theme](https://github.com/Theflowyears/dsh-arknights-theme) ⭐51 — Arknights theme pack for the DeepSeek Harness Web GUI: wallpapers with saturation-driven edge blur, an acrylic sidebar, and a one-click wallpaper picker.
 - [AssassinVIX/fairy-zzz-plugin](https://github.com/AssassinVIX/fairy-zzz-plugin) ⭐50 — A theme that completely replaces the Web interface of DeepSeek Harness with the H.D.D terminal theme of "Fairy" from the game "Zenless Zone Zero", including the boot animation
 - [zhu1090093659/dsh-skins](https://github.com/zhu1090093659/dsh-skins) ⭐50 — Skin center plugin and built-in skins for the DSH Web GUI: skins are pure asset directories, loaded and rendered by the skin center, and installed on demand from dsh-market.com.
 - [niiang/dsh-kimino-theme](https://github.com/niiang/dsh-kimino-theme) ⭐46 — Kimi no Na wa (Your Name) theme for DeepSeek Harness Web GUI
@@ -120,6 +120,7 @@
 - [MilkySnowWay123/dsh-client-ui-skin-tianlight](https://github.com/MilkySnowWay123/dsh-client-ui-skin-tianlight) ⭐7 — 为 DeepSeek Harness Web 界面打造的天光皮肤：4K 视频/图片壁纸、本地上传与自动轮播、可选 WebWallGL 场景、液态玻璃外观，以及薄荷猫桌面伙伴。
 - [LingQi-07-std/dsh-ui-theme](https://github.com/LingQi-07-std/dsh-ui-theme) ⭐7 — 用于DeepseekHarness的主题插件
 - [ruohan0713/dsh-theme-studio](https://github.com/ruohan0713/dsh-theme-studio) ⭐7 — Twenty original literary themes for DeepSeek Harness (DSH): light/dark palettes, 116 design tokens, animated wallpapers.
+- [OrphBladean/dsh-nahida-theme](https://github.com/OrphBladean/dsh-nahida-theme) ⭐7 — 纳西妲主题：草元素绿意配色 + 纳西妲徽记 + 祝福语 + 飘落叶片 | A Nahida theme for the DeepSeek Harness (DSH) Web GUI. Made with DSH.
 - [Neflibata02/dsh-Obsidian-Prism](https://github.com/Neflibata02/dsh-Obsidian-Prism) ⭐7 — DeepSeek Harness (dsh) port of Obsidian Prism — optical themes, 2D fluid ripple, starry reasoning slider, DeepSeek whale mascot & session tools · Obsidian Prism 的 DeepSeek Harness 移植版（光学主题、流体波纹、星空推理滑条、蓝鲸像素宠与会话增强）
 - [ycqaq233/dsh-unknown-theme](https://github.com/ycqaq233/dsh-unknown-theme) ⭐6 — DeepSeek 官网视觉风格主题 (dsh-plugin) — 官网流体背景 / 交互网格 / 粒子鱼 LOGO / 标题聚光灯 / 磨砂玻璃，双主题自适应
 - [online111111/whalechan-dsh-theme](https://github.com/online111111/whalechan-dsh-theme) ⭐6 — Unofficial Whale-chan community fan-art theme for DeepSeek Harness
@@ -135,7 +136,6 @@
 - [lsaa4/dsh-custom-ui](https://github.com/lsaa4/dsh-custom-ui) ⭐6 — 毛玻璃风格 DSH 主题，含壁纸与字体定制
 - [Longxiangjunlin/dsh-endfield-theme](https://github.com/Longxiangjunlin/dsh-endfield-theme) ⭐6 — Arknights: Endfield theme for the DeepSeek Harness Web GUI — charcoal + hazard-yellow industrial HUD, first-paint boot splash, conversation backdrop.
 - [liceses/dsh-wallpaper-rotator](https://github.com/liceses/dsh-wallpaper-rotator) ⭐6 — DSH 壁纸轮换插件：定时轮换应用背景壁纸（交叉淡化动效）、内置壁纸集、毛玻璃/压暗/文字阴影可读性调节。dsh plugin add 一键安装。
-- [OrphBladean/dsh-nahida-theme](https://github.com/OrphBladean/dsh-nahida-theme) ⭐6 — 纳西妲主题：草元素绿意配色 + 纳西妲徽记 + 祝福语 + 飘落叶片 | A Nahida theme for the DeepSeek Harness (DSH) Web GUI. Made with DSH.
 - [xiazeying/dsh-liang-rheostat](https://github.com/xiazeying/dsh-liang-rheostat) ⭐6 — An 8-tier Liang Rheostat for DeepSeek Harness: full-app cross-faded wallpapers and reasoning effort sync.
 - [thjyy/dph-endfield-theme](https://github.com/thjyy/dph-endfield-theme) ⭐5 — Unofficial Endfield-inspired theme and animated mascot for DeepSeek Harness Web
 - [yushi-xxh/dsh-homepage-skin](https://github.com/yushi-xxh/dsh-homepage-skin) ⭐5 — 给 dsh web 换上 DeepSeek Harness 首页同款背景:深海流体、点线网格、数字鲸鱼,深浅双主题
@@ -186,7 +186,7 @@
 - [HeShen-1/deepseek-whale-wallpaper](https://github.com/HeShen-1/deepseek-whale-wallpaper) ⭐4 — 🐋 Live dot-matrix whale wallpaper plugin for the DeepSeek Harness (dsh) web UI — 1,750 breathing WebGL2 particles, pointer vortices, light/dark themes · 深度求索 Harness 点阵鲸鱼动态壁纸插件
 - [LeemanCheung/dsh-qq2007-skin](https://github.com/LeemanCheung/dsh-qq2007-skin) ⭐4 — QQ 2007-inspired retro messenger skin for the DeepSeek Harness Web GUI
 - [MistyRain-field/dsh-hu-tao-skin](https://github.com/MistyRain-field/dsh-hu-tao-skin) ⭐4 — 原神 · 胡桃（往生堂）界面美化 — DeepSeek Harness Web GUI 客户端插件皮肤 / Hu Tao (Wangsheng Funeral Parlor) skin for dsh web
-- [FOX4096/dsh-custom-css](https://github.com/FOX4096/dsh-custom-css) ⭐4 — DSH Web GUI 扩展：在 设置 → 通用 → 外观 下方增加一行自定义 CSS 编辑器（DevTools 风格编辑体验：补全 / 校验 / 规则面板）
+- [FOX4096/dsh-custom-css](https://github.com/FOX4096/dsh-custom-css) ⭐4 — 一键换肤的 DSH 界面工作台：PRTS / Acrylic / Aurora 三套主题、零代码壁纸、21 个官方组件预览、实时 CSS 编辑器，还能让 AI 一句话帮你改样式。
 - [Cicero010/dsh-whale-atelier](https://github.com/Cicero010/dsh-whale-atelier) ⭐4 — DeepSeek Harness 的鲸鱼皮肤包：全界面壁纸 + 金/银描边装饰 + 蕾丝蝴蝶结 + 角落立绘 + 环境粒子，支持第三方皮肤包与 Agent 状态联动
 - [sayzwx/dsh-custom-model](https://github.com/sayzwx/dsh-custom-model) ⭐4 — Nebula Core — a deep-space theme for the DeepSeek Harness Web GUI: two fully designed light and dark palettes over a seamless cross-dissolve nebula wallpaper, plus a model probe that reports which configured models actually answer and their real context window.
 - [z21for99/silk-background](https://github.com/z21for99/silk-background) ⭐4 — DSH Web GUI 客户端插件：WebGL Silk 丝绸动态背景 + 全站玻璃化皮肤（官方主题 token 覆盖，零依赖） | WebGL silk shader background & glassmorphism skin for the DeepSeek Harness Web GUI
@@ -247,9 +247,11 @@
 - [lczment/dsh-theme-endfield](https://github.com/lczment/dsh-theme-endfield) ⭐3 — Arknights: Endfield themed UI and Watch command hub for DeepSeek Harness
 - [ByteArbor/dsh-whale-isle-wallpaper](https://github.com/ByteArbor/dsh-whale-isle-wallpaper) ⭐3 — 鲸屿壁纸：DeepSeek Harness 动态壁纸、界面样式与壁纸工作台插件。Wallpaper library, interface atelier & studio for DeepSeek Harness.
 - [Ziminli/dsh-genshin-themes](https://github.com/Ziminli/dsh-genshin-themes) ⭐3 — Eight regional themes, 24 wallpapers and three animated companions for DeepSeek Harness
+- [DanZai233/dsh-huaying](https://github.com/DanZai233/dsh-huaying) ⭐3 — 花影 · Animated blue blossoms and starlight for DeepSeek Harness. 本地实时绘制的动态花海壁纸插件。
 - [clclyzybzjsq/deepseek-harness-yunoseek](https://github.com/clclyzybzjsq/deepseek-harness-yunoseek) ⭐3 — 一个基于tv动画yumemita中的人物千石由乃，使用剧照素材，应用于deepseek-harness的自定义配色插件；A custom color scheme plugin for deepseek-harness, based on the character Yuno Sengoku from the TV anime "Yumemita"
 - [wcx-dream/dsh-glass-dream](https://github.com/wcx-dream/dsh-glass-dream) ⭐3 — GlassDream — liquid-glass theme plugin for DeepSeek Harness (DSH): jelly glass, cursor-reactive liquid feedback, fluid background, theme presets and custom fonts.
 - [xuhao1/gemini-chan-theme](https://github.com/xuhao1/gemini-chan-theme) ⭐3 — Anime AI-chan themes for DeepSeek Harness, T3 Code, Antigravity, Codex and Claude: four characters that follow the model, chat portraits, bubbles and per-scene animation. Unofficial fan work.
+- [maqianyuezzz/dsh-airy-theme](https://github.com/maqianyuezzz/dsh-airy-theme) ⭐3 — DeepSeek Harness (DSH) 桌面端社区外观美化插件：5 套主题 × 昼夜双模式、4 套全窗沉浸画风、6 种对话背景、侧边栏磨砂定制与像素吉祥物。零侵入注入、不修改官方程序文件、一键熔断即时还原。代码 MIT 开源；吉祥物素材 CC BY-NC-SA 4.0（禁止商用）。
 - [daboge-beach/dsh-skin-studio](https://github.com/daboge-beach/dsh-skin-studio) ⭐2 — 🎨 DeepSeek Harness skin studio — built-in curated skins + a community skin gallery. 皮肤工作室：内置精选皮肤 · 用户上传皮肤中心，让每个 agent 都有专属面孔
 - [zhaoxuejie/dsh-plugin-learning-path](https://github.com/zhaoxuejie/dsh-plugin-learning-path) ⭐2 — DeepSeek Harness 插件开发学习教程：15 节课程 + 4 个实战项目 + 发布课，交互式单页应用，纯 HTML/CSS/JS 零构建
 - [LiweiDonVee/dsh-tavern-renderer](https://github.com/LiweiDonVee/dsh-tavern-renderer) ⭐2 — Independent DSH message renderer with sanitized HTML/CSS, macros and eight immersive document templates.
@@ -364,7 +366,6 @@
 - [nzyaltair/dsh-custom-theme](https://github.com/nzyaltair/dsh-custom-theme) ⭐2 — DeepSeek Harness (DSH) 自定义主题工作室插件：内置 4 套初始壁纸，支持多方案库、定时轮换、6 种平铺构图、定向遮罩、毛玻璃与单方案独立覆写。
 - [Rafistiev/dsh-skin-groups](https://github.com/Rafistiev/dsh-skin-groups) ⭐2 — DeepSeek Harness skin groups: backgrounds, portraits, branding and scheduled greetings
 - [glaszvf-web/dsh-effort-slider-aurora](https://github.com/glaszvf-web/dsh-effort-slider-aurora) ⭐2 — 极光六色思考档位滑轨：DSH 里拖到 ∞ 进莫比乌斯，持续把目标做完；也能在设置里换成一枚输入框胶囊，点开直接调档。ChatGPT / Codex 桌面版另有星云星尘的融合皮肤，纯 CSS 叠进 DSH 那套星空。如对你有帮助，请麻烦给我点一颗星，这对我会有很大的帮助。
-- [DanZai233/dsh-huaying](https://github.com/DanZai233/dsh-huaying) ⭐2 — 花影 · Animated blue blossoms and starlight for DeepSeek Harness. 本地实时绘制的动态花海壁纸插件。
 - [lsh2002/dsh-custom-fonts](https://github.com/lsh2002/dsh-custom-fonts) ⭐2 — deepseek-harness的修改字体插件
 - [aivos-xie/dsh-mist-glass](https://github.com/aivos-xie/dsh-mist-glass) ⭐2 — 雾境 · DeepSeek Harness 液态玻璃主题
 - [MarkJun236/dsh-plain-background](https://github.com/MarkJun236/dsh-plain-background) ⭐2 — DSH 极简背景插件：图片、GIF、视频拖进来就能用，只换背景，不动主题。Minimal background plugin for DeepSeek Harness.
@@ -660,6 +661,7 @@
 - [VMWHW/dsh-exv-theme-function](https://github.com/VMWHW/dsh-exv-theme-function) ⭐1 — Function enhancement pack [FEP] for DSH-EXV-THEME.
 - [VMWHW/dsh-exv-theme-visual](https://github.com/VMWHW/dsh-exv-theme-visual) ⭐1 — Visual enhancement pack [VEP] for DSH-EXV-THEME.
 - [Giraffecoffe/DSH-skin-Stars-Melody](https://github.com/Giraffecoffe/DSH-skin-Stars-Melody) ⭐1 — Star's Melody · 星之鸣奏 — a dark, static two-screen Yang Yuhuan character theme for DeepSeek Harness (DSH).
+- [Ck-epsilon/aura-folio](https://github.com/Ck-epsilon/aura-folio) — Folio Desktop: an unofficial Windows desktop app and 14-plugin bundle for DeepSeek Harness (DSH) — frameless window, tray, phone remote, manual signed updates, Constructivist theme and more.
 - [Pericardiac-podzolsoil527/deepseek-plugin-store](https://github.com/Pericardiac-podzolsoil527/deepseek-plugin-store) — 发现、安装 DeepSeek Harness 生态中的社区插件、工具与扩展，探索 1493+ 精选主题插件并实时更新目录。
 - [sweatybear12138/dsh-collection](https://github.com/sweatybear12138/dsh-collection) — DeepSeek Harness 美化项目合集：皮肤插件（照片/视频壁纸+自动取色+毛玻璃）+ 快捷图标工具（图片→ico→.lnk）
 - [flyingludens/dsh-skin-collection](https://github.com/flyingludens/dsh-skin-collection) — Multi-style skin collection for DeepSeek Harness (dsh) web GUI — 9 themes with scoped decoration CSS and a sidebar skin manager
@@ -1351,8 +1353,12 @@
 - [Hyzenciaga/dsh-ascii-shark-theme](https://github.com/Hyzenciaga/dsh-ascii-shark-theme) — 给 DeepSeek Harness 的对话窗口添一片字符海。A live ASCII ocean for DeepSeek Harness with nine species, four palettes and a real-time preview.
 - [East-Lingyi/dsh-font-studio](https://github.com/East-Lingyi/dsh-font-studio) — Font Studio for DeepSeek Harness: set interface, prose, heading, code and terminal fonts. Built with assistance from DeepSeek; feedback and corrections welcome.
 - [Hui2759/dsh-seaside-holiday](https://github.com/Hui2759/dsh-seaside-holiday) — 海滨假日：为 DeepSeek Harness 打造的晴日海岸正太主题，带亮暗两套海边背景、Q 版正太小男孩大头贴、可拖动内置桌宠与海滨假日装饰。
+- [FNFN815/bamboo-zen-skin](https://github.com/FNFN815/bamboo-zen-skin) — Bamboo Zen theme for DeepSeek Harness: paper palette, animated bamboo, falling leaves, poetry ticker, and a sidebar toggle.
+- [ahgfduh/dsh-suite-ojingjing](https://github.com/ahgfduh/dsh-suite-ojingjing) — 哦鲸鲸 Ojingjing：DeepSeek Harness 星海毛玻璃主题 + 4K 壁纸 + 鲸落星海开机动画纯插件合体版，一键装卸 | Pure-plugin 4K wallpaper, glassmorphism theme, and boot splash for DeepSeek Harness.
+- [MIrrorQ0/dsh-skin-soft-dusk](https://github.com/MIrrorQ0/dsh-skin-soft-dusk) — Eye-care reading skin for DeepSeek Harness with Frost edge, Orbit classic, and Plain editions, four day/night palettes, a live lunar phase badge, and six clickable pixel visitors.
+- [samozihu/dsh-plugin-fanren-wallpapers](https://github.com/samozihu/dsh-plugin-fanren-wallpapers) — 《凡人修仙传》洞天壁纸 for DeepSeek Harness — wallpaper library, immersive gallery & DSH backdrop replacement (static/live uploads, local import, wallpaper-engine copy-import)
 
 ---
 
 
-*Generated on 2027-01-02 · 1342 plugins in this category*
+*Generated on 2027-01-02 · 1348 plugins in this category*

@@ -4,12 +4,12 @@
 > Multi-model support, OAuth login, LLM fallback strategies, and provider bridges.
 
 
-**1928 plugins**
+**1941 plugins**
 
 
 ---
 
-- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) ⭐104019 — 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
+- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) ⭐104425 — 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
 - [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge) ⭐19118 — DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分
 - [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) ⭐3579 — AI 小说创作软件：把灵感、角色、世界观、大纲、章节写作、审稿和修稿组织成可控流程；提供 Windows/macOS 桌面版，支持本地和在线模型。AI Novel Writing Software: Organizes inspirations, characters, worldbuilding, outlines, chapter drafting, review, and revision into a controllable workflow. Features desktop apps for Windows/macOS, Ollama integration, and a DeepSeek Harness (DSH) plugin preview.
 - [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) ⭐2136 — 基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile.
@@ -20,10 +20,10 @@
 - [V1ki/dsh-plugin-subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions) ⭐689 — Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys
 - [Mars-Sea/dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider) ⭐527 — Command Code provider plugin for DeepSeek Harness (dsh). Adds Command Code model access, live model catalog, plan-aware model selection, reasoning effort, image input, web search, and multi-account support.
 - [FishBottle7/opencode2dsh](https://github.com/FishBottle7/opencode2dsh) ⭐425 — DSH plugin — free OpenCode Zen models for DeepSeek Harness (DSH). Free LLM API, no API key needed. 在 DSH 中使用 OpenCode Zen 免费模型，无需 API key
-- [amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) ⭐376 — Google Antigravity (agy CLI) models for DeepSeek Harness — streaming chat, thinking, tool activity, usage, in-GUI Google OAuth login
+- [amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) ⭐375 — Google Antigravity (agy CLI) models for DeepSeek Harness — streaming chat, thinking, tool activity, usage, in-GUI Google OAuth login
 - [HanaAyane/dsh-reasoning-effort](https://github.com/HanaAyane/dsh-reasoning-effort) ⭐297 — DSH适用的Q版大模型娘跑步思考强度滑块。Codex-style model and reasoning-effort slider for DeepSeek Harness
 - [LIUFelix2004/dsh-workbuddy](https://github.com/LIUFelix2004/dsh-workbuddy) ⭐289 — Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.
-- [iJetLi/dsh-providers-hub](https://github.com/iJetLi/dsh-providers-hub) ⭐276 — deepseek-harness plugin: sign in and manage accounts across multiple AI coding providers, with multi-account pools and silent credential refresh
+- [iJetLi/dsh-providers-hub](https://github.com/iJetLi/dsh-providers-hub) ⭐280 — deepseek-harness plugin: sign in and manage accounts across multiple AI coding providers, with multi-account pools and silent credential refresh
 - [dickpy/dsh-imagegen](https://github.com/dickpy/dsh-imagegen) ⭐232 — DSH (DeepSeek Harness) Web GUI AI image generation plugin: text-to-image & image-to-image via OpenAI-compatible endpoints (gpt-image-2), with shared cross-device history.
 - [franksong2702/dsh-codex-connect](https://github.com/franksong2702/dsh-codex-connect) ⭐206 — Use openai-codex models and image generation via ChatGPT OAuth for DeepSeek Harness.
 - [8cheh/dsh-medit](https://github.com/8cheh/dsh-medit) ⭐192 — medit AI music editor (DAW) as a DSH plugin: left-sidebar panel, 95 MCP tools for the agent, and an OpenAI-compatible shim so the editor assistant uses the model already configured in DSH.
@@ -48,10 +48,10 @@
 - [masknull/dsh-workbuddy-connect](https://github.com/masknull/dsh-workbuddy-connect) ⭐54 — 将 WorkBuddy（国内版/国际版）接入 DeepSeek Harness —— 内置登录、侧栏额度展示、模型自由开关、每日自动签到。WorkBuddy CN & Global models for DeepSeek Harness; signs itself in. 支持 DSH 0.1.5-rc.1+。
 - [JayceHuang/dsh-hxm-bdmx](https://github.com/JayceHuang/dsh-hxm-bdmx) ⭐54 — DeepSeek Harness 本地模型插件：按电脑配置推荐模型，一键下载、启动并接入 DSH
 - [AIcivilization/dsh-model](https://github.com/AIcivilization/dsh-model) ⭐53 — Daily check-in credits claimed for you (Trae, Qoder, WorkBuddy China) · one OpenAI-compatible address relaying every model · free and subscription model sources. 每天自动签到领积分 · 一个地址中转所有模型 · 免费和订阅模型随你接。
+- [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) ⭐53 — 深空渡官方 DeepSeek Harness 插件 — 把 DeepSeek Harness 升级为多模态创作台，解锁对话生图、图生视频、尾帧续拍、跨模型看图与多模型自由切换。
 - [UNLINEARITY/dsh-code](https://github.com/UNLINEARITY/dsh-code) ⭐48 — A terminal coding interface that brings the DeepSeek Harness kernel's full capability set — special modes, plugins, model & subagent management — to the terminal. Interaction layer inspired by Claude Code, Codex CLI, and Pi agent; model-switch animations; unified panel key grammar. Tracks the latest upstream RC. Self-iterating since 1.0.0.
 - [omdsh-dev/dsh-advisor](https://github.com/omdsh-dev/dsh-advisor) ⭐47 — Advisor - Pair a second model that passively reviews each turn with notes and predicts your next prompt.  加装一个会在每轮对话被动注入见解和提示词预测的副模型。
 - [hulibuld/dsh-get-it-for-free](https://github.com/hulibuld/dsh-get-it-for-free) ⭐47 — 把华为云 CodeArts、腾讯 CodeBuddy / WorkBuddy、Qoder、TRAE、Raccoon、LobsterAI、MiniMax、ZCode、讯飞 Loomy 等免费/签到型账号渠道接入 DeepSeek Harness。纯本地运行，无遥测。
-- [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) ⭐45 — 深空渡官方 DeepSeek Harness 插件 — 把 DeepSeek Harness 升级为多模态创作台，解锁对话生图、图生视频、尾帧续拍、跨模型看图与多模型自由切换。
 - [jiesou/dsh-opencode-zen-free-provider](https://github.com/jiesou/dsh-opencode-zen-free-provider) ⭐45 — OpenCode Zen 免费模型接入 DeepSeek Harness。1M 上下文，同步全部元数据
 - [sunxin-ai/dsh-design-qa](https://github.com/sunxin-ai/dsh-design-qa) ⭐44 — Design-fidelity QA for DeepSeek Harness: lend any text-only model an eye, then judge whether the implementation matches the mock. Ships the benchmark behind that judgement — four fixtures, 23 injected defects, and every raw model transcript. Retires itself when DeepSeek ships vision.
 - [Vikrant-Aleph/dsh-opencode-bridge](https://github.com/Vikrant-Aleph/dsh-opencode-bridge) ⭐44 — 通过伪装官方客户端协议，无需 API Key 在 DeepSeek Harness 中使用 OpenCode 免费模型。 | Use free OpenCode models in DeepSeek Harness without an API key by emulating the official client protocol.
@@ -206,11 +206,14 @@
 - [66wjz/dsh-model-cap](https://github.com/66wjz/dsh-model-cap) ⭐6 — DSH 提供商与模型高级管理台 · Provider & model management console for DeepSeek Harness (dsh)
 - [xiaohai-78/dsh-request-params](https://github.com/xiaohai-78/dsh-request-params) ⭐6 — Add your own parameters to the model requests dsh sends: OpenRouter provider routing, fallback models, reasoning, sampling and custom fields, and headers, for any gateway.
 - [Ianzhyh/qoder-to-dsh](https://github.com/Ianzhyh/qoder-to-dsh) ⭐6 — 把 Qoder 的模型额度原生接进 DeepSeek Harness 的纯 dsh 插件
+- [wangyongpeng90/dsh-cuckoo](https://github.com/wangyongpeng90/dsh-cuckoo) ⭐6 — A DSH (DeepSeek Harness) plugin that brings capy's free models into your model picker, with multi-account routing, Cuko API gateways, Magpie provider plugins, and a built-in admin panel.
 - [SkylerFee/dsh-llm-opencode-go-live](https://github.com/SkylerFee/dsh-llm-opencode-go-live) ⭐5 — DeepSeek Harness 的 OpenCode Go 动态模型目录插件。它从 Models.dev 更新 `opencode-go` 模型列表，注册独立的 `opencode-go-live` 路由。An OpenCode Go live model catalog plugin for DeepSeek Harness. It reads the `opencode-go` catalog from Models.dev, registers the separate `opencode-go-live` route.
 - [Leafyezi233/dsh-model-gateway](https://github.com/Leafyezi233/dsh-model-gateway) ⭐5
 - [DoloresCaritasAngelus/DSH-AUX](https://github.com/DoloresCaritasAngelus/DSH-AUX) ⭐5 — Auxiliary model system for DeepSeek Harness: unified aux-LLM routing (per-task model, timeout, concurrency, failure cooldown, main-model fallback) + vision_analyze / web_extract / compress_text tools, settings page, and session image lifecycle cleanup.
 - [huyang2024/dsh-openai-api](https://github.com/huyang2024/dsh-openai-api) ⭐5 — OpenAI-compatible HTTP surface for DeepSeek Harness (dsh): POST /v1/chat/completions, POST /v1/responses, GET /v1/models over the harness webServer + llm runtime
+- [PerryLink/dsh-ifc-qto](https://github.com/PerryLink/dsh-ifc-qto) ⭐5 — 给 BIM 工程师/造价员：从 IFC 模型提取构件与工程量（算量/QTO），导出 CSV 供核对。 IFC model quantity take-off (QTO) exporter.
 - [dxz-ai/dsh-relay-pool](https://github.com/dxz-ai/dsh-relay-pool) ⭐5 — DSH Go 本地模型反代池：把 WorkBuddy、JoyCode、AutoClaw、ZCode、Trae、Qoder 账号转成本机 OpenAI / Anthropic 兼容接口，支持多账号池、统一网关、模型回退链、积分查询、自动签到和原生面板。
+- [xiao-hans/dsh-qwen-connect](https://github.com/xiao-hans/dsh-qwen-connect) ⭐5 — DeepSeek Harness (DSH) 插件：支持自动复用千问办公（QwenWorkCN）桌面登录态与插件内多源登录，提供国内/国际双站点与原生 MaaS 四协议流式接入。A DSH plugin for QwenWork with desktop login reuse, multi-source sign-in, CN/INTL sites, and native four-protocol MaaS streaming.
 - [peterwangze/dsh-agent-router](https://github.com/peterwangze/dsh-agent-router) ⭐5 — DeepSeek Harness 多模型路由插件：让专业的事情交给专业的 agent——自定义视觉/翻译/语音/子代理等专业 agent 并绑定独立模型，多模态账号一键登录、账号池健康路由与实时用量统计
 - [whitelonng/dsh-plugin-describe-image](https://github.com/whitelonng/dsh-plugin-describe-image) ⭐5 — DeepSeek Harness plugin: describe_image — give a text-only model vision through an OpenAI-compatible VLM endpoint
 - [534119219/dsh-custom-provider-reasoning](https://github.com/534119219/dsh-custom-provider-reasoning) ⭐5 — dsh 插件：让自定义提供方（pi-ai 手写路由）的所有模型都能选择思考强度（推理等级），选择经原厂适配器真正发往线上。A dsh plugin giving every custom-provider model selectable reasoning effort, wired through the stock pi-ai adapter.
@@ -240,7 +243,7 @@
 - [sanser9/dsh-opencode-connect](https://github.com/sanser9/dsh-opencode-connect) ⭐5 — 把 OpenCode 的免费模型接入 DeepSeek Harness — bring OpenCode free models into DSH with zero configuration.
 - [DragonHorizon-xtihc/dsh-connect-workbuddy-models](https://github.com/DragonHorizon-xtihc/dsh-connect-workbuddy-models) ⭐5 — 把本机所有 WorkBuddy 登录账号聚合成一个模型池：账号自动发现、签到、积分与到期、临期提醒、自动签到、模型与倍率，并可在输入框下方切换账号与查看剩余总积分。
 - [OverDustD7/thu-tok-auto](https://github.com/OverDustD7/thu-tok-auto) ⭐5 — 适用于 DeepSeek Harness 的清华 MadModel Token 自动获取与续期插件，支持凭据安全写入、模型 Provider 自动配置及 SSO 登录兜底。
-- [wangyongpeng90/dsh-cuckoo](https://github.com/wangyongpeng90/dsh-cuckoo) ⭐5 — A DSH (DeepSeek Harness) plugin that brings capy's free models into your model picker, with multi-account routing, Cuko API gateways, Magpie provider plugins, and a built-in admin panel.
+- [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) ⭐5 — AgentsChat — Shared MCP rooms & Claude plugin marketplace for 15 AI agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, DSH, Cursor, OpenClaw, Hermes) & humans: universal @mention wakes, Desktop Mini-Server & cloud sandboxes.
 - [DDDMUC/dsh-provider-hub](https://github.com/DDDMUC/dsh-provider-hub) ⭐4 — DSH plugin: paste an API key to add a provider. 21 curated presets (OpenAI-compatible + Anthropic Messages) with per-app de-duplication and a custom endpoint form.
 - [eons2long/dsh-codex-oauth](https://github.com/eons2long/dsh-codex-oauth) ⭐4 — DeepSeek Harness plugin for using ChatGPT Plus/Pro Codex models through OpenAI Codex OAuth.
 - [Leeminjing/dsh-messages-sanitizer](https://github.com/Leeminjing/dsh-messages-sanitizer) ⭐4 — [RETIRED] dsh >= 0.2.0 fixes orphaned tool_calls in the runtime (ToolCallRecovery in dsh-agent-loop). Do not install.
@@ -254,8 +257,6 @@
 - [tang-bugu/dsh-connect-qwenwork](https://github.com/tang-bugu/dsh-connect-qwenwork) ⭐4 — 把千问办公（QwenWork）接入 DeepSeek Harness：读取本机已登录的会话，在 127.0.0.1 起一个 OpenAI 兼容回环桥，把 DSH 的模型请求翻译成千问办公的 ACP 会话协议。
 - [irerc/dsh-deepseek-web](https://github.com/irerc/dsh-deepseek-web) ⭐4 — DSH 插件：把 chat.deepseek.com 网页版包成 OpenAI 兼容接口（无浏览器直连、多账号、自带设置界面）
 - [Spark-Matt/dsh-free-deepseek](https://github.com/Spark-Matt/dsh-free-deepseek) ⭐4 — 免 API Key 用 DeepSeek：把 chat.deepseek.com 网页版注册成 DeepSeek Harness 的模型提供方。插件自带内核与五平台 PoW 求解器，装完只需填一次 token。
-- [PerryLink/dsh-ifc-qto](https://github.com/PerryLink/dsh-ifc-qto) ⭐4 — 给 BIM 工程师/造价员：从 IFC 模型提取构件与工程量（算量/QTO），导出 CSV 供核对。 IFC model quantity take-off (QTO) exporter.
-- [xiao-hans/dsh-qwen-connect](https://github.com/xiao-hans/dsh-qwen-connect) ⭐4 — DeepSeek Harness (DSH) 插件：支持自动复用千问办公（QwenWorkCN）桌面登录态与插件内多源登录，提供国内/国际双站点与原生 MaaS 四协议流式接入。A DSH plugin for QwenWork with desktop login reuse, multi-source sign-in, CN/INTL sites, and native four-protocol MaaS streaming.
 - [moton16/dsh-vision-mcp](https://github.com/moton16/dsh-vision-mcp) ⭐4 — Give your text-only LLM eyes: zero-dependency MCP server that reads images via external OpenAI-compatible vision models with automatic provider fallback, plus a one-command patch for DSH image-attachment degradation.
 - [aybrt/workbuddy-dsh-plugin](https://github.com/aybrt/workbuddy-dsh-plugin) ⭐4 — WorkBuddy (CodeBuddy Code ???) ???? DeepSeek Harness:?? OpenAI ???? + pi-ai provider ?? + ?????
 - [Motuo24/dsh-thinking-slider](https://github.com/Motuo24/dsh-thinking-slider) ⭐4 — DSH思考强度调节优化插件，模仿Codex中GPT5.6Terra等高级模型专属的档位吸附滑条，并解锁Low、Medium等档位。   |    DSH Thinking Intensity Adjustment Optimization Plugin, which mimics the exclusive snap-to-gear slider of advanced models like GPT5.6 Terra in Codex, and unlocks gears such as Low, Medium, etc.
@@ -299,7 +300,6 @@
 - [Asheblog/dsh-ollama-cloud](https://github.com/Asheblog/dsh-ollama-cloud) ⭐4 — Ollama Cloud provider for DeepSeek Harness: one-click setup with per-model reasoning-effort control. 一键配置 Ollama Cloud 供应商，并可调整思维链强度。
 - [road-kid/dsh-qoder-plugin](https://github.com/road-kid/dsh-qoder-plugin) ⭐4 — 把 Qoder 模型接入 DeepSeek Harness：用 PAT 调用与 Qoder CLI 同源的模型服务，支持国内版 / 国际版双区域、模型开关、上下文窗口与每日签到，并提供只读的额度概览。
 - [hollow-flow/dsh-auto-thinking](https://github.com/hollow-flow/dsh-auto-thinking) ⭐4 — Zero-dependency, KV-cache-safe adaptive reasoning_effort router & anti-overthinking kit for DeepSeek V4.1, DSH, and OpenAI-compatible coding agents.
-- [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) ⭐4 — AgentsChat — Shared MCP rooms & Claude plugin marketplace for 15 AI agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, DSH, Cursor, OpenClaw, Hermes) & humans: universal @mention wakes, Desktop Mini-Server & cloud sandboxes.
 - [Jesse-njx/dsh-polyglot](https://github.com/Jesse-njx/dsh-polyglot) ⭐3 — dsh-polyglot — the model switch for DSH: generic OpenAI-compatible ctx.llm adapter, curated free/cheap DeepSeek presets, automatic provider fallback on rate limits
 - [webkubor/dsh-llm-hub](https://github.com/webkubor/dsh-llm-hub) ⭐3 — DeepSeek Harness 模型管理插件：网关健康探测、模型目录发现与余额/配额展示。DSH plugin for LLM gateway health, model discovery and account balance monitoring.
 - [Movingelated/DSH-LocalModels-TokenSavior](https://github.com/Movingelated/DSH-LocalModels-TokenSavior) ⭐3 — DSH (DeepSeek Harness) plugin: delegate read-only collection tasks to a local Ollama model — zero cloud token cost, zero API key. 把只读采集任务交给本机 Ollama 模型：含设置面板 + 选型尺 + AI 可读说明书。
@@ -386,6 +386,7 @@
 - [Babulubobo/dsh-codex-oauth](https://github.com/Babulubobo/dsh-codex-oauth) ⭐3 — use your codex subscription in deepseek harness
 - [JiamingShi-JsPhys/dsh-token-steward](https://github.com/JiamingShi-JsPhys/dsh-token-steward) ⭐3 — DSH 模型矩阵调度中枢：本地 OpenAI 兼容网关 + 按任务属性自动选路 + 四档调度 + 自动容灾 + SQLite 精确缓存
 - [3shisan3/dsh-plugin-model-deck](https://github.com/3shisan3/dsh-plugin-model-deck) ⭐3 — Model Deck for DeepSeek Harness: manage OpenAI-compatible providers and discover local Codex models.
+- [wcx-dream/dsh-free-model-check](https://github.com/wcx-dream/dsh-free-model-check) ⭐3 — Free model availability checker for DeepSeek Harness: real-calls free and channel models, ranks them, and switches the session model.
 - [FlyAIBox/dsh-llm-wiki](https://github.com/FlyAIBox/dsh-llm-wiki) ⭐2 — 一个面向 DeepSeek Harness（DSH）的 Markdown-first 知识库插件。它把本地文件、目录和网页整理为可由 Git/Obsidian 直接检查的 LLM Wiki，同时保留不可变原始证据、来源版本和可追溯引用
 - [qixin-ai-data/dsh-qixin-insight-mcp-oauth](https://github.com/qixin-ai-data/dsh-qixin-insight-mcp-oauth) ⭐2 — DeepSeek Harness 插件：一键 OAuth 2.1 (PKCE) 授权，将启信慧眼 MCP 服务端挂载进 harness，让模型直接触达企业工商、股权、司法与风险等智能数据。
 - [CroissanTTs/dsh-bailian-models](https://github.com/CroissanTTs/dsh-bailian-models) ⭐2 — [百炼（DashScope）模型目录预置插件]Alibaba Bailian (DashScope) model catalog preset for DeepSeek Harness — 36 models with per-family reasoning effort adaptation, context windows, and auto-adaptation of existing Bailian routes.
@@ -420,6 +421,7 @@
 - [cc1104666/dsh-plugins](https://github.com/cc1104666/dsh-plugins) ⭐2 — Three DSH plugins that surface third-party chat services in the model picker.
 - [shiquanchai/dsh-workbuddy-pool](https://github.com/shiquanchai/dsh-workbuddy-pool) ⭐2 — DeepSeek Harness 的 WorkBuddy 账号池插件：多账号自动签到领积分、余额快照、按会话归因积分消耗，含账号池反代。
 - [Roozenlz/dsh-connect-workbuddy-gateway](https://github.com/Roozenlz/dsh-connect-workbuddy-gateway) ⭐2 — WorkBuddy models as a local API for DeepSeek Harness: OpenAI Chat/Responses, Anthropic Messages, Gemini on one base URL, with routing policies attached to each API key
+- [pangh0928/dsh-turn-price](https://github.com/pangh0928/dsh-turn-price) ⭐2 — 在每轮对话结束后显示本轮花费与本次对话累计花费，人民币计价，支持峰谷分时与自定义模型单价
 - [dx2020z/dsh-connect-tabbit](https://github.com/dx2020z/dsh-connect-tabbit) ⭐2 — Tabbit 浏览器的内置模型接入 DSH：导入登录态、多账号自动换号、免费 Default 兜底。
 - [LStar404/dsh-tool-ai-assist](https://github.com/LStar404/dsh-tool-ai-assist) ⭐2 — DeepSeek Harness (DSH) two-model AI-assist plugin: consult any external AI model (OpenAI Chat, OpenAI Responses, Anthropic) with an optional self-edit gate.
 - [KXL946/dsh-multi-model-council](https://github.com/KXL946/dsh-multi-model-council) ⭐2 — 在一次对话里同时问多个模型，把回答折回同一处 —— 并行征询、投票聚合、两轮辩论、串行接力、规则路由。DSH 插件，零运行时依赖。
@@ -536,6 +538,7 @@
 - [Jessicaisleep/dsh-strata-local](https://github.com/Jessicaisleep/dsh-strata-local) ⭐2 — 在 DeepSeek Harness 里启动/停止本机 STRATA(Qwen4) 推理引擎，提供启动环境检查与官方引擎下载、标准 LLM provider 接入与参数调整面板。
 - [NycticoraxWatt/dsh-custom-provider-tweak](https://github.com/NycticoraxWatt/dsh-custom-provider-tweak) ⭐2 — DSH 0.3 community fork of dsh-custom-provider-settings: global and per-provider request headers, reasoning defaults, and wire compatibility.
 - [yxccai/dsh-model-thinking](https://github.com/yxccai/dsh-model-thinking) ⭐2 — 自动匹配第三方模型的思考强度档位，切换模型动态对齐；支持 DSH 原生菜单，可选搭配炫酷滑条。Automatic reasoning-effort matching for third-party models in DSH.
+- [mohammadatiq472-source/dsh-tripo-connector](https://github.com/mohammadatiq472-source/dsh-tripo-connector) ⭐2 — DSH Tripo Connector / Avatar Studio v2.0 — Trilingual (EN/中文/日本語) pure-Rust toolchain: Tripo Studio OAuth 2.1 & MCP stdio, H3.5 50k-80k pipeline, VRM 1.0 millisecond 4-gate QA, Blender 5.2 workers & Rust WASM WebGL2 3D IDE.
 - [wjf1/dsh-commandcode](https://github.com/wjf1/dsh-commandcode) ⭐1 — DeepSeek Harness 的 Command Code LLM provider 插件：模型目录同步、请求重试、多凭据与设置面板 · DSH plugin: Command Code LLM provider with model catalog sync, retry, multi-credential support and a settings UI
 - [devinchenzh/dsh-connect-doubaowork](https://github.com/devinchenzh/dsh-connect-doubaowork) ⭐1 — DSH Connect DoubaoWork - 把豆包工作（Doubao Work）的模型接进 DeepSeek Harness：面板扫码登录（免装桌面客户端），动态模型目录（含积分倍率与推理强度），消耗本人账号额度。
 - [txp2026txp/dsh-connect-loomy](https://github.com/txp2026txp/dsh-connect-loomy) ⭐1 — 把讯飞 Loomy 接成 DeepSeek Harness 的模型提供方：复用桌面端登录态，提供模型目录、对话与积分。
@@ -603,16 +606,17 @@
 - [HelloWorldGitHub114/dsh-model-persona](https://github.com/HelloWorldGitHub114/dsh-model-persona) ⭐1 — 按当前会话模型实时切换并注入对应人设（支持中转站前后缀匹配、内置 9 套标签人设与本地私有覆盖） · Model-aware dynamic system prompt persona injector for DeepSeek Harness
 - [zwh0714/dsh-window-fusion](https://github.com/zwh0714/dsh-window-fusion) ⭐1 — 把 ChatGPT、Gemini、豆包、WorkBuddy 等 AI 桌面客户端收进同一个窗口的桌面整理插件（DeepSeek Harness 插件）
 - [GOUZI-6/dsh-model-group](https://github.com/GOUZI-6/dsh-model-group) ⭐1 — DSH model-source picker plugin: group all callable models by provider source in a drawer, instant session switching
-- [pangh0928/dsh-turn-price](https://github.com/pangh0928/dsh-turn-price) ⭐1 — 在每轮对话结束后显示本轮花费与本次对话累计花费，人民币计价，支持峰谷分时与自定义模型单价
 - [calisweetleaf/dsh-siwc-native](https://github.com/calisweetleaf/dsh-siwc-native) ⭐1 — Sign in with ChatGPT provider for DeepSeek Harness: use your own ChatGPT plan through OpenAI's documented SIWC flow and the public Responses API. Not a Codex wrapper. Live model catalog, prompt-cache affinity, encrypted reasoning replay, per-model image input. English / 简体中文.
 - [deepseekv41flash1017/deepseek-v4-1-1017-flash](https://github.com/deepseekv41flash1017/deepseek-v4-1-1017-flash) ⭐1 — deepseek-v4-1-1017-flash runs the DeepSeek V4.1 1017 Flash model in a local desktop chat pane with 1M-token thread routing, raw vision inputs, OpenRouter fallback, and Ollama sessions.
 - [cell-xy/dsh-milvus-cn-improve](https://github.com/cell-xy/dsh-milvus-cn-improve) ⭐1 — Milvus for DSH 中文本地化分支：修复会话绑定缺陷、支持国内向量模型（百炼/智谱/硅基流动/Ollama）、中文界面 + 对话内知识库引用
 - [bslab-cn/dsh-image-video-canvas-bslab](https://github.com/bslab-cn/dsh-image-video-canvas-bslab) ⭐1 — Multi-Engine AI Image & Video Infinite Canvas for DeepSeek Harness (DSH) & DSH Go: Nano Banana 3 (Google Flow), Veo image-to-video, Gemini/ChatGPT Web, GPT Image, FLUX & LocalAI auto-fallback, BiRefNet cutout & layered SVG.
+- [AndrewGPU/dsh-codex-cli-native](https://github.com/AndrewGPU/dsh-codex-cli-native) ⭐1 — 独立路由 codex-cli-native。DSH 通过标准输入输出调用本机官方 codex app-server，把对话、图片/附件与 DSH 工具调用交给本机 Codex CLI 处理；鉴权、配置与模型请求完全由 Codex CLI 自身完成（支持 ChatGPT 订阅、官方 API Key 及第三方 sub2api 等自定义 model_provider）。
 - [Sonnet360/dsh-gigachat-provider](https://github.com/Sonnet360/dsh-gigachat-provider) ⭐1 — GigaChat (Sber) provider for DeepSeek Harness: local OpenAI-compatible gateway with automatic OAuth token refresh. ?????? ?????? ??? ?????????? LLM ? ??????? DSH.
 - [ClassmateYue/dsh-connect-dbwork](https://github.com/ClassmateYue/dsh-connect-dbwork) ⭐1 — 把本机登录的豆包工作模型接入 DeepSeek Harness 的插件：会话续接、账号池、积分胶囊、钥匙串存凭据
 - [ThreeBody6666/dsh-codex-app-provider](https://github.com/ThreeBody6666/dsh-codex-app-provider) ⭐1 — Persistent Codex App Server LLM provider for DeepSeek Harness: one long-lived codex app-server, one Codex thread per DSH session, transcript kept in Codex own rollout files.
 - [98xxliu/dsh-content-Bohrium](https://github.com/98xxliu/dsh-content-Bohrium) ⭐1 — [Unofficial] 玻尔Bohrium (Bohrium) model-gateway provider for DeepSeek Harness — multi-account pool, photon balance popover, per-turn photon cost, model multipliers, per-model settings, and Chinese error messages. Not affiliated with Bohrium, SciX or DeepSeek.
 - [ChreeTina/dsh-disconnect-relay](https://github.com/ChreeTina/dsh-disconnect-relay) ⭐1 — DSH 任务中断后，换模型时插件会把上轮进度和接力提示词一并交给新模型，让它在原会话接手；同时可自定义 DSH 的自动重试次数和间隔。 / Hand off progress and a relay prompt when switching models in the same DSH chat. Customize DSH’s automatic retry count and delay.
+- [yuchangcq/dsh-model-fallback](https://github.com/yuchangcq/dsh-model-fallback) ⭐1 — DSH model fallback: per-model policy rules, default fallback, local simulation and session notices. 模型自动降级插件。
 - [zhangyongshuai56-hub/dsh-model-picker-brand](https://github.com/zhangyongshuai56-hub/dsh-model-picker-brand) ⭐1 — Provider logos and model IDs in the DeepSeek Harness model picker — a label decorator on the official conversation.input.model.label slot, with registry-driven brand matching. 在 DSH 模型选择器中显示提供商彩色 logo 与模型 ID：一级插槽装饰器，零内核改动，22 个品牌标，明暗主题适配。
 - [Dos7t3r/dsh-spark-motion](https://github.com/Dos7t3r/dsh-spark-motion) ⭐1 — DeepSeek Harness plugin: switch the thinking indicator between the stock whale tail, Anthropic's classic Claude spark, and Claude's current dots. (unofficial; Claude artwork © Anthropic PBC)
 - [zjking/dsh-model-picker](https://github.com/zjking/dsh-model-picker) ⭐1 — Model picker window for DeepSeek Harness: two-level provider navigation, reasoning-effort slider, 6 switchable color themes
@@ -912,6 +916,7 @@
 - [sizhe03/dsh-muse-connect](https://github.com/sizhe03/dsh-muse-connect) ⭐1 — Use a signed-in personal Muse account as a model provider in DeepSeek Harness
 - [liudongqiang857-creator/dsh-rd-bench](https://github.com/liudongqiang857-creator/dsh-rd-bench) ⭐1 — Local multi-AI R&D bench for DeepSeek Harness: Claude or Gemini implements, Antigravity reviews, and Python tests produce evidence.
 - [shaoxia386/dsh-plugin-persona-router](https://github.com/shaoxia386/dsh-plugin-persona-router) ⭐1 — Route the DeepSeek Harness system-prompt persona by model family: each family reads its own Markdown file, selected per turn without restarting.
+- [166wang/dsh-codex-model-effort-selector-dsh03](https://github.com/166wang/dsh-codex-model-effort-selector-dsh03) ⭐1 — DSH 0.3.0 plugin: Codex-style model & reasoning-effort selector with Auto corner button, Persistent max stop, animated slider. Fork of WanX609 v1.2.0.
 - [gengwg/dsh-outage-handoff](https://github.com/gengwg/dsh-outage-handoff) ⭐1 — Continue a DeepSeek Harness session in Claude Code or Cursor when your model provider is down or out of budget
 - [Arcanjo-Gabriel/dsh-plugin-open-router-providers](https://github.com/Arcanjo-Gabriel/dsh-plugin-open-router-providers) ⭐1 — DeepSeek Harness plugin: choose which OpenRouter upstream provider (or specific endpoint) serves each model, with only/order rules, fallbacks, and a live view of the provider OpenRouter actually used.
 - [xiong356/dsh-loomy-bridge](https://github.com/xiong356/dsh-loomy-bridge) ⭐1 — 把 Loomy 账号下的模型接入 DeepSeek Harness（DSH）：Loomy 模型提供商、本地登录控制台、OpenAI 兼容桥接与 loomy_* 工具。A DSH plugin that brings Loomy models into DeepSeek Harness.
@@ -923,6 +928,9 @@
 - [stqxd-gf-Key/dsh-free-provider](https://github.com/stqxd-gf-Key/dsh-free-provider) ⭐1 — DeepSeek Harness (DSH) 免费模型一键接入插件：内置 OpenRouter / 硅基流动 / 智谱 BigModel / Google Gemini / Groq 等免费模型预设，一键写入 DSH 的 llm-pi-ai 配置。
 - [ochprince/model-route](https://github.com/ochprince/model-route) ⭐1 — Per-turn model routing and live cost monitoring for DeepSeek Harness — one bundle.
 - [LJK0890/dsh-image](https://github.com/LJK0890/dsh-image) ⭐1 — DSH 图片生成插件（包名 dsh-imagegen）：通过模型路由调用 GPT/Gemini 等生图模型，支持 generate_image 工具与直接对话生图。
+- [MuChen969/dsh-voice-ingress](https://github.com/MuChen969/dsh-voice-ingress) ⭐1 — Streaming voice input plugin for DeepSeek Harness - live subtitles as you speak. iFlytek / Tencent Cloud streaming engines, custom OpenAI-compatible providers, connection test, free-form shortcut.
+- [rommanssur-dot/dsh-tariff-clock](https://github.com/rommanssur-dot/dsh-tariff-clock) ⭐1 — DeepSeek API peak/off-peak clock chip for the DSH session header
+- [rainyheartzhuo-png/dsh-cot-translate](https://github.com/rainyheartzhuo-png/dsh-cot-translate) ⭐1 — DeepSeek Harness 思考翻译插件：把展开的思考正文就地翻译，按词元消耗分档，支持免词元 Bing/Google、百度翻译与模型路由，不改动会话。
 - [sd1g1/dsh-opencode-go-models](https://github.com/sd1g1/dsh-opencode-go-models) — 补齐 DSH 的 OpenCode Go 模型目录
 - [lengxiaoyu6/dsh-model-extended](https://github.com/lengxiaoyu6/dsh-model-extended) — dsh 模型目录增强：每个模型单独设置思考强度范围与支持的输入模态。Per-model reasoning-effort range and input modalities for the dsh Models catalog.
 - [CN-WenYu/dsh-live-model-catalog](https://github.com/CN-WenYu/dsh-live-model-catalog) — DSH 插件：让 llm-pi-ai 路由（含自定义服务商）的模型目录与推理档位跟着端点更新——补上新模型与 contextWindow/maxTokens/input/reasoningEfforts，端点给出推理信息即写入思考档位，并修好「获取可用模型」按钮；只走官方 settings 接缝，不打补丁、可卸载。| DSH plugin: keeps llm-pi-ai routes (hand-written and custom providers included) in step with their own /models: new models, capabilities, reasoning levels, live fetch button. No patching.
@@ -1095,7 +1103,6 @@
 - [LittleAlety/dsh-chatgpt-codex](https://github.com/LittleAlety/dsh-chatgpt-codex) — 把 ChatGPT 订阅账号（Plus/Pro/Team）接入 DeepSeek Harness：原生 OAuth、多账号池、额度看板，直接用 Codex 模型（不依赖 Codex CLI）。
 - [jett1011586853/dsh-qinghua-console](https://github.com/jett1011586853/dsh-qinghua-console) — 情话中转站官方 DSH 插件：设置页邮箱注册，自动创建 GPT / Claude / DeepSeek 分组 API Key，模型一键导入，支持扫码充值。
 - [mad-rat-lab/dsh-claude-overrides](https://github.com/mad-rat-lab/dsh-claude-overrides) — DSH desktop Claude-style conversation overrides (private)
-- [AndrewGPU/dsh-codex-cli-native](https://github.com/AndrewGPU/dsh-codex-cli-native) — 独立路由 codex-cli-native。DSH 通过标准输入输出调用本机官方 codex app-server，把对话、图片/附件与 DSH 工具调用交给本机 Codex CLI 处理；鉴权、配置与模型请求完全由 Codex CLI 自身完成（支持 ChatGPT 订阅、官方 API Key 及第三方 sub2api 等自定义 model_provider）。
 - [wzqfwanj/dsh-session-model](https://github.com/wzqfwanj/dsh-session-model) — DSH 插件：会话级模型切换 + 模型工具（Session model bar plugin for DeepSeek Harness）
 - [pengGgxp/dsh-image-desk](https://github.com/pengGgxp/dsh-image-desk) — DSH 生图工作台 · Discover OpenAI-compatible image models, select allowed IDs and generate images in DeepSeek Harness chat.
 - [atorber/dsh-model-smart-switch](https://github.com/atorber/dsh-model-smart-switch) — DSH 插件：当前模型请求失败时按顺序自动切换到备选模型（支持多个、推理强度选择、按对话开关）
@@ -1113,7 +1120,6 @@
 - [pinion05/dsh-voice-transcribe](https://github.com/pinion05/dsh-voice-transcribe) — Voice input for DeepSeek Harness with pluggable speech backends — bundled local Cohere Transcribe 2 (CPU, no key), or Whisper via vLLM / Ollama / whisper.cpp / faster-whisper, OpenAI-compatible endpoints, or any custom HTTP endpoint. Host-side jobs auto-send transcripts to the Session; wake mode; 60-minute dictation.
 - [d3vmeh/dsh-local-doctor](https://github.com/d3vmeh/dsh-local-doctor) — Reads your DeepSeek Harness session logs and shows where time went on local models, and which setting to change
 - [MetatechID/dsh-nodehelix](https://github.com/MetatechID/dsh-nodehelix) — Use DeepSeek, GLM and Seed chat models in DeepSeek Harness (dsh) with one NodeHelix API key
-- [yuchangcq/dsh-model-fallback](https://github.com/yuchangcq/dsh-model-fallback) — DSH model fallback: per-model policy rules, default fallback, local simulation and session notices. 模型自动降级插件。
 - [zuaonew-ops/dsh-whale-newapi-bridge](https://github.com/zuaonew-ops/dsh-whale-newapi-bridge) — 把 New API 中转站余额接入 DSH 小鲸鱼挂件（设置页配置 + 自动维护 .dshw-api.json 模型条目 + 本机余额桥）
 - [qcswsl/dsh-whale-relay](https://github.com/qcswsl/dsh-whale-relay) — Global multi-group OpenAI-compatible relay tool for DeepSeek Harness: chat, image generation, editing and design workflow (whale_gpt).
 - [AmethystLuna/dsh-model-everything](https://github.com/AmethystLuna/dsh-model-everything) — 建模审查 + 架构可视化：断言抽成可执行模型再判定，也从 Mermaid / PlantUML 源码直接画图——嵌套分组、折叠、结构预算、包含关系对比。UML、状态机、数据模型、并发路由、依赖审查、报告对比。dsh 原生插件。 | Modeling review + architecture visualisation: executable models from claims, and drawings straight from Mermaid / PlantUML - nested boundaries, folding, budgets, containment diff. Native dsh plugin.
@@ -1472,7 +1478,7 @@
 - [dailylights/dsh-webai-gateway](https://github.com/dailylights/dsh-webai-gateway) — DSH 插件：六渠道网页版统一反代（DeepSeek/豆包/千问/Kimi/腾讯元宝/讯飞星火）→ OpenAI / Anthropic / Responses 兼容网关，带跨渠道路由、账号池调度与 v4 防封引擎
 - [pythonWsr/dsh-glm-direct-mode](https://github.com/pythonWsr/dsh-glm-direct-mode) — Direct-tool GLM agent preset for DSH 0.3.0-rc.1 (glm-4-flash friendly).
 - [CyclicRedundancyCHK/dsh-reliability](https://github.com/CyclicRedundancyCHK/dsh-reliability) — DeepSeek Harness community tools. Title checkpoints for DSH Web, an offline OpenAI to DeepSeek handoff demo, and Windows and WSL fixes in a pinned fork.
-- [Warm-winter/dsh-modelscope](https://github.com/Warm-winter/dsh-modelscope) — Import ModelScope MCP servers, skills and agents into DeepSeek Harness, with cloud MCP sync over Streamable HTTP and SSE.
+- [Warm-winter/dsh-modelscope-hub](https://github.com/Warm-winter/dsh-modelscope-hub) — Import ModelScope MCP servers, skills and agents into DeepSeek Harness, with cloud MCP sync over Streamable HTTP and SSE.
 - [beidou6972yh/dsh-bw-router](https://github.com/beidou6972yh/dsh-bw-router) — WB Router — see the plan before your agent spends. Model router for DeepSeek Harness: staged plan, per-stage model choice, confirmation gate, in-session switching.
 - [AppsGanin/dsh-qwen-subscription](https://github.com/AppsGanin/dsh-qwen-subscription) — Qwen (qwen.ai) subscription as a DeepSeek Harness LLM provider: OAuth device-flow sign-in, account pool with failover, quota visibility, localized settings card.
 - [martin2026US-lab/dsh-go-siwc](https://github.com/martin2026US-lab/dsh-go-siwc) — Preview withdrawn: v0.2.1 rejects valid chat requests. Installation paused; corrected build in local trials.
@@ -1863,7 +1869,6 @@
 - [TIANDINGWEIFA/dsh-bilingual-plus](https://github.com/TIANDINGWEIFA/dsh-bilingual-plus) — Bilingual replies for DeepSeek Harness: fold translations under every paragraph, 5 display modes, model-route + free Bing/Google fallback, optional question translation, redaction and caching. DSH 0.3.x.
 - [yisiqi/llm-aliyun-model-router](https://github.com/yisiqi/llm-aliyun-model-router) — Alibaba Cloud ModelRouter LLM provider adapter for DeepSeek Harness: OpenAI Responses, OSS attachments, per-model reasoning levels and retry policy
 - [YRJustMeet/dsh-claude-logo-switcher](https://github.com/YRJustMeet/dsh-claude-logo-switcher) — Switch the macOS Dock icon between the original DSH logo and the official Claude logo from DSH Settings.
-- [166wang/dsh-codex-model-effort-selector-dsh03](https://github.com/166wang/dsh-codex-model-effort-selector-dsh03) — DSH 0.3.0 plugin: Codex-style model & reasoning-effort selector with Auto corner button, Persistent max stop, animated slider. Fork of WanX609 v1.2.0.
 - [wwlswj/dsh-scidraw-ai](https://github.com/wwlswj/dsh-scidraw-ai) — DeepSeek Harness port of SciDraw AI: OAuth MCP tools and four skills for scientific figures, charts and editable exports.
 - [21y625/dsh-zhipu-free-task](https://github.com/21y625/dsh-zhipu-free-task) — DeepSeek Harness plugin that saves main-model tokens by delegating simple text tasks to Zhipu's free GLM models.
 - [jwitmann/dsh-model-picker](https://github.com/jwitmann/dsh-model-picker) — a DSH model picker
@@ -1937,8 +1942,16 @@
 - [102876-qgzy/dsh-lora-lab](https://github.com/102876-qgzy/dsh-lora-lab) — DeepSeek Harness 原生 LoRA 权重调节器 | Local LLM LoRA weight optimization and evaluation
 - [hongbowang123/dsh-ollama-autostart](https://github.com/hongbowang123/dsh-ollama-autostart) — 让 DeepSeek Harness 自动保持本机 Ollama 服务在线：退出 Ollama 桌面版也能继续用本地模型。支持 Windows/macOS/Linux，无 API key。
 - [averyjohnkucan-arch/dsh-basalt](https://github.com/averyjohnkucan-arch/dsh-basalt) — Basalt Blackwell model provider for DeepSeek Harness: native model packs, reasoning controls, CPU reservation and GPU scheduling.
+- [rg2304luyue/dsh-antdigital-maas](https://github.com/rg2304luyue/dsh-antdigital-maas) — AntDigital MaaS (蚂蚁数科模型服务平台) model provider and local usage ledger for DeepSeek Harness: enter an API key once to use the platform OpenAI-compatible models and see per-model token usage with official price estimates.
+- [A234jaco/dsh-qwengo](https://github.com/A234jaco/dsh-qwengo) — Qwen Go LLM provider for DeepSeek Harness (DSH) with SMS/QR sign-in and credits panel
+- [hali886/dsh-newapi-bridge](https://github.com/hali886/dsh-newapi-bridge) — Blue Archive themed New API bridge plugin for DeepSeek Harness free models (personal local use)
+- [BohanZhangPRC/dsh-one-enter-mitnc](https://github.com/BohanZhangPRC/dsh-one-enter-mitnc) — MITNC-1.0 (No Claude) · DSH Web 单 Enter 插话插件 · Model-routed interruptions, side questions, steering and takeover for DeepSeek Harness Web. Experimental.
+- [SHENGLIUSHI/dsh-local-engine-launcher](https://github.com/SHENGLIUSHI/dsh-local-engine-launcher) — Local engine launcher plugin for DeepSeek Harness: start/stop/restart local model engines (Ollama, vLLM, llama.cpp, Basalt, ...) from the sidebar.
+- [qizhe0711-commits/dsh-model-order](https://github.com/qizhe0711-commits/dsh-model-order) — 轻量级 DeepSeek Harness 模型排序插件：拖动服务商和模型，自定义模型选择器中的先后顺序。
+- [Yutai233/dsh-relay-monitor](https://github.com/Yutai233/dsh-relay-monitor) — 在模型选择器中展示中转站的响应耗时、请求成功率及可用性，支持统计分组切换与逐小时趋势展示，数据来自基于 New API 和 Sub2API 的中转站公开接口。
+- [shiduwanjia-gh/dsh-connect-minimax](https://github.com/shiduwanjia-gh/dsh-connect-minimax) — DSH plugin: connect MiniMax Code accounts (reuse desktop sign-in or QR/browser OAuth device login), register MiniMax models, daily check-in.
 
 ---
 
 
-*Generated on 2027-01-02 · 1928 plugins in this category*
+*Generated on 2027-01-02 · 1941 plugins in this category*

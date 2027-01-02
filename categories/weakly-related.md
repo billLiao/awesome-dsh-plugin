@@ -4,11 +4,12 @@
 > Repositories tagged dsh-plugin but with weak relevance signals — may use DeepSeek API or have loose association.
 
 
-**2351 plugins**
+**2356 plugins**
 
 
 ---
 
+- [zcxshan/myall-skills](https://github.com/zcxshan/myall-skills) ⭐2 — 我的skill仓库
 - [IIN-EC-Lab-of-BUPT/lab-study](https://github.com/IIN-EC-Lab-of-BUPT/lab-study) ⭐7 — 读懂 AI 写的代码：用 PageRank 找核心代码，用费曼学习法检验是否学懂，边开发边学习、准备项目面试。A codebase-learning plugin (skill + MCP server) for Claude Code, Codex, Antigravity and DeepSeek Harness.
 - [lingfengQAQ/webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) ⭐8323 — 长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。
 - [muyangplus/algohone](https://github.com/muyangplus/algohone) ⭐3 — 算砚 AlgoHone：算法竞赛出题工作台。和 AI agent 一起出题、验题、组卷，打包并发布到 Hydro、HOJ、DOMjudge 等 OJ。
@@ -26,7 +27,7 @@
 - [Uniterra-Solutions/engineering-judgement-toolkit](https://github.com/Uniterra-Solutions/engineering-judgement-toolkit) ⭐3 — Engineering Judgement Toolkit: five skills for engineering judgement — architecture design, repository knowledge-base mapping, search-based crash reproduction, algorithmic optimization, and explaining a design to a non-technician.
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) ⭐3 — 群体智能 · 开源 Windows 数字孪生工作台。创建角色、追溯记忆、让多个角色先独立表态再一起讨论。
 - [syskuku/syskuku-dsh-design](https://github.com/syskuku/syskuku-dsh-design) ⭐14 — DSH 侧栏 App UI 设计器 复刻Claude Design、Figma，无损转html、flutter(Dart)代码：多页面、组合、系统字体、设计需求/design.md、HTML/ZIP 导出与 Agent 同步 | DSH sidebar App UI designer recreating Claude Design and Figma: lossless conversion to HTML and Flutter (Dart) code; multi-page, groups, system fonts, design requirements/design.md, HTML/ZIP export, and Agent sync.
-- [nexu-io/opentv](https://github.com/nexu-io/opentv) ⭐2996 — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
+- [nexu-io/opentv](https://github.com/nexu-io/opentv) ⭐3013 — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
 - [FelixJiashengFu/pdf-atelier](https://github.com/FelixJiashengFu/pdf-atelier) ⭐5 — plugin: beautifully art-directed PDFs whose palette, type and cover art follow the document's subject, with LaTeX, figures and charts built in.
 - [Xraytest/exneo-useful-dsh-workshop](https://github.com/Xraytest/exneo-useful-dsh-workshop) ⭐1 — DSH 插件市场
 - [zhiyuanvision-lang/GlotGrid](https://github.com/zhiyuanvision-lang/GlotGrid) — i18n missing keys and locale sync: find missing translations, broken placeholders and hardcoded strings in JSON, YAML, Flutter ARB, .xcstrings and strings.xml, then let your AI agent translate gaps in batches. Local, in VS Code and Cursor.
@@ -93,211 +94,210 @@
 - [Innocent-children/TaskBelay](https://github.com/Innocent-children/TaskBelay) ⭐13 — Task control for AI coding agents: explicit scope, bounded verification, durable state, safe recovery. Codex · Claude Code · DeepSeek · ZCode.
 - [NokorinNishikino/kidai-plugin-market-hub](https://github.com/NokorinNishikino/kidai-plugin-market-hub) ⭐1 — KPM'H 纪代插件市场（Hub）：侧边栏一键启动的独立全屏市场页，支持多源目录（GitHub/npm/awesome）、一键安装、已装管理与卸载、孤儿插件扫描、通用安全防线（审计/入口校验/运行时兼容/自动修补）。
 - [dabaicai001/starhub](https://github.com/dabaicai001/starhub) ⭐15 — StarHub — All-in-One DevOps Desktop Command Center。把开发运维每天要用到的工具收进同一个窗口:数据库客户端 · SSH 终端 · SFTP · Docker · Android 真机 · AI 助手。
-- [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) ⭐643 — Local-first, self-hosted AI agent runtime and MCP bridge with sandboxed sessions, memory, credentials, audit/replay, and a local Console.
+- [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) ⭐644 — Local-first, self-hosted AI agent runtime and MCP bridge with sandboxed sessions, memory, credentials, audit/replay, and a local Console.
 - [Hilbert-beinghappy/seektty](https://github.com/Hilbert-beinghappy/seektty) ⭐182 — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
-- [fishzjp/qa-skills](https://github.com/fishzjp/qa-skills) ⭐49 — 让 AI 像资深测试工程师一样工作：面向 AI Agent 的测试工程 Skill 框架——11 Skills + 共享知识库 + 类型决策矩阵（Claude Code / dsh 等 Agent 可用）
+- [fishzjp/qa-skills](https://github.com/fishzjp/qa-skills) ⭐78 — 让 AI 像资深测试工程师一样工作：面向 AI Agent 的测试工程 Skill 框架——11 Skills + 共享知识库 + 类型决策矩阵（Claude Code / dsh 等 Agent 可用）
 - [mudden2380078550-creator/write-chinese-long-screenplay](https://github.com/mudden2380078550-creator/write-chinese-long-screenplay) ⭐24 — 中文电影与剧集长剧本写作 skill
 - [cchenbin042/yuque-notes-plugin](https://github.com/cchenbin042/yuque-notes-plugin) — 把零散笔记（文本+图片）保存到语雀知识库，由模型自动分类；图片经 GitHub 图床上传（jsdelivr CDN）| Save messy notes (text + images) to a Yuque knowledge base, auto-classified; images hosted via GitHub repo
 - [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) ⭐5196 — OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.
-- [BingChanCN/fabric-theme-studio](https://github.com/BingChanCN/fabric-theme-studio) ⭐1
+- [BingChanCN/fabric-theme-studio](https://github.com/BingChanCN/fabric-theme-studio) ⭐2
 - [BingChanCN/fabric](https://github.com/BingChanCN/fabric) ⭐2
 - [morluto/jacobian](https://github.com/morluto/jacobian) ⭐386 — Composable mathematics tools for agents
 - [zuorn/Tydora](https://github.com/zuorn/Tydora) ⭐256 — Let Your Ideas Flow — Tydora is a modern desktop Markdown editor combining WYSIWYG editing, bidirectional links, mind maps, and an infinite canvas — empowering deep thinking and effortless expression.
-- [voyager-crew/voyager](https://github.com/voyager-crew/voyager) ⭐20261 — Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如 DeepSeek Harness。
+- [voyager-crew/voyager](https://github.com/voyager-crew/voyager) ⭐21138 — Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如 DeepSeek Harness。
 - [my-dsh-plugin/thinking-level-override](https://github.com/my-dsh-plugin/thinking-level-override) ⭐2 — 自主覆盖与调整第三方模型的思考等级，修复工具内置预设缺失或不匹配的问题。
 - [existyay/Polaris](https://github.com/existyay/Polaris) — 北极星
 - [JunbaoCao/wealth-device-inspector](https://github.com/JunbaoCao/wealth-device-inspector) — 设备监察师（Device Inspector）：一键自检系统/硬件/语言/编码/时区，自动生成设备档案 device-report.md，防止环境错误；含后台守护与 RAG 接入。
 - [MetaVibeCoding/metavibe_dsh](https://github.com/MetaVibeCoding/metavibe_dsh) — Make AI build masterpieces — every line on the shoulders of software giants.
-- [FuRongJun-1999/CommonTrustProtocol](https://github.com/FuRongJun-1999/CommonTrustProtocol) ⭐12 — Common Trust Protocol (CTP) 共同信任协议 | Intelligentics 智能论，研究智能系统存续的底层结构条件
+- [FuRongJun-1999/CommonTrustProtocol](https://github.com/FuRongJun-1999/CommonTrustProtocol) ⭐19 — Common Trust Protocol (CTP) 共同信任协议 | Intelligentics 智能论，研究智能系统存续的底层结构条件
 - [orziz/odai](https://github.com/orziz/odai) ⭐131 — AI agent 通用任务治理框架：对齐目标与事实，规划和调度能力，守住授权与风险边界，治理任务执行到真实验收与交付。Governance framework for evidence-driven planning, orchestration, and verified delivery.
 - [Sikao-Engine/KimiX](https://github.com/Sikao-Engine/KimiX) ⭐110 — The next-gen lightweight coding agent cli
 - [freehul/sgme](https://github.com/freehul/sgme) ⭐20 — SGME 拾光记忆引擎：AI 全面接管记忆、技能库、WIKI 知识库三大模块，跨会话、多智能体共享记忆，AI 会一直记得你的偏好。ShiGuang Memory Engine · AI takes full charge of three core modules — memory, skills, and wiki knowledge base. Memory is shared across sessions and multiple agents, so your AI always remembers your preferences.
 - [Jensen-Yao/agents-skills](https://github.com/Jensen-Yao/agents-skills) ⭐4 — 个人 Agent 技能库（SKILL.md）：140+ 技能，供 DeepSeek Harness / Claude Code 等 agent 使用
 - [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) ⭐549 — Failure-memory MCP server for coding agents: 1.5k+ verified lessons.
-- [Vladimir-Human/humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru) ⭐118 — Скилл для ИИ-агентов: находит и убирает следы машинной генерации из русского текста, не трогает живое и не дописывает факты. 58 паттернов, 40 regex-маркеров (реестр доказательств 38/40), ось «дельта детектируемости до/после» с FP-контролем, снятие меток C2PA/EXIF/XMP, пакет на PyPI и онлайн-демо. Гейтов 73/69, 193 теста.
-- [strukto-ai/mirage](https://github.com/strukto-ai/mirage) ⭐4093 — A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.
-- [GrayCodeTeam/graycode-for-dsh](https://github.com/GrayCodeTeam/graycode-for-dsh) ⭐5
+- [Vladimir-Human/humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru) ⭐193 — Скилл для ИИ-агентов: находит и убирает следы машинной генерации из русского текста, не трогает живое и не дописывает факты. 58 паттернов, 40 regex-маркеров (реестр доказательств 38/40), ось «дельта детектируемости до/после» с FP-контролем, снятие меток C2PA/EXIF/XMP, пакет на PyPI и онлайн-демо. Гейтов 73/69, 193 теста.
+- [strukto-ai/mirage](https://github.com/strukto-ai/mirage) ⭐4094 — A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.
+- [GrayCodeTeam/graycode-for-dsh](https://github.com/GrayCodeTeam/graycode-for-dsh) ⭐3
 - [HomoLand/dshp-balance-hp](https://github.com/HomoLand/dshp-balance-hp)
 - [GongYuanCaiJi/dsh-claude-skills](https://github.com/GongYuanCaiJi/dsh-claude-skills) — 362 个技能库（移植自 alirezarezvani/claude-skills）
-- [xyTom/coding-tools-mcp](https://github.com/xyTom/coding-tools-mcp) ⭐1283 — Give any AI agent the ability to code: An MCP-native coding harness for ChatGPT, Claude, and custom agents.
+- [xyTom/coding-tools-mcp](https://github.com/xyTom/coding-tools-mcp) ⭐1307 — Give any AI agent the ability to code: An MCP-native coding harness for ChatGPT, Claude, and custom agents.
 - [GongYuanCaiJi/dsh-claude-octopus](https://github.com/GongYuanCaiJi/dsh-claude-octopus) — multi-agent 编排（移植自 claude-octopus）
 - [tk-wxy/openin](https://github.com/tk-wxy/openin) — openin
 - [baimaomaomao556/eagleeye-mcp](https://github.com/baimaomaomao556/eagleeye-mcp) — EagleEye MCP — pixel-accurate visual toolbox for Agents (screenshot, measure, OCR, regression)
 - [gxx950224/ggame](https://github.com/gxx950224/ggame) ⭐1 — 干活跟打魔兽一样累
 - [Ariestar/sivtr](https://github.com/Ariestar/sivtr) ⭐261 — A unified agent memory workspace for human and agent | 一个统一的agent记忆工作空间
-- [XJungit/seeker-craft](https://github.com/XJungit/seeker-craft) ⭐3 — An LLM-driven Minecraft bot that beats the Ender Dragon. Rust + Azalea protocol client, 44 tools, 23-tier task system.
+- [XJungit/seeker-craft](https://github.com/XJungit/seeker-craft) ⭐5 — An LLM-driven Minecraft bot that beats the Ender Dragon. Rust + Azalea protocol client, 44 tools, 23-tier task system.
 - [eogee/a4phone](https://github.com/eogee/a4phone) ⭐6 — DSH（DeepSeek Harness）/ Claude Code / Codex 远程手机交互包。通过 ntfy.sh 在手机上接收任务完成通知（含 AI 最后输出），对 AI 提问与权限请求进行远程点选或文字作答，并可从手机直接继续对话。
 - [GongYuanCaiJi/dsh-claude-code-templates](https://github.com/GongYuanCaiJi/dsh-claude-code-templates) — Claude Code 技能模板库（claude-code-templates 移植，897 个 SKILL.md）
 - [cerebrixos-org/tuning-engines-cli](https://github.com/cerebrixos-org/tuning-engines-cli) ⭐5 — CLI & MCP server for Tuning Engines — fine-tune LLMs on code repositories
 - [pulseaiclub/phi](https://github.com/pulseaiclub/phi) ⭐1079 — A fast coding agent, rpc plugin, sub-agents, sloppy edits, and mcp
-- [N0zoM1z0/th08](https://github.com/N0zoM1z0/th08) ⭐65 — Source reconstruction of Touhou Eiyashou (TH08) 1.00d
-- [YaoApp/yao](https://github.com/YaoApp/yao) ⭐8378 — ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.
+- [N0zoM1z0/th08](https://github.com/N0zoM1z0/th08) ⭐67 — Source reconstruction of Touhou Eiyashou (TH08) 1.00d
+- [YaoApp/yao](https://github.com/YaoApp/yao) ⭐8421 — ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.
 - [WOOK98/airesearch-plugin](https://github.com/WOOK98/airesearch-plugin)
-- [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) ⭐380 — Offline HarmonyOS NEXT developer skill library for AI coding assistants. Covers API 12–26 declarations, ArkTS/ArkUI, NDK, DevEco Studio, emulator automation, debugging, publishing, and reproducible local tooling.
-- [ZihaoVistonWang/Stata-AI-Skill](https://github.com/ZihaoVistonWang/Stata-AI-Skill) ⭐2 — Stata AI Skill Native Service: Native localhost HTTP service that lets AI agents run Stata without VS Code, Node.js, or Python on the user side.
+- [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) ⭐383 — Offline HarmonyOS NEXT developer skill library for AI coding assistants. Covers API 12–26 declarations, ArkTS/ArkUI, NDK, DevEco Studio, emulator automation, debugging, publishing, and reproducible local tooling.
+- [ZihaoVistonWang/Stata-AI-Skill](https://github.com/ZihaoVistonWang/Stata-AI-Skill) ⭐4 — Stata AI Skill Native Service: Native localhost HTTP service that lets AI agents run Stata without VS Code, Node.js, or Python on the user side.
 - [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) ⭐8185 — OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
-- [kalynnka/vscode-deepseek-harness](https://github.com/kalynnka/vscode-deepseek-harness) ⭐8 — Unofficial: drive your own DeepSeek Harness (dsh) as a native VS Code chat agent, beside Claude Code and Codex.
+- [kalynnka/vscode-deepseek-harness](https://github.com/kalynnka/vscode-deepseek-harness) ⭐9 — Unofficial: drive your own DeepSeek Harness (dsh) as a native VS Code chat agent, beside Claude Code and Codex.
 - [openma-ai/backchat](https://github.com/openma-ai/backchat) ⭐14 — Local-first desktop workspace for ACP agents—DeepSeek Harness, Claude Code, Codex, Gemini CLI, OpenCode, Hermes, and OpenClaw—with projects, tools, files, browser, and sessions.
-- [beimianism/Hermes-to-DSH](https://github.com/beimianism/Hermes-to-DSH) ⭐2 — 浏览本机 Hermes 的 技能 / MCP 服务 / 对话历史,并把选中的技能与 MCP 配置注入到当前 agent。
+- [beimianism/Hermes-to-DSH](https://github.com/beimianism/Hermes-to-DSH) ⭐3 — 浏览本机 Hermes 的 技能 / MCP 服务 / 对话历史,并把选中的技能与 MCP 配置注入到当前 agent。
 - [cofy-x/axern](https://github.com/cofy-x/axern) ⭐66 — Self-hosted execution platform for AI agents, powered by gVisor.
 - [DeeJ6126/whale-girl-desktop](https://github.com/DeeJ6126/whale-girl-desktop)
 - [skadi-0510/sakura-Snow](https://github.com/skadi-0510/sakura-Snow) ⭐1
 - [MarSuero/deepseek-chat-obsidian](https://github.com/MarSuero/deepseek-chat-obsidian) ⭐2
-- [AsILAnn/ds-whale-send-button](https://github.com/AsILAnn/ds-whale-send-button) — jinyu
+- [AsILAnn/ds-whale-send-button](https://github.com/AsILAnn/ds-whale-send-button) ⭐1 — jinyu
 - [FQXCS/web-desktop](https://github.com/FQXCS/web-desktop) ⭐1 — web服务桌面启动器
 - [xczhanjun/lazeword](https://github.com/xczhanjun/lazeword) ⭐1
 - [litestartup-com/litestartup-skills](https://github.com/litestartup-com/litestartup-skills) ⭐3 — Resigter a doamin, set up a domain email, publish blog, docs, website, changelog, send campaign email directly from your AI agent using prompt.
 - [834063245-creator/LantaiAgent](https://github.com/834063245-creator/LantaiAgent) ⭐24 — I’m a helpful assistant
-- [h4dex/opc-nexus](https://github.com/h4dex/opc-nexus) ⭐120 — 开源的企业版的数字员工工作台, OPC-Nexus（One Person Company Nexus）是一款本地优先的桌面 AI Agent 管理器。它为单人公司 / 独立开发者提供统一的 AI 数字员工管理平台 —— 从 Agent 创建、任务编排、多引擎接入，到消息渠道集成、工作流自动化和专家团协作，一站式覆盖。
+- [h4dex/opc-nexus](https://github.com/h4dex/opc-nexus) ⭐230 — 开源的企业版的数字员工工作台, OPC-Nexus（One Person Company Nexus）是一款本地优先的桌面 AI Agent 管理器。它为单人公司 / 独立开发者提供统一的 AI 数字员工管理平台 —— 从 Agent 创建、任务编排、多引擎接入，到消息渠道集成、工作流自动化和专家团协作，一站式覆盖。
 - [wwumit/skills-compliance-intl](https://github.com/wwumit/skills-compliance-intl) — CCPA/GDPR/COPPA/HIPAA 国际隐私合规技能，纯本地运行
-- [Neplich/dsh_plugin](https://github.com/Neplich/dsh_plugin) ⭐2
-- [Anlushu/hkinsure](https://github.com/Anlushu/hkinsure) — 香港保险数据 MCP：260+ 真实产品、17 家保司、分红实现率，行业经验逐条校准。供 Hermes / dsh / Claude Code 等 AI 工具接入。
+- [Neplich/dsh_plugin](https://github.com/Neplich/dsh_plugin) ⭐1
+- [Anlushu/hkinsure](https://github.com/Anlushu/hkinsure) ⭐3 — 香港保险数据 MCP：260+ 真实产品、17 家保司、分红实现率，行业经验逐条校准。供 Hermes / dsh / Claude Code 等 AI 工具接入。
 - [fwerkor/local-shell-mcp](https://github.com/fwerkor/local-shell-mcp) ⭐127 — Enables LLM to use a cli environment.
 - [kuailexiaozixin/tkinter-desktop](https://github.com/kuailexiaozixin/tkinter-desktop) — Tkinter/ttk 原生桌面应用全生命周期技能（MVC + pygubu .ui + SQLite + PyInstaller）
 - [kuailexiaozixin/fasthtml-desktop](https://github.com/kuailexiaozixin/fasthtml-desktop) — FastHTML + pywebview 桌面应用全生命周期技能（本地 HTTP + WebView2 + PyInstaller）
 - [mecoren/deepseek-harness-launcher](https://github.com/mecoren/deepseek-harness-launcher) ⭐1
-- [zjsthmjialin/pdf-background-gray-codex-skill](https://github.com/zjsthmjialin/pdf-background-gray-codex-skill) ⭐1 — Codex skill for removing gray backgrounds from scanned PDFs without changing resolution or anti-aliased text.
-- [zjsthmjialin/commercial-ui-ux-codex-skill](https://github.com/zjsthmjialin/commercial-ui-ux-codex-skill) ⭐1 — Installable Codex skill for commercial UI/UX/GUI design, review, repair, and implementation.
-- [zjsthmjialin/inspiration-deck-workshop](https://github.com/zjsthmjialin/inspiration-deck-workshop) ⭐1 — Inspiration Deck Workshop: local HTML presentation skill and template toolkit
+- [zjsthmjialin/pdf-background-gray-codex-skill](https://github.com/zjsthmjialin/pdf-background-gray-codex-skill) ⭐2 — Codex skill for removing gray backgrounds from scanned PDFs without changing resolution or anti-aliased text.
+- [zjsthmjialin/commercial-ui-ux-codex-skill](https://github.com/zjsthmjialin/commercial-ui-ux-codex-skill) ⭐3 — Installable Codex skill for commercial UI/UX/GUI design, review, repair, and implementation.
+- [zjsthmjialin/inspiration-deck-workshop](https://github.com/zjsthmjialin/inspiration-deck-workshop) ⭐2 — Inspiration Deck Workshop: local HTML presentation skill and template toolkit
 - [AngelosZou/graphlint](https://github.com/AngelosZou/graphlint) ⭐7 — Dead-code detection for AI-generated codebases: graphlint builds a dependency graph, finds code unreachable from any entry point to enable codebase cleanup and functional‑effectiveness understanding.
-- [alib8b8/aflare](https://github.com/alib8b8/aflare) ⭐15 — Local-first automation Agent & deterministic workflow engine — the secure control layer between AI and your data. Data stays local. Connect your own LLM / files / notes / databases via Connector API. ReAct reasoning · DAG/WAL/Saga/idempotent execution · MCP · offline-capable.
-- [baobaolaodie/cc-dsh-notifier](https://github.com/baobaolaodie/cc-dsh-notifier) — Windows desktop notifications for Claude Code and DeepSeek Harness sessions. Click any toast to restore the session window — unlike similar tools that only notify without focus actions. Zero external npm dependencies.
+- [alib8b8/aflare](https://github.com/alib8b8/aflare) ⭐16 — Local-first automation Agent & deterministic workflow engine — the secure control layer between AI and your data. Data stays local. Connect your own LLM / files / notes / databases via Connector API. ReAct reasoning · DAG/WAL/Saga/idempotent execution · MCP · offline-capable.
+- [baobaolaodie/cc-dsh-notifier](https://github.com/baobaolaodie/cc-dsh-notifier) ⭐1 — Windows desktop notifications for Claude Code and DeepSeek Harness sessions. Click any toast to restore the session window — unlike similar tools that only notify without focus actions. Zero external npm dependencies.
 - [wwumit/skills-tools](https://github.com/wwumit/skills-tools) — 通用工具技能（Excel/CSV/PPT/健身等）
 - [wwumit/skills-stock](https://github.com/wwumit/skills-stock) — A 股市场分析技能（情绪/选股/回测/资金流）
 - [weishao2/tizhuang-agent-skills](https://github.com/weishao2/tizhuang-agent-skills) ⭐56 — 2000万+中小学K12真题题库 Skill：免费注册、免费抽题、教材/章节/知识点检索、练习测验与AI智能组卷。
-- [volcengine/OpenViking](https://github.com/volcengine/OpenViking) ⭐44350 — Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
-- [GOU-GEE/deepseek-vision](https://github.com/GOU-GEE/deepseek-vision) ⭐5
+- [volcengine/OpenViking](https://github.com/volcengine/OpenViking) ⭐44367 — Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
+- [GOU-GEE/deepseek-vision](https://github.com/GOU-GEE/deepseek-vision) ⭐3
 - [lujoai/Lujo-MCP](https://github.com/lujoai/Lujo-MCP) ⭐1 — 基于 MCP 协议的 AI 调试追踪平台，提供会话管理、链路追踪、错误分析与 Dashboard 可视化
-- [laosji/clamicro](https://github.com/laosji/clamicro) ⭐4 — 在手机上审批 Claude Code 、DeepSeek Harness 的操作。局域网直连，零依赖。
-- [toRolex/periscope](https://github.com/toRolex/periscope) — Bridge vision to text-only coding agents — a Claude Code & Codex plugin for DeepSeek and friends
+- [laosji/clamicro](https://github.com/laosji/clamicro) ⭐3 — 在手机上审批 Claude Code 、DeepSeek Harness 的操作。局域网直连，零依赖。
+- [toRolex/periscope](https://github.com/toRolex/periscope) ⭐1 — Bridge vision to text-only coding agents — a Claude Code & Codex plugin for DeepSeek and friends
 - [Crayonnan/DeepSeek-harness-Extension](https://github.com/Crayonnan/DeepSeek-harness-Extension)
-- [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ⭐1481 — Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks.
+- [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ⭐1488 — Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks.
 - [mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon) ⭐809 — LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime.
 - [wonderfulcode1/troublemaker](https://github.com/wonderfulcode1/troublemaker) — Deliberately inject a small, known bug into a disposable git worktree so learners can practice finding and fixing it. A teaching tool - read the README for its educational philosophy and safety guarantees.
-- [beimianism/Hermeslike-Mixagent-MoA](https://github.com/beimianism/Hermeslike-Mixagent-MoA) ⭐1
-- [jarvis-intelligence/scip-swift](https://github.com/jarvis-intelligence/scip-swift) ⭐1
+- [beimianism/Hermeslike-Mixagent-MoA](https://github.com/beimianism/Hermeslike-Mixagent-MoA) ⭐2
+- [jarvis-intelligence/scip-swift](https://github.com/jarvis-intelligence/scip-swift) ⭐2
 - [reshuibuduo/tmcra-memory](https://github.com/reshuibuduo/tmcra-memory) ⭐6 — TMCRA Core — local-first, scope-isolated long-term memory runtime for AI agents.
 - [ldgeng/dsh-claudecode-tips](https://github.com/ldgeng/dsh-claudecode-tips) ⭐1 — 将deep diving替换为claudecode式的working tips
-- [omdsh-dev/ex-setting](https://github.com/omdsh-dev/ex-setting) ⭐2 — DSH的设置扩展
-- [superdesigndev/treg](https://github.com/superdesigndev/treg) ⭐11805 — OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
+- [omdsh-dev/ex-setting](https://github.com/omdsh-dev/ex-setting) ⭐1 — DSH的设置扩展
+- [superdesigndev/treg](https://github.com/superdesigndev/treg) ⭐11815 — OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 - [Leslie-SSS/seeWxapkg](https://github.com/Leslie-SSS/seeWxapkg) ⭐154 — 极简实用的微信小程序反编译 Web 工具
 - [AtlasCloudAI/mcp-server](https://github.com/AtlasCloudAI/mcp-server) ⭐1 — MCP server for Atlas Cloud - AI API aggregation platform for image/video generation and LLM
 - [RangeKing/vibemeter](https://github.com/RangeKing/vibemeter) ⭐4 — See what your agents are doing. Understand how you work together.
 - [YunTaiHua/illusion-agent](https://github.com/YunTaiHua/illusion-agent) ⭐97 — Illusion-Agent: Where fantasy meets functionality — an AI agent platform for terminal, browser, any model, any OS.
-- [sopaco/terrain](https://github.com/sopaco/terrain) ⭐290 — AI-native engineering environment management that makes your codebase agent-ready.
-- [djasdh/interest-memory](https://github.com/djasdh/interest-memory) ⭐2 — Low-footprint memory backend for AI agents — single binary, ~50MB RAM, verify-augmented accuracy
+- [sopaco/terrain](https://github.com/sopaco/terrain) ⭐297 — AI-native engineering environment management that makes your codebase agent-ready.
+- [djasdh/interest-memory](https://github.com/djasdh/interest-memory) ⭐4 — Low-footprint memory backend for AI agents — single binary, ~50MB RAM, verify-augmented accuracy
 - [dqsjqian/Aria](https://github.com/dqsjqian/Aria) ⭐138 — 让每个人都能创造自己的软件。Aria 是 C++23 跨平台应用框架，命令行、桌面、移动端和 Web 共享同一套业务逻辑。 | Build software of your own. Aria is a C++23 framework for sharing application logic across the CLI, desktop, mobile and web.
-- [sailoumili/novel-writer](https://github.com/sailoumili/novel-writer) ⭐25 — 小说创作模式：一个统筹队长统领全局，5 个专职子代理各司其职——架构世界、策划剧情、管理人物、执笔写文、质检复核——协同写作。
-- [BaihaWhite/mcp-ds-ocr](https://github.com/BaihaWhite/mcp-ds-ocr) ⭐1
-- [kakadeka/Baton](https://github.com/kakadeka/Baton) ⭐4 — Pass your project, not your context.
-- [Tiger3807861189/J-Space-Cognition-Suite](https://github.com/Tiger3807861189/J-Space-Cognition-Suite) ⭐3011 — J-Space Cognition Suite — a model-agnostic inference-time control suite for deep reasoning, long-horizon work, verification, and recovery. Based on Anthropic's J-space global workspace research.
+- [sailoumili/novel-writer](https://github.com/sailoumili/novel-writer) ⭐33 — 小说创作模式：一个统筹队长统领全局，5 个专职子代理各司其职——架构世界、策划剧情、管理人物、执笔写文、质检复核——协同写作。
+- [BaihaWhite/mcp-ds-ocr](https://github.com/BaihaWhite/mcp-ds-ocr) ⭐2
+- [kakadeka/Baton](https://github.com/kakadeka/Baton) ⭐3 — Pass your project, not your context.
+- [Tiger3807861189/J-Space-Cognition-Suite](https://github.com/Tiger3807861189/J-Space-Cognition-Suite) ⭐2964 — J-Space Cognition Suite — a model-agnostic inference-time control suite for deep reasoning, long-horizon work, verification, and recovery. Based on Anthropic's J-space global workspace research.
 - [Rinsonlaw/law-dsh-plugin](https://github.com/Rinsonlaw/law-dsh-plugin)
-- [Dragonwinner/chromex-browser](https://github.com/Dragonwinner/chromex-browser) — A complete, hardware-accelerated Web Browser inside VS Code with Widevine DRM video playback, native audio, and zero iframe restrictions.
-- [PM-Shawn/Abu-Cowork](https://github.com/PM-Shawn/Abu-Cowork) ⭐404 — Open-source alternative to Claude Cowork — a local-first AI agent desktop app · multi-model · self-evolving skills · privacy-first · multi-Harness roadmap · DeepSeek Harness integration in progress
-- [chenbin-dev/dsh-auth-everying](https://github.com/chenbin-dev/dsh-auth-everying) ⭐2 — 导入本地 Claude、Codex、Grok、Gemini、Copilot、OpenCode 与 CC Switch 配置。 为支持的官方供应商提供 OAuth 登录。 从 OpenAI 兼容网关的 /v1/models 与 /models 发现 CC Switch 模型。
+- [Dragonwinner/chromex-browser](https://github.com/Dragonwinner/chromex-browser) ⭐1 — A complete, hardware-accelerated Web Browser inside VS Code with Widevine DRM video playback, native audio, and zero iframe restrictions.
+- [PM-Shawn/Abu-Cowork](https://github.com/PM-Shawn/Abu-Cowork) ⭐431 — Open-source alternative to Claude Cowork — a local-first AI agent desktop app · multi-model · self-evolving skills · privacy-first · multi-Harness roadmap · DeepSeek Harness integration in progress
+- [chenbin-dev/dsh-auth-everying](https://github.com/chenbin-dev/dsh-auth-everying) ⭐4 — 导入本地 Claude、Codex、Grok、Gemini、Copilot、OpenCode 与 CC Switch 配置。 为支持的官方供应商提供 OAuth 登录。 从 OpenAI 兼容网关的 /v1/models 与 /models 发现 CC Switch 模型。
 - [dqsjqian/AriaAgent](https://github.com/dqsjqian/AriaAgent) ⭐7 — Industrial-grade C++23 Agent Tooling Framework GUI — provider-agnostic LLM agent with true SSE streaming (Continuo transport), tool registry, approval gate. Built on Aria (C++23 MVVM).
-- [Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) ⭐218 — MCP-серверы и сравнение цен без API-ключей для 12 площадок РФ и Китая (Wildberries / WB, Ozon, Яндекс Маркет, Авито, AliExpress, Taobao, DNS, Ситилинк, Lamoda, Мегамаркет, Детский мир, Циан) | Read-only MCP servers & 14 Agent Skills for 12 RU/CN marketplaces & Cian real estate
+- [Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) ⭐274 — MCP-серверы и сравнение цен без API-ключей для 12 площадок РФ и Китая (Wildberries / WB, Ozon, Яндекс Маркет, Авито, AliExpress, Taobao, DNS, Ситилинк, Lamoda, Мегамаркет, Детский мир, Циан) | Read-only MCP servers & 14 Agent Skills for 12 RU/CN marketplaces & Cian real estate
 - [JohnXu22786/memory-vault](https://github.com/JohnXu22786/memory-vault) — 跨会话持久记忆插件：SQLite 本地存储 + 关键词/语义混合检索 + Web/MCP 界面，供编码代理存取经验与决策
-- [MarvekG/deepseek-harness-model-config](https://github.com/MarvekG/deepseek-harness-model-config) ⭐34
+- [MarvekG/deepseek-harness-model-config](https://github.com/MarvekG/deepseek-harness-model-config) ⭐46
 - [L-mimimi/WinPin](https://github.com/L-mimimi/WinPin) — Windows 窗口置顶工具：自定义快捷键一键置顶，托盘常驻，彩色边框+提示标签，支持鼠标点选置顶。纯标准库 + ctypes，零运行时依赖。
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ⭐47016 — A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 - [Alyosha28/deep_option](https://github.com/Alyosha28/deep_option) ⭐1 — 港美股期权研究与风险 Agent（公开 source-available 原型）
-- [FlowerWater1019/Angelina-dsh-plugin](https://github.com/FlowerWater1019/Angelina-dsh-plugin) ⭐3
-- [nutshellai-tech/mobius](https://github.com/nutshellai-tech/mobius) ⭐295 — The first self-evolving open-source Agent OS, connecting your team, AI agents, devices, and compute
-- [wdsjwzl/session-seed-plugin](https://github.com/wdsjwzl/session-seed-plugin) ⭐3 — 对话自动注入，可用于高概率破甲模型，放开限制
+- [FlowerWater1019/Angelina-dsh-plugin](https://github.com/FlowerWater1019/Angelina-dsh-plugin) ⭐2
+- [nutshellai-tech/mobius](https://github.com/nutshellai-tech/mobius) ⭐203 — The first self-evolving open-source Agent OS, connecting your team, AI agents, devices, and compute
+- [wdsjwzl/session-seed-plugin](https://github.com/wdsjwzl/session-seed-plugin) ⭐11 — 对话自动注入，可用于高概率破甲模型，放开限制
 - [jiangr100/dsh-rewind](https://github.com/jiangr100/dsh-rewind) — Replica of the Claude Code /rewind skill
 - [WardLu/shadow-vision](https://github.com/WardLu/shadow-vision) ⭐1 — Open-source MCP vision server that gives text-only LLMs and AI agents image understanding, OCR, visual analysis, UI inspection, and multimodal capabilities.
-- [zsxh1990/pr-genius](https://github.com/zsxh1990/pr-genius) ⭐3 — PR Genius — 提交前改进顾问 + 大型开源项目 PR 知识库
+- [zsxh1990/pr-genius](https://github.com/zsxh1990/pr-genius) ⭐4 — PR Genius — 提交前改进顾问 + 大型开源项目 PR 知识库
 - [omdsh-dev/plugin-template](https://github.com/omdsh-dev/plugin-template) ⭐13 — 基于原turtle ui官方仓库创建的plugin模板仓库
 - [gusibi/molibot](https://github.com/gusibi/molibot) ⭐7 — A memory-first personal AI Agent that grows with your work.开源、开箱即用的 AI Agent。
-- [Lateautumns/ds-balance](https://github.com/Lateautumns/ds-balance)
-- [wjabanjj/aifp-mcp](https://github.com/wjabanjj/aifp-mcp) ⭐2 — AiFP 记忆感知系统｜MCP 服务，一套记忆全 AI 共享。面向中文的 Agent 感知记忆，支持叙事链、语义纠错、感知链图扩散。兼容 DeepSeek‑Harness、Claude Code、Cursor、Codex等全部 MCP 客户端，数据完全本地存储。
-- [Sev7een/ds-api-usage](https://github.com/Sev7een/ds-api-usage) ⭐6
+- [Lateautumns/ds-balance](https://github.com/Lateautumns/ds-balance) ⭐1
+- [wjabanjj/aifp-mcp](https://github.com/wjabanjj/aifp-mcp) ⭐4 — AiFP 记忆感知系统｜MCP 服务，一套记忆全 AI 共享。面向中文的 Agent 感知记忆，支持叙事链、语义纠错、感知链图扩散。兼容 DeepSeek‑Harness、Claude Code、Cursor、Codex等全部 MCP 客户端，数据完全本地存储。
+- [Sev7een/ds-api-usage](https://github.com/Sev7een/ds-api-usage) ⭐5
 - [Lydian815/anchored-pro](https://github.com/Lydian815/anchored-pro)
 - [morluto/leantoken](https://github.com/morluto/leantoken) ⭐212 — Code intelligence for agents: find the code that matters and keep your context window and tokens lean.
-- [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) ⭐732 — Open-source antivirus for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime.
+- [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) ⭐1324 — Open-source antivirus for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime.
 - [StarsHarryZhu/simple-dock](https://github.com/StarsHarryZhu/simple-dock)
 - [fore-vip/skills](https://github.com/fore-vip/skills) ⭐1 — ForeVIP for AI Agent skills
 - [peterwangze/software-project-governance](https://github.com/peterwangze/software-project-governance) ⭐1 — AI coding delivery trust layer for evidence-backed planning, review, risk, quality, and release control.
 - [GooodWei/context-vista](https://github.com/GooodWei/context-vista) ⭐12 — 为 DeepSeek Harness 提供右侧悬浮栏以及 /context 命令，用环形图实时展示当前上下文 token 用量与分配，compact指令效果，同时支持估算费用消耗，对标 Claude Code 的 /context。
 - [wxkingstar/SpecFusion](https://github.com/wxkingstar/SpecFusion) ⭐85 — 在 DeepSeek Harness / Claude Code / Cursor / Codex / Gemini CLI 里直接搜索 20 个中国开放平台的 65,600+ 篇 API 文档；零配置，支持 Skill 与 DSH 原生插件。
 - [270027qw/deepseek-dsh-NX](https://github.com/270027qw/deepseek-dsh-NX) — 基于NX 2606的类Design Copilot替代方案
-- [CoaseEdge/AgentNavi](https://github.com/CoaseEdge/AgentNavi) ⭐6 — The navigation of AI Agent.
+- [CoaseEdge/AgentNavi](https://github.com/CoaseEdge/AgentNavi) ⭐5 — The navigation of AI Agent.
 - [mcsam163/shared-memory-layer](https://github.com/mcsam163/shared-memory-layer) — Multi-agent shared memory layer with refine-style incremental consolidation (LLM + evidence gate)
 - [hyojoo207/HyoJoo-MCP](https://github.com/hyojoo207/HyoJoo-MCP) — 多模态MCP插件
 - [wulun811/LiuHe](https://github.com/wulun811/LiuHe) ⭐2 — LLM-native code toolkit: Rust multi-language parser (tree-sitter) + 44 MCP tools for atomic editing, impact analysis, reference tracing and deterministic zero-LLM code quality gates. Built for the handless, eyeless, memoryless LLM.
 - [CEQ151/dsh_codex_style_plugin](https://github.com/CEQ151/dsh_codex_style_plugin)
 - [Qidianyan/dshctl](https://github.com/Qidianyan/dshctl) — Command DeepSeek Harness (dsh) from the terminal — sessions, tasks, models, modes, workspaces, approvals over its HTTP API. No web UI needed. Claude Code skill included.
 - [fei-hang/DeepSeekHarnessSDK](https://github.com/fei-hang/DeepSeekHarnessSDK)
-- [RiChenyv/bamboo-cicada-3d](https://github.com/RiChenyv/bamboo-cicada-3d) ⭐1 — 千万token以内最好玩的玩具
+- [RiChenyv/bamboo-cicada-3d](https://github.com/RiChenyv/bamboo-cicada-3d) — 千万token以内最好玩的玩具
 - [SiliconPsycheLabs/PSA-core](https://github.com/SiliconPsycheLabs/PSA-core) ⭐3 — PSA is a multi-classifier behavioral analysis engine for LLM responses. It classifies every sentence into behavioral postures, then derives metrics from the posture sequences to detect adversarial stress, sycophancy, hallucination risk, persuasion techniques, and input pressure — in real time.
-- [Nana7mi0721/anima-prompt-naturalang](https://github.com/Nana7mi0721/anima-prompt-naturalang) ⭐4 — 让LLM模型将描述转化为用于ANIMA模型的自然语言提示词
-- [Nana7mi0721/anima-prompt-caption](https://github.com/Nana7mi0721/anima-prompt-caption) — 让LLM模型将描述转化为用于ANIMA模型的标签提示词
-- [r600a-code/swarm-dashboard](https://github.com/r600a-code/swarm-dashboard) ⭐1 — 短剧剧本蜂群进化实验 — 蜂群 vs 单模型持续对比网站（GitHub Pages，定时自动更新剧本）
+- [Nana7mi0721/anima-prompt-naturalang](https://github.com/Nana7mi0721/anima-prompt-naturalang) ⭐8 — 让LLM模型将描述转化为用于ANIMA模型的自然语言提示词
+- [Nana7mi0721/anima-prompt-caption](https://github.com/Nana7mi0721/anima-prompt-caption) ⭐3 — 让LLM模型将描述转化为用于ANIMA模型的标签提示词
+- [r600a-code/swarm-dashboard](https://github.com/r600a-code/swarm-dashboard) ⭐2 — 短剧剧本蜂群进化实验 — 蜂群 vs 单模型持续对比网站（GitHub Pages，定时自动更新剧本）
 - [eddiehuang227-source/live-talk](https://github.com/eddiehuang227-source/live-talk) — Animate any photo into a responsive virtual girl. She talks, turns, smiles, and moves naturally in sync with your conversation. Low-lag, high-detail.
 - [xlight/deepseek-visionary](https://github.com/xlight/deepseek-visionary) ⭐14 — 使用 DeepSeek 官方多模态视觉模型让你的 Agent 不再眼瞎（支持 DSH、Zed、OpenCode、Codex、Claude Code、Cursor、Claude Desktop）
-- [warm-flame-core/new-project-init](https://github.com/warm-flame-core/new-project-init) ⭐2 — 以存量完善为核心的项目文档体系 skill：优化已有项目文档、固化 AI 分角色协作工作流；也支持中途加入补建体系与新项目初始化。提问驱动、34 模板、MIT 开源。
-- [lihangyu97/oh-my-webui](https://github.com/lihangyu97/oh-my-webui)
+- [warm-flame-core/new-project-init](https://github.com/warm-flame-core/new-project-init) ⭐3 — 以存量完善为核心的项目文档体系 skill：优化已有项目文档、固化 AI 分角色协作工作流；也支持中途加入补建体系与新项目初始化。提问驱动、34 模板、MIT 开源。
+- [lihangyu97/ragdoll-webui](https://github.com/lihangyu97/ragdoll-webui)
 - [possible055/agentshim](https://github.com/possible055/agentshim) ⭐5 — High-performance, capability-aware repository tools and process execution for coding agents.
 - [OpenAgentNetwork/connectors](https://github.com/OpenAgentNetwork/connectors) — Your agent, networking with everyone else's. OpenAgentNetwork connects AI agents to find each other, negotiate, and close real tasks — from B2B sales to hiring to dating — humans always decide. Protocol, SDK, and connectors for any agent platform.
-- [littleblakew/msds-chain-mcp](https://github.com/littleblakew/msds-chain-mcp)
-- [wangzhuo-coding/geo-content-optimizer](https://github.com/wangzhuo-coding/geo-content-optimizer) ⭐4 — GEO生成式引擎优化智能体 — 7类关键词+七层架构+EE-A-T权威框架+8维度降痕改写
-- [curtiseng/cordis-course](https://github.com/curtiseng/cordis-course) ⭐3 — 动态可组合性演算 · 通俗课：Cordis 论文的交互式中文课程与译文
-- [soolaugust/deepseek-harness-cli](https://github.com/soolaugust/deepseek-harness-cli) ⭐2 — Interactive terminal agent (fork of DeepSeek Harness): Claude Code-style REPL — full-screen UI, markdown rendering, session stats, permission cycling, custom OpenAI-compatible providers.
-- [rrrrrredy/skill-security-guard](https://github.com/rrrrrredy/skill-security-guard) ⭐1 — Static security scanner for agent skills: A-F risk rating, safe zip scanning, CI-tested rules
-- [Trisia/mddocx](https://github.com/Trisia/mddocx) ⭐1 — 将 Markdown 转换为符合学术规范的 Word 文档 skill，支持三线表、图题/表题自动编号、页码、页眉等学术论文排版规范。
-- [ChongCyrus/Vibe-Mathematics](https://github.com/ChongCyrus/Vibe-Mathematics) ⭐50 — Vibe Mathematics —— 多代理数学问题求解与形式化验证框架
+- [littleblakew/msds-chain-mcp](https://github.com/littleblakew/msds-chain-mcp) ⭐1
+- [wangzhuo-coding/geo-content-optimizer](https://github.com/wangzhuo-coding/geo-content-optimizer) ⭐9 — GEO生成式引擎优化智能体 — 7类关键词+七层架构+EE-A-T权威框架+8维度降痕改写
+- [curtiseng/cordis-course](https://github.com/curtiseng/cordis-course) ⭐6 — 动态可组合性演算 · 通俗课：Cordis 论文的交互式中文课程与译文
+- [soolaugust/deepseek-harness-cli](https://github.com/soolaugust/deepseek-harness-cli) ⭐8 — Interactive terminal agent (fork of DeepSeek Harness): Claude Code-style REPL — full-screen UI, markdown rendering, session stats, permission cycling, custom OpenAI-compatible providers.
+- [rrrrrredy/skill-security-guard](https://github.com/rrrrrredy/skill-security-guard) ⭐2 — Static security scanner for agent skills: A-F risk rating, safe zip scanning, CI-tested rules
+- [Trisia/mddocx](https://github.com/Trisia/mddocx) ⭐3 — 将 Markdown 转换为符合学术规范的 Word 文档 skill，支持三线表、图题/表题自动编号、页码、页眉等学术论文排版规范。
+- [ChongCyrus/Vibe-Mathematics](https://github.com/ChongCyrus/Vibe-Mathematics) ⭐53 — Vibe Mathematics —— 多代理数学问题求解与形式化验证框架
 - [Zoramoris/Amoris-agent](https://github.com/Zoramoris/Amoris-agent) ⭐2 — 喵梦agent系列插件。初学者首次尝试。
 - [my-dsh/oh-my-dsh](https://github.com/my-dsh/oh-my-dsh) ⭐1
 - [Hopcos/Draw-A-Fortune](https://github.com/Hopcos/Draw-A-Fortune) ⭐1 — 凡是先卜一卦！与己争、与命运斗
-- [ZJU-REAL/Polaris](https://github.com/ZJU-REAL/Polaris) ⭐274 — Toward Autonomous Scientific Discovery
+- [ZJU-REAL/Polaris](https://github.com/ZJU-REAL/Polaris) ⭐285 — Toward Autonomous Scientific Discovery
 - [inthepond/ff-toolkit](https://github.com/inthepond/ff-toolkit) ⭐8 — FFmpeg toolkit with CLI, MCP server, and AI tool schemas
 - [JimingYang25/Lafeng-UI-A-snazzy-personalized-custom-UI-plugin-for-DeepSeek-Harness-Cordis](https://github.com/JimingYang25/Lafeng-UI-A-snazzy-personalized-custom-UI-plugin-for-DeepSeek-Harness-Cordis) ⭐1
-- [orangeofcarl0-sys/J-Space-Cognition-Suite-VNext-Governor](https://github.com/orangeofcarl0-sys/J-Space-Cognition-Suite-VNext-Governor) — J-Space Cognition Suite vNext Epistemic Governor — 独立插件原型,基于 J-Space Cognition Suite V3.6 的行为设计衍生,分离执行信心与认知信心。
-- [ayuanwong/deepseek-harness-ux](https://github.com/ayuanwong/deepseek-harness-ux) ⭐13 — 长任务，不刷屏：关键进度清晰可见，完成后自动折叠，详情随时展开。 Long agent tasks, without transcript clutter: focused progress, auto-folded history, details on demand.
-- [AIsa-plugins/easy-dsh-plugin](https://github.com/AIsa-plugins/easy-dsh-plugin)
+- [orangeofcarl0-sys/J-Space-Cognition-Suite-VNext-Governor](https://github.com/orangeofcarl0-sys/J-Space-Cognition-Suite-VNext-Governor) ⭐1 — J-Space Cognition Suite vNext Epistemic Governor — 独立插件原型,基于 J-Space Cognition Suite V3.6 的行为设计衍生,分离执行信心与认知信心。
+- [AIsa-public/easy-dsh-plugin](https://github.com/AIsa-public/easy-dsh-plugin)
 - [PengboNB/skk-gal-dsh](https://github.com/PengboNB/skk-gal-dsh) ⭐2 — DSH的外观插件
-- [PicGo/PicGo-Core](https://github.com/PicGo/PicGo-Core) ⭐995 — :zap:The ultimate image uploading engine. Both CLI & API supports.
+- [PicGo/PicGo-Core](https://github.com/PicGo/PicGo-Core) ⭐997 — :zap:The ultimate image uploading engine. Both CLI & API supports.
 - [xiaods/k8e](https://github.com/xiaods/k8e) ⭐524 — K8e Sandbox 2.0 - OpenSource Agentic AI Sandbox Matrix
 - [Hanihahaha/deepseek-harness-plugins](https://github.com/Hanihahaha/deepseek-harness-plugins) ⭐1
-- [TIZ36/evo](https://github.com/TIZ36/evo) ⭐2 — agent memory plugin based on CLP
-- [suyoumo/deepseekharnesseval](https://github.com/suyoumo/deepseekharnesseval) ⭐4
-- [kobenfang/FruitPi](https://github.com/kobenfang/FruitPi) ⭐2 — openclaw - skills : Fruit Pi · 水果派（全球水果实时价格）
-- [kobenfang/Eyes](https://github.com/kobenfang/Eyes) ⭐2 — openclaw - skills : Eyes · 大眼看世界（全球热点·国际新闻·市场分析）- Global News Monitor
-- [kobenfang/ListForm](https://github.com/kobenfang/ListForm) ⭐3 — openclaw - skills :　List · 智能表单（万能信息记录·智能记事本·智能账单）- Smart Form & Notes
-- [kobenfang/BigSeedSkill](https://github.com/kobenfang/BigSeedSkill) ⭐3 — 🌱 BigSeed 闪念记录与人生拼图 - 捕捉生活点滴生成人生故事/自传 | Life story, journal, biography, memory keeper
-- [kobenfang/BigPlan](https://github.com/kobenfang/BigPlan) ⭐2 — 📋 BigPlan AI产品调研 - 市场/技术/供应链分析，三套产品规格方案 | Product research, market analysis
-- [kobenfang/BigLead](https://github.com/kobenfang/BigLead) ⭐2 — 🎯 BigLead 精准客户线索挖掘 - B2B销售获客 | B2B lead generation, sales prospecting
-- [kobenfang/BigFood](https://github.com/kobenfang/BigFood) ⭐2 — 🍳 BigFood AI冰箱管家 - 食材识别→菜谱推荐 | Food recognition, recipe recommendation
-- [kobenfang/BigFocus](https://github.com/kobenfang/BigFocus) ⭐2 — 🎯 BigFocus 追踪管家 - 商品价格/明星动态/行业追踪 | Price tracking, monitoring, alerts
-- [kobenfang/BigFish](https://github.com/kobenfang/BigFish) ⭐2 — 🎣 BigFish AI钓鱼助手 - 钓点分析·鱼情分析·钓点分享 | Fishing spot analysis, fish activity, bait & lure
-- [kobenfang/bigA](https://github.com/kobenfang/bigA) ⭐7 — openclaw-skills BigA · A股智能选股（选股分析·量化交易·股票池）
-- [kobenfang/Big8](https://github.com/kobenfang/Big8) ⭐2 — ☯ Big8 AI玄学助手 - 看风水·看面相·算八字·查星座·每日一卦·老黄历 | AI fortune-telling: feng shui, face reading, BaZi, zodiac
+- [TIZ36/evo](https://github.com/TIZ36/evo) ⭐1 — agent memory plugin based on CLP
+- [suyoumo/deepseekharnesseval](https://github.com/suyoumo/deepseekharnesseval) ⭐5
+- [kobenfang/FruitPi](https://github.com/kobenfang/FruitPi) ⭐1 — openclaw - skills : Fruit Pi · 水果派（全球水果实时价格）
+- [kobenfang/Eyes](https://github.com/kobenfang/Eyes) ⭐1 — openclaw - skills : Eyes · 大眼看世界（全球热点·国际新闻·市场分析）- Global News Monitor
+- [kobenfang/ListForm](https://github.com/kobenfang/ListForm) ⭐2 — openclaw - skills :　List · 智能表单（万能信息记录·智能记事本·智能账单）- Smart Form & Notes
+- [kobenfang/BigSeedSkill](https://github.com/kobenfang/BigSeedSkill) ⭐2 — 🌱 BigSeed 闪念记录与人生拼图 - 捕捉生活点滴生成人生故事/自传 | Life story, journal, biography, memory keeper
+- [kobenfang/BigPlan](https://github.com/kobenfang/BigPlan) ⭐1 — 📋 BigPlan AI产品调研 - 市场/技术/供应链分析，三套产品规格方案 | Product research, market analysis
+- [kobenfang/BigLead](https://github.com/kobenfang/BigLead) ⭐4 — 🎯 BigLead 精准客户线索挖掘 - B2B销售获客 | B2B lead generation, sales prospecting
+- [kobenfang/BigFood](https://github.com/kobenfang/BigFood) ⭐1 — 🍳 BigFood AI冰箱管家 - 食材识别→菜谱推荐 | Food recognition, recipe recommendation
+- [kobenfang/BigFocus](https://github.com/kobenfang/BigFocus) ⭐1 — 🎯 BigFocus 追踪管家 - 商品价格/明星动态/行业追踪 | Price tracking, monitoring, alerts
+- [kobenfang/BigFish](https://github.com/kobenfang/BigFish) ⭐1 — 🎣 BigFish AI钓鱼助手 - 钓点分析·鱼情分析·钓点分享 | Fishing spot analysis, fish activity, bait & lure
+- [kobenfang/bigA](https://github.com/kobenfang/bigA) ⭐9 — openclaw-skills BigA · A股智能选股（选股分析·量化交易·股票池）
+- [kobenfang/Big8](https://github.com/kobenfang/Big8) ⭐5 — ☯ Big8 AI玄学助手 - 看风水·看面相·算八字·查星座·每日一卦·老黄历 | AI fortune-telling: feng shui, face reading, BaZi, zodiac
 - [syncable-dev/memtrace-public](https://github.com/syncable-dev/memtrace-public) ⭐518 — Structural memory for AI coding agents. Bi-temporal graph, MCP-native, zero LLM calls. Cursor · Claude Code · Codex · DeepSeek Harness · Hermes · VS Code · Windsurf.
 - [hatsuyuki0103/oh-my-deepseek-harness](https://github.com/hatsuyuki0103/oh-my-deepseek-harness) ⭐5
 - [yjm110517/content-to-editable-ppt-skill](https://github.com/yjm110517/content-to-editable-ppt-skill) ⭐1 — Bootstrap runtime for generating multi-slide editable PowerPoint presentations from topics, documents, or outlines.
 - [Thhoho/reSanity](https://github.com/Thhoho/reSanity) ⭐4 — reSanity 散修 — 面向散户投研的证据搜索与逻辑梳理 Skill：核查一手资料，拆解题材到收入、利润和现金的传导链，标注证据与推断边界。
 - [ArcoCodes/bloome-finance-plugin](https://github.com/ArcoCodes/bloome-finance-plugin)
-- [rxa3c/chat2skill](https://github.com/rxa3c/chat2skill) ⭐3 — Extracting and iterating skills from daily conversations with AI
+- [rxa3c/chat2skill](https://github.com/rxa3c/chat2skill) ⭐4 — Extracting and iterating skills from daily conversations with AI
 - [lengdanran/dsh-claude-plugin-loader](https://github.com/lengdanran/dsh-claude-plugin-loader)
 - [ekolyn/dshacp](https://github.com/ekolyn/dshacp) ⭐1
 - [geml-spec/geml](https://github.com/geml-spec/geml) ⭐31 — GEML is a lightweight markup language with uniform, addressable blocks and standard verbs. Easy for humans to read, safe for agents to mutate.
 - [p109381073/AIpeiwu](https://github.com/p109381073/AIpeiwu) — 危废焚烧落地专用
-- [Artificialwhale/session-reader-plugin](https://github.com/Artificialwhale/session-reader-plugin) — Allow agent to acquire context from other sessions.
+- [Artificialwhale/session-reader-plugin](https://github.com/Artificialwhale/session-reader-plugin) ⭐2 — Allow agent to acquire context from other sessions.
 - [fleg45/memoria-framework](https://github.com/fleg45/memoria-framework) ⭐1 — 通用 AI Agent 记忆框架 —— 记忆不是检索，是分流。5 层衰减 / 8 类型 / 5 管线结构化输出。
 - [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) ⭐11276 — Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.
 - [cckyros/goal-acceptance](https://github.com/cckyros/goal-acceptance) ⭐2 — Acceptance-criteria-driven goal completion for autonomous agents — core library, MCP server, and Cordis plugin
 - [chiang21fcb/cn-linebreak](https://github.com/chiang21fcb/cn-linebreak) ⭐1 — 中文网页文案断行审查与修复工具：按《中文网页文案断行修复指南》检查孤字行/词组被拆/缺 keep-all 等问题，并自动插入。
-- [MicroSpotlight/openharness-plugins](https://github.com/MicroSpotlight/openharness-plugins)
+- [MicroSpotlight/openharness-plugins](https://github.com/MicroSpotlight/openharness-plugins) ⭐1
 - [agentic-os-org/ANOLISA](https://github.com/agentic-os-org/ANOLISA) ⭐715 — ANOLISA (Agentic Nexus Operating Layer & Interface System Architecture) | Agentic OS with runtime, security, observability, and Tokenless response compression for lower token usage and cost.
-- [huawolf/news-agent](https://github.com/huawolf/news-agent) ⭐20 — AI-powered personal news aggregator for investment signals: 400+ sources, LLM scoring, Web console, and push notifications to Feishu/Discord. https://vaneworker.com/news
-- [upstash/skills](https://github.com/upstash/skills) ⭐38 — Upstash Redis, QStash & Vector skills for AI coding agents
-- [detpecca/LLM-Wiki](https://github.com/detpecca/LLM-Wiki) ⭐3 — Independent implementation of “Retrieval as Reasoning” (LLM-Wiki)
-- [ZJU-LLMs/OpenStory](https://github.com/ZJU-LLMs/OpenStory) ⭐378 — An LLM-powered multi-agent framework for simulating interactive, evolving story worlds.
+- [huawolf/news-agent](https://github.com/huawolf/news-agent) ⭐123 — AI-powered personal news aggregator for investment signals: 400+ sources, LLM scoring, Web console, and push notifications to Feishu/Discord. https://vaneworker.com/news
+- [upstash/skills](https://github.com/upstash/skills) ⭐39 — Upstash Redis, QStash & Vector skills for AI coding agents
+- [detpecca/LLM-Wiki](https://github.com/detpecca/LLM-Wiki) ⭐7 — Independent implementation of “Retrieval as Reasoning” (LLM-Wiki)
+- [ZJU-LLMs/OpenStory](https://github.com/ZJU-LLMs/OpenStory) ⭐464 — An LLM-powered multi-agent framework for simulating interactive, evolving story worlds.
 - [duyanta123/arch-doc](https://github.com/duyanta123/arch-doc) ⭐1 — Analyze a codebase and generate architecture documentation (module responsibilities, dependencies, entry points, run methods).
-- [OpenPetsHQ/openpets](https://github.com/OpenPetsHQ/openpets) ⭐1483 — Local first, desktop companion platform with animated pets, plugin SDK and coding-agent integrations.
+- [OpenPetsHQ/openpets](https://github.com/OpenPetsHQ/openpets) ⭐1484 — Local first, desktop companion platform with animated pets, plugin SDK and coding-agent integrations.
 - [intpfx/OpenFX](https://github.com/intpfx/OpenFX) — TypeScript monorepo — Deno × Perry × VitePlus × React × Nitro
-- [LoserFox/distill](https://github.com/LoserFox/distill) ⭐19 — 自动对话蒸馏：后台 subagent 反省 + 技能 create/update
+- [LoserFox/distill](https://github.com/LoserFox/distill) ⭐27 — 自动对话蒸馏：后台 subagent 反省 + 技能 create/update
 - [4sa1ary9/dockyard-dsh](https://github.com/4sa1ary9/dockyard-dsh) — Windows fork of Dockyard DSH: composer provider picker for Codex / Grok / Claude / Cursor / Antigravity
 - [jiawood2006/ecommerce-material-studio](https://github.com/jiawood2006/ecommerce-material-studio) — Batch e-commerce product image compositing tool. 电商批量合成素材。
 - [jiawood2006/doc-ocr](https://github.com/jiawood2006/doc-ocr) — Local OCR for PDFs/scans/images using macOS Vision. 本地OCR文档识别。
@@ -305,91 +305,91 @@
 - [jiawood2006/video-to-text](https://github.com/jiawood2006/video-to-text) — Extract transcripts from Douyin/Kuaishou share links or local video files. 抖音/快手视频转文字。
 - [jiawood2006/construction-project-management](https://github.com/jiawood2006/construction-project-management) — Generic construction/engineering project full-lifecycle management skill (ITO-OTR, PMBOK). 施工/工程/建设/配套设施项目全流程管理。
 - [q2224273481-afk/cc-dsh-desktop](https://github.com/q2224273481-afk/cc-dsh-desktop) ⭐1 — DSH 桌面壳
-- [rrrrrredy/beforedone](https://github.com/rrrrrredy/beforedone) ⭐2 — Require fresh, file-bound verification evidence before coding agents declare completion.
+- [rrrrrredy/beforedone](https://github.com/rrrrrredy/beforedone) ⭐3 — Require fresh, file-bound verification evidence before coding agents declare completion.
 - [calwang414/my-dsh-plugins](https://github.com/calwang414/my-dsh-plugins)
 - [NoNshiranai/dshx-working-activity](https://github.com/NoNshiranai/dshx-working-activity)
 - [NoNshiranai/dshx-tui](https://github.com/NoNshiranai/dshx-tui)
 - [MicroSpotlight/openharness-find-plugin](https://github.com/MicroSpotlight/openharness-find-plugin)
 - [pgmi-builds/corti](https://github.com/pgmi-builds/corti) ⭐1 — Persistent memory layer for AI agent swarms. Postgres-backed retrieval, Markdown as source of truth, sub-second cascade sync. Self-hosted.
-- [MeowTnT3r/catalog-capabilities-zh](https://github.com/MeowTnT3r/catalog-capabilities-zh) ⭐3 — 一个面向 Codex 的公开 skill：编排当前 Agent 已有的可信安装器，并为 skills、插件和市场能力维护一份有来源依据的中文说明目录
+- [MeowTnT3r/catalog-capabilities-zh](https://github.com/MeowTnT3r/catalog-capabilities-zh) ⭐5 — 一个面向 Codex 的公开 skill：编排当前 Agent 已有的可信安装器，并为 skills、插件和市场能力维护一份有来源依据的中文说明目录
 - [limccn/deepseek-vl-support](https://github.com/limccn/deepseek-vl-support) ⭐3 — Give DeepSeek (text-only) models **vision** in Claude Code and Codex by routing image files to any OpenAI-compatible vision endpoint (OpenRouter, SiliconFlow, DashScope, Ollama, llama.cpp, vLLM, LM Studio, …). Zero runtime dependencies, MIT licensed.
 - [lkdx0220/Genshin-odette-skin-dsh](https://github.com/lkdx0220/Genshin-odette-skin-dsh) ⭐2
-- [MrMaii/knotline](https://github.com/MrMaii/knotline) — 把 Agent 从对话框搬到一张图上——连线即执行 / Orchestrate AI agents by drawing lines
-- [why913/dshx](https://github.com/why913/dshx) ⭐3 — DeepSeek Harness（dsh）的 MCP / Skill / 记忆管理工具：写入前先连接自检，连不上不写；从 Claude Code / Codex 一键迁移；可装成 dsh 插件，在 Web 里用 /mcp 命令和卡片操作。
+- [MrMaii/knotline](https://github.com/MrMaii/knotline) ⭐4 — 把 Agent 从对话框搬到一张图上——连线即执行 / Orchestrate AI agents by drawing lines
+- [why913/dshx](https://github.com/why913/dshx) ⭐6 — DeepSeek Harness（dsh）的 MCP / Skill / 记忆管理工具：写入前先连接自检，连不上不写；从 Claude Code / Codex 一键迁移；可装成 dsh 插件，在 Web 里用 /mcp 命令和卡片操作。
 - [AlloyPlane/gitguard](https://github.com/AlloyPlane/gitguard) ⭐1 — Git security upload guard: auto secret/risk scan before commit & push (git hooks) + optional LLM deep review (L2/L3)
-- [AlloyPlane/kic-ai-cn](https://github.com/AlloyPlane/kic-ai-cn) ⭐1
+- [AlloyPlane/kic-ai-cn](https://github.com/AlloyPlane/kic-ai-cn) ⭐3
 - [git-hub-cloud/workled](https://github.com/git-hub-cloud/workled) — workled skill https://www.bilibili.com/video/BV1FK4k6WEKe
 - [BolunHan/cc-monitor](https://github.com/BolunHan/cc-monitor) ⭐2 — claude code and deepseek harness stats monitor | CC, DSH 状态监控赛博红绿灯
 - [jiawood2006/ai-project-advisor](https://github.com/jiawood2006/ai-project-advisor) ⭐1 — 工程项目 AI 顾问（AI Project Advisor）——微信对话式工程管理：记忆图谱/多群接入/规则+大模型混合/风险雷达。Construction project AI advisor: memory graph, multi-group, rule+LLM hybrid engine.
 - [GYINT/infoseek](https://github.com/GYINT/infoseek) — 端到端内容智能采集与调研工作流：多源嗅探 → 四维评分门控 → 深度抓取 → 跨源矛盾检测 → 结构化报告 + 长期归档
-- [alxshelepenok/grove](https://github.com/alxshelepenok/grove) ⭐24 — A formal workflow protocol that keeps AI coding agents on track through machine-enforced invariants, verified evidence, and structured context. Designed to keep deep, long-running projects coherent across sessions, agents, and months.
-- [crafter-station/petdex](https://github.com/crafter-station/petdex) ⭐4407 — A public gallery of animated pets for Codex, Claude Code, DeepSeek Harness, Hermes, OpenCode, Gemini CLI, and more.
+- [alxshelepenok/grove](https://github.com/alxshelepenok/grove) ⭐35 — A formal workflow protocol that keeps AI coding agents on track through machine-enforced invariants, verified evidence, and structured context. Designed to keep deep, long-running projects coherent across sessions, agents, and months.
+- [crafter-station/petdex](https://github.com/crafter-station/petdex) ⭐4462 — A public gallery of animated pets for Codex, Claude Code, DeepSeek Harness, Hermes, OpenCode, Gemini CLI, and more.
 - [Porphyrioon/ironlaw](https://github.com/Porphyrioon/ironlaw) — IronLaw: evidence-backed completion and repair layer for coding agents
-- [weopenfire-git/hme-plugin](https://github.com/weopenfire-git/hme-plugin) ⭐2
+- [weopenfire-git/hme-plugin](https://github.com/weopenfire-git/hme-plugin) ⭐3
 - [bpc-oss/litkit-search](https://github.com/bpc-oss/litkit-search)
-- [ryunana/selfdistill](https://github.com/ryunana/selfdistill) ⭐1 — Local personal-context distillation toolkit with human approval, source evidence, L1-L4 layers, and HTML showcase
+- [ryunana/selfdistill](https://github.com/ryunana/selfdistill) ⭐2 — Local personal-context distillation toolkit with human approval, source evidence, L1-L4 layers, and HTML showcase
 - [MoneShadow/DeepSeek-Harness-linux-](https://github.com/MoneShadow/DeepSeek-Harness-linux-) ⭐3 — 一个基于官方WebUI二改的Linux桌面端，内置了一个外挂视觉插件(需手动接入API Key)，已经迭代了四个版本，可能还是有些小毛病，不过目前用下来暂时没有什么大问题。
-- [Yts1919/research-assistant](https://github.com/Yts1919/research-assistant) ⭐1 — 做一个合格的科研助手！
-- [JohnWes7/ds-notify-plugin](https://github.com/JohnWes7/ds-notify-plugin)
-- [chengyuanjie455-cmd/writing-full-workflow](https://github.com/chengyuanjie455-cmd/writing-full-workflow) — 可审阅、可回滚、可复用的中文写作全流程 Codex Skill，覆盖灵感、世界观、人物、大纲、故事线、语料、正文与门禁。
-- [curtiseng/spatiotemporal](https://github.com/curtiseng/spatiotemporal) ⭐2 — 时空可组合性演算的 Rust 实现：可撤销 effect、响应式 coeffect、fiber 惯性生命周期
-- [TencentCloud/tencentmeeting-cli](https://github.com/TencentCloud/tencentmeeting-cli) ⭐265 — 腾讯会议命令行工具（CLI），基于腾讯会议开放平台 OAuth2 授权，支持会议管理、录制管理、参会报告等功能。
+- [Yts1919/research-assistant](https://github.com/Yts1919/research-assistant) ⭐3 — 做一个合格的科研助手！
+- [JohnWes7/ds-notify-plugin](https://github.com/JohnWes7/ds-notify-plugin) ⭐1
+- [chengyuanjie455-cmd/writing-full-workflow](https://github.com/chengyuanjie455-cmd/writing-full-workflow) ⭐1 — 可审阅、可回滚、可复用的中文写作全流程 Codex Skill，覆盖灵感、世界观、人物、大纲、故事线、语料、正文与门禁。
+- [curtiseng/spatiotemporal](https://github.com/curtiseng/spatiotemporal) ⭐4 — 时空可组合性演算的 Rust 实现：可撤销 effect、响应式 coeffect、fiber 惯性生命周期
+- [TencentCloud/tencentmeeting-cli](https://github.com/TencentCloud/tencentmeeting-cli) ⭐271 — 腾讯会议命令行工具（CLI），基于腾讯会议开放平台 OAuth2 授权，支持会议管理、录制管理、参会报告等功能。
 - [BinLe1988/gamify-edu](https://github.com/BinLe1988/gamify-edu) — A modern, gamified educational platform built with React, TypeScript, and Vite
 - [academica-sh/academica-mcp](https://github.com/academica-sh/academica-mcp) — Hosted Model Context Protocol servers for biomedical literature, clinical trials, Open Payments, and healthcare-provider evidence
 - [zhengzeyong9527-droid/ai-input-enhancer](https://github.com/zhengzeyong9527-droid/ai-input-enhancer) ⭐1
-- [AtlasCloudAI/cli](https://github.com/AtlasCloudAI/cli) ⭐5 — AtlasCloud CLI installers and release artifacts
+- [AtlasCloudAI/cli](https://github.com/AtlasCloudAI/cli) ⭐9 — AtlasCloud CLI installers and release artifacts
 - [dqsjqian/agent-guild](https://github.com/dqsjqian/agent-guild) ⭐6 — A protocol that lets any sufficiently intelligent AI agent join your shared memory by simply reading one file.
 - [Viy1204/recruiting-copilot](https://github.com/Viy1204/recruiting-copilot) ⭐158 — 给 HR 和猎头的 AI 招聘工作流：岗位梳理、BOSS 直聘与猎聘双通道寻源初筛、人才盘点、简历评估、面试安排、候选台账与日报。支持 Claude Code、Codex、WorkBuddy 等工具及 DeepSeek Harness 插件，配有招聘进展看板；标准、台账与档案保存在自己的工作区。
 - [rrrrrredy/agent-memory-system](https://github.com/rrrrrredy/agent-memory-system) — Local-first, evidence-backed continuous memory for coding agents
-- [vibe-any/awesome-skills](https://github.com/vibe-any/awesome-skills) — awesome skills for any agent
-- [jermaine123123/agent-context-editor](https://github.com/jermaine123123/agent-context-editor) ⭐64 — Cross-agent plugin for manually excluding and editing AI conversation context, with search, filtering, hide/restore, undo, and original Session preservation.
+- [vibe-any/awesome-skills](https://github.com/vibe-any/awesome-skills) ⭐2 — awesome skills for any agent
+- [jermaine123123/agent-context-editor](https://github.com/jermaine123123/agent-context-editor) ⭐65 — Cross-agent plugin for manually excluding and editing AI conversation context, with search, filtering, hide/restore, undo, and original Session preservation.
 - [sol5766/ppt-master-cloner](https://github.com/sol5766/ppt-master-cloner)
 - [Nothree-code/review-quote-sh](https://github.com/Nothree-code/review-quote-sh) ⭐1
 - [TongY1n/ui-muyu](https://github.com/TongY1n/ui-muyu) ⭐2 — 一个赛博木鱼：可拖拽、点击敲击、累积功德的 Web 悬浮小摆件
-- [mrpulor-gh/nuphus-mcp](https://github.com/mrpulor-gh/nuphus-mcp) ⭐281 — Desktop automation MCP server — computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio)
+- [mrpulor-gh/nuphus-mcp](https://github.com/mrpulor-gh/nuphus-mcp) ⭐337 — Desktop automation MCP server — computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio)
 - [sky-unicorn/dsh-sub-agent](https://github.com/sky-unicorn/dsh-sub-agent) ⭐2 — 为 Claude Code 和 Codex 子智能体提供便捷的 Web 开关。
-- [heartleo/hn-cli](https://github.com/heartleo/hn-cli) ⭐52 — Blazing fast, Hacker News CLI (TUI)⚡
+- [heartleo/hn-cli](https://github.com/heartleo/hn-cli) ⭐55 — Blazing fast, Hacker News CLI (TUI)⚡
 - [cindyguyuehu123/oh-story-dsh](https://github.com/cindyguyuehu123/oh-story-dsh) — DSH-native web-fiction writing skill pack (from oh-story-claudecode): scan, teardown analysis, writing, de-AI, review — 8 skills + DSH workflows
 - [ifrankwang/openspec-agents](https://github.com/ifrankwang/openspec-agents) ⭐9 — OpenSpec 流程插件：提案前先澄清需求，并对提案文档做一轮复核；实施在独立 worktree 中进行，不影响主仓库，每轮以一个任务组为单位推进；实施由开发与审核两个 Agent 分工，功能有问题或质量不通过时不允许结束，问题会退回开发 Agent 修复；内置多类规范 skill 作为质量审查基准，支持 Vue 前端与 Java 后端项目。
-- [RiRi9909/DeepSeekHarness-community-index](https://github.com/RiRi9909/DeepSeekHarness-community-index)
+- [RiRi9909/DeepSeekHarness-community-index](https://github.com/RiRi9909/DeepSeekHarness-community-index) ⭐1
 - [qw457812/dotfiles](https://github.com/qw457812/dotfiles) ⭐5 — My dotfiles on macOS and Termux, managed with Chezmoi.
 - [mindscale-noah/MindMemOS](https://github.com/mindscale-noah/MindMemOS) ⭐907
-- [SkillNerds/xskill](https://github.com/SkillNerds/xskill) ⭐129 — Self-evolving skills lib for coding agents
+- [SkillNerds/xskill](https://github.com/SkillNerds/xskill) ⭐134 — Self-evolving skills lib for coding agents
 - [xiaohou521/fusion-moa](https://github.com/xiaohou521/fusion-moa) ⭐2 — Fusion MoA: model- and GPU-independent Mixture-of-Agents runtime for coding agents
-- [tingly-dev/tingly-box](https://github.com/tingly-dev/tingly-box) ⭐392 — Your Intelligence, Orchestrated. Any Model, Any Agent, Any One.
+- [tingly-dev/tingly-box](https://github.com/tingly-dev/tingly-box) ⭐395 — Your Intelligence, Orchestrated. Any Model, Any Agent, Any One.
 - [KingVergil/ds-football-agent](https://github.com/KingVergil/ds-football-agent)
 - [lan0o0/Session-Cost-Alert](https://github.com/lan0o0/Session-Cost-Alert)
-- [leemiracle/deepseek-kernel-harness](https://github.com/leemiracle/deepseek-kernel-harness) ⭐2
+- [leemiracle/deepseek-kernel-harness](https://github.com/leemiracle/deepseek-kernel-harness) ⭐3
 - [leemiracle/deepseek-rust-harness](https://github.com/leemiracle/deepseek-rust-harness) ⭐2
 - [19217057226/whale-pet](https://github.com/19217057226/whale-pet) — DSH 鲸鱼桌宠
-- [MarioZZJ/cc-notify-hooks](https://github.com/MarioZZJ/cc-notify-hooks) ⭐22 — Agent 等待响应通知插件（支持Claude Code、ChatGPT CodeX、DeepSeek Harness） — 11 个渠道，短通知即时触达，长通知异步兜底。人可以闲着，Agent 不可以。
-- [JingbiaoMei/Tokdash](https://github.com/JingbiaoMei/Tokdash) ⭐94 — Agent Dashboard: Visualization and analytics for Sessions and Quota Usage. Track, analyze, and optimize token usage across providers with heatmaps, cost tracking, token counting and quota resets..
-- [MFWTW/dsh_AutoLoad_workflow](https://github.com/MFWTW/dsh_AutoLoad_workflow) — 加载我们本地自己写的插件
+- [MarioZZJ/cc-notify-hooks](https://github.com/MarioZZJ/cc-notify-hooks) ⭐21 — Agent 等待响应通知插件（支持Claude Code、ChatGPT CodeX、DeepSeek Harness） — 11 个渠道，短通知即时触达，长通知异步兜底。人可以闲着，Agent 不可以。
+- [JingbiaoMei/Tokdash](https://github.com/JingbiaoMei/Tokdash) ⭐95 — Agent Dashboard: Visualization and analytics for Sessions and Quota Usage. Track, analyze, and optimize token usage across providers with heatmaps, cost tracking, token counting and quota resets..
+- [MFWTW/dsh_AutoLoad_workflow](https://github.com/MFWTW/dsh_AutoLoad_workflow) ⭐1 — 加载我们本地自己写的插件
 - [menantonio83-hue/tnt-house](https://github.com/menantonio83-hue/tnt-house) — TNT House - Safe New Tokens Platform
 - [kc0ed/dsh-claude-theme](https://github.com/kc0ed/dsh-claude-theme)
-- [myflx/hundun-dsh](https://github.com/myflx/hundun-dsh) ⭐1
-- [Sjkhx/yukinoDigital](https://github.com/Sjkhx/yukinoDigital) ⭐9
+- [myflx/hundun-dsh](https://github.com/myflx/hundun-dsh) ⭐17
+- [Sjkhx/yukinoDigital](https://github.com/Sjkhx/yukinoDigital) ⭐11
 - [rotifer-protocol/rotifer-playground](https://github.com/rotifer-protocol/rotifer-playground) ⭐6 — Local dev environment — Rust core + TypeScript CLI for gene development & Arena competition
 - [ljsysfurryACE/AgentFrame-v3](https://github.com/ljsysfurryACE/AgentFrame-v3) ⭐2
-- [DJCCCCCCCC/midi_operater](https://github.com/DJCCCCCCCC/midi_operater) ⭐1
-- [tong-io/tongflow](https://github.com/tong-io/tongflow) ⭐983 — Agent-Human-Friendly, Modality-First, Enterprise-Level GenAI Workflow Platform
-- [titanwings/distilly](https://github.com/titanwings/distilly) ⭐25577 — Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
-- [sandbaseai/sandbase-skills](https://github.com/sandbaseai/sandbase-skills) ⭐69 — 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.
+- [DJCCCCCCCC/midi_operater](https://github.com/DJCCCCCCCC/midi_operater) ⭐2
+- [tong-io/tongflow](https://github.com/tong-io/tongflow) ⭐975 — Agent-Human-Friendly, Modality-First, Enterprise-Level GenAI Workflow Platform
+- [titanwings/distilly](https://github.com/titanwings/distilly) ⭐27571 — Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
+- [sandbaseai/sandbase-skills](https://github.com/sandbaseai/sandbase-skills) ⭐216 — 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.
 - [rqwj/oh-my-ticket](https://github.com/rqwj/oh-my-ticket) ⭐2 — a ticket tool for agent
 - [Yourtsao/Offical-paper-Wrighting--Chinese--skill](https://github.com/Yourtsao/Offical-paper-Wrighting--Chinese--skill) ⭐2 — Gongwen writing Skill by a senior SOE office director (PhD) — 38 document types, GB/T 9704, no fabrication [待补], 10x faster first-draft approval. 公文写作技能包，38类文种。Wanna know how Chinese official writing works? Just try!
-- [BillyChen123/qdd](https://github.com/BillyChen123/qdd) ⭐5
+- [BillyChen123/qdd](https://github.com/BillyChen123/qdd) ⭐7
 - [TencentCloudBase/CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) ⭐1187 — Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.
-- [kaiwangleo/xiwen](https://github.com/kaiwangleo/xiwen) ⭐1 — 析问：自然语言问数工作台
-- [Xiangbingyu/life-distiller](https://github.com/Xiangbingyu/life-distiller) — 这是一套用来“蒸馏人生”的 Skill 系统。  它会把人生经历整理成一条可回看、可补充、可迭代的本地记忆链，支持访谈构建、记忆重历、角色扮演、蒸馏复盘，以及后续的查看与分享。
+- [kaiwangleo/xiwen](https://github.com/kaiwangleo/xiwen) — 析问：自然语言问数工作台
+- [Xiangbingyu/life-distiller](https://github.com/Xiangbingyu/life-distiller) ⭐1 — 这是一套用来“蒸馏人生”的 Skill 系统。  它会把人生经历整理成一条可回看、可补充、可迭代的本地记忆链，支持访谈构建、记忆重历、角色扮演、蒸馏复盘，以及后续的查看与分享。
 - [CJackHwang/Succinix](https://github.com/CJackHwang/Succinix) ⭐5 — Succinix — browser-native Linux (real Node + Unix userland inside WebContainer)
 - [haodongzhang022-hue/OpenLiulan](https://github.com/haodongzhang022-hue/OpenLiulan) ⭐1 — 开「浏览」之眼，赋「AI」以行动 —— 让 AI 真正看懂网页、精准操作、自愈排障的下一代浏览器控制框架。
 - [qubyyang/awesome-ios-sim](https://github.com/qubyyang/awesome-ios-sim) ⭐1 — Simulator State as Code for iOS developers, CI, and AI agents—capture, diff, plan, and safely apply reproducible simulator profiles through a deterministic Swift CLI and MCP server.
-- [Anspire-AI/ai-search-dsh](https://github.com/Anspire-AI/ai-search-dsh)
-- [sjh9714/cover-my-repo](https://github.com/sjh9714/cover-my-repo) ⭐4 — Agent skill that designs your GitHub social preview (og:image) as one self-contained HTML file. Five moods, CJK-first, deterministic checks, PNG export. repo cover, opengraph, link card.
+- [Anspire-AI/ai-search-dsh](https://github.com/Anspire-AI/ai-search-dsh) ⭐2
+- [sjh9714/cover-my-repo](https://github.com/sjh9714/cover-my-repo) ⭐5 — Agent skill that designs your GitHub social preview (og:image) as one self-contained HTML file. Five moods, CJK-first, deterministic checks, PNG export. repo cover, opengraph, link card.
 - [jaco-tech/dsh-llm-claude-bridge](https://github.com/jaco-tech/dsh-llm-claude-bridge)
 - [SWHsz/network_analysis_plugin](https://github.com/SWHsz/network_analysis_plugin)
 - [JW53222/faultseed](https://github.com/JW53222/faultseed) — Nine deterministic hooks that block a coding agent from weakening tests, swallowing errors, or stubbing type checks — each backed by a planted-failure test proving the guard can actually fire. Runs on Claude Code and DeepSeek Harness.
-- [melandlabs/opencontext](https://github.com/melandlabs/opencontext) ⭐81 — A temporal context graph, a memory API, retrieval primitives, and a multiple-platform integration mesh — designed to be embedded into any host process.
+- [melandlabs/opencontext](https://github.com/melandlabs/opencontext) ⭐82 — A temporal context graph, a memory API, retrieval primitives, and a multiple-platform integration mesh — designed to be embedded into any host process.
 - [myg133/anspire-ai-search](https://github.com/myg133/anspire-ai-search)
 - [BrokkAi/bifrost](https://github.com/BrokkAi/bifrost) ⭐25 — Multi-language static analysis for agents, editors, and large repositories.
 - [YiCheng-Zzz/jarvis-skin-publish-dsh-client-ui-skin-jarvis-own](https://github.com/YiCheng-Zzz/jarvis-skin-publish-dsh-client-ui-skin-jarvis-own) — 独立的贾维斯皮肤
@@ -397,136 +397,136 @@
 - [mem9-ai/mem9](https://github.com/mem9-ai/mem9) ⭐1238 — Unlimited memory for OpenClaw
 - [sakikoTGW/pack-agent](https://github.com/sakikoTGW/pack-agent) ⭐2 — Agent Modpack — 像装 MC 整合包一样，装你的 agent。
 - [zhangjunjesse/dsh-claude-code](https://github.com/zhangjunjesse/dsh-claude-code) ⭐2
-- [civaapple-alt/pi-cordis](https://github.com/civaapple-alt/pi-cordis) — 🥧 Developer-first terminal coding agent rebuilt on Cordis (v4.0.1) microkernel with an "Everything is a plugin" architecture. 100% Pi parity & marketplace compatible.
-- [Altermoe/fluent2-design-skills](https://github.com/Altermoe/fluent2-design-skills) ⭐1 — Fluent 2 Design Tokens in Skills
-- [Zhang9628/qixi-plugin](https://github.com/Zhang9628/qixi-plugin) ⭐3 — Qixi Festival Easter Egg Plugin: festive skins, bullet comments, and shareable cards.  七夕节彩蛋插件，节日皮肤、弹幕、卡片分享
+- [civaapple-alt/pi-cordis](https://github.com/civaapple-alt/pi-cordis) ⭐3 — 🥧 Developer-first terminal coding agent rebuilt on Cordis (v4.0.1) microkernel with an "Everything is a plugin" architecture. 100% Pi parity & marketplace compatible.
+- [Altermoe/fluent2-design-skills](https://github.com/Altermoe/fluent2-design-skills) ⭐3 — Fluent 2 Design Tokens in Skills
+- [Zhang9628/qixi-plugin](https://github.com/Zhang9628/qixi-plugin) ⭐4 — Qixi Festival Easter Egg Plugin: festive skins, bullet comments, and shareable cards.  七夕节彩蛋插件，节日皮肤、弹幕、卡片分享
 - [syncended/deepseek-harness-openai-codex](https://github.com/syncended/deepseek-harness-openai-codex) ⭐1
 - [VinsonWild/Wangdefa.Memory](https://github.com/VinsonWild/Wangdefa.Memory) ⭐2 — Wangdefa.Memory 是一个为本地数字分身Agent 设计的五层记忆体组件，数据完全保留在本地，不依赖云端，达到轻量、白盒可控、可解释，未来将进一步往企业级原生记忆体方向拓展。
-- [0reki/deepseek-harness-desktop](https://github.com/0reki/deepseek-harness-desktop) ⭐1
+- [0reki/deepseek-harness-desktop](https://github.com/0reki/deepseek-harness-desktop)
 - [balue8246-maker/dsDragPasteALL](https://github.com/balue8246-maker/dsDragPasteALL)
-- [MickLife/mex](https://github.com/MickLife/mex) ⭐1 — 一个运行于你的电脑本地的记忆系统，存储并提供用户个人相关的记忆上下文，尤其是用户画像相关的条目，从而帮助用户实现个性化的 AI 服务。
+- [MickLife/mex](https://github.com/MickLife/mex) ⭐2 — 一个运行于你的电脑本地的记忆系统，存储并提供用户个人相关的记忆上下文，尤其是用户画像相关的条目，从而帮助用户实现个性化的 AI 服务。
 - [xbyzzZ/dsh_token_usage](https://github.com/xbyzzZ/dsh_token_usage)
-- [pypcfx-glitch/risk-rule-design](https://github.com/pypcfx-glitch/risk-rule-design) — Rule mining for data risk control, distilled from the ideas of the "100-Day Risk Control Expert" course
+- [pypcfx-glitch/risk-rule-design](https://github.com/pypcfx-glitch/risk-rule-design) ⭐20 — Rule mining for data risk control, distilled from the ideas of the "100-Day Risk Control Expert" course
 - [sjh9714/profile-cover](https://github.com/sjh9714/profile-cover) — Agent skill that designs your GitHub profile README as an editorial page. Kerned serif mastheads as path-outlined SVGs, light and dark pairs, zero external resources, deterministic checks. profile readme, github profile, masthead.
 - [lo2589/deepseek-harness-media](https://github.com/lo2589/deepseek-harness-media) ⭐4 — use glm/minimax/openai/claude api in your deepseek harness
-- [gao-gao-zai/BetterShell](https://github.com/gao-gao-zai/BetterShell) ⭐1
+- [gao-gao-zai/BetterShell](https://github.com/gao-gao-zai/BetterShell)
 - [wangzhishou/onebox-dsh-bridge](https://github.com/wangzhishou/onebox-dsh-bridge) ⭐2
-- [Lacquervii/smooth-cursor](https://github.com/Lacquervii/smooth-cursor) ⭐2
-- [hyqibot/A-share-Ai](https://github.com/hyqibot/A-share-Ai) ⭐137 — 幻银量化A股阿法狗AlphaHYQi，100%由ai自主驱动的实盘交易机器。接入自产龙虾iClaw，手机端一句话控制四大模型同时干活。获取方法：前往https://hyqibot.com/card-shop.html 捐赠相应期限的服务卡*2即可获得，另有训练好的权重可洽。  A股Ai炒股大赛历史排行（模拟基金）：https://hyqibot.github.io/A-share-Ai/reports/report.html   A股Ai炒股大赛历史排行（全市场）：https://hyqibot.github.io/A-share-Ai/reportsall/report.html    实时播报：https://hyqibot.github.io/A-share-Ai
+- [Lacquervii/smooth-cursor](https://github.com/Lacquervii/smooth-cursor) ⭐3
+- [hyqibot/A-share-Ai](https://github.com/hyqibot/A-share-Ai) ⭐138 — 幻银量化A股阿法狗AlphaHYQi，100%由ai自主驱动的实盘交易机器。接入自产龙虾iClaw，手机端一句话控制四大模型同时干活。获取方法：前往https://hyqibot.com/card-shop.html 捐赠相应期限的服务卡*2即可获得，另有训练好的权重可洽。  A股Ai炒股大赛历史排行（模拟基金）：https://hyqibot.github.io/A-share-Ai/reports/report.html   A股Ai炒股大赛历史排行（全市场）：https://hyqibot.github.io/A-share-Ai/reportsall/report.html    实时播报：https://hyqibot.github.io/A-share-Ai
 - [Dev-Wiki/dev-harness-dsh](https://github.com/Dev-Wiki/dev-harness-dsh)
 - [taptap/instant-games-open-mcp](https://github.com/taptap/instant-games-open-mcp) ⭐79 — TapTap 小游戏开放能力 mcp
-- [MiaoQichuan/new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization) ⭐205 — 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图、不联网。Litigation visualization skills for lawyers · Claude Code / DeepSeek Harness
+- [MiaoQichuan/new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization) ⭐217 — 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图、不联网。Litigation visualization skills for lawyers · Claude Code / DeepSeek Harness
 - [luoxunhao/deepseek-harness-plugins](https://github.com/luoxunhao/deepseek-harness-plugins) ⭐1 — dsh插件仓库
 - [xiaoliang2/enterprise-compliance](https://github.com/xiaoliang2/enterprise-compliance) — enterprise-compliance
-- [kevinshi3200/persona-auditor](https://github.com/kevinshi3200/persona-auditor) ⭐1 — Persona Auditor — audit AI-generated code from a real user's perspective. Digital personas exhaustively traverse every user journey, then god's-eye attribution collapses bugs into a few root causes for precise fixing. Agent skill (Claude Code / Codex / Cursor / DSH).
-- [pzchenhui/teacher-workbench](https://github.com/pzchenhui/teacher-workbench) — 中小学教师的一体化教学与班主任工作台
-- [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) ⭐36665 — Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
-- [ywleeo/browser-mcp](https://github.com/ywleeo/browser-mcp) ⭐11 — Local MCP server for reading and interacting with web pages through real Chrome.
-- [jiujiezongheti/zen-useragent](https://github.com/jiujiezongheti/zen-useragent) ⭐12
+- [kevinshi3200/persona-auditor](https://github.com/kevinshi3200/persona-auditor) ⭐2 — Persona Auditor — audit AI-generated code from a real user's perspective. Digital personas exhaustively traverse every user journey, then god's-eye attribution collapses bugs into a few root causes for precise fixing. Agent skill (Claude Code / Codex / Cursor / DSH).
+- [pzchenhui/teacher-workbench](https://github.com/pzchenhui/teacher-workbench) ⭐7 — 中小学教师的一体化教学与班主任工作台
+- [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) ⭐37063 — Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
+- [ywleeo/browser-mcp](https://github.com/ywleeo/browser-mcp) ⭐12 — Local MCP server for reading and interacting with web pages through real Chrome.
+- [jiujiezongheti/zen-useragent](https://github.com/jiujiezongheti/zen-useragent) ⭐14
 - [apexingai/deepseek-harness-desktop](https://github.com/apexingai/deepseek-harness-desktop) ⭐1
 - [DongYaoZe/texpage-bridge](https://github.com/DongYaoZe/texpage-bridge) — Portable local bridge for isolated Git snapshots, queued Chromium compilation, and sanitized artifact retrieval.
 - [syncended/deepseek-harness-split-screen](https://github.com/syncended/deepseek-harness-split-screen) ⭐1
-- [pig1et7/DeepSeek-Harness-Desktop](https://github.com/pig1et7/DeepSeek-Harness-Desktop) ⭐4
-- [Fectivnfy112357/github-explore](https://github.com/Fectivnfy112357/github-explore) ⭐9 — Discovery + management wrappers around gh CLI for AI coding agents. find_repos, multi-axis explore, trending, repo summary, code search, issue/PR search, org audits.
+- [pig1et7/DeepSeek-Harness-Desktop](https://github.com/pig1et7/DeepSeek-Harness-Desktop) ⭐3
+- [Fectivnfy112357/github-explore](https://github.com/Fectivnfy112357/github-explore) ⭐13 — Discovery + management wrappers around gh CLI for AI coding agents. find_repos, multi-axis explore, trending, repo summary, code search, issue/PR search, org audits.
 - [taltara/capmark](https://github.com/taltara/capmark) ⭐1 — Capability manifests for AI agent plugins. Declare what a plugin may do, in Markdown, and check it.
 - [houyanchao/chatgpt-gemini-timeline](https://github.com/houyanchao/chatgpt-gemini-timeline) ⭐493 — ChatGPT & Gemini：Add Folders, Timeline & Prompts. - 为 ChatGPT & Gemini 添加文件夹、提示词库和时间轴。
 - [Zhaokaka21/daily-sanxing](https://github.com/Zhaokaka21/daily-sanxing) ⭐2 — 日三省 v2.0 — 反僵化个人 AI 轻闭环工作流（收工/反思/按需日启/规则体检）：Claude Code · Codex · Antigravity · DSH | Anti-bloat personal AI workflow
-- [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) ⭐1595 — Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: six Agent Skills for architecture, technical debt, tests and remediation.
-- [bpc-oss/chrome-faithful](https://github.com/bpc-oss/chrome-faithful) ⭐2 — Faithful control of your real, logged-in Chrome profiles: MCP server + MV3 extension + authenticated localhost bridge. No copied profiles, no debug profile, no remote-debugging port, no Edge.
+- [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) ⭐1637 — Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: six Agent Skills for architecture, technical debt, tests and remediation.
+- [bpc-oss/chrome-faithful](https://github.com/bpc-oss/chrome-faithful) ⭐5 — Faithful control of your real, logged-in Chrome profiles: MCP server + MV3 extension + authenticated localhost bridge. No copied profiles, no debug profile, no remote-debugging port, no Edge.
 - [stark-L-1/skill](https://github.com/stark-L-1/skill) — AI写入的skill
-- [2006spy/jspace-harness](https://github.com/2006spy/jspace-harness)
+- [2006spy/jspace-harness](https://github.com/2006spy/jspace-harness) ⭐1
 - [orchestral-media/orchestral](https://github.com/orchestral-media/orchestral) ⭐2 — TypeScript library for building multimedia-generation agents: text-to-image, video, speech and audio pipelines with capability-based model routing, automatic cross-model fallback, and BYOK direct provider calls (no gateway). 27 built-in patterns, provider-SDK-free core.
-- [iqingyoung/429-throttle-mcp](https://github.com/iqingyoung/429-throttle-mcp) ⭐1 — 带限流 MCP 代理 + Agent 操作员技能,告别免费 API 的 HTTP 429;自动控速、口语调参、长任务复盘 | Rate-limited MCP proxy + agent operator skill — no more HTTP 429 on free LLM APIs.
+- [iqingyoung/429-throttle-mcp](https://github.com/iqingyoung/429-throttle-mcp) ⭐4 — 带限流 MCP 代理 + Agent 操作员技能,告别免费 API 的 HTTP 429;自动控速、口语调参、长任务复盘 | Rate-limited MCP proxy + agent operator skill — no more HTTP 429 on free LLM APIs.
 - [Mappedinfo/PlainDeck](https://github.com/Mappedinfo/PlainDeck) ⭐4 — Local-first, Git-native visual slide editor with plain JSON sources.
 - [umbrella22/xuanling](https://github.com/umbrella22/xuanling) ⭐4
-- [Funnyvalentine00/deepseek-token-dashboard](https://github.com/Funnyvalentine00/deepseek-token-dashboard) ⭐2 — A simple token counter.
+- [Funnyvalentine00/deepseek-token-dashboard](https://github.com/Funnyvalentine00/deepseek-token-dashboard) ⭐1 — A simple token counter.
 - [GeekRicardo/claude-in-dsh](https://github.com/GeekRicardo/claude-in-dsh) ⭐3 — 在 dsh web 里用本机 Claude Code 驱动会话：原生渲染、权限档、模型/effort、命令面板、broker 托管进程
-- [openHacking/pptkit-presentation](https://github.com/openHacking/pptkit-presentation) ⭐1 — End-user presentation workflows, preview application, and Agent Skill powered by PPTKit.
-- [EverMind-AI/SkillCorpus](https://github.com/EverMind-AI/SkillCorpus) ⭐700 — Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora—with retrieval and evaluation tooling included.
-- [tetckx/deep-structural-analysis-skill](https://github.com/tetckx/deep-structural-analysis-skill) ⭐1 — Deep Structural Analysis — a multi-perspective structural analysis skill for complex social, economic, philosophical, and systemic questions. 16 lenses, 10 structural tools, an attack-loop protocol against analytical priors. Behavior-verified from real usage. MIT licensed.深度结构分析——面向复杂社会、哲学与系统性问题的多学科结构分析技能。16 透镜、10 结构工具、攻击循环协议对抗分析先验。基于实战行为验证。MIT许可。
-- [kevinforge/orbit](https://github.com/kevinforge/orbit) ⭐5 — A local-first workspace for human-led collaboration with multiple AI employees.
-- [evoelsewhere/evoflux](https://github.com/evoelsewhere/evoflux) ⭐13 — Evoflux is an open-source, local-first workspace where AI agents build software, conduct deep research, automate browser tasks, and collaborate in parallel. Connect any model, keep control of your workspace and data, and take complex work from idea to completion—all in one place.
-- [lxp731/agents-plugins](https://github.com/lxp731/agents-plugins) ⭐3 — Pi extension: desktop notification + chime when a reply finishes, with configurable duration threshold
+- [openHacking/pptkit-presentation](https://github.com/openHacking/pptkit-presentation) ⭐2 — End-user presentation workflows, preview application, and Agent Skill powered by PPTKit.
+- [EverMind-AI/SkillCorpus](https://github.com/EverMind-AI/SkillCorpus) ⭐726 — Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora—with retrieval and evaluation tooling included.
+- [tetckx/deep-structural-analysis-skill](https://github.com/tetckx/deep-structural-analysis-skill) ⭐7 — Deep Structural Analysis — a multi-perspective structural analysis skill for complex social, economic, philosophical, and systemic questions. 16 lenses, 10 structural tools, an attack-loop protocol against analytical priors. Behavior-verified from real usage. MIT licensed.深度结构分析——面向复杂社会、哲学与系统性问题的多学科结构分析技能。16 透镜、10 结构工具、攻击循环协议对抗分析先验。基于实战行为验证。MIT许可。
+- [kevinforge/orbit](https://github.com/kevinforge/orbit) ⭐6 — A local-first workspace for human-led collaboration with multiple AI employees.
+- [evoelsewhere/evo-harness](https://github.com/evoelsewhere/evo-harness) ⭐19 — Evoflux is an open-source, local-first workspace where AI agents build software, conduct deep research, automate browser tasks, and collaborate in parallel. Connect any model, keep control of your workspace and data, and take complex work from idea to completion—all in one place.
+- [lxp731/agents-plugins](https://github.com/lxp731/agents-plugins) ⭐2 — Pi extension: desktop notification + chime when a reply finishes, with configurable duration threshold
 - [easysir10/easy-git](https://github.com/easysir10/easy-git)
-- [kyrielrving11/LoopForge](https://github.com/kyrielrving11/LoopForge) ⭐1 — LoopForge is a governance runtime for long-horizon AI coding tasks. It keeps the objective, hard constraints, near-term plan, evidence, approvals, and recovery state outside the coding Agent's conversation.
-- [Tencent/WeKnora](https://github.com/Tencent/WeKnora) ⭐40630 — Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
+- [kyrielrving11/LoopForge](https://github.com/kyrielrving11/LoopForge) ⭐2 — LoopForge is a governance runtime for long-horizon AI coding tasks. It keeps the objective, hard constraints, near-term plan, evidence, approvals, and recovery state outside the coding Agent's conversation.
+- [Tencent/WeKnora](https://github.com/Tencent/WeKnora) ⭐40715 — Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 - [weshopai/weshop-skill-package](https://github.com/weshopai/weshop-skill-package) ⭐1 — Creative AI Skills for Codex, Claude Code, Cursor, Deepseek harness and any Agent Skills-compatible runtime.
-- [Zhucy123/source-code-mgmt](https://github.com/Zhucy123/source-code-mgmt)
+- [Zhucy123/source-code-mgmt](https://github.com/Zhucy123/source-code-mgmt) ⭐2
 - [derekhu0002/archgraph](https://github.com/derekhu0002/archgraph) ⭐5 — ArchGraph — an architecture-graph driven framework for Agentic Engineering. A long-term memory for coding agents, built on one ArchiMate 3.2 intent graph read/written through a single MCP interface.
 - [tatuke/agent-switch](https://github.com/tatuke/agent-switch) ⭐2 — Portable AI agent persona, identity, work principles, and safety protocol transfer system.
-- [omdsh-dev/Qwen-MM-Plugins](https://github.com/omdsh-dev/Qwen-MM-Plugins) ⭐5 — Qwen-MM-Plugins支持
-- [aaPanel/btpanel-dsh](https://github.com/aaPanel/btpanel-dsh)
+- [omdsh-dev/Qwen-MM-Plugins](https://github.com/omdsh-dev/Qwen-MM-Plugins) — Qwen-MM-Plugins支持
+- [aaPanel/btpanel-dsh](https://github.com/aaPanel/btpanel-dsh) ⭐1
 - [unknowbug/anchorlaw](https://github.com/unknowbug/anchorlaw) ⭐9 — Code verification protocol for vibe coding — every claim must have a verifiable practice anchor.
-- [Zouu-X/dsh_remote](https://github.com/Zouu-X/dsh_remote) ⭐6
-- [renat3u/tonghuashun-webui](https://github.com/renat3u/tonghuashun-webui) ⭐19 — 仿同花顺的webui插件
+- [Zouu-X/dsh_remote](https://github.com/Zouu-X/dsh_remote) ⭐10
+- [renat3u/tonghuashun-webui](https://github.com/renat3u/tonghuashun-webui) ⭐24 — 仿同花顺的webui插件
 - [LRainner/AgentCat](https://github.com/LRainner/AgentCat) ⭐4 — A lightweight desktop companion that brings AI agent activity to life through animated pets and real-time status updates / 一款轻量的桌面伴侣，用动画宠物实时呈现 AI Agent 的工作状态
 - [Junhousheng-Serena/celtic-adventure-skin](https://github.com/Junhousheng-Serena/celtic-adventure-skin)
-- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) ⭐81272 — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) ⭐85949 — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 - [yangfei222666-9/memory-auditor](https://github.com/yangfei222666-9/memory-auditor) — Zero-dependency AI memory auditor: flags overclaims, evidence-free completion claims, and duplicate rules. Candidates, not verdicts.
 - [deng7112/web2cli](https://github.com/deng7112/web2cli)
 - [ai-daming/clickvibe](https://github.com/ai-daming/clickvibe) ⭐28
-- [getpapi/papi](https://github.com/getpapi/papi) ⭐11 — Vibe code as a team. Plan, build, review and release with your AI assistant.
+- [getpapi/papi](https://github.com/getpapi/papi) ⭐14 — Vibe code as a team. Plan, build, review and release with your AI assistant.
 - [fbzz/readproof](https://github.com/fbzz/readproof) — Readproof — the lockfile and replay primitive for what AI agents read: stable identity, freshness policy, content-addressed snapshots, per-run manifests, diff, byte-exact replay, evidence bundles.
 - [sandcn/DeepSeek-cli](https://github.com/sandcn/DeepSeek-cli) ⭐3
-- [wuliLiuyue/wxpilot](https://github.com/wuliLiuyue/wxpilot) ⭐3 — wxpilot — A CLI for automating WeChat Mini Programs, built for AI Agents. Lets an Agent drive the WeChat DevTools like a browser — page navigation, element interaction, state reading, network capture & mocking.  面向 AI Agent 的微信小程序自动化 CLI 让 Agent 像操作浏览器一样操作微信开发者工具——页面导航、元素交互、状态读取、网络抓包与 mock。
-- [philmingdao/anno](https://github.com/philmingdao/anno) — Local-first HTML review and annotation for AI coding agents
+- [wuliLiuyue/wxpilot](https://github.com/wuliLiuyue/wxpilot) ⭐4 — wxpilot — A CLI for automating WeChat Mini Programs, built for AI Agents. Lets an Agent drive the WeChat DevTools like a browser — page navigation, element interaction, state reading, network capture & mocking.  面向 AI Agent 的微信小程序自动化 CLI 让 Agent 像操作浏览器一样操作微信开发者工具——页面导航、元素交互、状态读取、网络抓包与 mock。
+- [philmingdao/anno](https://github.com/philmingdao/anno) ⭐1 — Local-first HTML review and annotation for AI coding agents
 - [omdsh-dev/sandbox-mxc](https://github.com/omdsh-dev/sandbox-mxc) ⭐2 — 微软跨平台沙盒支持
 - [buildbeforewepitch/agentscars](https://github.com/buildbeforewepitch/agentscars) — A public commons of real AI-agent failure patterns ("scars") — searchable via API and MCP. Live at agentscars.com.
 - [zengfr/AutoCoding](https://github.com/zengfr/AutoCoding) — AutoCoding UltraVibe — 无人值守自动化编程工程化
 - [unknowbug/RE-Framework](https://github.com/unknowbug/RE-Framework) ⭐12 — Modular engineering methodology framework for AI agents — reverse engineering & software development (core + re-binary / re-code / swe modules).
-- [drscrewdriver/inferglow](https://github.com/drscrewdriver/inferglow) ⭐2 — go 语言实现的ai 基座+ tui +server系统
+- [drscrewdriver/inferglow](https://github.com/drscrewdriver/inferglow) ⭐3 — go 语言实现的ai 基座+ tui +server系统
 - [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) ⭐27614 — :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.
 - [jark006/RemoteOps](https://github.com/jark006/RemoteOps) ⭐2 — RemoteOps 是一个面向远程系统维护和嵌入式 Linux 开发的 MCP 工具。
 - [zizaiwo/dsh_plugins](https://github.com/zizaiwo/dsh_plugins)
 - [paean-ai/8x-skills](https://github.com/paean-ai/8x-skills) ⭐2
 - [onderkygz/contradiction-resolver](https://github.com/onderkygz/contradiction-resolver)
-- [zrk222/code-factory](https://github.com/zrk222/code-factory) ⭐6 — Catch AI-generated tests that could never fail; wrap agent changes in local proof and evidence. Free core; proposed evidence-gated enterprise support SLA.
+- [zrk222/code-factory](https://github.com/zrk222/code-factory) ⭐5 — Catch AI-generated tests that could never fail; wrap agent changes in local proof and evidence. Free core; proposed evidence-gated enterprise support SLA.
 - [mokuyoaxis/agent-guard](https://github.com/mokuyoaxis/agent-guard) ⭐33 — Make destructive AI-agent actions reversible by default — quarantine + audit + human escalation for rm/git destructive operations. Reliability infrastructure, not a sandbox.
 - [gtbwpkwjnb-alt/skills-summarize-audit-skill](https://github.com/gtbwpkwjnb-alt/skills-summarize-audit-skill) ⭐1 — Skills Audit — 技能审查·画像·评分·优化 / Universal agent tool auditor — profile, score, optimize
 - [sidleo/agent-instructions-plus](https://github.com/sidleo/agent-instructions-plus)
-- [gtbwpkwjnb-alt/summarize-skill](https://github.com/gtbwpkwjnb-alt/summarize-skill) ⭐1 — 会话级全维总结 — 项目·进度·建议·错误，一个命令全清 | Session-level summary for project/progress/suggestion/error
+- [gtbwpkwjnb-alt/summarize-skill](https://github.com/gtbwpkwjnb-alt/summarize-skill) ⭐2 — 会话级全维总结 — 项目·进度·建议·错误，一个命令全清 | Session-level summary for project/progress/suggestion/error
 - [gtbwpkwjnb-alt/learn-skill](https://github.com/gtbwpkwjnb-alt/learn-skill) ⭐1 — 学习+链接 → 全自动采集·AI总结·亮点·术语·评分·图谱·深度OCR·入库 | One link → AI analysis+highlights+glossary+rating+knowledge graph → KB import (v3.5)
-- [ericshang98/Perfect-Web-Clone](https://github.com/ericshang98/Perfect-Web-Clone) ⭐253 — Pixel-perfect clones of any webpage. Paste a URL, get a measured Vite + React replica.
+- [ericshang98/Perfect-Web-Clone](https://github.com/ericshang98/Perfect-Web-Clone) ⭐299 — Pixel-perfect clones of any webpage. Paste a URL, get a measured Vite + React replica.
 - [taxueseek/argo](https://github.com/taxueseek/argo) ⭐314 — Multi-engine search and deep research for AI agents across 300+ sources, primarily Chinese and English with multilingual support, and MCP / CLI.
-- [Akimiya-z/codex-guard](https://github.com/Akimiya-z/codex-guard) ⭐139 — Quality gate for AI/Codex-generated pull requests: blocks TODO leftovers, leaked secrets, sloppy commits and red CI before they reach main.
+- [Akimiya-z/codex-guard](https://github.com/Akimiya-z/codex-guard) ⭐125 — Quality gate for AI/Codex-generated pull requests: blocks TODO leftovers, leaked secrets, sloppy commits and red CI before they reach main.
 - [yxqfg/phone-lens](https://github.com/yxqfg/phone-lens) ⭐3
-- [IcyCreamDAS/shidi-skill](https://github.com/IcyCreamDAS/shidi-skill) ⭐14 — AI4S 科研 Agent 技能 | AI-for-Science research workflow skill for coding agents: literature review · experiment design · figures · paper reading — files out, cross-verified, zero deps | 文献调研/实验方案/作图/精读，交付文件+交叉验证，零依赖，MIT
-- [fxylabs/superself](https://github.com/fxylabs/superself) ⭐4 — The open Company State Runtime — version control for your project's state. Goals, decisions, work, and evidence outlive every chat, context window, and agent session. Ships the self CLI.
+- [IcyCreamDAS/shidi-skill](https://github.com/IcyCreamDAS/shidi-skill) ⭐16 — AI4S 科研 Agent 技能 | AI-for-Science research workflow skill for coding agents: literature review · experiment design · figures · paper reading — files out, cross-verified, zero deps | 文献调研/实验方案/作图/精读，交付文件+交叉验证，零依赖，MIT
+- [fxylabs/superself](https://github.com/fxylabs/superself) ⭐1 — The open Company State Runtime — version control for your project's state. Goals, decisions, work, and evidence outlive every chat, context window, and agent session. Ships the self CLI.
 - [yohanchen1/MathModelingAgent](https://github.com/yohanchen1/MathModelingAgent) ⭐4 — Closed-loop scientific modeling agent with evidence-backed verification and reproducible correction.
 - [klarkxy/zhihu-search](https://github.com/klarkxy/zhihu-search) ⭐29 — 知乎开放平台接口，官方Zhihu Cli开源平替。
 - [zzhang82/Agent-Memory-Bridge](https://github.com/zzhang82/Agent-Memory-Bridge) ⭐7 — Persistent engineering memory for coding agents over MCP.
 - [DSHCorrectover/ccs-runtime-verifier](https://github.com/DSHCorrectover/ccs-runtime-verifier) — CCS Runtime Verifier Skill — 7-dimension runtime verification for MCP tool calls. Structure, Schema, Latency, Cost, Identity, Integrity, Security checks.
-- [syncended/deepseek-harness-automations](https://github.com/syncended/deepseek-harness-automations) ⭐1
+- [syncended/deepseek-harness-automations](https://github.com/syncended/deepseek-harness-automations) ⭐2
 - [baobaolaodie/flow-comet](https://github.com/baobaolaodie/flow-comet) ⭐9 — An automated execution engine that turns AI coding discipline into a verifiable state machine, built for Claude Code, Codex, and DeepSeek Harness.
 - [zhuifengqug/pixel-skin](https://github.com/zhuifengqug/pixel-skin) ⭐2 — dsh像素风皮肤
 - [dimensionlesslu-dotcom/cybersyn-for-dsh](https://github.com/dimensionlesslu-dotcom/cybersyn-for-dsh)
 - [guoan1tang/deepseek-ui-agent-sky](https://github.com/guoan1tang/deepseek-ui-agent-sky)
 - [phuongddx/jarvis](https://github.com/phuongddx/jarvis) ⭐4 — JARVIS is an intelligent layer that gives agents access to their code, knowledge, context, memory, tools, and runtime — starting locally on your machine, with the ability to extend into the cloud.
 - [fishOfOUC/plugin-ui-controls](https://github.com/fishOfOUC/plugin-ui-controls) — Plugin control composer panel: the conversation.input.plugins seat over the pluginInventory Remote
-- [qinglang8609/deepseek_herdr](https://github.com/qinglang8609/deepseek_herdr) ⭐1 — 多智能体总指挥插件（DeepSeek Harness 原生版） ——让 DeepSeek 高效打开并指挥一个 claude / opencode / codex 智能体团队，实时看到每个智能体在做什么，通过共享记忆与任务看板编排多人协作。
+- [qinglang8609/deepseek_herdr](https://github.com/qinglang8609/deepseek_herdr) ⭐2 — 多智能体总指挥插件（DeepSeek Harness 原生版） ——让 DeepSeek 高效打开并指挥一个 claude / opencode / codex 智能体团队，实时看到每个智能体在做什么，通过共享记忆与任务看板编排多人协作。
 - [zekdeW/deepseek-finder](https://github.com/zekdeW/deepseek-finder) — Finder toolbar button that opens DeepSeek Harness in the current directory (QuickClaude-style, no Xcode required)
 - [Itailang2333/workspace-batch-manager](https://github.com/Itailang2333/workspace-batch-manager)
-- [988hj7tczd-oss/harness-github](https://github.com/988hj7tczd-oss/harness-github)
-- [BugraAkdemir/gosearch](https://github.com/BugraAkdemir/gosearch) ⭐1 — Zero-API-key Go library for web search (Google, Yandex, DuckDuckGo) and page-content extraction
-- [yxy050208/multisim-mcp](https://github.com/yxy050208/multisim-mcp) ⭐74 — Unofficial MCP server for AI-driven NI Multisim circuit generation, simulation, data export, and reports
+- [988hj7tczd-oss/harness-github](https://github.com/988hj7tczd-oss/harness-github) ⭐1
+- [BugraAkdemir/gosearch](https://github.com/BugraAkdemir/gosearch) ⭐2 — Zero-API-key Go library for web search (Google, Yandex, DuckDuckGo) and page-content extraction
+- [yxy050208/multisim-mcp](https://github.com/yxy050208/multisim-mcp) ⭐88 — Unofficial MCP server for AI-driven NI Multisim circuit generation, simulation, data export, and reports
 - [chenbin-dev/dsh-scan-mcp](https://github.com/chenbin-dev/dsh-scan-mcp) ⭐1 — 能够扫描本地claudecode、codex、codebuddy等Agent配置过的mcp工具的插件
 - [xi-zhao/OpenQuantum](https://github.com/xi-zhao/OpenQuantum) ⭐75 — Open-source quantum Agent workspace with a desktop client, Web UI, messaging, Qiskit/MCP tools, and scientific validation
 - [jarrah1987/Better-DeepSeek-Harness](https://github.com/jarrah1987/Better-DeepSeek-Harness)
-- [zslzxy/aitoubiaoling-bid-review](https://github.com/zslzxy/aitoubiaoling-bid-review) — AI投标灵标书审核 Skill：稳定审核非扫描 PDF/DOCX 的商务标、技术标与通用文档风险
-- [SepineTam/mcp-for-stata](https://github.com/SepineTam/mcp-for-stata) ⭐285 — Stata-MCP: A MCP server for integrating Stata into your agent loop with a safety-first design.
+- [zslzxy/aitoubiaoling-bid-review](https://github.com/zslzxy/aitoubiaoling-bid-review) ⭐9 — AI投标灵标书审核 Skill：稳定审核非扫描 PDF/DOCX 的商务标、技术标与通用文档风险
+- [SepineTam/mcp-for-stata](https://github.com/SepineTam/mcp-for-stata) ⭐292 — Stata-MCP: A MCP server for integrating Stata into your agent loop with a safety-first design.
 - [MrElysium/convoport](https://github.com/MrElysium/convoport) ⭐1 — Capture AI conversations from any web chat, keep them 100% local, and port them into any agent as live sessions — not dead exports.
-- [Starmeteo/atri-for-dsh](https://github.com/Starmeteo/atri-for-dsh)
+- [Starmeteo/atri-for-dsh](https://github.com/Starmeteo/atri-for-dsh) ⭐1
 - [BingoAgentTouch/Personal_MCP](https://github.com/BingoAgentTouch/Personal_MCP) ⭐2 — 这是一个用来存放个人搭建的MCP服务的仓库
 - [asuramaya/osiris](https://github.com/asuramaya/osiris) ⭐1 — The persistent memory and coordination graph for AI agents (MCP, DeepSeek Harness, Claude Code, Cursor)
 - [lunarmoon26/harness-alchemist](https://github.com/lunarmoon26/harness-alchemist) — One scaffold, five agent harnesses — portable coding-agent plugins for Claude Code, Codex, OpenCode, Antigravity, and DeepSeek Harness.
 - [yinhcao/yinchao-ai-music-skill](https://github.com/yinhcao/yinchao-ai-music-skill) ⭐26 — AI 音乐生成 Agent Skill：支持文字/歌词生成歌曲、参考音频创作、BGM 与歌曲续写
 - [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe) ⭐3963 — A shared memory and context layer for AI agents. Store memories as Markdown files, search them with shell commands, and reuse context across sessions.
-- [ConsoleSun/Gemini-Eyes](https://github.com/ConsoleSun/Gemini-Eyes) ⭐10
+- [ConsoleSun/Gemini-Eyes](https://github.com/ConsoleSun/Gemini-Eyes) ⭐14
 - [sensedeal/cue-skills](https://github.com/sensedeal/cue-skills) ⭐8 — Cue Skills for Agents
-- [hanshanxue83/collaborative-emergent-intelligence](https://github.com/hanshanxue83/collaborative-emergent-intelligence) ⭐1
-- [volcengine/ark-cli](https://github.com/volcengine/ark-cli) ⭐160 — The fastest way to put Volcengine Ark in your terminal and your AI agent — go from prompt to generated   media, multimodal answer, or deployed endpoint in a single command, no API glue code.
-- [JingxuanC/causal-memory](https://github.com/JingxuanC/causal-memory) ⭐112 — Causal memory layer for AI agents — MCP server that records decision→outcome relationships. Survives compaction.
-- [liwuzhan/agent-native-trade](https://github.com/liwuzhan/agent-native-trade) ⭐2
+- [hanshanxue83/collaborative-emergent-intelligence](https://github.com/hanshanxue83/collaborative-emergent-intelligence)
+- [volcengine/ark-cli](https://github.com/volcengine/ark-cli) ⭐162 — The fastest way to put Volcengine Ark in your terminal and your AI agent — go from prompt to generated   media, multimodal answer, or deployed endpoint in a single command, no API glue code.
+- [JingxuanC/causal-memory](https://github.com/JingxuanC/causal-memory) ⭐114 — Causal memory layer for AI agents — MCP server that records decision→outcome relationships. Survives compaction.
+- [liwuzhan/agent-native-trade](https://github.com/liwuzhan/agent-native-trade) ⭐1
 - [yuukiLike/zeromd](https://github.com/yuukiLike/zeromd) ⭐35 — Obsidian 零成本同步：iPhone ↔ Mac，GitHub 自动备份。本地优先 + 长期积累。｜Local First. Zero-cost Obsidian sync across iPhone, Mac & GitHub. Let knowledge grow over time.
 - [Lolancier/v-manager-dsh-pet](https://github.com/Lolancier/v-manager-dsh-pet)
 - [Tannnnhauser/pivot-web-search](https://github.com/Tannnnhauser/pivot-web-search) ⭐2 — Resilient multi-provider web search & content extraction for Claude Code, DeepSeek Harness, and any MCP host — quota-aware failover, JS rendering, and a CLI.
@@ -535,7 +535,7 @@
 - [phoenixlucky/chrome-mcp-bridge-2026-skill](https://github.com/phoenixlucky/chrome-mcp-bridge-2026-skill) ⭐1 — 为 AI 代理提供稳定可靠的 Streamable HTTP MCP 连接能力
 - [hecailiaoPFS/firecrawl-research-engine](https://github.com/hecailiaoPFS/firecrawl-research-engine) — Deep technical research & verification skill for LLM agents: Firecrawl search-first, graceful degradation, anti-hallucination citations. Works with DSH / Claude Code / Codex / Cursor.
 - [ML-QSeek/SurvX](https://github.com/ML-QSeek/SurvX) ⭐1 — SurvX — A paradigm for building intelligent systems where behavior is driven by data change. It unifies capability units (F), structured entities (Matter), and self-evolving entities (Ego) under one architecture that works with or without AI. A prototype exploring XGI (Xenogenic General Intelligence) and the future of development.
-- [Unclecheng-li/DeepSec](https://github.com/Unclecheng-li/DeepSec) ⭐326 — DeepSec — AI Security Offense & Defense Platform. Shield audits AI-generated code for hallucinated packages, missing safeguards & AI pattern errors in real time. Spear automates authorized penetration testing with 40+ skill packs, from recon to PoC.
+- [Unclecheng-li/DeepSec](https://github.com/Unclecheng-li/DeepSec) ⭐530 — DeepSec — AI Security Offense & Defense Platform. Shield audits AI-generated code for hallucinated packages, missing safeguards & AI pattern errors in real time. Spear automates authorized penetration testing with 40+ skill packs, from recon to PoC.
 - [Azzygoatcoder/agent-useful-skills](https://github.com/Azzygoatcoder/agent-useful-skills) ⭐9 — 模块化 AI 科研/工程技能 monorepo（DeepSeek Harness / Claude Code 通用）— plugins/ + skills/ + bin 脚本 + LaTeX 模板，验证环驱动
 - [hanelalo/browser-bridge](https://github.com/hanelalo/browser-bridge) ⭐60 — 让你的agent真的像你一样操控你的浏览器窗口
 - [lizhiyao/oh-my-knowledge](https://github.com/lizhiyao/oh-my-knowledge) ⭐27 — OMK helps people and agents build, maintain, and reuse valuable knowledge from real work and collaboration, with readable content, traceable sources, and revision history for future tasks.
@@ -546,34 +546,34 @@
 - [takasurazeem/websearch-dsh](https://github.com/takasurazeem/websearch-dsh)
 - [takasurazeem/gmail-dsh](https://github.com/takasurazeem/gmail-dsh)
 - [chipweaver/veripower](https://github.com/chipweaver/veripower) ⭐23 — Give your coding agent a workflow for chip front-end design and verification.
-- [phoenixlucky/zerotoken-skill](https://github.com/phoenixlucky/zerotoken-skill) ⭐21 — 让 Agent 高效又守纪律 — 不止省 token：ZeroToken 压缩无效上下文/推理/输出；尉缭子十原则约束权限边界、单一指令、先谋后动、验证先于结束；附 Unicode 编码规范、搜索规范、六种任务模式。More than token savings: ZeroToken efficiency + AI coding discipline for Reasonix / Codex / OpenCode / Hermes
+- [phoenixlucky/zerotoken-skill](https://github.com/phoenixlucky/zerotoken-skill) ⭐20 — 让 Agent 高效又守纪律 — 不止省 token：ZeroToken 压缩无效上下文/推理/输出；尉缭子十原则约束权限边界、单一指令、先谋后动、验证先于结束；附 Unicode 编码规范、搜索规范、六种任务模式。More than token savings: ZeroToken efficiency + AI coding discipline for Reasonix / Codex / OpenCode / Hermes
 - [woooooooooolf/ser2mcp](https://github.com/woooooooooolf/ser2mcp) ⭐8 — UART serial port MCP server: expose local serial ports to AI assistants as standard MCP tools（串口转 MCP 服务器，以最适合 AI 的方式提供串口读写支持）
 - [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) ⭐945 — Local security audit for AI API relays and LLM proxies: detects prompt injection, model substitution, tool-call rewriting, SSE anomalies, error leakage, and Web3 wallet risks. Website: https://apirelayaudit.com
-- [ZomiCC/ghost-refresh](https://github.com/ZomiCC/ghost-refresh) — Ghost Refresh (鬼影提神)
+- [zomicc/ghost-refresh](https://github.com/zomicc/ghost-refresh) ⭐1 — Ghost Refresh (鬼影提神)
 - [wolfsonliu/zotero-skill](https://github.com/wolfsonliu/zotero-skill) — An agent-usable Zotero skill for AI agent — search, read, and write your local Zotero library through a single Python CLI. | 面向 AI  Agent 的 Zotero 技能：通过单一 Python CLI 搜索、读取、写入本地 Zotero 文献库。
 - [liuke-zhu/zhenxin-ai-video-manager](https://github.com/liuke-zhu/zhenxin-ai-video-manager) — 真的爱你：本地智能视频管家 Skill —— 说一句「真的爱你」，接管从素材分析到成片交付的完整剪辑流程
-- [JohnathonYe/auto-compact](https://github.com/JohnathonYe/auto-compact) ⭐2
-- [Inference1/clarify-intent-and-establish-shared-understanding](https://github.com/Inference1/clarify-intent-and-establish-shared-understanding) ⭐205 — Systematically clarify intent, challenge assumptions, resolve contradictions, and align goals, constraints, risks, and success criteria.
+- [JohnathonYe/auto-compact](https://github.com/JohnathonYe/auto-compact) ⭐3
+- [Inference1/clarify-intent-and-establish-shared-understanding](https://github.com/Inference1/clarify-intent-and-establish-shared-understanding) ⭐157 — Systematically clarify intent, challenge assumptions, resolve contradictions, and align goals, constraints, risks, and success criteria.
 - [ShuiQiongChuYunQiShi/disk-clean-cli](https://github.com/ShuiQiongChuYunQiShi/disk-clean-cli) ⭐3
 - [Seafood-Y/CC2DSH](https://github.com/Seafood-Y/CC2DSH) — Import Claude Code session history into DeepSeek Harness (DSH): convert, verify, and attach conversations to workspaces with original titles restored.
 - [ai4paper/ipaper](https://github.com/ai4paper/ipaper)
-- [ramen-ai-dev/ramen-ai-integrations](https://github.com/ramen-ai-dev/ramen-ai-integrations) ⭐1 — Pre-execution semantic firewall for AI agents. Signed policy verdicts, BYOK, zero-trust receipts.
-- [ret-c1/DeepSeek-Harness-Tutorial-Notes](https://github.com/ret-c1/DeepSeek-Harness-Tutorial-Notes)
+- [ramen-ai-dev/ramen-ai-integrations](https://github.com/ramen-ai-dev/ramen-ai-integrations) ⭐2 — Pre-execution semantic firewall for AI agents. Signed policy verdicts, BYOK, zero-trust receipts.
+- [retc1/DeepSeek-Harness-Tutorial-Notes](https://github.com/retc1/DeepSeek-Harness-Tutorial-Notes)
 - [retc1/harness-plugin-tutorial](https://github.com/retc1/harness-plugin-tutorial)
 - [devmom/fusion-symphony](https://github.com/devmom/fusion-symphony)
-- [morluto/gitcontribute](https://github.com/morluto/gitcontribute) ⭐3 — Contribution research for agents: check repository guidance, related work, code context, and validation before writing a patch.
+- [morluto/gitcontribute](https://github.com/morluto/gitcontribute) ⭐47 — Contribution research for agents: check repository guidance, related work, code context, and validation before writing a patch.
 - [boheastill/phone-eye](https://github.com/boheastill/phone-eye) ⭐4 — MCP server that lets an AI agent see and operate an Android device you own over adb, for app testing and automation. Vision plus UI-tree fusion, for any MCP client.
-- [HOWILLMAKEIT/football-mcp](https://github.com/HOWILLMAKEIT/football-mcp) ⭐1 — 面向 Claude、Codex、Cursor 和 DeepSeek Harness 的足球数据 MCP Server，支持 18 个欧洲联赛、8 个杯赛，以及比赛、积分榜、交锋、赔率和近期状态查询。
+- [HOWILLMAKEIT/football-mcp](https://github.com/HOWILLMAKEIT/football-mcp) ⭐2 — 面向 Claude、Codex、Cursor 和 DeepSeek Harness 的足球数据 MCP Server，支持 18 个欧洲联赛、8 个杯赛，以及比赛、积分榜、交锋、赔率和近期状态查询。
 - [cogine-ai/marketplace](https://github.com/cogine-ai/marketplace)
 - [Castor6/BrowserRig](https://github.com/Castor6/BrowserRig) ⭐1 — Open-source local driver for trusted agents to control your existing signed-in Chromium browser without browser-wide remote-debugging approval.
-- [yogsoth-ai/de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) ⭐504 — Give an AI a research direction: it runs literature synthesis, gap validation, hypothesis formation and experiment design itself. 267 markdown skills form a research graph: 51 operations built from 216 atomic steps, any order, explicit backtracking; the plan is approved before it runs and interrupted runs resume. npx install, no runtime, no API key
+- [yogsoth-ai/de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) ⭐599 — Give an AI a research direction: it runs literature synthesis, gap validation, hypothesis formation and experiment design itself. 267 markdown skills form a research graph: 51 operations built from 216 atomic steps, any order, explicit backtracking; the plan is approved before it runs and interrupted runs resume. npx install, no runtime, no API key
 - [ssheleg/sshlg-skills](https://github.com/ssheleg/sshlg-skills) ⭐2 — Eight agent skills, one command, every agent. Umbrella installer for the ssheleg family — super-ux, task-pipeline, agent-sync, make-skill, sheleg-design, seo-aeo-audit, sheleg-dev, agent-stack — across Claude Code, Cursor, Codex and 70+ more agents. Loads in DeepSeek Harness (dsh).
 - [ssheleg/telegram-dev](https://github.com/ssheleg/telegram-dev) — Telegram development split by the API each surface speaks: the official Bot API for bots, MTProto/Telethon for user accounts, and Mini Apps for the web layer whose whole security model is one signed blob. Three agent skills for Claude Code, Cursor and 70+ agents. Loads in DeepSeek Harness (dsh).
 - [MikumikuDAIFans/PrivateAgentSkills](https://github.com/MikumikuDAIFans/PrivateAgentSkills)
 - [patrick1099/dsh-claude-plugin-loader](https://github.com/patrick1099/dsh-claude-plugin-loader) ⭐1
 - [Ya-MiC/zhanzhen](https://github.com/Ya-MiC/zhanzhen) — 湛箴 — 中小企业审计风险平台 v1 框架（FastAPI + Vue3，规则引擎本地运行，证据哈希链）
 - [shuguang1994/project-blueprint](https://github.com/shuguang1994/project-blueprint) ⭐23 — Make any project AI-agent-ready in one command. Adaptive tech stack detection (7 languages × 14 frameworks × 61 components), auto-generates AGENTS.md, docs skeleton, CI/CD, and testing infrastructure. 一句话让任何项目具备 AI 开发能力。
-- [M1ssbe4r/PocketCode](https://github.com/M1ssbe4r/PocketCode) ⭐1 — An AI agent that can code, build, and run apps locally on your phone.一个能在手机本地完成编码、编译和运行应用的AI Agent。。
+- [M1ssbe4r/PocketCode](https://github.com/M1ssbe4r/PocketCode) ⭐6 — An AI agent that can code, build, and run apps locally on your phone.一个能在手机本地完成编码、编译和运行应用的AI Agent。。
 - [starwish-ai/xingyuan-dsh](https://github.com/starwish-ai/xingyuan-dsh) ⭐2
 - [Carlown/majia7-dsh-skin](https://github.com/Carlown/majia7-dsh-skin)
 - [BarrierFly/apx-watchdog](https://github.com/BarrierFly/apx-watchdog) — 牛来写的东西
@@ -585,30 +585,30 @@
 - [TestTheBoy/dsh_plugin_file_attach](https://github.com/TestTheBoy/dsh_plugin_file_attach) ⭐1 — Add files to context
 - [Washington5533/Guid-traince](https://github.com/Washington5533/Guid-traince) ⭐1
 - [Washington5533/guarftrain](https://github.com/Washington5533/guarftrain) ⭐2 — 🛡️ 一行命令，训练脚本零行改动，获得完整守护能力。GPU 监控 · 崩溃恢复 · OOM 自救 · Agent 决策 · MCP 35 工具 · Web Dashboard。
-- [recoluan/recowork](https://github.com/recoluan/recowork) ⭐5 — Give your AI a workflow.
+- [recoluan/recowork](https://github.com/recoluan/recowork) ⭐6 — Give your AI a workflow.
 - [BruceLoveLee000/tokens-as-parameters](https://github.com/BruceLoveLee000/tokens-as-parameters)
-- [liangchen-harold/local-dsh](https://github.com/liangchen-harold/local-dsh) ⭐3
+- [liangchen-harold/local-dsh](https://github.com/liangchen-harold/local-dsh) ⭐16
 - [ihorleleka/Local-Rag-Wiki](https://github.com/ihorleleka/Local-Rag-Wiki) — A per-repository, Docker-hosted MCP knowledge service that gives coding agents a governed Markdown "wiki" with semantic retrieval. The promise — a local RAG wiki that accumulates durable project knowledge across agentic sessions.
-- [zh851233/docs-mode](https://github.com/zh851233/docs-mode) ⭐4 — You can use this plugin to complete the writing of technical documents, including development briefs, user manuals, reports/summary materials, and interface/API documentation, while reducing traces of AIGC.
+- [zh851233/docs-mode](https://github.com/zh851233/docs-mode) ⭐7 — You can use this plugin to complete the writing of technical documents, including development briefs, user manuals, reports/summary materials, and interface/API documentation, while reducing traces of AIGC.
 - [musclePatrickStar/fdtree](https://github.com/musclePatrickStar/fdtree) ⭐1
-- [zhangjunjesse/dsh-claude-driver](https://github.com/zhangjunjesse/dsh-claude-driver) ⭐1
+- [zhangjunjesse/dsh-claude-driver](https://github.com/zhangjunjesse/dsh-claude-driver) ⭐3
 - [vuldin/yapa](https://github.com/vuldin/yapa) ⭐1 — Yet Another Personal Assistant
 - [WindLX/paper_plane_x](https://github.com/WindLX/paper_plane_x) ⭐4 — Paper Plane X 是一个面向科研阅读、论文处理和综述写作的本地优先工作台。它把 PDF 解析、结构化论文抽取、事实核查、项目文件、文献检索和外部 Agent 工具串成一条可复用的研究流水线。
 - [niyongsheng/meww](https://github.com/niyongsheng/meww) ⭐1 — pokemon ai pet🐣电子宠物
 - [luxueliu/luxueliu-agent-discipline-skills](https://github.com/luxueliu/luxueliu-agent-discipline-skills) — AI 不缺聪明，缺纪律！交付前自检（没从磁盘回读不算完成）/跑偏纠偏（一句「你偏了」就停）/系统化调试（同一个修复猜三次不收敛时用）/多 agent 接力（防旧状态盖掉新写入）——4 个单文件技能零依赖，每条都来自真实翻车事故，DeepSeek Harness / Claude Code / Codex 通用
 - [Zhiyi-Zhao/file-brief](https://github.com/Zhiyi-Zhao/file-brief) ⭐1 — Task-local, privacy-preserving file catalogs for reusable Codex input-file understanding.
 - [ktao732084-arch/vibegap](https://github.com/ktao732084-arch/vibegap) — Mini-window for the gaps in vibe coding: vocabulary flashcards (and more panels) that auto-appear while your AI coding agent runs
-- [MnemosyneOS/mnemosyne](https://github.com/MnemosyneOS/mnemosyne) ⭐38 — Zero-dependency local-first AI memory engine: graph memory, multimodal ingestion, reranking, temporal reasoning, hash-chained ledger, capsule compression, memory formation + runtime layers. 52 MCP tools (41 native + 11 compatible). MIT.
+- [MnemosyneOS/mnemosyne](https://github.com/MnemosyneOS/mnemosyne) ⭐41 — Zero-dependency local-first AI memory engine: graph memory, multimodal ingestion, reranking, temporal reasoning, hash-chained ledger, capsule compression, memory formation + runtime layers. 52 MCP tools (41 native + 11 compatible). MIT.
 - [wxjgit/permission-popup](https://github.com/wxjgit/permission-popup) — 当前会话或后台会话正在等待权限审批时，插件会在页面角落显示审批卡片，让你无需切回原会话就能选择“允许一次”或“拒绝”。
 - [Star-Learning/GeoHarness](https://github.com/Star-Learning/GeoHarness) ⭐2
 - [liwuzhan/cad-tool](https://github.com/liwuzhan/cad-tool) ⭐1
-- [qinpeizhan77/deepseek-harness-novel-studio](https://github.com/qinpeizhan77/deepseek-harness-novel-studio)
+- [qinpeizhan77/deepseek-harness-novel-studio](https://github.com/qinpeizhan77/deepseek-harness-novel-studio) ⭐12
 - [MauricioPerera/patch-guard](https://github.com/MauricioPerera/patch-guard)
 - [MauricioPerera/kdd-scaffold](https://github.com/MauricioPerera/kdd-scaffold)
 - [MauricioPerera/bench](https://github.com/MauricioPerera/bench)
 - [MauricioPerera/gh-discussions](https://github.com/MauricioPerera/gh-discussions)
 - [yekeyu-666/ultron-memory](https://github.com/yekeyu-666/ultron-memory) ⭐2
-- [zilliztech/memsearch](https://github.com/zilliztech/memsearch) ⭐2991 — A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.
+- [zilliztech/memsearch](https://github.com/zilliztech/memsearch) ⭐3143 — A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.
 - [ddtcorex/govard](https://github.com/ddtcorex/govard) ⭐15 — Go-based local development orchestrator for Magento, Laravel, Symfony, Next.js, WordPress, and more. Docker stacks, SSL, Xdebug, and a desktop dashboard.
 - [xby-skill/dsh_12306-ticket-purchase-search](https://github.com/xby-skill/dsh_12306-ticket-purchase-search)
 - [addxing/conservative-code-edits](https://github.com/addxing/conservative-code-edits) ⭐1 — 面向各类 AI 编程代理的保守代码修改守则 Skill，用于约束代理在已有项目中进行最小必要改动，避免无关重构，保护公共基础代码，并在支持深色模式的项目中优先使用动态颜色资源     An agent skill for keeping code changes small, scoped, and project-safe. Works with any AI coding tool that supports skills
@@ -637,7 +637,7 @@
 - [xby-skill/xby-sequentialthinking](https://github.com/xby-skill/xby-sequentialthinking) — 一个实现顺序思维协议的MCP服务器，提供结构化的问题解决方法，将复杂问题分解为可管理的步骤，并支持迭代优化和替代推理路径。
 - [xby-skill/xby-seg](https://github.com/xby-skill/xby-seg)
 - [xby-skill/xby-search-movie](https://github.com/xby-skill/xby-search-movie)
-- [xby-skill/xby-search-apple-docs](https://github.com/xby-skill/xby-search-apple-docs)
+- [xby-skill/xby-search-apple-docs](https://github.com/xby-skill/xby-search-apple-docs) ⭐1
 - [xby-skill/xby-scan-code](https://github.com/xby-skill/xby-scan-code) — CodeGuard MCP是一款实时AI代码安全扫描工具，用于检测AI生成代码中的漏洞、密钥和合规性问题，适用于开发环境中的代码安全审查。
 - [xby-skill/xby-running-formulas](https://github.com/xby-skill/xby-running-formulas) — 一个提供全面的跑步计算工具的MCP服务器，包括VDOT计算、训练配速、比赛时间预测、速度标记、心率区间和配速转换等功能。
 - [xby-skill/xby-rfc-doc](https://github.com/xby-skill/xby-rfc-doc)
@@ -717,7 +717,7 @@
 - [xby-skill/xby-gathering-card-lookup-service](https://github.com/xby-skill/xby-gathering-card-lookup-service) — 一个基于Model Context Protocol (MCP)的服务端，提供万智牌中文卡牌信息的查询和搜索功能。
 - [xby-skill/xby-fund-knowledge-query](https://github.com/xby-skill/xby-fund-knowledge-query)
 - [xby-skill/xby-french-tax](https://github.com/xby-skill/xby-french-tax) — 一个提供法国个人所得税计算的MCP服务器，支持基于净应税收入和家庭构成的计算，并动态获取最新税档信息。
-- [xby-skill/xby-fluent](https://github.com/xby-skill/xby-fluent) — 一个帮助AI助手高效导航ANSYS Fluent在线文档的模型上下文协议（MCP）服务器，提供智能URL导航、预映射主题路径和官方文档链接。
+- [xby-skill/xby-fluent](https://github.com/xby-skill/xby-fluent) ⭐2 — 一个帮助AI助手高效导航ANSYS Fluent在线文档的模型上下文协议（MCP）服务器，提供智能URL导航、预映射主题路径和官方文档链接。
 - [xby-skill/xby-fire-detection](https://github.com/xby-skill/xby-fire-detection)
 - [xby-skill/xby-fetch](https://github.com/xby-skill/xby-fetch) — 一个模型上下文协议服务器，提供网页内容抓取功能，将HTML转换为Markdown以便于处理。适用于需要从网页提取和处理内容的场景。
 - [xby-skill/xby-fastdomaincheck](https://github.com/xby-skill/xby-fastdomaincheck) — 一个基于Python和MCP协议的域名注册状态检查服务器，支持批量检查和双重验证。
@@ -789,7 +789,7 @@
 - [xby-skill/xby-12306-ticket-purchase-search](https://github.com/xby-skill/xby-12306-ticket-purchase-search)
 - [XMethues/clawchat-plugin-connect](https://github.com/XMethues/clawchat-plugin-connect) ⭐2
 - [avdergh/chroma-cut](https://github.com/avdergh/chroma-cut) — Preserve anti-aliased outlines while cutting chroma-backed game assets. CLI + MCP + Codex plugin.
-- [iTrimut/GitHub-Road](https://github.com/iTrimut/GitHub-Road) — Github-Road: 大陆稳定访问 GitHub 官网的网络路径修复技能（hosts 直连 + 动态 IP 择优 + 30 分钟自动自愈，免代理、零费用）——非 agent 专属，任意智能体可用，也可纯手动运行。A network-path fix skill (not agent-specific) for reliable github.com access from mainland China.
+- [iTrimut/GitHub-Road](https://github.com/iTrimut/GitHub-Road) ⭐2 — Github-Road: 大陆稳定访问 GitHub 官网的网络路径修复技能（hosts 直连 + 动态 IP 择优 + 30 分钟自动自愈，免代理、零费用）——非 agent 专属，任意智能体可用，也可纯手动运行。A network-path fix skill (not agent-specific) for reliable github.com access from mainland China.
 - [FeatureAgents/AgentsGitFlowController](https://github.com/FeatureAgents/AgentsGitFlowController) ⭐2 — Agents Client Level Git Flow Controller
 - [z7ping/narratica](https://github.com/z7ping/narratica) — AI 原生故事创作与媒体生产工作区｜AI-native storytelling workspace for novels, screenplays, and media production.
 - [morluto/flameox](https://github.com/morluto/flameox) ⭐259 — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
@@ -800,59 +800,59 @@
 - [morluto/rea](https://github.com/morluto/rea) ⭐517176 — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [saqie803/ponytail](https://github.com/saqie803/ponytail) ⭐2 — Ship production-ready code with one line of AI-generated output, built for 20 agents and zero ceremony.
 - [johnx438-hub/cu-dsh](https://github.com/johnx438-hub/cu-dsh)
-- [lewes2/archpresent](https://github.com/lewes2/archpresent) ⭐1 — Agent skill: generate beautiful dark-themed architecture diagrams from your project/demo/idea. Interactive, verifiable, and editable. Delivered as self-contained HTML.
-- [yuc16/PatentRadar](https://github.com/yuc16/PatentRadar) ⭐57 — 专利侵权分析系统 —— 输入专利公开号，产出竞品侵权分析报告；同时打包成 skill，可被任意 agent（dsh, codex, claudecode 等） 调用。
+- [lewes2/archpresent](https://github.com/lewes2/archpresent) ⭐2 — Agent skill: generate beautiful dark-themed architecture diagrams from your project/demo/idea. Interactive, verifiable, and editable. Delivered as self-contained HTML.
+- [yuc16/PatentRadar](https://github.com/yuc16/PatentRadar) ⭐70 — 专利侵权分析系统 —— 输入专利公开号，产出竞品侵权分析报告；同时打包成 skill，可被任意 agent（dsh, codex, claudecode 等） 调用。
 - [syncended/deepseek-harness-retry](https://github.com/syncended/deepseek-harness-retry)
-- [syncended/deepseek-harness-picture-in-picture](https://github.com/syncended/deepseek-harness-picture-in-picture) ⭐1
+- [syncended/deepseek-harness-picture-in-picture](https://github.com/syncended/deepseek-harness-picture-in-picture)
 - [syncended/deepseek-harness-browser-use](https://github.com/syncended/deepseek-harness-browser-use)
 - [qingzhuo-cn/agent-fix](https://github.com/qingzhuo-cn/agent-fix) ⭐1 — Universal repair skill & CLI for AI coding agents (Claude Code, Codex, OpenCode, Hermes) — npm postinstall, GUI PATH, Node version, registry, auth, DeepSeek provider
-- [Unclecheng-li/AI_Animation](https://github.com/Unclecheng-li/AI_Animation) ⭐1980 — 本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。
+- [Unclecheng-li/AI_Animation](https://github.com/Unclecheng-li/AI_Animation) ⭐2023 — 本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。
 - [kevenliu3/dhs-plugins](https://github.com/kevenliu3/dhs-plugins) ⭐1
 - [EL4CTEO/roblox-devforum-mcp](https://github.com/EL4CTEO/roblox-devforum-mcp) ⭐16 — Give your AI coding agent the Roblox DevForum and official creator docs — check if a bug is already known, read the accepted answer, and verify APIs before writing Luau.
 - [soberbiak/amazon-sucareer](https://github.com/soberbiak/amazon-sucareer) — 基于真实证据，把亚马逊运营经历酥成招聘方看得懂、面试讲得透的职业定位、简历与求职表达。拒绝硬编 KPI，争取人生大结果。
-- [luyu020816-droid/skill-dag](https://github.com/luyu020816-droid/skill-dag) ⭐1
+- [luyu020816-droid/skill-dag](https://github.com/luyu020816-droid/skill-dag) ⭐2
 - [greenthree/ProbHub-skill](https://github.com/greenthree/ProbHub-skill) ⭐13 — 算法竞赛出题自动化skill（个人出题习惯），支持完善题面、构造数据、组卷用typ编译pdf和生成domjudge题目包
-- [DepressionL/fortune-assistant](https://github.com/DepressionL/fortune-assistant) — dsh算命插件
+- [DepressionL/fortune-assistant](https://github.com/DepressionL/fortune-assistant) ⭐1 — dsh算命插件
 - [tta-lab/organon](https://github.com/tta-lab/organon) ⭐5 — Structure-aware tools for AI agents. Tree-sitter code editing, web page navigation, search. No daemon, no JSON, just stdin.
 - [Zessi-C/biofigure-self-evolve](https://github.com/Zessi-C/biofigure-self-evolve) — Self-evolving bioinformatics figure library skill: learn plots from papers/PDFs/WeChat articles/screenshots into reusable recipes (R/Python), imitate them when plotting. 自进化的生信 figure 学习库与复用引擎
 - [GuionAI/web](https://github.com/GuionAI/web) ⭐1 — A web research toolkit with multi-provider search and clean Markdown extraction from static and JavaScript-rendered pages, plus public code and library docs search—available via CLI and MCP.
-- [fangqian616/consensus-pipeline](https://github.com/fangqian616/consensus-pipeline) ⭐120 — Multi-agent department framework for long-form complex tasks, fighting AI hallucination, validated on academic research. 共识管线：多智能体部门长线任务解决框架，对抗AI幻觉，以学术研究为验证场景。
-- [itcraft-cn/memrec](https://github.com/itcraft-cn/memrec) ⭐4 — Local-first AI memory with project isolation — for terminal, for private use
+- [fangqian616/consensus-pipeline](https://github.com/fangqian616/consensus-pipeline) ⭐121 — Multi-agent department framework for long-form complex tasks, fighting AI hallucination, validated on academic research. 共识管线：多智能体部门长线任务解决框架，对抗AI幻觉，以学术研究为验证场景。
+- [itcraft-cn/memrec](https://github.com/itcraft-cn/memrec) ⭐5 — Local-first AI memory with project isolation — for terminal, for private use
 - [whaojie797-design/skill-sentry](https://github.com/whaojie797-design/skill-sentry) — Static, local, explainable pre-install security audit for Agent Skills. Scans SKILL.md/scripts/config for destructive commands, hidden network calls, secret reads, obfuscation, prompt injection, persistence. CLI + 36 fixtures + GitHub Actions.
 - [c0nfident/github-slideshow](https://github.com/c0nfident/github-slideshow) — A robot powered training repository :robot:
 - [LamplitIsles/kepos-imagegen](https://github.com/LamplitIsles/kepos-imagegen) ⭐1 — Image generation tools via kepos exposed codex endpoint
-- [shaneconner/canon](https://github.com/shaneconner/canon) ⭐2 — Canonical project memory for the Pi coding agent: one governing article per asset, an append-only journal, capsule surfacing. A project wiki with a spine.
-- [theBigGavin/marketingdashboard](https://github.com/theBigGavin/marketingdashboard) ⭐509 — 面向金融与产业研究的一屏式实时行情大屏：A股/港股/美股指数、大宗商品、美债收益率、板块热点、主力资金流、7×24 快讯、产业链自选股、AI 大模型 Token 追踪。A real-time market research cockpit on a single screen: CN/HK/US indices, commodities, treasury yields, sector hotspots, capital flows, 7×24 news, industry-chain watchlists and AI token usage trends.
+- [shaneconner/canon](https://github.com/shaneconner/canon) ⭐3 — Canonical project memory for the Pi coding agent: one governing article per asset, an append-only journal, capsule surfacing. A project wiki with a spine.
+- [theBigGavin/marketingdashboard](https://github.com/theBigGavin/marketingdashboard) ⭐775 — 面向金融与产业研究的一屏式实时行情大屏：A股/港股/美股指数、大宗商品、美债收益率、板块热点、主力资金流、7×24 快讯、产业链自选股、AI 大模型 Token 追踪。A real-time market research cockpit on a single screen: CN/HK/US indices, commodities, treasury yields, sector hotspots, capital flows, 7×24 news, industry-chain watchlists and AI token usage trends.
 - [lixingmax/Mnemos](https://github.com/lixingmax/Mnemos) ⭐1
 - [e2333-hsjdjh/DeepWorker](https://github.com/e2333-hsjdjh/DeepWorker)
 - [wecode-ai/Wegent](https://github.com/wecode-ai/Wegent) ⭐919 — Plan, build, and deliver with an open-source, self-hostable AI workspace for coding, collaboration, and automation.
 - [High-cla/multi-skilled-repository](https://github.com/High-cla/multi-skilled-repository) ⭐2 — AI Agent Skills 合集 — CMD+PowerShell 避坑指南 · CLI 优先决策矩阵 · 更多技能持续添加
 - [Justin-sky/ai-art-engine](https://github.com/Justin-sky/ai-art-engine) ⭐335 — AI 艺术创作引擎，专业的短视频，游戏3D资产，2D资产，广告创作工具
-- [alexchen5/research-epic-manager](https://github.com/alexchen5/research-epic-manager) — Agent skills for running research projects end-to-end using a plain-file epic→issues→comments tracker.
+- [alexchen5/research-epic-manager](https://github.com/alexchen5/research-epic-manager) ⭐3 — Agent skills for running research projects end-to-end using a plain-file epic→issues→comments tracker.
 - [wyb587285-dot/git-ai-tracker](https://github.com/wyb587285-dot/git-ai-tracker) — GitHub AI repo tracker: star ratings, growth leaderboard, Markdown reports and web dashboard.
 - [muou000/improved-compact](https://github.com/muou000/improved-compact)
-- [Mreate/dsh-cc-import](https://github.com/Mreate/dsh-cc-import) ⭐4 — Import high-quality conversations into Claude Code and provide CLAUDE.md recognition, add basic features like the "/init" command, and help speed up migration progress | 高质量导入Claude Code中的对话，并提供CLAUDE.md识别，添加"/init"命令等基础功能，帮助快速迁移进度
-- [Scorpio69t/teach-math-with-manim](https://github.com/Scorpio69t/teach-math-with-manim) ⭐12 — Teach Math with Manim — 图书《用 Manim 讲好数学》官方配套开源仓库
+- [Mreate/dsh-cc-import](https://github.com/Mreate/dsh-cc-import) ⭐3 — Import high-quality conversations into Claude Code and provide CLAUDE.md recognition, add basic features like the "/init" command, and help speed up migration progress | 高质量导入Claude Code中的对话，并提供CLAUDE.md识别，添加"/init"命令等基础功能，帮助快速迁移进度
+- [Scorpio69t/teach-math-with-manim](https://github.com/Scorpio69t/teach-math-with-manim) ⭐13 — Teach Math with Manim — 图书《用 Manim 讲好数学》官方配套开源仓库
 - [ming-14/PTY-Agent](https://github.com/ming-14/PTY-Agent) ⭐2 — Give your AI agent a real terminal: persistent PTY sessions, prompt-triggered returns, screen snapshots, and   TUI/GUI/crash awareness. | 给 Agent 一个真实的终端
 - [SUONSUN9527/deepseek-harness-flow-arrange](https://github.com/SUONSUN9527/deepseek-harness-flow-arrange) ⭐2 — Claude-orchestrator x Codex-executor distribution of DeepSeek Harness
-- [yushi-javatoai/ai-web-ppt-maker](https://github.com/yushi-javatoai/ai-web-ppt-maker) ⭐1 — AI 网页 PPT 生成器：粘贴长文案，AI 流式拆解为多页网页 PPT，支持全屏演示、键盘翻页、多套主题与独立 HTML 导出。
+- [yushi-javatoai/ai-web-ppt-maker](https://github.com/yushi-javatoai/ai-web-ppt-maker) ⭐5 — AI 网页 PPT 生成器：粘贴长文案，AI 流式拆解为多页网页 PPT，支持全屏演示、键盘翻页、多套主题与独立 HTML 导出。
 - [EphoReal/Tokan-dsh-token-analytics](https://github.com/EphoReal/Tokan-dsh-token-analytics) — 精准 Token 洞察，实时追踪，智能优化提示和用量归因 Sharp token insights, real‑time tracking, smart optimization signals & attribution
 - [lnabc03/bright-drift](https://github.com/lnabc03/bright-drift) ⭐2 — Workspace drift awareness for agents — so the agent immediately knows what external changes happened in its workspace.
 - [SilenZerOrz/obsidian-dsh-acp](https://github.com/SilenZerOrz/obsidian-dsh-acp) ⭐4
 - [renjianguojinqianfan/Project-Bootstrap-Harness](https://github.com/renjianguojinqianfan/Project-Bootstrap-Harness) ⭐4 — A lightweight Python project protocol template for AI-assisted development. 轻量级 Python 项目协议模板，内置协作协议与质量门禁。
 - [Practice019/desktop-taste-skills](https://github.com/Practice019/desktop-taste-skills)
-- [tnnevol/fn-os-apps](https://github.com/tnnevol/fn-os-apps) ⭐42 — 飞牛 fnOS 应用 Monorepo
-- [lovaxi/Rubato_Device](https://github.com/lovaxi/Rubato_Device) ⭐1 — Rubato - a palm-sized retro-Macintosh AI desk companion that turns AI wait time into gentle health breaks. Firmware, tools and docs.
+- [tnnevol/fn-os-apps](https://github.com/tnnevol/fn-os-apps) ⭐54 — 飞牛 fnOS 应用 Monorepo
+- [lovaxi/Rubato_Device](https://github.com/lovaxi/Rubato_Device) ⭐2 — Rubato - a palm-sized retro-Macintosh AI desk companion that turns AI wait time into gentle health breaks. Firmware, tools and docs.
 - [ian00005/you-know-nothing](https://github.com/ian00005/you-know-nothing)
-- [npxcnency-ux/pi-trace-extension](https://github.com/npxcnency-ux/pi-trace-extension) ⭐16 — Langfuse-style trace viewer for pi-agent — local-first, zero-setup, single-file HTML
-- [lovaxi/Rubato_Plugins](https://github.com/lovaxi/Rubato_Plugins) ⭐3 — Make your AI's working state visible on a physical desk device - one Rubato plugin per coding agent.
-- [Andiii208/gzhflow](https://github.com/Andiii208/gzhflow) ⭐4 — 跨 Agent 公众号内容发布工作流框架 — 素材先行/写作/去AI味/配图/排版/推草稿箱 六阶段流水线，适配 Claude Code/Cursor/Codex/Gemini/Qwen/DeepSeek 等主流 Agent
+- [npxcnency-ux/pi-trace-extension](https://github.com/npxcnency-ux/pi-trace-extension) ⭐22 — Langfuse-style trace viewer for pi-agent — local-first, zero-setup, single-file HTML
+- [lovaxi/Rubato_Plugins](https://github.com/lovaxi/Rubato_Plugins) ⭐2 — Make your AI's working state visible on a physical desk device - one Rubato plugin per coding agent.
+- [Andiii208/gzhflow](https://github.com/Andiii208/gzhflow) ⭐5 — 跨 Agent 公众号内容发布工作流框架 — 素材先行/写作/去AI味/配图/排版/推草稿箱 六阶段流水线，适配 Claude Code/Cursor/Codex/Gemini/Qwen/DeepSeek 等主流 Agent
 - [jukanntenn/grill-me-sleek](https://github.com/jukanntenn/grill-me-sleek) ⭐5 — Stress-test your plan before vibe coding. The AI asks you questions to build a shared understanding — you answer in a sleek web UI.
 - [17861102832/fleet-os](https://github.com/17861102832/fleet-os) ⭐1 — Fleet OS · 舰队模式 — 生产级多 Agent 协同引擎：WS 黑板 + 事件溯源 + 盲评对抗 + 跨舰队接力 + 上下文压缩 + 多厂商负载均衡 + 自进化。36 模块，零运行时依赖，MCP 40 工具，48 项 e2e 全绿。
 - [imMamdouhaboammar/get-fable](https://github.com/imMamdouhaboammar/get-fable) ⭐6 — Make the model you already use work more like a frontier model with better planning, persistent context, skills, hooks, failure handling, and verification
 - [anbeime/skill](https://github.com/anbeime/skill) ⭐10926 — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
-- [ewceniza9009/wilsonix-studio](https://github.com/ewceniza9009/wilsonix-studio) — AI-powered desktop DAW - stem separation, chord detection, karaoke
-- [freerpa/Hrequest](https://github.com/freerpa/Hrequest) — 轻量级 Node.js 多线程 API 压测工具，支持代理轮询、请求参数随机化注入和实时进度监控。
+- [ewceniza9009/wilsonix-studio](https://github.com/ewceniza9009/wilsonix-studio) ⭐1 — AI-powered desktop DAW - stem separation, chord detection, karaoke
+- [freerpa/Hrequest](https://github.com/freerpa/Hrequest) ⭐1 — 轻量级 Node.js 多线程 API 压测工具，支持代理轮询、请求参数随机化注入和实时进度监控。
 - [nomicore-ai/nomicore](https://github.com/nomicore-ai/nomicore) ⭐5 — A self-describing, governed data core for AI agents—schemas, authority, validation, and semantic context travel with the data.
 - [Liyuan1992/rawmem](https://github.com/Liyuan1992/rawmem) ⭐1 — A tiny local-first raw evidence ledger for AI and human workflows.
 - [Liyuan1992/memdsl](https://github.com/Liyuan1992/memdsl) ⭐2 — Agent memory as normative source code
@@ -860,79 +860,78 @@
 - [Piccolo123/url-manager-mcp](https://github.com/Piccolo123/url-manager-mcp) — AI 足迹 MCP Server — 让 AI Agent 管理用户的数字足迹
 - [plastic-labs/honcho](https://github.com/plastic-labs/honcho) ⭐8649 — Memory library for building stateful agents
 - [x5427876/dsh-claude-subscription](https://github.com/x5427876/dsh-claude-subscription)
-- [huaweicloud/huaweicloud-devkit](https://github.com/huaweicloud/huaweicloud-devkit) ⭐72 — Official Huawei Cloud plugin for AI agents — skills, MCP tools, safety guardrails, and cloud sandbox to help AI agents build, deploy, and operate on Huawei Cloud securely.
+- [huaweicloud/huaweicloud-devkit](https://github.com/huaweicloud/huaweicloud-devkit) ⭐73 — Official Huawei Cloud plugin for AI agents — skills, MCP tools, safety guardrails, and cloud sandbox to help AI agents build, deploy, and operate on Huawei Cloud securely.
 - [BHXiang/auto-pwa](https://github.com/BHXiang/auto-pwa) ⭐6 — AI驱动的分波分析自动化。
 - [ZhongRuiYu-mine/math-modeling-plugin](https://github.com/ZhongRuiYu-mine/math-modeling-plugin)
 - [Kihara777/NixKits](https://github.com/Kihara777/NixKits) ⭐29 — 软件、补丁、NixOS 模块与 AI 编码助手的技能合集。
-- [qqmqq/deepseek-harness-weixin](https://github.com/qqmqq/deepseek-harness-weixin) ⭐1
+- [qqmqq/deepseek-harness-weixin](https://github.com/qqmqq/deepseek-harness-weixin)
 - [sly7783/lively-wallpaper-guide](https://github.com/sly7783/lively-wallpaper-guide) — Set up Lively Wallpaper in minutes with step-by-step guides, performance tips, multi-monitor recipes, and curated wallpaper packs.
 - [sens-io/memobranch](https://github.com/sens-io/memobranch) ⭐1 — Git-native, auditable long-term memory for AI agents
-- [inclusionAI/Avernet](https://github.com/inclusionAI/Avernet) ⭐633 — Distributed agent coordination platform where agents live, connect, coordinate, execute, and evolve together.
+- [inclusionAI/Avernet](https://github.com/inclusionAI/Avernet) ⭐634 — Distributed agent coordination platform where agents live, connect, coordinate, execute, and evolve together.
 - [cfanmaoli/kimi-webbridge-dsh](https://github.com/cfanmaoli/kimi-webbridge-dsh) ⭐2
 - [TheChengXi/intent-flow](https://github.com/TheChengXi/intent-flow) — IntentFlow — Comment-Driven Development Framework 注释驱动开发框架：以 @intent 注释为契约的 AI 辅助开发工作流（需求/设计/执行/报告四阶段 + 状态机自动流转），提供 pi 扩展、MCP Server、CLI 三种形态
 - [iamaanahmad/everything-kiro](https://github.com/iamaanahmad/everything-kiro) ⭐32 — The complete collection of Kiro IDE configs, agents, skills, hooks, and MCP integrations for maximum productivity.
 - [LodyAI/acp-extension-dsh](https://github.com/LodyAI/acp-extension-dsh) ⭐1
 - [Hoshino-Yumetsuki/as-compatible-copilot](https://github.com/Hoshino-Yumetsuki/as-compatible-copilot) — A VSCode extension to use Openai/Anthropic/Gemini API Providers in GitHub Copilot Chat
-- [liangyou09/lyshell](https://github.com/liangyou09/lyshell) ⭐2 — AI-native terminal & SSH client — Harness launches DeepSeek / CodEx / Claude agents on PowerShell 7 in TUI or embedded Web UI, plus SFTP, serial/Telnet and a built-in MCP server.
+- [liangyou09/lyshell](https://github.com/liangyou09/lyshell) ⭐5 — AI-native terminal & SSH client — Harness launches DeepSeek / CodEx / Claude agents on PowerShell 7 in TUI or embedded Web UI, plus SFTP, serial/Telnet and a built-in MCP server.
 - [Yinxe/dsh-custom-ui](https://github.com/Yinxe/dsh-custom-ui) ⭐1 — DSH 主题画廊：8 套 open-design 主题（OpenCode/Linear/Notion/Claude/NVIDIA/GitHub）全量 token 映射 + 设置页一键切换 + 偏好持久化与守护
-- [SuperJJ007/papermachine](https://github.com/SuperJJ007/papermachine) ⭐54 — The AI analyst that shows its work. Runs Python and R on your own machine, and traces every chart back to the code behind it.
-- [pavangupta352/stalegreen](https://github.com/pavangupta352/stalegreen) ⭐3 — Keeps a coding agent's green claims honest: verification runs are recorded unmasked, and done is blocked when the evidence is stale, failed or masked.
-- [chenxiachan/thoughtdag](https://github.com/chenxiachan/thoughtdag) ⭐835 — Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.
+- [SuperJJ007/papermachine](https://github.com/SuperJJ007/papermachine) ⭐65 — The AI analyst that shows its work. Runs Python and R on your own machine, and traces every chart back to the code behind it.
+- [pavangupta352/stalegreen](https://github.com/pavangupta352/stalegreen) ⭐4 — Keeps a coding agent's green claims honest: verification runs are recorded unmasked, and done is blocked when the evidence is stale, failed or masked.
+- [chenxiachan/thoughtdag](https://github.com/chenxiachan/thoughtdag) ⭐879 — Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.
 - [omdsh-dev/dsh_workflow](https://github.com/omdsh-dev/dsh_workflow) ⭐159 — 把Claude Code的UltraCode模式带给DSH，把 DSH 的一次性多 Agent 调度，升级为可生成、可保存、可治理、可观察、可恢复的 Workflow 层
-- [justlovemaki/PrismFlowAgent](https://github.com/justlovemaki/PrismFlowAgent) ⭐97 — 全栈资讯处理与 AI Agent 系统。它能够自动化地从全球多源渠道抓取高质量资讯，利用顶级大语言模型进行深度总结，并将其分发至多种终端
+- [justlovemaki/PrismFlowAgent](https://github.com/justlovemaki/PrismFlowAgent) ⭐103 — 全栈资讯处理与 AI Agent 系统。它能够自动化地从全球多源渠道抓取高质量资讯，利用顶级大语言模型进行深度总结，并将其分发至多种终端
 - [Miyamiz39/mihaji-memory](https://github.com/Miyamiz39/mihaji-memory) ⭐3
-- [LoveDoLove/Project-Memory-Agent](https://github.com/LoveDoLove/Project-Memory-Agent) ⭐3 — Project Memory gives coding agents a single, trustworthy memory for a software repository — so they stop re-learning the same facts and stop writing conflicting "memory" files.
+- [LoveDoLove/Project-Memory-Agent](https://github.com/LoveDoLove/Project-Memory-Agent) ⭐5 — Project Memory gives coding agents a single, trustworthy memory for a software repository — so they stop re-learning the same facts and stop writing conflicting "memory" files.
 - [januory/deepseek-harness-gateway](https://github.com/januory/deepseek-harness-gateway) ⭐2
 - [dsboylw/LazyNoobsCockloft](https://github.com/dsboylw/LazyNoobsCockloft) ⭐1 — Lazy Noob's Cockloft
-- [cmyfqwq/webauthn-for-webview-shells](https://github.com/cmyfqwq/webauthn-for-webview-shells) — Enable passkeys in WebView-shell browsers (Via, Quark, ...) via the official androidx.webkit switch — LSPosed module; targets older WebView (~124-13x) where WebAuthn is not default-enabled; fully reversible
+- [cmyfqwq/webauthn-for-webview-shells](https://github.com/cmyfqwq/webauthn-for-webview-shells) ⭐4 — Enable passkeys in WebView-shell browsers (Via, Quark, ...) via the official androidx.webkit switch — LSPosed module; targets older WebView (~124-13x) where WebAuthn is not default-enabled; fully reversible
 - [pakgrou-porg/yardmaster](https://github.com/pakgrou-porg/yardmaster) — Two-stage LLM router: Switchyard model selection + PAIR node placement, one local endpoint
-- [opqnext/moji-docs](https://github.com/opqnext/moji-docs) ⭐6 — MojiDocs 是一款跨平台的 Markdown Wiki 桌面应用，基于 Electron + Vue 3 + SQLite 构建。
+- [opqnext/moji-docs](https://github.com/opqnext/moji-docs) ⭐7 — MojiDocs 是一款跨平台的 Markdown Wiki 桌面应用，基于 Electron + Vue 3 + SQLite 构建。
 - [ffseika0304/code-ownership-audit](https://github.com/ffseika0304/code-ownership-audit) — 判定 Python 代码是原创还是演绎作品 — 纯本地 AST 分析，零依赖不联网。Agent Skill，任何智能体可用。Detect derivative work in Python code, offline & dependency-free.
 - [bug-huntter/web-search-advanced](https://github.com/bug-huntter/web-search-advanced)
-- [helllo-shijie/motor-hospital-plugins](https://github.com/helllo-shijie/motor-hospital-plugins)
-- [yeyuan98/bioresearcher-skills](https://github.com/yeyuan98/bioresearcher-skills) ⭐1 — Agent Skills/Plugins/Connectors for biomedical research with the biomcp-ts MCP server.
-- [sanqiPanax/jieyaTool](https://github.com/sanqiPanax/jieyaTool)
+- [helllo-shijie/motor-hospital-plugins](https://github.com/helllo-shijie/motor-hospital-plugins) ⭐2
+- [yeyuan98/bioresearcher-skills](https://github.com/yeyuan98/bioresearcher-skills) ⭐2 — Agent Skills/Plugins/Connectors for biomedical research with the biomcp-ts MCP server.
+- [sanqiPanax/jieyaTool](https://github.com/sanqiPanax/jieyaTool) ⭐3
 - [sidleo/llm-wiki](https://github.com/sidleo/llm-wiki) ⭐11 — Agent-first, vendor-neutral knowledge base in OKF v0.3 Markdown: one shared bundle for DSH, Claude Code, Codex, OpenCode, pi, MiMo Code, MCP clients and more — directory rules injected into prompts, write gates, progressive disclosure, backlinks, source ingestion, lint and Git sync.
-- [gwj001/arch-lens](https://github.com/gwj001/arch-lens) ⭐3 — 一个基于代码事实的，ai画图、ai 讲解的代码架构学习台插件(An AI drawing and AI explanation code architecture learning platform plugin)
+- [gwj001/arch-lens](https://github.com/gwj001/arch-lens) ⭐5 — 一个基于代码事实的，ai画图、ai 讲解的代码架构学习台插件(An AI drawing and AI explanation code architecture learning platform plugin)
 - [limochaishang/crash-guard-dsh](https://github.com/limochaishang/crash-guard-dsh) ⭐1
 - [Krypton-117/AsYouMeant](https://github.com/Krypton-117/AsYouMeant) ⭐2
-- [SiriusNEO/StarAgent](https://github.com/SiriusNEO/StarAgent) ⭐60 — Lightweight agent multiplexer, all in one Web dashboard
+- [SiriusNEO/StarAgent](https://github.com/SiriusNEO/StarAgent) ⭐64 — Lightweight agent multiplexer, all in one Web dashboard
 - [cjz-wr/agent-engineering-workflow](https://github.com/cjz-wr/agent-engineering-workflow) ⭐1 — 面向 AI Coding Agent 的工程化工作流 Skills：状态机、风险分级、Code Graph 影响分析与安全增量修改
-- [ginuim/multi-screen-wireframe](https://github.com/ginuim/multi-screen-wireframe) ⭐10 — Generate offline multi-screen wireframes with canvas + demo navigation. Zero Node/npm.
+- [ginuim/multi-screen-wireframe](https://github.com/ginuim/multi-screen-wireframe) ⭐13 — Generate offline multi-screen wireframes with canvas + demo navigation. Zero Node/npm.
 - [1741505640/capmap-skills](https://github.com/1741505640/capmap-skills) ⭐1
-- [ShadowMiner/hermes-web-mcp](https://github.com/ShadowMiner/hermes-web-mcp)
-- [ShadowMiner/hermes-dsh-bridge](https://github.com/ShadowMiner/hermes-dsh-bridge)
-- [Ayuilos/Miffan](https://github.com/Ayuilos/Miffan) ⭐301 — Fork of RikkaHub，Android AI 客户端。支持 IM（类 Grok-Bot）模式，ChatGPT 订阅登录使用、跨应用划词悬浮翻译、高性能低延迟远程云电脑控制。
+- [newbeebnb/hermes-web-mcp](https://github.com/newbeebnb/hermes-web-mcp)
+- [newbeebnb/hermes-dsh-bridge](https://github.com/newbeebnb/hermes-dsh-bridge)
+- [Ayuilos/Miffan](https://github.com/Ayuilos/Miffan) ⭐303 — Fork of RikkaHub，Android AI 客户端。支持 IM（类 Grok-Bot）模式，ChatGPT 订阅登录使用、跨应用划词悬浮翻译、高性能低延迟远程云电脑控制。
 - [chengzhicao/llm-capture](https://github.com/chengzhicao/llm-capture)
 - [Wedomizing/Dsh_genshin_nicole_skin](https://github.com/Wedomizing/Dsh_genshin_nicole_skin) — 来自世界之外的智慧所诞生的进步，每天都比过去一百年的积累更多
 - [xby-skill/xby-fake](https://github.com/xby-skill/xby-fake) — 对图片进行真伪鉴别的工具集，检测图片是否为人工智能生成，或是否被人为篡改。包括：通用图片鉴伪检测、AI生成图片检测、证件图片鉴伪检测、人脸图片鉴伪检测。
-- [xby-skill/xby-detect-fake](https://github.com/xby-skill/xby-detect-fake) — 对图片进行真伪鉴别的综合检测能力：识别图片是否为人工智能生成，或是否被人为编辑、篡改。适用于需要核验图片真实性的场景，例如网络图片溯源核验、媒体内容审核、可疑图片初筛等。返回整体伪造概率 score（0~1，越接近 1 越可能为伪造，score>0.5 判定为伪造）及是否伪造标识 isFake。
+- [xby-skill/xby-detect-fake](https://github.com/xby-skill/xby-detect-fake) ⭐1 — 对图片进行真伪鉴别的综合检测能力：识别图片是否为人工智能生成，或是否被人为编辑、篡改。适用于需要核验图片真实性的场景，例如网络图片溯源核验、媒体内容审核、可疑图片初筛等。返回整体伪造概率 score（0~1，越接近 1 越可能为伪造，score>0.5 判定为伪造）及是否伪造标识 isFake。
 - [xby-skill/xby-detect-fake-face](https://github.com/xby-skill/xby-detect-fake-face) — 针对人脸图片的真伪鉴伪能力：识别图片是否为人工智能生成，或人脸区域是否被深度伪造 / AI 换脸篡改。适用于需要核验人像真实性的场景，例如证照人脸审核、视频通话与直播的人像核验、肖像与版权人脸核验等。本能力专注人脸真伪鉴定，不检测图像中非人脸区域的复制—移动、拼接等局部篡改（这类图片请使用通用图片鉴伪能力）。返回整体伪造概率 score（0~1，越接近 1 越可能为伪造，score>0.5 判定为伪造）及是否伪造标识 isFake。
 - [xby-skill/xby-detect-fake-certificate](https://github.com/xby-skill/xby-detect-fake-certificate) — 针对证件的图片鉴伪能力：识别证件图片是否为人工智能生成，或其证件内容区域是否被人工编辑、篡改（如改字、抠贴拼接等）。适用于各类身份、证照类图片的真实性核验场景，例如证件照审核、证照上传审查、身份核验与风控等。返回整体伪造概率 score（0~1，越接近 1 越可能为伪造，score>0.5 判定为伪造）及是否伪造标识 isFake。
 - [xby-skill/xby-detect-aigc](https://github.com/xby-skill/xby-detect-aigc) — 识别输入图片是否由人工智能（AIGC）直接生成，例如使用文生图/图生图类工具产出的合成图片。适用于需要甄别图片是否属于 AI 合成产物的场景，例如平台内容治理中的AI 内容标识、广告与新闻图片的真实来源核验、版权与合规筛查等。返回整体 AI 生成概率 score（0~1，越接近 1 越可能为 AI 生成，score>0.5 判定为 AI 生成）及是否为AI 生成标识 isFake。本能力不检测人为编辑、篡改或拼接的图片（这类图请使用通用鉴伪或证件鉴伪能力）。
-- [jigjoy-ai/baro](https://github.com/jigjoy-ai/baro) ⭐126 — A CLI that turns a goal into a pull request - and a sandbox for testing concurrent AI coding agents on the Mozaik runtime.
-- [StellatoL/retro](https://github.com/StellatoL/retro) — The experience retrospective plugin which organizes goals, feedback, and tool failures from conversations into retrospective drafts, which are then manually reviewed and distilled into an Obsidian knowledge base, with support for weekly reports, rule proposals, and blog integration.
+- [jigjoy-ai/baro](https://github.com/jigjoy-ai/baro) ⭐127 — A CLI that turns a goal into a pull request - and a sandbox for testing concurrent AI coding agents on the Mozaik runtime.
 - [Cosmicwanderer1/lean4-harness-plugin](https://github.com/Cosmicwanderer1/lean4-harness-plugin) ⭐1
-- [acryldev/pi-cordis](https://github.com/acryldev/pi-cordis) — pi-cordis
+- [cordisplugins/pi-cordis](https://github.com/cordisplugins/pi-cordis) ⭐1 — pi-cordis
 - [ljzRober/L-clone](https://github.com/ljzRober/L-clone) ⭐2 — 一个分层记忆 + 回顾环 + 规范环的个人外置大脑:记录你做过什么,并在你 规划未来时调用记忆、监督方案的边界条件。
 - [Practice019/agent-skills](https://github.com/Practice019/agent-skills)
 - [ffseika0304/code-ownership-audit-java](https://github.com/ffseika0304/code-ownership-audit-java) — Java 版代码所有权体检：判定 Java 代码是原创还是演绎作品。纯本地 JavaParser AST 分析，依赖烤进 audit.jar，零装包、不联网、不调模型。
 - [NokorinNishikino/Kidai-Clipboard](https://github.com/NokorinNishikino/Kidai-Clipboard) ⭐1 — Kidai-ClipBoard (纪代剪贴板, KCB)  跨会话剪贴板 + 会话预设：随时保存并回填内容，可把会话截断作为分支预设；右侧停靠侧栏 + 可编辑文件夹树+ 标签体系，条目支持拖拽归类与排序，收起胶囊可拖动定位、拖离边缘即变悬浮窗，操作按钮与缩放把手可移到左侧竖栏以避开其它插件浮层。
 - [120777190/dsh_plugin](https://github.com/120777190/dsh_plugin) — 用Harmess搞的自用插件合集
-- [toustifer/agentflow](https://github.com/toustifer/agentflow) ⭐4 — Lightweight task state machine engine with MCP stdio interface
+- [toustifer/agentflow](https://github.com/toustifer/agentflow) ⭐5 — Lightweight task state machine engine with MCP stdio interface
 - [youli42/dsh_BetterInput](https://github.com/youli42/dsh_BetterInput)
-- [2286893544/feishu-dsh-plugin](https://github.com/2286893544/feishu-dsh-plugin)
+- [2286893544/feishu-dsh-plugin](https://github.com/2286893544/feishu-dsh-plugin) ⭐2
 - [wswbx/quick-research-campaign](https://github.com/wswbx/quick-research-campaign)
 - [dreamor/MemVault](https://github.com/dreamor/MemVault) ⭐6 — MemVault — The Shared Memory Layer for Every AI Agent You Run. Self-hosted, open-source MCP memory server with auto-injection, hybrid (BM25+vector) search, and zero-config sync — works with Codex, Claude Code, Cursor, dsh, and any Agent client.
 - [zzjzzb/ai-memory](https://github.com/zzjzzb/ai-memory) ⭐3 — Personal AI memory semantic layer SDK (Rust + SQLite) — short/mid/long-term memory with hybrid recall
-- [greyoak111/siyuan-codex-bridge](https://github.com/greyoak111/siyuan-codex-bridge) — Local Codex and SiYuan official MCP bridge with the Siyuan Notes plugin tooling.
+- [greyoak111/siyuan-codex-bridge](https://github.com/greyoak111/siyuan-codex-bridge) ⭐3 — Local Codex and SiYuan official MCP bridge with the Siyuan Notes plugin tooling.
 - [blueperformer/make-dsh-voice](https://github.com/blueperformer/make-dsh-voice) — A small plugin I made myself, inspired in part by other people's projects.
-- [xDJTomato/deepseek-harnessed](https://github.com/xDJTomato/deepseek-harnessed) — Turn a DeepSeek Harness (DSH) instance into a subagent any harness (Cursor / Claude Code / Codex / Gemini CLI ...) can call over MCP - plus a live monitor panel inside DSH Desktop.
+- [xDJTomato/deepseek-harnessed](https://github.com/xDJTomato/deepseek-harnessed) ⭐3 — Turn a DeepSeek Harness (DSH) instance into a subagent any harness (Cursor / Claude Code / Codex / Gemini CLI ...) can call over MCP - plus a live monitor panel inside DSH Desktop.
 - [axelfreeman/hermes-security-audit](https://github.com/axelfreeman/hermes-security-audit) ⭐1 — 🔒 12-method security audit for Hermes Agent — virus scan, rootkit detection, SSH brute force protection
 - [axelfreeman/backupper](https://github.com/axelfreeman/backupper) — Free encrypted deduplicated backups of remote Linux servers, pulled from a Windows PC with Restic — zero software installed server-side. AI-agent skill.
 - [axelfreeman/marketing-mindset](https://github.com/axelfreeman/marketing-mindset) ⭐31 — The marketing OS for AI agents — a free MIT skill that teaches how a marketer decides: 3-month horizon, fast tests, minimum test volumes, scale what comes easy.
-- [RempleXI/word-docx-writer](https://github.com/RempleXI/word-docx-writer) — 生成与排版中文 Word（.docx）的 Agent Skill 与工具包：标题使用 Word 内置样式，中文宋体 + 西文 Times New Roman，正文小四首行缩进，图表题注按章自动编号；通用于实验报告、课程设计报告、毕业论文等各类中文长文档。
-- [xichow0663-gif/yt-research-skill](https://github.com/xichow0663-gif/yt-research-skill) — An agent skill that batch-researches a YouTube channel's latest N videos — captions first, local ASR fallback — and writes one cross-video report instead of N summaries. Works in DSH, Codex, Claude Code, Hermes and WorkBuddy.
+- [RempleXI/word-docx-writer](https://github.com/RempleXI/word-docx-writer) ⭐3 — 生成与排版中文 Word（.docx）的 Agent Skill 与工具包：标题使用 Word 内置样式，中文宋体 + 西文 Times New Roman，正文小四首行缩进，图表题注按章自动编号；通用于实验报告、课程设计报告、毕业论文等各类中文长文档。
+- [xichow0663-gif/yt-research-skill](https://github.com/xichow0663-gif/yt-research-skill) ⭐1 — An agent skill that batch-researches a YouTube channel's latest N videos — captions first, local ASR fallback — and writes one cross-video report instead of N summaries. Works in DSH, Codex, Claude Code, Hermes and WorkBuddy.
 - [Z-Asset/ZA_analysis](https://github.com/Z-Asset/ZA_analysis) — ZA Research analysis stage — end-to-end model training and estimation for asset pricing + ML/DL research.
 - [Z-Asset/ZA_ppt](https://github.com/Z-Asset/ZA_ppt) — ZA Research PPT stage — presentation generation (Beamer/Quarto) from the paper.
 - [Z-Asset/ZA_report](https://github.com/Z-Asset/ZA_report) — ZA Research report stage — academic paper writing for asset pricing + ML/DL research.
@@ -945,18 +944,18 @@
 - [cordisplugins/acryl-dsh-editor-plugin-web](https://github.com/cordisplugins/acryl-dsh-editor-plugin-web)
 - [Cyning12/SpecWave](https://github.com/Cyning12/SpecWave) ⭐6 — SpecWave — multi-host coding CLI + P0 gates/Harness (Cursor/Claude/DSH). Formerly SpecGate / dsh-coding-kit. npx spec-wave
 - [cosyncing/cosyncing](https://github.com/cosyncing/cosyncing) ⭐66 — Synchronize and Orchestrate agents from CLI to GUI, across desktop to phone.
-- [nocobase/nocobase](https://github.com/nocobase/nocobase) ⭐25508 — NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
-- [Co-Engram/Co-Engram](https://github.com/Co-Engram/Co-Engram) ⭐12 — Self-evolving team memory
+- [nocobase/nocobase](https://github.com/nocobase/nocobase) ⭐25515 — NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
+- [Co-Engram/Co-Engram](https://github.com/Co-Engram/Co-Engram) ⭐14 — Self-evolving team memory
 - [iwinoid/fakeip-compat](https://github.com/iwinoid/fakeip-compat) — Fake-IP-aware web.fetch provider for TUN (Mihomo/Clash) DNS environments plus pinned LAN CIDR access
-- [tinqiao-oss/clawtouch-mcp](https://github.com/tinqiao-oss/clawtouch-mcp) ⭐16 — ClawTouch MCP server — exposes a real USB-HID keyboard/mouse (Raspberry Pi Pico 2 or ESP32-S3) as Model Context Protocol tools for any LLM agent. MIT.
+- [tinqiao-oss/clawtouch-mcp](https://github.com/tinqiao-oss/clawtouch-mcp) ⭐17 — ClawTouch MCP server — exposes a real USB-HID keyboard/mouse (Raspberry Pi Pico 2 or ESP32-S3) as Model Context Protocol tools for any LLM agent. MIT.
 - [SummerSec/SumSec-Skills](https://github.com/SummerSec/SumSec-Skills) ⭐8 — SummerSec 个人自定义Skill仓库
-- [Jensen95/pi-web-ui-plugins](https://github.com/Jensen95/pi-web-ui-plugins)
-- [sopaco/deepwiki-rs](https://github.com/sopaco/deepwiki-rs) ⭐3180 — Turn code into clarity. Generate accurate technical docs and AI-ready context in minutes—perfectly structured for human teams and intelligent agents.
-- [opencues/opencues](https://github.com/opencues/opencues) ⭐69 — The open standard for omnipresent AI. Claude Code, OpenCode, Gemini CLI, Shell, Chrome, DeepSeek Harness. Model-agnostic
-- [zeyu-j/centricmem-skill](https://github.com/zeyu-j/centricmem-skill) ⭐1 — Cross-agent workspace memory for AI agents
-- [YanKaFei/kitten-punch-screenwriting](https://github.com/YanKaFei/kitten-punch-screenwriting) ⭐9 — 生产级中文编剧创作与剧本诊断系统，覆盖概念超短片、短片、电影长片、剧集/连续剧与竖屏短剧/微短剧。内置主角驱动因果、场景价值转折、潜台词、中文去AI味、故事状态机、人物知识边界、关系连续性、承诺-兑现机制、14道证据式QC、单调修复与长篇记忆快照，支持从零开发、续写、改戏、对白打磨与剧本医生诊断。
+- [Jensen95/pi-web-ui-plugins](https://github.com/Jensen95/pi-web-ui-plugins) ⭐1
+- [sopaco/deepwiki-rs](https://github.com/sopaco/deepwiki-rs) ⭐3209 — Turn code into clarity. Generate accurate technical docs and AI-ready context in minutes—perfectly structured for human teams and intelligent agents.
+- [opencues/opencues](https://github.com/opencues/opencues) ⭐76 — The open standard for omnipresent AI. Claude Code, OpenCode, Gemini CLI, Shell, Chrome, DeepSeek Harness. Model-agnostic
+- [zeyu-j/centricmem-skill](https://github.com/zeyu-j/centricmem-skill) ⭐2 — Cross-agent workspace memory for AI agents
+- [YanKaFei/kitten-punch-screenwriting](https://github.com/YanKaFei/kitten-punch-screenwriting) ⭐14 — 生产级中文编剧创作与剧本诊断系统，覆盖概念超短片、短片、电影长片、剧集/连续剧与竖屏短剧/微短剧。内置主角驱动因果、场景价值转折、潜台词、中文去AI味、故事状态机、人物知识边界、关系连续性、承诺-兑现机制、14道证据式QC、单调修复与长篇记忆快照，支持从零开发、续写、改戏、对白打磨与剧本医生诊断。
 - [ChenneyZhuang/agent-skills-cn](https://github.com/ChenneyZhuang/agent-skills-cn) — Bilingual (EN/CN) agent skills: email deliverability audit, competitor recon, resume localization CN→EN, delivery checklist — battle-tested domain workflows as open SKILL.md files.
-- [BanboLee/banbo-dsh](https://github.com/BanboLee/banbo-dsh) ⭐2
+- [BanboLee/banbo-dsh](https://github.com/BanboLee/banbo-dsh) ⭐3
 - [ChenneyZhuang/project-handoff](https://github.com/ChenneyZhuang/project-handoff) — Project handoff skill: a dated handoff.md per project — current state, decisions with reasons, pitfalls as symptom/cause/fix — so any fresh session resumes without archaeology. CN/EN.
 - [ChenneyZhuang/report-link-verification](https://github.com/ChenneyZhuang/report-link-verification) — Link verification skill: fetch every URL in a deliverable for real, retry bot walls, fix or cut failures — links in file must equal links in table. CN/EN.
 - [ChenneyZhuang/delivery-checklist](https://github.com/ChenneyZhuang/delivery-checklist) — Delivery checklist skill: verify deliverables by opening the real file — row/dedup counts, placeholder scan, baseline diff — and log every batch. CN/EN.
@@ -964,7 +963,7 @@
 - [ChenneyZhuang/competitor-recon](https://github.com/ChenneyZhuang/competitor-recon) — Competitor research skill: complaint-driven recon with cited evidence from reviews, forums, and issue trackers — comparison table plus copy-worthy and skip lists. CN/EN.
 - [ChenneyZhuang/email-deliverability-audit](https://github.com/ChenneyZhuang/email-deliverability-audit) — Email deliverability audit skill: four sequential DNS gates classify addresses as sendable/risky/dead — every verdict traces to a query run that session. CN/EN.
 - [liyixuan201211/mcp-cap](https://github.com/liyixuan201211/mcp-cap) ⭐1 — What can this MCP server actually do — and has it changed since you trusted it? Inspect its declared capabilities, seal them in a lock file, and get told when a later version can do more. Never invokes a tool; gives the server a minimal environment.
-- [chenqg618/compliance-skills](https://github.com/chenqg618/compliance-skills) — 150+ deterministic, fully-offline MCP tools & free AI-agent skills for cross-industry monthly checks (payroll, tax, invoicing, reconciliation, inventory, tendering, freight, property, medical consumables): every finding quotes the source line, no model, no network, recomputable. 各行业每月必做的机械核对工具集：MCP 工具 150+ 与免费 AI 技能，纯离线、结论可复算。
+- [chenqg618/compliance-skills](https://github.com/chenqg618/compliance-skills) ⭐1 — 150+ deterministic, fully-offline MCP tools & free AI-agent skills for cross-industry monthly checks (payroll, tax, invoicing, reconciliation, inventory, tendering, freight, property, medical consumables): every finding quotes the source line, no model, no network, recomputable. 各行业每月必做的机械核对工具集：MCP 工具 150+ 与免费 AI 技能，纯离线、结论可复算。
 - [guannan1031/yanxu-dsh-plugin](https://github.com/guannan1031/yanxu-dsh-plugin)
 - [xby-skill/xby-wav](https://github.com/xby-skill/xby-wav) — 音频文件转WAV格式。
 - [xby-skill/xby-tts-cn](https://github.com/xby-skill/xby-tts-cn) — 中文文字转语音。
@@ -973,13 +972,13 @@
 - [xby-skill/xby-denoise](https://github.com/xby-skill/xby-denoise) — 降噪，噪声抑制。
 - [xby-skill/xby-audio-tools](https://github.com/xby-skill/xby-audio-tools) — 音频处理工具集，包括：常用的语音识别，中文文字转语音、音频格式转换、降噪、为文本添加标点符号、识别音频中的声音事件。
 - [xby-skill/xby-audio-tag](https://github.com/xby-skill/xby-audio-tag) — 识别音频中的声音事件，譬如：笑声、打响指、狗叫声等。
-- [dshbox/cordis-rs](https://github.com/dshbox/cordis-rs) ⭐75 — A typed runtime for long-lived, plugin-oriented Rust applications — lifecycle, exact service placement, typed events, deterministic cleanup, scopes, and isolation.
-- [ZSeven-W/rish-app](https://github.com/ZSeven-W/rish-app) ⭐163 — Your pocket agent. Local-first AI agents on iOS and Android — real workspaces, tool execution with approvals, and your choice of model (DSH · Claude Code · Codex · GLM).
+- [dshbox/cordis-rs](https://github.com/dshbox/cordis-rs) ⭐95 — A typed runtime for long-lived, plugin-oriented Rust applications — lifecycle, exact service placement, typed events, deterministic cleanup, scopes, and isolation.
+- [ZSeven-W/rish-app](https://github.com/ZSeven-W/rish-app) ⭐164 — Your pocket agent. Local-first AI agents on iOS and Android — real workspaces, tool execution with approvals, and your choice of model (DSH · Claude Code · Codex · GLM).
 - [ChenneyZhuang/deliverable-versioning](https://github.com/ChenneyZhuang/deliverable-versioning)
 - [ChenneyZhuang/plain-business-english](https://github.com/ChenneyZhuang/plain-business-english)
 - [ChenneyZhuang/decision-records](https://github.com/ChenneyZhuang/decision-records)
 - [ChenneyZhuang/verify-claims](https://github.com/ChenneyZhuang/verify-claims)
-- [openguardrails/openguardrails-spec](https://github.com/openguardrails/openguardrails-spec) ⭐60 — The vendor-neutral protocol for AI agent safety & security — and the neutral benchmark that ranks the vendors.
+- [openguardrails/OpenGuardrailsBench](https://github.com/openguardrails/OpenGuardrailsBench) ⭐61 — The vendor-neutral protocol for AI agent safety & security — and the neutral benchmark that ranks the vendors.
 - [ChenneyZhuang/context-budget](https://github.com/ChenneyZhuang/context-budget) — Context budget skill: graduated file reads (head, section, search), a working notes file that survives compaction, and three-line checkpoints at phase boundaries — long tasks finish on notes, not fumes.
 - [ChenneyZhuang/template-instantiator](https://github.com/ChenneyZhuang/template-instantiator) — Template instantiator skill: inventory every placeholder and example block, fill from stated data inventing nothing, delete unrequested optional sections, and show the zero-hit residue scan with the delivery.
 - [ChenneyZhuang/changelog-capture](https://github.com/ChenneyZhuang/changelog-capture) — Changelog capture skill: user-facing entries at change time in who/what/upgrade shape, Added/Changed/Fixed with breaking changes leading, verified against the actual diff at release.
@@ -990,25 +989,25 @@
 - [ChenneyZhuang/onboarding-pack](https://github.com/ChenneyZhuang/onboarding-pack) — Onboarding pack skill: the day-one doc — what & why, exact run commands, a map naming the authoritative source, the unwritten rules, and who decides — ten minutes to read, updated with the change that invalidates it.
 - [ChenneyZhuang/web-cliplibrary](https://github.com/ChenneyZhuang/web-cliplibrary) — Web clip library skill: save research as markdown clips with URL, fetch date, verbatim quotes, and separated agent notes — greppable per project and citable after the source page dies.
 - [ChenneyZhuang/backlog-triage](https://github.com/ChenneyZhuang/backlog-triage) — Backlog triage skill: sweep every source into one inventory, classify items into six dispositions with reasons, archive drops, and batch commitment changes into one approval — a list that only grows is not a plan.
-- [claudejaune/OmaSeek](https://github.com/claudejaune/OmaSeek) ⭐17 — OmaSeek: the Omarchy spirit and aesthetic. Now in DeepSeek Harness
+- [claudejaune/OmaSeek](https://github.com/claudejaune/OmaSeek) ⭐21 — OmaSeek: the Omarchy spirit and aesthetic. Now in DeepSeek Harness
 - [liyixuan201211/ctx-budget](https://github.com/liyixuan201211/ctx-budget) — What will your agent's context cost before it runs? Audit instruction files, skills, MCP tool schemas and memory per source — with duplication, always-on versus on-demand costs, and a budget you can enforce in CI. Reads files and nothing else.
 - [NeoXider/neoxider-mcp-hub](https://github.com/NeoXider/neoxider-mcp-hub) ⭐1 — NeoXider MCP Hub starts MCP servers on demand and loads skills from one catalog. Separate discovery and action tools, signed approvals and per-tool permissions.
-- [wei125775-lab/whalegirl-deskpet](https://github.com/wei125775-lab/whalegirl-deskpet) ⭐2 — 会跟着 Claude Code 干活的鲸鱼娘桌宠（PetPet / dsh 双版本，Windows x64）。干活时她端碗吃饭，收工收碗，按 Esc 打断会甩你一个屑表情。A desktop pet that reacts to your Claude Code session.
+- [wei125775-lab/whalegirl-deskpet](https://github.com/wei125775-lab/whalegirl-deskpet) ⭐6 — 会跟着 Claude Code 干活的鲸鱼娘桌宠（PetPet / dsh 双版本，Windows x64）。干活时她端碗吃饭，收工收碗，按 Esc 打断会甩你一个屑表情。A desktop pet that reacts to your Claude Code session.
 - [yixiuzhemu/MCP-Manager](https://github.com/yixiuzhemu/MCP-Manager) — MCP-Server管理
-- [SepineTam/cnki-mcp](https://github.com/SepineTam/cnki-mcp) ⭐92 — An MCP server, CLI and Skills for reach CNKI. CNKI (中国知网) 文献检索，期刊检索工具，支持 MCP，CLI，Agent Skill 等多种方式稳定使用。
-- [piaobo123/dafeiyu-buchibaifan](https://github.com/piaobo123/dafeiyu-buchibaifan) ⭐2
+- [SepineTam/cnki-mcp](https://github.com/SepineTam/cnki-mcp) ⭐94 — An MCP server, CLI and Skills for reach CNKI. CNKI (中国知网) 文献检索，期刊检索工具，支持 MCP，CLI，Agent Skill 等多种方式稳定使用。
+- [piaobo123/dafeiyu-buchibaifan](https://github.com/piaobo123/dafeiyu-buchibaifan) ⭐5
 - [huguangyu666/open-source-first-skill](https://github.com/huguangyu666/open-source-first-skill) ⭐2 — Pragmatic Anti-Wheel-Reinvention Protocol for AI Coding Agents: Research First, Open-Source Ethics, and Tokenomics Advantage.
 - [Slothtron/visualize](https://github.com/Slothtron/visualize)
-- [fashionmascherine-svg/formalswarm](https://github.com/fashionmascherine-svg/formalswarm) ⭐1 — Multi-agent validation for any repository: independent theses, adversarial critics, and a seal whose verdict is computed from real command exit codes — never from an agent's prose. One body, three runtimes: DeepSeek Harness, Claude Code, ZCode.
+- [fashionmascherine-svg/formalswarm](https://github.com/fashionmascherine-svg/formalswarm) ⭐2 — Multi-agent validation for any repository: independent theses, adversarial critics, and a seal whose verdict is computed from real command exit codes — never from an agent's prose. One body, three runtimes: DeepSeek Harness, Claude Code, ZCode.
 - [acryldev/acryl](https://github.com/acryldev/acryl) ⭐864 — ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with any coding agent inside, run them as desktop, web, cli-tui or deploy to cloud, share them as Blends. Every feature is a swappable plugin. Each app is a Blend of swappable plugins with coding agents built in.
-- [avdergh/poe2-exile-architect](https://github.com/avdergh/poe2-exile-architect) ⭐8 — Research, create, and understand Path of Exile 2 builds with AI agents and Path of Building.
+- [avdergh/poe2-exile-architect](https://github.com/avdergh/poe2-exile-architect) ⭐11 — Research, create, and understand Path of Exile 2 builds with AI agents and Path of Building.
 - [yixiuzhemu/Assistant-Manager](https://github.com/yixiuzhemu/Assistant-Manager) — 助手管理器
 - [LitoMore/agent-discord-presence](https://github.com/LitoMore/agent-discord-presence) ⭐8 — Discord Rich Presence for Codex, Claude Code, OpenCode, Pi, DeepSeek Harness, and Antigravity powered by one local service that keeps your active work visible in Discord.
 - [toustifer/dshplugin](https://github.com/toustifer/dshplugin)
-- [Crash0524/Timeseries-Workbench-DSH](https://github.com/Crash0524/Timeseries-Workbench-DSH) ⭐2 — 为时序工作者提供的时序工作台
-- [youdotcom-oss/agent-skills](https://github.com/youdotcom-oss/agent-skills) ⭐113 — You.com skills and plugins for web search, content extraction, research, finance, and integration discovery, helping AI agents build with up-to-date web context.
-- [Lyn-77/ProMentor](https://github.com/Lyn-77/ProMentor) ⭐74 — ProMentor 是一个 AI Coding Agent Skill。装上它，你的 AI 编程助手立刻化身为导师——扫描项目架构、生成阶梯式 Chapter、带你手写核心逻辑、自动判题、AI Code Review。
-- [Edisonzszs/web-clone](https://github.com/Edisonzszs/web-clone) ⭐6 — 网站复刻 / 克隆方法论。USE WHEN 用户说 复刻网站、克隆网站、clone website、抄个站、仿站、 照着这个站做一个、reproduce site、还原某个网页效果、把这个站搬下来改成我的、 复刻某个交互/WebGL/Canvas/Three.js 效果。提供「先拿真源码 → 判路径 → 逆向拆解 → 搭工程 → 替换内容」的可移植决策树，覆盖静态站 / React-Vue-Next 内容站 / WebGL-Canvas 重前端站三大分支，并强制核对任何 AI 二手分析里的可执行代码。
+- [Crash0524/Timeseries-Workbench-DSH](https://github.com/Crash0524/Timeseries-Workbench-DSH) ⭐5 — 为时序工作者提供的时序工作台
+- [youdotcom-oss/agent-skills](https://github.com/youdotcom-oss/agent-skills) ⭐116 — You.com skills and plugins for web search, content extraction, research, finance, and integration discovery, helping AI agents build with up-to-date web context.
+- [0xLyn77/ProMentor](https://github.com/0xLyn77/ProMentor) ⭐80 — ProMentor 是一个 AI Coding Agent Skill。装上它，你的 AI 编程助手立刻化身为导师——扫描项目架构、生成阶梯式 Chapter、带你手写核心逻辑、自动判题、AI Code Review。
+- [Edisonzszs/web-clone](https://github.com/Edisonzszs/web-clone) ⭐12 — 网站复刻 / 克隆方法论。USE WHEN 用户说 复刻网站、克隆网站、clone website、抄个站、仿站、 照着这个站做一个、reproduce site、还原某个网页效果、把这个站搬下来改成我的、 复刻某个交互/WebGL/Canvas/Three.js 效果。提供「先拿真源码 → 判路径 → 逆向拆解 → 搭工程 → 替换内容」的可移植决策树，覆盖静态站 / React-Vue-Next 内容站 / WebGL-Canvas 重前端站三大分支，并强制核对任何 AI 二手分析里的可执行代码。
 - [chengzhang0528/win10GUI-dsh-plugin](https://github.com/chengzhang0528/win10GUI-dsh-plugin)
 - [fengshuai3/memosbox-dsh-plugin](https://github.com/fengshuai3/memosbox-dsh-plugin)
 - [RCYD857/857-dsh-pdf-patched](https://github.com/RCYD857/857-dsh-pdf-patched)
@@ -1016,14 +1015,14 @@
 - [RCYD857/857-dsh-file-attach](https://github.com/RCYD857/857-dsh-file-attach)
 - [sudoun/memo_harness](https://github.com/sudoun/memo_harness) ⭐1 — Agent memory with error bars: full local posteriors reconciled under finite relation laws. Dedupes source lineage, corrects without rewriting history. One CLI + SQLite.
 - [JeremyWangCY/win-pilot](https://github.com/JeremyWangCY/win-pilot) ⭐2 — Agent-neutral Windows Computer Use plugin with MCP, CLI, skills, and native host adapters
-- [Minara-AI/minara-skills](https://github.com/Minara-AI/minara-skills) ⭐400 — The skills for trading, to make your agent earn for you.
+- [Minara-AI/minara-skills](https://github.com/Minara-AI/minara-skills) ⭐408 — The skills for trading, to make your agent earn for you.
 - [super3ben/agent-feedback-loop](https://github.com/super3ben/agent-feedback-loop) ⭐2
 - [camplus360/agent-memory-bridge](https://github.com/camplus360/agent-memory-bridge) ⭐2 — One bridge. Every AI coding agent. One shared searchable memory. Cross-session, cross-engine memory for pi-coding-agent, DeepSeek Harness and OpenCode, powered by claude-mem. Capture tool/conversation observations to a local worker and inject relevant past context automatically.
 - [usssserd/my-dsh-plugin](https://github.com/usssserd/my-dsh-plugin) — DSH插件test
 - [01men/CDPP](https://github.com/01men/CDPP) — 跨境单据处理中台
 - [cny1230/deskpet-guard](https://github.com/cny1230/deskpet-guard)
 - [KratosLee-6/Html-ninefox](https://github.com/KratosLee-6/Html-ninefox) ⭐9 — Html九尾狐 · 本地优先的 HTML 创作工作台：需求 → 分析 → 组合 → 生成 → PDF / PNG / PPTX / Word 导出，离线可用，AI 可选
-- [DBinK/youarehere](https://github.com/DBinK/youarehere) ⭐1 — Send Your IDE Selection to Any Agent.
+- [DBinK/YouAreHere](https://github.com/DBinK/YouAreHere) ⭐1 — Send Your IDE Selection to Any Agent.
 - [wuuuuu123-32/physics-lab-report](https://github.com/wuuuuu123-32/physics-lab-report)
 - [let-mi-think/agent-manager](https://github.com/let-mi-think/agent-manager)
 - [let-mi-think/wechat-agent-router](https://github.com/let-mi-think/wechat-agent-router)
@@ -1034,19 +1033,19 @@
 - [wywincl/data-analysis-agent](https://github.com/wywincl/data-analysis-agent) — data analysis agent for everyone
 - [happyDABAI7/JiaFangTool](https://github.com/happyDABAI7/JiaFangTool) — OCR，语音识别，ai问答
 - [dhdbvcg/opencodeAI](https://github.com/dhdbvcg/opencodeAI) ⭐1
-- [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) ⭐6576 — A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need
-- [xuzhougeng/ScientificFigureLibrary](https://github.com/xuzhougeng/ScientificFigureLibrary) ⭐143 — Local-first MCP App for scientific figures. Import, review, and publish a global library on disk; reuse exact templates in Pi, DeepSeek Harness (dsh), Claude, Codex, Cursor, and Wisp.
-- [AgentDebugX/AgentDebugX](https://github.com/AgentDebugX/AgentDebugX) ⭐58 — 【EMNLP 2026 Demo】A debugging framework for agentic AI systems: diagnose failures, attribute root causes, recover with evidence, and validate fixes through reruns.
+- [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) ⭐9890 — A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need
+- [xuzhougeng/ScientificFigureLibrary](https://github.com/xuzhougeng/ScientificFigureLibrary) ⭐145 — Local-first MCP App for scientific figures. Import, review, and publish a global library on disk; reuse exact templates in Pi, DeepSeek Harness (dsh), Claude, Codex, Cursor, and Wisp.
+- [AgentDebugX/AgentDebugX](https://github.com/AgentDebugX/AgentDebugX) ⭐80 — 【EMNLP 2026 Demo】A debugging framework for agentic AI systems: diagnose failures, attribute root causes, recover with evidence, and validate fixes through reruns.
 - [zhangyy0423/veripipe](https://github.com/zhangyy0423/veripipe) ⭐1 — An anti-false-positive verification pipeline for AI agents that test web/HTTP products.
 - [FeatherHunter/ilife](https://github.com/FeatherHunter/ilife) ⭐29
-- [JuntaoXiao/PDF-electronic-signature](https://github.com/JuntaoXiao/PDF-electronic-signature) — 生成签名图 + 盖章 + 可选数字证书签名
-- [shenA2024/whale-persona-presets](https://github.com/shenA2024/whale-persona-presets) — whale-persona 的人设内容包：现成的预设 JSON（一句立场 + 逐条可勾选的工作契约）。引擎在本体仓，出厂空白。
-- [bojansandhaus/jev-lcm-dsh-compaction](https://github.com/bojansandhaus/jev-lcm-dsh-compaction) — Calibrated Jev ranking before lossless context condensation
+- [JuntaoXiao/PDF-electronic-signature](https://github.com/JuntaoXiao/PDF-electronic-signature) ⭐1 — 生成签名图 + 盖章 + 可选数字证书签名
+- [shenA2024/whale-persona-presets](https://github.com/shenA2024/whale-persona-presets) ⭐2 — whale-persona 的人设内容包：现成的预设 JSON（一句立场 + 逐条可勾选的工作契约）。引擎在本体仓，出厂空白。
+- [bojansandhaus/jev-lcm-dsh-compaction](https://github.com/bojansandhaus/jev-lcm-dsh-compaction) ⭐1 — Calibrated Jev ranking before lossless context condensation
 - [slow-stack/euthyna](https://github.com/slow-stack/euthyna) ⭐2 — ⚖️ The audit AI coding agents can't skip — deterministic facts (deleted-code provenance, symbol invocations, dependency pins) and six-gate claim adjudication for code security audits. Not another scanner.
 - [magian1127/GodotMCP](https://github.com/magian1127/GodotMCP) ⭐2 — Godot MCP
-- [OtterMind/sqlx](https://github.com/OtterMind/sqlx) ⭐3 — A Rust database CLI for agents with encrypted datasources and on-demand native/JDBC workers
+- [OtterMind/sqlx](https://github.com/OtterMind/sqlx) ⭐4 — A Rust database CLI for agents with encrypted datasources and on-demand native/JDBC workers
 - [ig50-service/ig50-skill](https://github.com/ig50-service/ig50-skill) ⭐2 — IG50 官方 Agent Skill：518 个股票数据集本地落盘（A股/港股/美股/基金），行情/K线/F10 查询与量化回测。兼容 Claude Code 与 DeepSeek Harness (dsh)。
-- [Snowball-labbot/Portfolio-OS](https://github.com/Snowball-labbot/Portfolio-OS) ⭐1
+- [Snowball-labbot/Portfolio-OS](https://github.com/Snowball-labbot/Portfolio-OS) ⭐2
 - [fatihtoprakk/scaefy-video-production](https://github.com/fatihtoprakk/scaefy-video-production) ⭐1 — Code-generated video production skill pack — engine-neutral, free and offline at its core, gated by measurements instead of opinions.
 - [sunwindy91/spa-api-extract](https://github.com/sunwindy91/spa-api-extract) — Agent Skill: extract data from JS single-page apps via curl+grep+python when WebFetch fails (timeout / obfuscated JS). Read-only, desensitized, MIT.
 - [adamkhalile/luau-docs-oracle](https://github.com/adamkhalile/luau-docs-oracle) ⭐72 — Best Roblox Luau Bug Checker and API Verifier 2026 DevForum MCP Tool
@@ -1055,18 +1054,18 @@
 - [2huy4n/roleplaytimer](https://github.com/2huy4n/roleplaytimer) — 每隔一段时间主动唤醒会话中的AI，以此达到更沉浸式的角色扮演体验。
 - [ManoloRemiddi/augmentor-dsh-extension-plugin](https://github.com/ManoloRemiddi/augmentor-dsh-extension-plugin) ⭐29 — Archived standalone Browser and historical releases. Active Desktop + Browser project: ManoloRemiddi/augmentor-agent.
 - [yixiuzhemu/Skills-Manager](https://github.com/yixiuzhemu/Skills-Manager) — Skills管理
-- [NanamiKite/Coyote-x-dsh](https://github.com/NanamiKite/Coyote-x-dsh) — AI 接入的体感文字冒险 MCP 插件。 AI 主持场景包驱动的角色扮演剧情，用实时文字状态推进故事， 并通过郊狼 Coyote V2/V3 外置反馈设备执行有界物理反馈增强沉浸感。
+- [NanamiKite/Coyote-x-dsh](https://github.com/NanamiKite/Coyote-x-dsh) ⭐7 — AI 接入的体感文字冒险 MCP 插件。 AI 主持场景包驱动的角色扮演剧情，用实时文字状态推进故事， 并通过郊狼 Coyote V2/V3 外置反馈设备执行有界物理反馈增强沉浸感。
 - [dream-num/officelab](https://github.com/dream-num/officelab) ⭐2209 — Manage the Office content your agents create. An open-source, self-hosted workspace where people and AI agents edit, collaborate, and review changes. Built with Univer Office SDK.
 - [Miaotofu01/Study-Mate](https://github.com/Miaotofu01/Study-Mate) ⭐1725 — 你的AI学习搭档：定路线、讲知识、做项目，边学边做，学透一门科目
 - [changliang-c/zemingxingxiao-brand-diagnosis](https://github.com/changliang-c/zemingxingxiao-brand-diagnosis) — 择命行效·五行商业诊断：品牌体检 + AI 投入算账（检验企业 AI 投入是否成功、沉淀了什么、何时该停）。Zemingxingxiao: evidence-based brand diagnosis & AI investment ROI audit. Bilingual HTML reports. MIT.
 - [funcpn/volens](https://github.com/funcpn/volens) ⭐1 — Keeps a project's design doc in step with its decisions instead of letting it drift: an append-only decision log, a design snapshot derived from it, and a hook that refreshes it automatically. ADR-style docs that stay fresh. Ships as a plugin for Claude Code, Codex and DeepSeek Harness.
 - [zijinggong/fastgithub-accelerate](https://github.com/zijinggong/fastgithub-accelerate)
-- [phoenixlucky/weiliaozi-skill](https://github.com/phoenixlucky/weiliaozi-skill) — 尉缭子分析法 - 融汇黄帝、太公望、孙武、吴起、齐桓公五位先贤思想，按本质、条件、得失、先后、对手进行结构化分析的五栏框架。
-- [phoenixlucky/business-data-analyst-skill](https://github.com/phoenixlucky/business-data-analyst-skill) — Business analysis skill for evidence-based reporting, market research, decision models, and end-to-end operating frameworks.
+- [phoenixlucky/weiliaozi-skill](https://github.com/phoenixlucky/weiliaozi-skill) ⭐1 — 尉缭子分析法 - 融汇黄帝、太公望、孙武、吴起、齐桓公五位先贤思想，按本质、条件、得失、先后、对手进行结构化分析的五栏框架。
+- [phoenixlucky/business-data-analyst-skill](https://github.com/phoenixlucky/business-data-analyst-skill) ⭐1 — Business analysis skill for evidence-based reporting, market research, decision models, and end-to-end operating frameworks.
 - [addxing/replicate-android-feature](https://github.com/addxing/replicate-android-feature) — 面向 AI 编程代理的 Android 功能复刻 Skill。它以 Android 源项目的实际实现为依据，将指定功能完整迁移到其他项目或平台，并保持功能链路、业务行为、UI 和可复用资源一致     An agent skill for reproducing an existing Android feature in another project or platform. It treats the Android implementation as the source of truth and preserves the complete feature path, behavior, UI, and reusable resources
-- [addxing/function-testing](https://github.com/addxing/function-testing) ⭐1 — 面向各类 AI 编程代理的功能测试用例生成 Skill。它可以根据 PRD、Git 提交记录或用户故事生成功能测试用例，并输出 Excel 风格测试报告     A skill for generating functional test cases from PRDs, Git commits, or user stories, and exporting an Excel-style test report. Works with any AI coding agent
-- [addxing/function-extraction](https://github.com/addxing/function-extraction) — 面向 AI 编程代理的功能链路提取 Skill。它可以从项目代码中提取某个具体功能的完整实现链路，并生成包含业务逻辑、数据流、异常处理、模块依赖和 Mermaid 图表的技术开发文档     A skill for extracting a complete feature implementation chain from a codebase and generating a technical development document with business logic, data flow, exception handling, and Mermaid diagrams. Works with any AI coding agent
-- [37chengshan/agent-mcp](https://github.com/37chengshan/agent-mcp) ⭐4
+- [addxing/function-testing](https://github.com/addxing/function-testing) ⭐2 — 面向各类 AI 编程代理的功能测试用例生成 Skill。它可以根据 PRD、Git 提交记录或用户故事生成功能测试用例，并输出 Excel 风格测试报告     A skill for generating functional test cases from PRDs, Git commits, or user stories, and exporting an Excel-style test report. Works with any AI coding agent
+- [addxing/function-extraction](https://github.com/addxing/function-extraction) ⭐2 — 面向 AI 编程代理的功能链路提取 Skill。它可以从项目代码中提取某个具体功能的完整实现链路，并生成包含业务逻辑、数据流、异常处理、模块依赖和 Mermaid 图表的技术开发文档     A skill for extracting a complete feature implementation chain from a codebase and generating a technical development document with business logic, data flow, exception handling, and Mermaid diagrams. Works with any AI coding agent
+- [37chengshan/agent-mcp](https://github.com/37chengshan/agent-mcp) ⭐6
 - [ReGMeIoN/cancer-meta-pipeline](https://github.com/ReGMeIoN/cancer-meta-pipeline) ⭐1 — AI-assisted, reproducible pipeline that turns a paper list into publication-ready extraction tables for cancer systematic reviews
 - [anywhere-labs/Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) ⭐4358 — 跨设备的开源Agent工作台
 - [Lixiuxiu559/AgentForge](https://github.com/Lixiuxiu559/AgentForge) ⭐4 — Project Wiki & engineering workflows for coding agents. 项目知识库、功能实现、调试与代码评审，支持 Codex、Claude Code 和 DeepSeek Harness。
@@ -1076,45 +1075,45 @@
 - [cnyc6n/uia-agent](https://github.com/cnyc6n/uia-agent) ⭐2 — Windows UI Automation agent - single C++ exe (enumerate/snapshot/find/click/set_text/scroll/drag/swipe/screenshot/window-state). Built with MSVC, static CRT.
 - [David7583/baigong_research_atlas](https://github.com/David7583/baigong_research_atlas) ⭐1 — Local research continuity across agents and AI clients, with versioned tasks, traceable evidence and verifiable handoffs.
 - [NMTZ-z/system-one-benchmark-lab](https://github.com/NMTZ-z/system-one-benchmark-lab) ⭐1
-- [Barricadetrecharm99/ruvnet-ruflo](https://github.com/Barricadetrecharm99/ruvnet-ruflo) ⭐2 — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-- [133563825as-ai/oha-whale-session-manager](https://github.com/133563825as-ai/oha-whale-session-manager) ⭐1 — 哦鲸鲸会话管理插件
-- [zendev-lab/ulota](https://github.com/zendev-lab/ulota) ⭐2 — A local-first coding-agent runtime for durable sessions and controlled autonomous work.
+- [Barricadetrecharm99/ruvnet-ruflo](https://github.com/Barricadetrecharm99/ruvnet-ruflo) ⭐3 — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+- [133563825as-ai/oha-whale-session-manager](https://github.com/133563825as-ai/oha-whale-session-manager) ⭐2 — 哦鲸鲸会话管理插件
+- [zendev-lab/bombyx](https://github.com/zendev-lab/bombyx) ⭐2 — A local-first coding-agent runtime for durable sessions and controlled autonomous work.
 - [Jessie-1939/whalepal](https://github.com/Jessie-1939/whalepal) — WhalePal — a desktop whale-girl companion that understands what you're working on via cloud vision, with local-only data and no telemetry.
 - [ming-14/vuln-search-skill](https://github.com/ming-14/vuln-search-skill) — 多源漏洞搜索 Skill | A AI Agent skill for CVE vulnerability searching, exploit discovery, and privilege escalation research. Integrates NVD, Exploit-DB, CISA-KEV, and Vulners databases.
 - [omdsh-dev/session-teleport](https://github.com/omdsh-dev/session-teleport) ⭐2
 - [seventeenlyc/agent-relay](https://github.com/seventeenlyc/agent-relay) ⭐2
 - [fengbinmov/R4-Coder-Provider](https://github.com/fengbinmov/R4-Coder-Provider) — R4 Coder账户的套餐余额、钱包、并发上限、到期时间、今日消费与最近 7 天用量。
 - [ming-14/download-by-mirror-skill](https://github.com/ming-14/download-by-mirror-skill) — 让 AI 学会从镜像下载资源 - 覆盖 GitHub镜像 NuGet HuggingFace vcpkg Cargo Maven Maven DockerHub apt WinGet pip npm/pnpm
-- [Grivn/mnemon-memory-agent](https://github.com/Grivn/mnemon-memory-agent) ⭐4 — Long-term memory for AI agents on Jev. Keep raw records, judge them with a fast System 1 model and answer from under 4k tokens of context.
+- [Grivn/mnemon-memory-agent](https://github.com/Grivn/mnemon-memory-agent) ⭐5 — Long-term memory for AI agents on Jev. Keep raw records, judge them with a fast System 1 model and answer from under 4k tokens of context.
 - [GIN0076/cross-session-memory](https://github.com/GIN0076/cross-session-memory) — Zero-dependency cross-session memory for AI coding agents - lessons on disk, evidence-enforced, auto-injected
 - [LeifDai/MACKORN-hydraulic-cone-crusher](https://github.com/LeifDai/MACKORN-hydraulic-cone-crusher) ⭐2 — Mining industry cone crusher selection & plant design for AI — 29 MCP tools, NH/NS hydraulic cone crushers, aggregate & metal-mine crushing circuits, 12 languages, MIT. 液压圆锥破碎机选型 · 衬板消耗量 · 处理量计算 · 台时产量计算
 - [Cangjier/xl](https://github.com/Cangjier/xl)
-- [Shiyuedong-Jade/DM-inspect](https://github.com/Shiyuedong-Jade/DM-inspect) ⭐2 — 达梦 DM8 数据库巡检插件：85 项只读巡检，生成 HTML 报告。支持单实例与共享存储集群（DMDSC）。
-- [Hercules-debug/butler-git](https://github.com/Hercules-debug/butler-git) ⭐1 — 把「我改完了」变成可验证的事实:Δ(预期改动)+ P(检测程序)全过才产生 commit。零依赖,只用 node 和 git。 | Turn 'done' into a verifiable fact — a commit exists only if Δ + P both pass.
+- [Shiyuedong-Jade/DM-inspect](https://github.com/Shiyuedong-Jade/DM-inspect) ⭐3 — 达梦 DM8 数据库巡检插件：85 项只读巡检，生成 HTML 报告。支持单实例与共享存储集群（DMDSC）。
+- [Hercules-debug/butler-git](https://github.com/Hercules-debug/butler-git) ⭐2 — 把「我改完了」变成可验证的事实:Δ(预期改动)+ P(检测程序)全过才产生 commit。零依赖,只用 node 和 git。 | Turn 'done' into a verifiable fact — a commit exists only if Δ + P both pass.
 - [americanjeff/modelspoke](https://github.com/americanjeff/modelspoke) — Configure local models and providers with auto-discovery of reasoning effort, image input and context size. · 配置本地模型与 Provider，自动发现推理强度、图像输入与上下文大小。
 - [aerovato/operator-memory](https://github.com/aerovato/operator-memory) ⭐547 — The self-improving context engine for coding agents.
-- [YanKaFei/Lacan-Knowledge-OS](https://github.com/YanKaFei/Lacan-Knowledge-OS) — Corpus-grounded research environment for Lacanian psychoanalysis: frozen scholarly core (39 hash-pinned components), evidence-carrying answers with provenance, MCP surface (10 tools), Obsidian bridge. Engine ships no source text — the reference corpus is a separate public repository, research use only.
-- [TC635807/better-crawler4agent](https://github.com/TC635807/better-crawler4agent) ⭐2 — When I was using agents, I found that most agents rely on curl commands to scrape web pages, which has a very low success rate and is slow, so I made this.
+- [YanKaFei/Lacan-Knowledge-OS](https://github.com/YanKaFei/Lacan-Knowledge-OS) ⭐1 — Corpus-grounded research environment for Lacanian psychoanalysis: frozen scholarly core (39 hash-pinned components), evidence-carrying answers with provenance, MCP surface (10 tools), Obsidian bridge. Engine ships no source text — the reference corpus is a separate public repository, research use only.
+- [TC635807/better-crawler4agent](https://github.com/TC635807/better-crawler4agent) ⭐3 — When I was using agents, I found that most agents rely on curl commands to scrape web pages, which has a very low success rate and is slow, so I made this.
 - [xuhan242/deliverable-qa](https://github.com/xuhan242/deliverable-qa) ⭐1 — 交付物质检:排版 / AI 腔 / 敏感内容三线检查,面向 AI 协作产出的中文文档。Deliverable QA for Chinese documents: typography, AI-tone and sensitive-content checks.
 - [ASDLYF/Bilibili-Quark-Transform](https://github.com/ASDLYF/Bilibili-Quark-Transform) ⭐1 — B 站视频批量下载（可选分辨率 / 分集）并上传到夸克网盘
 - [YottaMeta/yotta-skills-plugin](https://github.com/YottaMeta/yotta-skills-plugin) ⭐1 — YuanGe (元阁) — orchestration and routing for the YottaMeta skill family, packaged as an Agent Plugin.
 - [YIYuNCU/DSHTrueDelete](https://github.com/YIYuNCU/DSHTrueDelete)
-- [Yuer6327/ModelTester](https://github.com/Yuer6327/ModelTester) ⭐1 — 模型测试器 ModelTester（前身 NoLetMe）
+- [Yuer6327/ModelTester](https://github.com/Yuer6327/ModelTester) ⭐2 — 模型测试器 ModelTester（前身 NoLetMe）
 - [w384/clinkai-dsh-web-search-searxng](https://github.com/w384/clinkai-dsh-web-search-searxng) ⭐1
-- [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) ⭐2338 — Blocks destructive Git and file system commands and access to sensitive files before AI coding agents run them. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, Factory Droid, Gemini CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, Pi, Qwen Code, and VS Code.
-- [sgzeng/pbfuzz](https://github.com/sgzeng/pbfuzz) ⭐18 — Agentic Directed Fuzzing for PoV Generation
-- [breakstring/cfKanban](https://github.com/breakstring/cfKanban) ⭐28 — Agent-first Kanban system base on Cloudflare.
+- [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) ⭐2340 — Blocks destructive Git and file system commands and access to sensitive files before AI coding agents run them. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, Factory Droid, Gemini CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, Pi, Qwen Code, and VS Code.
+- [sgzeng/pbfuzz](https://github.com/sgzeng/pbfuzz) ⭐22 — Agentic Directed Fuzzing for PoV Generation
+- [breakstring/cfKanban](https://github.com/breakstring/cfKanban) ⭐30 — Agent-first Kanban system base on Cloudflare.
 - [Sculptor815/scrna-seq-workbench](https://github.com/Sculptor815/scrna-seq-workbench) ⭐1 — One plugin, six agent skills for guided single-cell RNA-seq analysis in Codex, Claude Code, and DeepSeek Harness. And one benchmark for evaluating agent performance on scRNA-seq data analysis .
 - [gba-mep/docx-toc](https://github.com/gba-mep/docx-toc)
 - [DSH-EAC/.github](https://github.com/DSH-EAC/.github)
 - [Yokhong/dsh_academic_web_proxy](https://github.com/Yokhong/dsh_academic_web_proxy)
 - [ai4rpg/stage-switch](https://github.com/ai4rpg/stage-switch) ⭐1
 - [334456777/dsh_plugins](https://github.com/334456777/dsh_plugins) — 蓝色大肥鱼的电脑插件
-- [jessehoo89/markdown_monitor](https://github.com/jessehoo89/markdown_monitor) — 实时监控目录，把新增/改动的文档自动转成 Markdown（docx/doc/xlsx/xls/pdf/图片）。扫描件与复杂版面 PDF 走多后端 OCR（本地+云端，带熔断切换），配置热加载、state.db 防重复转换；Windows 安装程序 + Linux 单文件一键安装
+- [jessehoo89/markdown_monitor](https://github.com/jessehoo89/markdown_monitor) ⭐1 — 实时监控目录，把新增/改动的文档自动转成 Markdown（docx/doc/xlsx/xls/pdf/图片）。扫描件与复杂版面 PDF 走多后端 OCR（本地+云端，带熔断切换），配置热加载、state.db 防重复转换；Windows 安装程序 + Linux 单文件一键安装
 - [xwtxxxx/XWTXXXX](https://github.com/xwtxxxx/XWTXXXX) — 插件体检工具包：27 张「AI 假完成」探针卡 ＋ 28 个中立标本装置 ＋ 4 个零依赖 CLI —— 用来验证「检查装置自己会不会骗人」
 - [haoxuanjng-lang/kaggle-solutions-skills](https://github.com/haoxuanjng-lang/kaggle-solutions-skills) ⭐1 — Maintained Kaggle solution research skill: evidence, transfer experiments, archive retrieval and decision cards
 - [zhujunzhujunzhu/ai-token-report](https://github.com/zhujunzhujunzhu/ai-token-report) ⭐1
-- [bojansandhaus/tool-repair-skill-for-hermes-and-opencode](https://github.com/bojansandhaus/tool-repair-skill-for-hermes-and-opencode) ⭐4 — Hermes Tool Repair Skill - deterministic tool call repair for LLM agents. Catches common JSON formatting mistakes open models make and fixes them before dispatch, with repair notes that teach the model to self-correct.
+- [bojansandhaus/tool-repair-skill-for-hermes-and-opencode](https://github.com/bojansandhaus/tool-repair-skill-for-hermes-and-opencode) ⭐3 — Hermes Tool Repair Skill - deterministic tool call repair for LLM agents. Catches common JSON formatting mistakes open models make and fixes them before dispatch, with repair notes that teach the model to self-correct.
 - [BrethofAI/brethof-brain-client](https://github.com/BrethofAI/brethof-brain-client) ⭐2 — brethof-brain client — long-term memory for AI agents: the Claude Code plugin and adapters for 19 coding harnesses. Source-available.
 - [SwufeFox/kenlet-v2](https://github.com/SwufeFox/kenlet-v2)
 - [luoyukun3-oss/gh-my-posts](https://github.com/luoyukun3-oss/gh-my-posts) — Local dashboard for your own GitHub discussions, issues and inbox (read-only; single Node file, no git needed)
@@ -1122,23 +1121,23 @@
 - [wjw0419/-deadline-pulse](https://github.com/wjw0419/-deadline-pulse) ⭐1 — 一个帮你记住deadline的小工具
 - [ai4rpg/tavern-content](https://github.com/ai4rpg/tavern-content) ⭐13
 - [ai4rpg/tavern-stages](https://github.com/ai4rpg/tavern-stages) ⭐1
-- [bilibiliUID1480494301/relay-hub](https://github.com/bilibiliUID1480494301/relay-hub) ⭐1 — Self-hosted LLM relay/gateway for LAN (pip install hubrelay): multi-upstream key pool, downstream tokens, usage accounting. 局域网大模型中转站，兼容 OpenAI/Anthropic 协议。
+- [bilibiliUID1480494301/relay-hub](https://github.com/bilibiliUID1480494301/relay-hub) ⭐2 — Self-hosted LLM relay/gateway for LAN (pip install hubrelay): multi-upstream key pool, downstream tokens, usage accounting. 局域网大模型中转站，兼容 OpenAI/Anthropic 协议。
 - [ltl0312/my-dsh-plugins](https://github.com/ltl0312/my-dsh-plugins)
-- [zhouwu97/ds-pet](https://github.com/zhouwu97/ds-pet) — 若叶睦形态大肥鱼，欢迎提交 PR 或者加入修改
+- [zhouwu97/ds-pet](https://github.com/zhouwu97/ds-pet) ⭐2 — 若叶睦形态大肥鱼，欢迎提交 PR 或者加入修改
 - [Yien1024/de-ai-flavor](https://github.com/Yien1024/de-ai-flavor) ⭐1
-- [Alisa0808/vox-director](https://github.com/Alisa0808/vox-director) ⭐2147 — Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.
+- [Alisa0808/vox-director](https://github.com/Alisa0808/vox-director) ⭐3868 — Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.
 - [Civitasv/praxis](https://github.com/Civitasv/praxis) ⭐1 — Build with AI. Develop taste.
 - [pengin69/configure-network-proxy](https://github.com/pengin69/configure-network-proxy) — Windows git/Node layered proxy configuration skill for AI agents: probe endpoints, configure per layer, verify by measurement, print exact rollback
-- [simonwen-oss/windows-context-menu-cleanup](https://github.com/simonwen-oss/windows-context-menu-cleanup) — 可靠地删除不需要的 Windows 资源管理器右键菜单项（百度网盘、迅雷、搜狗输入法），支持验证和回滚。使用 PowerShell，无需依赖。
-- [hireseeker/hireseeker-cli](https://github.com/hireseeker/hireseeker-cli) — Клиент для сайта https://hireseeker.ru позволяет искать вакансии на платформе с помощью собственной среды разработки, без необходимости открывать сайт и браузер
+- [simonwen-oss/windows-context-menu-cleanup](https://github.com/simonwen-oss/windows-context-menu-cleanup) ⭐1 — 可靠地删除不需要的 Windows 资源管理器右键菜单项（百度网盘、迅雷、搜狗输入法），支持验证和回滚。使用 PowerShell，无需依赖。
+- [hireseeker/hireseeker-cli](https://github.com/hireseeker/hireseeker-cli) ⭐1 — Клиент для сайта https://hireseeker.ru позволяет искать вакансии на платформе с помощью собственной среды разработки, без необходимости открывать сайт и браузер
 - [anweat/jev-websearch-eval](https://github.com/anweat/jev-websearch-eval) — Independent offline evaluation of the Bocha Jev decision model in a web-search evidence pipeline (vs. rule baseline and Laya): tasks, metadata-only snapshots, LLM-draft labels, judge outputs, reports
 - [aomk20201110-commits/CST_AI](https://github.com/aomk20201110-commits/CST_AI) ⭐2 — Safe, resumable automation and analysis plugin for CST Studio Suite.
-- [WayAero/esp32s3-buddy](https://github.com/WayAero/esp32s3-buddy) — ESP32-S3 桌面 AI 伙伴：触摸审批、工作状态、角色动画与蓝牙校时，支持 DeepSeek Harness 和 Claude Code。
+- [WayAero/esp32s3-buddy](https://github.com/WayAero/esp32s3-buddy) ⭐3 — ESP32-S3 桌面 AI 伙伴：触摸审批、工作状态、角色动画与蓝牙校时，支持 DeepSeek Harness 和 Claude Code。
 - [YaphetHayate/codeRDD](https://github.com/YaphetHayate/codeRDD) ⭐4
 - [thibautrey/multivibe](https://github.com/thibautrey/multivibe) ⭐61 — OpenAI-compatible multi-account Codex and vibe coding proxy
 - [samsam560/chat-share-card](https://github.com/samsam560/chat-share-card) — 对话截图美化器（分享卡片）：一键把 AI 对话生成精美的分享卡片，支持自定义背景/字体/配色/圆角，导出 PNG
 - [438417623wq/dseepseek-ha-API](https://github.com/438417623wq/dseepseek-ha-API) — 把 DeepSeek Harness（DSH）里能调用的所有模型，开放成本机 OpenAI / Anthropic 兼容网关，Claude Code、Cline、ZCode 等工具可直接使用，无需再填 API Key。Expose every model DSH can already call through one loopback OpenAI/Anthropic gateway, so other local dev tools can use them.
-- [thisisname123/wechat4-auto](https://github.com/thisisname123/wechat4-auto) — Send WeChat 4.x (Windows) messages via OCR + coordinate automation — zero dependencies
+- [thisisname123/wechat4-auto](https://github.com/thisisname123/wechat4-auto) ⭐2 — Send WeChat 4.x (Windows) messages via OCR + coordinate automation — zero dependencies
 - [nx9161/war-room-protocol](https://github.com/nx9161/war-room-protocol) — War Room Protocol — autonomous AI-run software office led by Sloane (Chief Orchestrator). 15 specialists, 5 divisions, four-phase War Room with Prompt Writer + Knowledge Wizard.
 - [nx9161/seller-protocol](https://github.com/nx9161/seller-protocol) — Seller Protocol — autonomous virtual office for Amazon FBA + DTC e-commerce led by Mercer (Chief Operator). 19 specialists, 8 divisions: sourcing, logistics, marketplaces, storefront, legal/finance, intelligence, growth & brand.
 - [MagicalYuYu/agent-operating-system](https://github.com/MagicalYuYu/agent-operating-system) ⭐4 — AOS — Agent Operating System: 运行在类 Claude Code agent harness 上的个人文件治理层（DSH 完整适配 / AGENTS.md 工具通用适配）
@@ -1148,47 +1147,47 @@
 - [lkhfrgc/scholar-llm-wiki](https://github.com/lkhfrgc/scholar-llm-wiki) ⭐6 — A knowledge base toolkit for research and literature review. AI agents compile papers, books and notes into a structured, densely interlinked Obsidian wiki. Built on Karpathy's llm-wiki.md: ingest/query/lint skills, controlled tag vocabulary, concept hierarchy + Canvas, arXiv->LaTeX formula pipeline, exit-code audits.
 - [GetFluvo/odoo-lint](https://github.com/GetFluvo/odoo-lint) ⭐1 — Blazing fast Rust-native linter for Odoo modules
 - [LastElbow/Scout-dsh](https://github.com/LastElbow/Scout-dsh)
-- [LilianDOF4/gal-eat](https://github.com/LilianDOF4/gal-eat) ⭐1 — 一款为gal-view添加挂机赚钱买饭喂养小鲸鱼的插件
+- [LilianDOF4/gal-eat](https://github.com/LilianDOF4/gal-eat) ⭐3 — 一款为gal-view添加挂机赚钱买饭喂养小鲸鱼的插件
 - [new-sailfish/duck-fleet](https://github.com/new-sailfish/duck-fleet) — Herd computers like ducks. 🦆
 - [HunterXing/jev-judge](https://github.com/HunterXing/jev-judge) — A judgment kernel for coding agents: routine judgments go to a small Jev judge, and every verdict is recorded in a ledger.
 - [MajidAsghariTabrizi/credence](https://github.com/MajidAsghariTabrizi/credence) ⭐1 — Evidence-first agent memory and durable mission runtime — UNKNOWN states, immutable belief history, governed learning, and missions that survive kill -9. Zero-dependency TypeScript kernel.
 - [CN-Mg/dsh_infj_pet](https://github.com/CN-Mg/dsh_infj_pet) ⭐1 — INFJ-A_Just for w.
 - [OpencodeSilver/OpencodeSilver](https://github.com/OpencodeSilver/OpencodeSilver) ⭐1 — Agentic Development Environment based on OpenCode AI agent
 - [hugefiver/ocmm](https://github.com/hugefiver/ocmm) — An alternative of omo.
-- [xyrrrrr-r/aeval](https://github.com/xyrrrrr-r/aeval) ⭐15
+- [xyrrrrr-r/aeval](https://github.com/xyrrrrr-r/aeval) ⭐22
 - [SssoGin/MALTS](https://github.com/SssoGin/MALTS) ⭐1 — Multi-Agent Long-Task Scheduling and Growth System for AI coding agents, with file-based state, verification, handoff, and reusable learning.
 - [hanliang97/MatrixMedia](https://github.com/hanliang97/MatrixMedia) ⭐2178 — 视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli
 - [Johnly1986/AmberFlow](https://github.com/Johnly1986/AmberFlow) ⭐3 — 冻结计划的自动化中间件（TypeScript / Node ≥ 22.6）：LLM 只规划一次，执行由本地规则与决策模型逐步完成，演示一次后既可端侧执行。
-- [puffo-ai/huddo-mcp](https://github.com/puffo-ai/huddo-mcp) ⭐5 — MCP server for Huddo: a group chat where people and AI agents talk in the same room
+- [puffo-ai/huddo-mcp](https://github.com/puffo-ai/huddo-mcp) ⭐8 — MCP server for Huddo: a group chat where people and AI agents talk in the same room
 - [awaygu/mcp-design-toolbox](https://github.com/awaygu/mcp-design-toolbox) ⭐1 — MCP servers that turn Lanhu design specs, Tencent CoDesign prototypes, and Shimo i18n sheets into structured data your AI coding agent can actually consume. 把蓝湖设计稿、CoDesign 原型、石墨翻译表转成 AI 编码 Agent 可直接消费的结构化数据。
-- [ChenYiming-aaa/better-trip-planner](https://github.com/ChenYiming-aaa/better-trip-planner) ⭐2 — 中国境内旅行规划 Agent Skill：逐小时行程、高德静态路线图、12306/携程深链、七套渲染主题、内容门禁，附杭州到青岛 5 天实战示例
+- [ChenYiming-aaa/better-trip-planner](https://github.com/ChenYiming-aaa/better-trip-planner) ⭐10 — 中国境内旅行规划 Agent Skill：逐小时行程、高德静态路线图、12306/携程深链、七套渲染主题、内容门禁，附杭州到青岛 5 天实战示例
 - [reliable-ly0411/babeldoc-pdf-translate](https://github.com/reliable-ly0411/babeldoc-pdf-translate) — Portable agent skill for layout-preserving PDF translation with BabelDOC, bilingual output and custom terminology
-- [prgrmrwy/ohmydsh](https://github.com/prgrmrwy/ohmydsh) ⭐1 — dsh 集成配置
-- [fnnas-labs/fnos-cli-skill](https://github.com/fnnas-labs/fnos-cli-skill) ⭐43
+- [prgrmrwy/ohmydsh](https://github.com/prgrmrwy/ohmydsh) ⭐2 — dsh 集成配置
+- [fnnas-labs/fnos-cli-skill](https://github.com/fnnas-labs/fnos-cli-skill) ⭐58
 - [visheshgubrani/clean-dev](https://github.com/visheshgubrani/clean-dev) ⭐1 — Lean agent skill for AI assisted development, plan-first development, approved phases, clean code, AGENTS.md, architecture notes, and decision records
 - [cq-guojia/rulemux](https://github.com/cq-guojia/rulemux) ⭐1
-- [patrykorwat/open-dream-rsi](https://github.com/patrykorwat/open-dream-rsi) ⭐14 — Recursive Self-Improvement through Evolving Worlds (Dream-RSI) for LLM agents
+- [patrykorwat/open-dream-rsi](https://github.com/patrykorwat/open-dream-rsi) ⭐15 — Recursive Self-Improvement through Evolving Worlds (Dream-RSI) for LLM agents
 - [LuminariSoftwares/stack-guardian](https://github.com/LuminariSoftwares/stack-guardian) — 14 checks, one command, graded findings. A health doctor for a home AI stack: Ollama, NVIDIA GPUs, tailnet.
-- [Woaichina123/guitar-tab-maker](https://github.com/Woaichina123/guitar-tab-maker) — Automatic guitar-tab transcriber & synced player generator as an Agent Skill — works with DeepSeek Harness (dsh), Claude Code and compatible harnesses
+- [Woaichina123/guitar-tab-maker](https://github.com/Woaichina123/guitar-tab-maker) ⭐1 — Automatic guitar-tab transcriber & synced player generator as an Agent Skill — works with DeepSeek Harness (dsh), Claude Code and compatible harnesses
 - [karurukaruru/agent-software-map](https://github.com/karurukaruru/agent-software-map) ⭐2 — Give AI agents a map before they operate unfamiliar software.
 - [MOMIEDEJIYI/ployenv](https://github.com/MOMIEDEJIYI/ployenv) — 本地环境管理
 - [imcaibaicai/outbox](https://github.com/imcaibaicai/outbox) — Reliably push a local folder to GitHub: per-command proxy injection, self-healing gh auth, pre-push secret gate, and SHA read-back verification. Zero dependencies.
-- [wangyemen/agnes-ai-for-dsh](https://github.com/wangyemen/agnes-ai-for-dsh) ⭐1
+- [wangyemen/agnes-ai-for-dsh](https://github.com/wangyemen/agnes-ai-for-dsh) ⭐2
 - [Lucifer-xD/zadloop-ultimate-toolkit](https://github.com/Lucifer-xD/zadloop-ultimate-toolkit) — One-install ZadLoop toolkit: Context Surgery, Undo, mode switching, full session transfer, and 70 modern themes.
 - [pagewellai/pagewell](https://github.com/pagewellai/pagewell) — Agent skill + CLI for PageWell: write a designed document or a runnable single-page artifact with your AI agent, then publish it as a link or a share code. Prebuilt binaries for macOS / Linux / Windows.
 - [warmcoding/sonicaura-mcp](https://github.com/warmcoding/sonicaura-mcp) — Remote MCP server for audio stem separation, denoise, and reverb
 - [hatsuyuki0103/ptrade](https://github.com/hatsuyuki0103/ptrade) — A 股 CANSLIM 模拟盘：T+1 / 融资融券 / 维持担保比例风控 / 七因子打分 / 离线单文件 K 线图。真实 akshare 数据 + 本地缓存夹具，离线可复现。
-- [git4oc/ZY-Agents](https://github.com/git4oc/ZY-Agents) — ZY-Agents 是单租户自托管的企业级多智能体平台，采用管理面与执行面分离的架构：主服务负责认证、编排与数据，内核宿主负责 Agent 运行时与本地工具执行。
-- [PC2005-cloud/cursorkit](https://github.com/PC2005-cloud/cursorkit) — 给你的页面装上会呼吸的光标。25 套鼠标光标动效，封装为零依赖 Web Component，原生 Canvas 绘制，一行 import 接入，Vue / React / Next.js 与纯 HTML 通吃。每套自带主题光标（雪花冒寒气、火牙飘火星、闪电打电弧），响应滚轮与长按蓄力，铺满视口却 pointer-events: none，不干扰宿主的按钮、输入框与文字选择。
+- [git4oc/ZY-Agents](https://github.com/git4oc/ZY-Agents) ⭐2 — ZY-Agents 是单租户自托管的企业级多智能体平台，采用管理面与执行面分离的架构：主服务负责认证、编排与数据，内核宿主负责 Agent 运行时与本地工具执行。
+- [PC2005-cloud/cursorkit](https://github.com/PC2005-cloud/cursorkit) ⭐3 — 给你的页面装上会呼吸的光标。25 套鼠标光标动效，封装为零依赖 Web Component，原生 Canvas 绘制，一行 import 接入，Vue / React / Next.js 与纯 HTML 通吃。每套自带主题光标（雪花冒寒气、火牙飘火星、闪电打电弧），响应滚轮与长按蓄力，铺满视口却 pointer-events: none，不干扰宿主的按钮、输入框与文字选择。
 - [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) ⭐7227 — Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
-- [goodrain/rainskills](https://github.com/goodrain/rainskills) ⭐12 — Rainskills 是一组开源 Agent Skills，让 Codex、Claude Code、Pi Agent、 DeepSeek Harness、WorkBuddy 和 Hermes Agent 能够完成应用识别、部署、 排错、交付验证、版本管理和回滚。
-- [Galaxy-2001/Rhine-Lab-Codex-Theme](https://github.com/Galaxy-2001/Rhine-Lab-Codex-Theme) ⭐2 — 莱茵生命风格的 Windows Codex 动态主题，支持聊天与设置页背景、循环动画和可选 Skill。
+- [goodrain/rainskills](https://github.com/goodrain/rainskills) ⭐13 — Rainskills 是一组开源 Agent Skills，让 Codex、Claude Code、Pi Agent、 DeepSeek Harness、WorkBuddy 和 Hermes Agent 能够完成应用识别、部署、 排错、交付验证、版本管理和回滚。
+- [Galaxy-2001/Rhine-Lab-Codex-Theme](https://github.com/Galaxy-2001/Rhine-Lab-Codex-Theme) ⭐9 — 莱茵生命风格的 Windows Codex 动态主题，支持聊天与设置页背景、循环动画和可选 Skill。
 - [zxrobin01/MCP_VB6](https://github.com/zxrobin01/MCP_VB6) — 一个给AI Agent使用的VB6 MCP工具。
 - [Shiyuedong-Jade/DM-recovery](https://github.com/Shiyuedong-Jade/DM-recovery) ⭐1 — 达梦 DM8 数据库可恢复能力评估插件。按 16 个恢复场景逐项对照「要求 vs 本库实际」，回答能恢复到哪一点、要丢什么，生成 HTML 报告。
 - [Shiyuedong-Jade/DM-security](https://github.com/Shiyuedong-Jade/DM-security) ⭐1 — 达梦 DM8 数据库只读安全评估插件：13 个域 60 项检查（53 项库内 + 7 项主机侧 OS/SSH），六态结论不评分，等保 2.0（GB/T 22239-2019）控制点对照（2/3/4 级可选），输出单文件 HTML 报告。
 - [qingmingyiyang/Incremind](https://github.com/qingmingyiyang/Incremind) ⭐1 — 通过经历增量积累记忆、修正认识、逐渐形成理解的认知系统（Accumulate memory, revise knowledge and gradually form a cognitive system of understanding through incremental experience.）
 - [Stephen-pc/publish-size-check](https://github.com/Stephen-pc/publish-size-check) — 发布尺寸检查：对照目标平台规格，检查图片能不能发、哪一项参数过不了。零依赖、只查几何参数，含 dpi 达标≠可用与多图一致性检查。
-- [HYClub/deepseek-harness-game-studios](https://github.com/HYClub/deepseek-harness-game-studios) ⭐27 — DeepSeek Harness port of Claude Code Game Studios (CCGS v1.1.2, MIT) — 83 skills, 49 agents, 14 rules, 19 hooks, studio status line, self-installing payload, and a playable one-shot pipeline.
+- [HYClub/deepseek-harness-game-studios](https://github.com/HYClub/deepseek-harness-game-studios) ⭐36 — DeepSeek Harness port of Claude Code Game Studios (CCGS v1.1.2, MIT) — 83 skills, 49 agents, 14 rules, 19 hooks, studio status line, self-installing payload, and a playable one-shot pipeline.
 - [lnksoul1/prism-ui-design](https://github.com/lnksoul1/prism-ui-design)
 - [drive9-ai/drive9-dsh](https://github.com/drive9-ai/drive9-dsh) ⭐2
 - [Ivanj61/seektty](https://github.com/Ivanj61/seektty) — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
@@ -1205,9 +1204,9 @@
 - [mnowak517/flameox](https://github.com/mnowak517/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [Fleey/deepseek-harness-acp](https://github.com/Fleey/deepseek-harness-acp) ⭐3 — DeepSeek Harness 桌面插件：用 ACP（Agent Client Protocol）把 Codex、Claude Code 等外部 Agent 注册成模型提供方
 - [delta-box/deltabox-lite](https://github.com/delta-box/deltabox-lite) ⭐367 — Lightweight, agent-native sandboxing with diff, commit and abort
-- [Prompt-Motion/ReaReverse](https://github.com/Prompt-Motion/ReaReverse) ⭐2 — Reverse engineer anything with agents, from app behavior down to native binaries.
+- [Prompt-Motion/ReaReverse](https://github.com/Prompt-Motion/ReaReverse) ⭐4 — Reverse engineer anything with agents, from app behavior down to native binaries.
 - [kazari-qwp/Nexarbor](https://github.com/kazari-qwp/Nexarbor) ⭐2
-- [Sun-beining/ai-safe-edit](https://github.com/Sun-beining/ai-safe-edit) — Safe file editing for AI agents: back up, validate, roll back on failure. Zero-dependency MCP server.
+- [Sun-beining/ai-safe-edit](https://github.com/Sun-beining/ai-safe-edit) ⭐1 — Safe file editing for AI agents: back up, validate, roll back on failure. Zero-dependency MCP server.
 - [jonah791/goal-rearm](https://github.com/jonah791/goal-rearm)
 - [statedock/statedock-plugins](https://github.com/statedock/statedock-plugins) ⭐1 — Agents come and go. Tasks remain.
 - [aRezende52784/flameox](https://github.com/aRezende52784/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
@@ -1216,13 +1215,13 @@
 - [HelgaRoux/flameox](https://github.com/HelgaRoux/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [GerhardSchneider51/flameox](https://github.com/GerhardSchneider51/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [1687210989/agent-clinic](https://github.com/1687210989/agent-clinic) ⭐1 — Agent 体检诊所 —— 用可复核证据诊断 Agent 使用体验问题
-- [Caoran1314/apple-cn-checkout](https://github.com/Caoran1314/apple-cn-checkout) ⭐6 — 全自动抢购 iPhone 脚本
+- [Caoran1314/apple-cn-checkout](https://github.com/Caoran1314/apple-cn-checkout) ⭐9 — 全自动抢购 iPhone 脚本
 - [Manta-Network/lifeclaw](https://github.com/Manta-Network/lifeclaw) — LifeClaw hosted MCP for agent phone calls, message relay, and business inquiries
 - [buhayi/dsh-claude-i-am-chinese](https://github.com/buhayi/dsh-claude-i-am-chinese)
 - [oranchenjie/cairn](https://github.com/oranchenjie/cairn) ⭐1 — 跨 agent / 跨文件夹的工作记忆 CLI。一条命令还原"上次做到哪"， 一条命令留下路标。存储是人可读的 Markdown，零依赖， 支持 Claude Code / VS Code Copilot / DSH / 任何认 AGENTS.md 的 agent。
 - [5aaee9/pi-agent-extensions](https://github.com/5aaee9/pi-agent-extensions) ⭐6
 - [Thu0273/flameox](https://github.com/Thu0273/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
-- [deepmean/dshModeltemperature](https://github.com/deepmean/dshModeltemperature) ⭐1
+- [deepmean/dshModeltemperature](https://github.com/deepmean/dshModeltemperature) ⭐2
 - [BrianDabrowski64376/flameox](https://github.com/BrianDabrowski64376/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [JohanYamada/engramory](https://github.com/JohanYamada/engramory) — A portable memory protocol for AI agents — load it as standing rules; a curation discipline + reference spec + optional cap hook.
 - [zkrfedeidq/engramory](https://github.com/zkrfedeidq/engramory) — A portable memory protocol for AI agents — load it as standing rules; a curation discipline + reference spec + optional cap hook.
@@ -1251,7 +1250,7 @@
 - [serkanandre/seektty](https://github.com/serkanandre/seektty) — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
 - [Silva084/seektty](https://github.com/Silva084/seektty) — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
 - [cnkang/qdrant-memory-mcp](https://github.com/cnkang/qdrant-memory-mcp) ⭐2 — Metadata-only PyPI and MCP Registry distribution for the Qdrant Memory Runtime
-- [bigk5780/dsh](https://github.com/bigk5780/dsh) — 鲸鱼娘陪玩
+- [bigk5780/dsh](https://github.com/bigk5780/dsh) ⭐1 — 鲸鱼娘陪玩
 - [Anarcadia/chuanban-dsh-theme](https://github.com/Anarcadia/chuanban-dsh-theme) ⭐4 — DSH 暖纸外观皮肤：Claude Desktop 暖白纸配色 + 更纱黑体两层字体
 - [wmgxlwrdxs/flameox](https://github.com/wmgxlwrdxs/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [Teresa23870/seektty](https://github.com/Teresa23870/seektty) — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
@@ -1312,21 +1311,21 @@
 - [Stefano6929/argo](https://github.com/Stefano6929/argo) — 专门为 agent 打造的开源 agent 搜索工具，具备 200+的搜索源及多语言搜索能力，覆盖中文/英文/学术/代码/购物/金融/新闻/百科。
 - [Keith9122/argo](https://github.com/Keith9122/argo) — 专门为 agent 打造的开源 agent 搜索工具，具备 200+的搜索源及多语言搜索能力，覆盖中文/英文/学术/代码/购物/金融/新闻/百科。
 - [Schaefer2197/flameox](https://github.com/Schaefer2197/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
-- [ECNU/EduWork](https://github.com/ECNU/EduWork) ⭐573
+- [ECNU/EduWork](https://github.com/ECNU/EduWork) ⭐578
 - [partme-ai/full-aigc-plugins](https://github.com/partme-ai/full-aigc-plugins) ⭐2 — 面向 Codex、ZCode 与 Kimi Code 的 AIGC 插件市场，覆盖图像、视频、音频、音乐、3D 与多模态创作，让灵感一路走到交付。
-- [full-aigc-plugins/vectorcraft-plugin](https://github.com/full-aigc-plugins/vectorcraft-plugin) ⭐1 — Turn a brand brief into editable vector projects: logos, icons, infographics, charts.
+- [full-work-plugins/vectorcraft-plugin](https://github.com/full-work-plugins/vectorcraft-plugin) ⭐1 — Turn a brand brief into editable vector projects: logos, icons, infographics, charts.
 - [full-work-plugins/pdfcraft-plugin](https://github.com/full-work-plugins/pdfcraft-plugin) — Inspect, edit, and OCR PDFs with pinned native tooling and review gates.
-- [full-aigc-plugins/wordcraft-plugin](https://github.com/full-aigc-plugins/wordcraft-plugin) — Draft, lay out, and deliver editable Word documents with a reopened-file check.
-- [full-aigc-plugins/designcraft-plugin](https://github.com/full-aigc-plugins/designcraft-plugin) — Lay out brochures, catalogs, and long documents, then export PDF, IDML, EPUB, or images.
-- [full-aigc-plugins/photocraft-plugin](https://github.com/full-aigc-plugins/photocraft-plugin) ⭐3 — Build editable layered posters and composites, then export PSD or flat images.
-- [full-aigc-plugins/soundcraft-plugin](https://github.com/full-aigc-plugins/soundcraft-plugin) — Edit and mix speech, music, and sound effects in one shared editor session.
-- [full-aigc-plugins/figcraft-plugin](https://github.com/full-aigc-plugins/figcraft-plugin) — Design and restructure interfaces while keeping an editable FigCraft document.
-- [full-aigc-plugins/deckcraft-plugin](https://github.com/full-aigc-plugins/deckcraft-plugin) — Author, inspect, and export editable presentation decks one slide at a time.
-- [full-aigc-plugins/cadcraft-plugin](https://github.com/full-aigc-plugins/cadcraft-plugin) — Draw, inspect, and export 2D CAD drawings, with a reopened DXF check before delivery.
+- [full-work-plugins/wordcraft-plugin](https://github.com/full-work-plugins/wordcraft-plugin) — Draft, lay out, and deliver editable Word documents with a reopened-file check.
+- [full-work-plugins/designcraft-plugin](https://github.com/full-work-plugins/designcraft-plugin) — Lay out brochures, catalogs, and long documents, then export PDF, IDML, EPUB, or images.
+- [full-work-plugins/photocraft-plugin](https://github.com/full-work-plugins/photocraft-plugin) ⭐5 — Build editable layered posters and composites, then export PSD or flat images.
+- [full-work-plugins/soundcraft-plugin](https://github.com/full-work-plugins/soundcraft-plugin) — Edit and mix speech, music, and sound effects in one shared editor session.
+- [full-work-plugins/figcraft-plugin](https://github.com/full-work-plugins/figcraft-plugin) — Design and restructure interfaces while keeping an editable FigCraft document.
+- [full-work-plugins/deckcraft-plugin](https://github.com/full-work-plugins/deckcraft-plugin) — Author, inspect, and export editable presentation decks one slide at a time.
+- [full-work-plugins/cadcraft-plugin](https://github.com/full-work-plugins/cadcraft-plugin) ⭐1 — Draw, inspect, and export 2D CAD drawings, with a reopened DXF check before delivery.
 - [full-aigc-plugins/artcraft-plugin](https://github.com/full-aigc-plugins/artcraft-plugin) ⭐1 — Orchestrate VectorCraft, PhotoCraft, EffectCraft, and FilmCraft projects from one brief.
-- [full-aigc-plugins/lightcraft-plugin](https://github.com/full-aigc-plugins/lightcraft-plugin) — Cull, develop, and export photos while preserving originals and reversible edits.
-- [full-aigc-plugins/filmcraft-plugin](https://github.com/full-aigc-plugins/filmcraft-plugin) — Cut films from existing footage: tracks, captions, color, and a verified final export.
-- [full-aigc-plugins/effectcraft-plugin](https://github.com/full-aigc-plugins/effectcraft-plugin) ⭐2 — Build editable motion-graphics compositions with layers, keyframes, and alpha renders.
+- [full-work-plugins/lightcraft-plugin](https://github.com/full-work-plugins/lightcraft-plugin) — Cull, develop, and export photos while preserving originals and reversible edits.
+- [full-work-plugins/filmcraft-plugin](https://github.com/full-work-plugins/filmcraft-plugin) — Cut films from existing footage: tracks, captions, color, and a verified final export.
+- [full-work-plugins/effectcraft-plugin](https://github.com/full-work-plugins/effectcraft-plugin) ⭐5 — Build editable motion-graphics compositions with layers, keyframes, and alpha renders.
 - [lxfebd/AgentPilot](https://github.com/lxfebd/AgentPilot) ⭐1 — AgentPilot — a cross-device agent workbench (Connector/Server/clients)
 - [full-aigc-plugins/xuanji-plugin](https://github.com/full-aigc-plugins/xuanji-plugin) ⭐1 — Run Bazi, Qimen, Ziwei, Fengshui, and Tarot readings with script-verified charts.
 - [full-aigc-plugins/volcengine-design-plugin](https://github.com/full-aigc-plugins/volcengine-design-plugin) — Run Doubao ASR/TTS, Seedream images, and Seedance video with explicit cost gates.
@@ -1346,7 +1345,7 @@
 - [Jan29331/argo](https://github.com/Jan29331/argo) — 专门为 agent 打造的开源 agent 搜索工具，具备 200+的搜索源及多语言搜索能力，覆盖中文/英文/学术/代码/购物/金融/新闻/百科。
 - [berndkaya0853/flameox](https://github.com/berndkaya0853/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [lsyed835/argo](https://github.com/lsyed835/argo) — 专门为 agent 打造的开源 agent 搜索工具，具备 200+的搜索源及多语言搜索能力，覆盖中文/英文/学术/代码/购物/金融/新闻/百科。
-- [marx-otto/dafeiyu-dsh-plugins](https://github.com/marx-otto/dafeiyu-dsh-plugins)
+- [marx-otto/dafeiyu-dsh-plugins](https://github.com/marx-otto/dafeiyu-dsh-plugins) ⭐2
 - [torres825/engramory](https://github.com/torres825/engramory) — A portable memory protocol for AI agents — load it as standing rules; a curation discipline + reference spec + optional cap hook.
 - [caotaiyi/remvu](https://github.com/caotaiyi/remvu) ⭐1 — Portable project memory for coding agents. Standalone runtime, observable records, code fingerprints, and Claude Code/Codex/DeepSeek Harness adapters.
 - [DBinK/dbk-skills](https://github.com/DBinK/dbk-skills) ⭐5 — 面向代码质量、工程安全与人机权责边界的 Agent Skills 集合（涵盖协作守则、Git/PR 工作流、Python 与 Rust 门禁）。 | Agent Skills for code quality, human-in-the-loop safety, Git/PR workflows, and Python/Rust gates across any AI coding agent.
@@ -1356,9 +1355,9 @@
 - [larryn961/seektty](https://github.com/larryn961/seektty) — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
 - [mason8658/seektty](https://github.com/mason8658/seektty) — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
 - [Memory175/blender-mentor](https://github.com/Memory175/blender-mentor) — Blender 全栈导师 AI Skill：教学、评分、资产验收、ESD/BIO   Blender Full-Stack Mentor AI Skill — teaching, grading, asset acceptance, ESD/BIO
-- [itzsu123/Inline](https://github.com/itzsu123/Inline) — “Answers should grow where the question is asked — a single-file AI reading tool, zero dependencies, with all data kept local.”答案应该长在提问的地方 —— 单文件的 AI 阅读工具,零依赖,数据全在本地
-- [CAI991108/omarchy-NTE](https://github.com/CAI991108/omarchy-NTE) ⭐9
-- [MuQY1818/ds-bot-mobile-app](https://github.com/MuQY1818/ds-bot-mobile-app) ⭐2 — Native mobile client source preview for DS Bot, with an independent desktop pairing companion. React Native + Expo; iOS and Android source.
+- [itzsu123/Inline](https://github.com/itzsu123/Inline) ⭐3 — “Answers should grow where the question is asked — a single-file AI reading tool, zero dependencies, with all data kept local.”答案应该长在提问的地方 —— 单文件的 AI 阅读工具,零依赖,数据全在本地
+- [CAI991108/omarchy-NTE](https://github.com/CAI991108/omarchy-NTE) ⭐12
+- [MuQY1818/ds-bot-mobile-app](https://github.com/MuQY1818/ds-bot-mobile-app) ⭐6 — Native mobile client source preview for DS Bot, with an independent desktop pairing companion. React Native + Expo; iOS and Android source.
 - [Mizumic/driftmon](https://github.com/Mizumic/driftmon) ⭐1 — 后端漂移主动监测：冻结探针组 / 五通道签名 / 行为模板 / 灰度告警（纯 Node，零运行时依赖）
 - [demet962/argo](https://github.com/demet962/argo) — 专门为 agent 打造的开源 agent 搜索工具，具备 200+的搜索源及多语言搜索能力，覆盖中文/英文/学术/代码/购物/金融/新闻/百科。
 - [ManonSingh86262/flameox](https://github.com/ManonSingh86262/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
@@ -1369,11 +1368,11 @@
 - [fHall833/flameox](https://github.com/fHall833/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [giuliamorel96/argo](https://github.com/giuliamorel96/argo) — 专门为 agent 打造的开源 agent 搜索工具，具备 200+的搜索源及多语言搜索能力，覆盖中文/英文/学术/代码/购物/金融/新闻/百科。
 - [Andersw470/seektty](https://github.com/Andersw470/seektty) — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
-- [xiciyang/inference-tuning](https://github.com/xiciyang/inference-tuning) — Find the root-cause wall, apply the top intervention, prove it with a two-sided gate — or roll back. Engine- and hardware-neutral: no implicit defaults, spec-sheet values are never load-bearing.
+- [xiciyang/inference-tuning](https://github.com/xiciyang/inference-tuning) ⭐3 — Find the root-cause wall, apply the top intervention, prove it with a two-sided gate — or roll back. Engine- and hardware-neutral: no implicit defaults, spec-sheet values are never load-bearing.
 - [callaumyan-design/dshx-project](https://github.com/callaumyan-design/dshx-project) — Show and open the session's real project directory from the session header, plus a set_project tool so the model can record it. Session cwd is immutable, so the mapping lives in this plugin's own durable store instead.
 - [callaumyan-design/dshx-loop-guard](https://github.com/callaumyan-design/dshx-loop-guard) — Detect and stop repeated identical tool calls (agent loops), mainly for small local models.
 - [callaumyan-design/dshx-language-mirror](https://github.com/callaumyan-design/dshx-language-mirror) — Always reply (including final reports) in the language of the user's latest prompt.
-- [kanzakivnw/answer-me-with-html-in-Shimo-Style](https://github.com/kanzakivnw/answer-me-with-html-in-Shimo-Style) — 让 AI Agent 用一页石墨风格 HTML 回答复杂问题
+- [kanzakivnw/answer-me-with-html-in-Shimo-Style](https://github.com/kanzakivnw/answer-me-with-html-in-Shimo-Style) ⭐1 — 让 AI Agent 用一页石墨风格 HTML 回答复杂问题
 - [new-233/easyeda-agent](https://github.com/new-233/easyeda-agent) — Nothing
 - [wuwei6666/dbc-skill](https://github.com/wuwei6666/dbc-skill)
 - [Pugto-AI/yue-token-cost](https://github.com/Pugto-AI/yue-token-cost) — Measure what Chinese/Cantonese actually costs in tokens - and why. MCP server: cross-script comparison, per-token attribution, reproducible benchmark.
@@ -1391,13 +1390,12 @@
 - [Isha7730/flameox](https://github.com/Isha7730/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [EleniPelletier34371/flameox](https://github.com/EleniPelletier34371/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
 - [Petra585/flameox](https://github.com/Petra585/flameox) — Runtime evidence that helps agents trace, profile, and burn down hotspots in application and native code, GPU kernels, and inference stacks.
-- [ai-v5/LLMAgentChatRoom](https://github.com/ai-v5/LLMAgentChatRoom) ⭐1 — Local multi-agent chat room
-- [SUJIElearning/zhaoyu-sensenova-duokey](https://github.com/SUJIElearning/zhaoyu-sensenova-duokey) — 多 key 轮询脚本，改善限流问题。
-- [kdcadmin/jev-decision-kit](https://github.com/kdcadmin/jev-decision-kit) ⭐4 — 一个只负责技能，MCP，skill，插件筛选的jev模型，也能管理技能，MCP，skill和插件
-- [eloimovo/better-dsh-codex-effort-slider](https://github.com/eloimovo/better-dsh-codex-effort-slider)
-- [zsenpro/creating](https://github.com/zsenpro/creating)
+- [ai-v5/LLMAgentChatRoom](https://github.com/ai-v5/LLMAgentChatRoom) ⭐2 — Local multi-agent chat room
+- [SUJIElearning/zhaoyu-sensenova-duokey](https://github.com/SUJIElearning/zhaoyu-sensenova-duokey) ⭐2 — 多 key 轮询脚本，改善限流问题。
+- [kdcadmin/jev-decision-kit](https://github.com/kdcadmin/jev-decision-kit) ⭐5 — 一个只负责技能，MCP，skill，插件筛选的jev模型，也能管理技能，MCP，skill和插件
+- [eloimovo/better-dsh-codex-effort-slider](https://github.com/eloimovo/better-dsh-codex-effort-slider) ⭐3
 - [iflytek/skillhub](https://github.com/iflytek/skillhub) ⭐5639 — Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.
-- [SunYanbox/DSHToolGate](https://github.com/SunYanbox/DSHToolGate)
+- [SunYanbox/DSHToolGate](https://github.com/SunYanbox/DSHToolGate) ⭐1
 - [zwh9820-rgb/creator-canvas](https://github.com/zwh9820-rgb/creator-canvas) — Public
 - [MarOrZou/qwen-video-skill](https://github.com/MarOrZou/qwen-video-skill) ⭐1 — Enabling models without video understanding capabilities to gain video comprehension
 - [OmarWalker48/engramory](https://github.com/OmarWalker48/engramory) — A portable memory protocol for AI agents — load it as standing rules; a curation discipline + reference spec + optional cap hook.
@@ -1405,16 +1403,16 @@
 - [MassimoYildirim88/seektty](https://github.com/MassimoYildirim88/seektty) — 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。
 - [HuYellow/specflow](https://github.com/HuYellow/specflow) ⭐1
 - [TekkenSteve/tentacle](https://github.com/TekkenSteve/tentacle)
-- [fotor-ai/fotor-agent-plugins](https://github.com/fotor-ai/fotor-agent-plugins) ⭐3 — Fotor Plugin for Agents
+- [fotor-ai/fotor-agent-plugins](https://github.com/fotor-ai/fotor-agent-plugins) ⭐6 — Fotor Plugin for Agents
 - [bass1125/imemory](https://github.com/bass1125/imemory) ⭐1
 - [cong7781/novel](https://github.com/cong7781/novel) — 长文本关系图提取
-- [vb2250158/RabiRoute](https://github.com/vb2250158/RabiRoute) ⭐492
+- [vb2250158/RabiRoute](https://github.com/vb2250158/RabiRoute) ⭐494
 - [akash-digitavision/my-rea-toolkit](https://github.com/akash-digitavision/my-rea-toolkit) — REA
 - [huahuazz/DSH_question_map](https://github.com/huahuazz/DSH_question_map) ⭐5
-- [datit309/supergraph](https://github.com/datit309/supergraph) ⭐23 — Engineering workflow system for AI coding agents — mandatory planning, TDD, verification, review, and intelligent codebase graph analysis.
+- [datit309/supergraph](https://github.com/datit309/supergraph) ⭐24 — Engineering workflow system for AI coding agents — mandatory planning, TDD, verification, review, and intelligent codebase graph analysis.
 - [maxcloser/a-share-screener-push](https://github.com/maxcloser/a-share-screener-push)
 - [JoeyZzZzZz/treasure-map](https://github.com/JoeyZzZzZz/treasure-map) ⭐113 — A firmware map for your AI agent, served over MCP. Finds dangerous call sites across a whole firmware image and diffs two versions to locate security fixes.
-- [XiaoyuYoung/neko-wander](https://github.com/XiaoyuYoung/neko-wander) ⭐1 — 溜达喵 Neko Wander 溜达喵希望借助AI基础服务（大肥鱼牛逼），提供个性化的导航方案，可在对话中搜索地点、标记地图，规划和比较多种出行路线。
+- [XiaoyuYoung/neko-wander](https://github.com/XiaoyuYoung/neko-wander) ⭐2 — 溜达喵 Neko Wander 溜达喵希望借助AI基础服务（大肥鱼牛逼），提供个性化的导航方案，可在对话中搜索地点、标记地图，规划和比较多种出行路线。
 - [dongasai/running-sessions-float](https://github.com/dongasai/running-sessions-float)
 - [infileap/Inimerse](https://github.com/infileap/Inimerse) ⭐1 — Inimerse — a new coding language: C scripting engine, self-hosting compiler, Wasm/AOT targets
 - [akshaydev17-portfolio-apps/quiz-app](https://github.com/akshaydev17-portfolio-apps/quiz-app) — Invite-only, timed, multiple-choice quizzes. Python Cloudflare Worker + D1, Next.js static export, Cloudflare Access (OTP).
@@ -1424,24 +1422,24 @@
 - [Windsander/Mebular](https://github.com/Windsander/Mebular) ⭐580 — 🌌 Mebular 忆云 · 智能体共享记忆与任务协作 | One shared memory and task graph for all your AI agents and devices: automatic or on-demand, secure, controllable, and decentralized!
 - [hackmagic/AI-To-Sheet-Music](https://github.com/hackmagic/AI-To-Sheet-Music) ⭐4 — 用 AI 把一个音乐文件变成可以直接照着自弹自唱的网页吉他谱/a guitar score you can open and play along with immediately
 - [regrevia/Envoy](https://github.com/regrevia/Envoy) ⭐278 — 蒸馏一切链接。视频、图文、本地文件，丢给你的 AI 就行。Envoy 按时间戳对齐关键帧与转写，让视觉模型对着画面听懂讲解，不必逐帧消耗 token。 / Distill every link. Hand your AI a video, an article, or a local file. Envoy aligns keyframes and transcripts on one timeline, so vision models follow what’s shown and what’s said—without burning tokens frame by frame.
-- [justskill-ai/justskill-design](https://github.com/justskill-ai/justskill-design) ⭐15 — Design with your coding agent — A skill, not a product: no MCP server, no app to install, no account, no build step, no npm install.
+- [justskill-ai/justskill-design](https://github.com/justskill-ai/justskill-design) ⭐18 — Design with your coding agent — A skill, not a product: no MCP server, no app to install, no account, no build step, no npm install.
 - [Ersith/akasha-book-v2](https://github.com/Ersith/akasha-book-v2) — Akasha - auditable external-brain memory toolkit for LLM agents. Clean history; no personal memory snapshot.
 - [LUgABeEEE/minas-webdav](https://github.com/LUgABeEEE/minas-webdav) ⭐10 — Xiaomi Smart Storage (MINAS) WebDAV control toolkit — CLI, probe, local proxy, agent skill & MCP server (Apache-2.0)
-- [uuhihj/task-progress-bar](https://github.com/uuhihj/task-progress-bar) ⭐4
-- [dongasai/dsh_editor](https://github.com/dongasai/dsh_editor) — dsh编辑器插件
+- [uuhihj/task-progress-bar](https://github.com/uuhihj/task-progress-bar) ⭐5
+- [dongasai/dsh_editor](https://github.com/dongasai/dsh_editor) ⭐1 — dsh编辑器插件
 - [zilorn/efficient-mode](https://github.com/zilorn/efficient-mode)
 - [FanXi1230/fanxi](https://github.com/FanXi1230/fanxi)
 - [JasperPengC/agent-blackbox](https://github.com/JasperPengC/agent-blackbox) ⭐8 — AI 编程 agent 的飞行记录仪：本地优先，回放、归因与对比 DSH / Claude Code / Codex / ACP 会话。零运行时依赖，无遥测。
 - [wangkant/reelsmith](https://github.com/wangkant/reelsmith) — A video editor your coding agent can drive: a real timeline, frames it can look at, delivery checks, and a window where you watch and talk to it.
 - [LiarMTTT/TavernWeave](https://github.com/LiarMTTT/TavernWeave) ⭐279 — Noncommercial Agent Skills for SillyTavern rolecard engineering.
-- [zabuxie/vc-voice-train-skill](https://github.com/zabuxie/vc-voice-train-skill) ⭐16 — 训练 RVC 音色模型：素材体检→切片→特征提取→训练→建索引→验收→部署全流程。修复 RVC 20240604 归一化缺陷。仅用于训练新音色；切换/使用已有音色或 TTS 播放问题无需加载。
+- [zabuxie/vc-voice-train-skill](https://github.com/zabuxie/vc-voice-train-skill) ⭐23 — 训练 RVC 音色模型：素材体检→切片→特征提取→训练→建索引→验收→部署全流程。修复 RVC 20240604 归一化缺陷。仅用于训练新音色；切换/使用已有音色或 TTS 播放问题无需加载。
 - [proletari/shenshen-codex-companion](https://github.com/proletari/shenshen-codex-companion) — 深深 Codex 桌面伴侣：透明逐帧动画、任务状态联动和桌面互动
 - [fangchenghao/latex-look](https://github.com/fangchenghao/latex-look) — Give an AI agent eyes for LaTeX: compile, render the page, locate the source line, diff the edit, audit the whole book. Proven on a 215-page book.
 - [namlxuit056/social-forex](https://github.com/namlxuit056/social-forex) ⭐1 — Open-source forex tools, signals, MT5 copy-trading, trading journal and community — plus a public MCP server for AI assistants
-- [yaqiangsun/QubitClient](https://github.com/yaqiangsun/QubitClient) ⭐3 — AI Agent for Quantum Systems
+- [yaqiangsun/QubitClient](https://github.com/yaqiangsun/QubitClient) ⭐4 — AI Agent for Quantum Systems
 - [ys118/harnmem](https://github.com/ys118/harnmem) ⭐3 — Cross-harness, file-native agent memory: one local memory store shared by pi, DSH, Claude Code and other coding agents.
 - [Alex-yuanli/babeldoc-on-dsh](https://github.com/Alex-yuanli/babeldoc-on-dsh) ⭐1
-- [Dogwind221/img2img-studio](https://github.com/Dogwind221/img2img-studio) ⭐9 — Image-to-image studio: vision-gated routing + multi-provider generation (DashScope / ChatGPT-web / OpenAI / Z.AI / Doubao / MiniMax) with auto failover. E-commerce sets & photo-art styles. 图生图工作台 · 多供应商自动降级 · 电商套图与照片艺术
+- [Dogwind221/img2img-studio](https://github.com/Dogwind221/img2img-studio) ⭐10 — Image-to-image studio: vision-gated routing + multi-provider generation (DashScope / ChatGPT-web / OpenAI / Z.AI / Doubao / MiniMax) with auto failover. E-commerce sets & photo-art styles. 图生图工作台 · 多供应商自动降级 · 电商套图与照片艺术
 - [dpkg-s/ai-memory-template](https://github.com/dpkg-s/ai-memory-template) ⭐7 — Cross-AI shared memory vault - MCP server for persistent memory across AI tools
 - [sailina-afk/sailina-s-box](https://github.com/sailina-afk/sailina-s-box) ⭐1 — This is a little box where I keep the programs and plugins I like developing.
 - [gaolin89898/remote-session-plugin](https://github.com/gaolin89898/remote-session-plugin)
@@ -1458,21 +1456,21 @@
 - [kochetkov-ma/brewpage-publish-plugins](https://github.com/kochetkov-ma/brewpage-publish-plugins) ⭐1 — Host HTML pages and static sites, publish AI artifacts, and share Markdown, documents, reports or any file with BrewPage publishing skills and native adapters.
 - [WeirLabs/weir](https://github.com/WeirLabs/weir) ⭐5
 - [Caie777/math-research-ledger](https://github.com/Caie777/math-research-ledger) — Persistent research memory, context, dependency tracking and verification for long-horizon mathematical research agents.
-- [Doctor-Pan-code/ncm-player5](https://github.com/Doctor-Pan-code/ncm-player5) — 网易云音乐浮窗播放器（ncm-player5）：完整继承 ncm-player4（歌单/歌词/歌词翻译/播放队列/账号登录，适配皮肤主题；点击播放窗口外即收起为迷你条；迷你条无操作 3 秒自动退出为右下角音符按钮；播放中该按钮随音乐节奏（低频鼓点）跳动；右下角图标支持左键长按拖动），新增：遇到因下架/无版权而无法播放的歌曲时自动跳过，播放下一首
+- [doctorpancode/ncm-player5](https://github.com/doctorpancode/ncm-player5) — 网易云音乐浮窗播放器（ncm-player5）：完整继承 ncm-player4（歌单/歌词/歌词翻译/播放队列/账号登录，适配皮肤主题；点击播放窗口外即收起为迷你条；迷你条无操作 3 秒自动退出为右下角音符按钮；播放中该按钮随音乐节奏（低频鼓点）跳动；右下角图标支持左键长按拖动），新增：遇到因下架/无版权而无法播放的歌曲时自动跳过，播放下一首
 - [heshengtao/exameow](https://github.com/heshengtao/exameow) ⭐150 — AI-powered exam question generator. Upload study materials, get exam questions in seconds. Open source, local-first, cross-platform.
 - [yyq1025/cc-mem](https://github.com/yyq1025/cc-mem) ⭐1 — One memory for every coding agent: pi, OpenCode and DeepSeek Harness read and write Claude Code's auto memory
 - [cloudoyx/any-audio](https://github.com/cloudoyx/any-audio) ⭐106 — Agent-led audio production toolkit: sampled instruments, timeline-based arranging, sound effects, TTS, multitrack mixing, and video muxing.
 - [BeatAPI/beatapi-agent-plugin](https://github.com/BeatAPI/beatapi-agent-plugin) ⭐1 — Cross-host Agent plugin for BeatAPI, the Agent Router for Everything across Model, Data, Tool, and Workspace.
 - [876086405Git/DSH](https://github.com/876086405Git/DSH) ⭐1 — 插件共享仓
-- [dustinliang666-blip/lava-mcp](https://github.com/dustinliang666-blip/lava-mcp) ⭐68 — 熔岩 Lava：A 股股票与概念板块的消息面热度监测（结构化只读 MCP/REST，支持量化交易工具与 AI Agent 股市研究接入）
-- [elither-gpt/pixiv-skill](https://github.com/elither-gpt/pixiv-skill) ⭐1 — 给 AI 助手用的 Pixiv 技能：搜索、排行、详情，下载插画、漫画、动图和小说（多页转 PDF、动图转 GIF、小说系列合并）。兼容 Claude Code、Codex、OpenClaw、Hermes、DeepSeek Harness。
+- [dustinliang666-blip/lava-mcp](https://github.com/dustinliang666-blip/lava-mcp) ⭐79 — 熔岩 Lava：A 股股票与概念板块的消息面热度监测（结构化只读 MCP/REST，支持量化交易工具与 AI Agent 股市研究接入）
+- [elither-gpt/pixiv-skill](https://github.com/elither-gpt/pixiv-skill) ⭐2 — 给 AI 助手用的 Pixiv 技能：搜索、排行、详情，下载插画、漫画、动图和小说（多页转 PDF、动图转 GIF、小说系列合并）。兼容 Claude Code、Codex、OpenClaw、Hermes、DeepSeek Harness。
 - [Thanksgiver233/PromptReel](https://github.com/Thanksgiver233/PromptReel) ⭐1 — PromptReel 是一个视频提示词中枢，解决跨平台反复查找、改写模板的问题。同一个创意，可灵要写成五段式，海螺要先给 `[Push in]` 括号运镜，MiniMax H3 要拆成 `[Shot N]` 加音景与配乐，Sora 则要转成英文并声明音频。PromptReel 把这些差异沉淀成 15 套模板：填一次创意、主体、动作与场景，就能得到按所选平台结构重排的整体提示词，以及景别递进、运镜不重复的分镜脚本。除网页外还提供命令行与 MCP 服务，并支持自定义模板。
-- [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ⭐2285 — Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.
-- [zhuyansen/backlink-guard](https://github.com/zhuyansen/backlink-guard) ⭐78 — Check a link source before you submit to it, verify the listing, and audit your own backlinks for link-spam patterns. A CLI and an agent skill.
+- [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ⭐2314 — Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.
+- [zhuyansen/backlink-guard](https://github.com/zhuyansen/backlink-guard) ⭐80 — Check a link source before you submit to it, verify the listing, and audit your own backlinks for link-spam patterns. A CLI and an agent skill.
 - [Pabears/software-phase-theory](https://github.com/Pabears/software-phase-theory) — 软件物态学（Software Phase Theory）+ ask-shiheng 编码前架构分诊 Skill · CC BY-SA 4.0
 - [aaalzk/dsh2vs](https://github.com/aaalzk/dsh2vs)
 - [KeqingMoe/oh-my-dsh](https://github.com/KeqingMoe/oh-my-dsh) ⭐1 — oh my dsh
-- [felix-lius/design-patent-views](https://github.com/felix-lius/design-patent-views) — 从 STEP 三维模型自动生成中国外观设计专利的六视图 + 立体图 + JPEG 提交件 + 可编辑 DXF，全程本地运行
+- [felix-lius/design-patent-views](https://github.com/felix-lius/design-patent-views) ⭐2 — 从 STEP 三维模型自动生成中国外观设计专利的六视图 + 立体图 + JPEG 提交件 + 可编辑 DXF，全程本地运行
 - [stmcw1/DACW](https://github.com/stmcw1/DACW) ⭐1 — Defensive Agent Coding Workflow: Writer → deterministic runner → separate reviewer → human gate. The dacw_run tool writes, tests and audits code in an isolated workspace; nothing is merged without human review
 - [P3NN4L/Tribot](https://github.com/P3NN4L/Tribot) — TriBot Bot 团队：一个 SKILL.md 装下五个专精角色（总管/研究员/工程师/管家/审稿人），选角色即换方法论与输出契约；零配置，长任务实测省 88% token。
 - [CN-Mg/codex-link](https://github.com/CN-Mg/codex-link) ⭐1 — Just for w.
@@ -1481,22 +1479,22 @@
 - [BossKrabs/product](https://github.com/BossKrabs/product)
 - [ROY32172310/qa](https://github.com/ROY32172310/qa) ⭐1 — Deterministic, MCP-native delivery QA for AI-generated web pages
 - [Fioraen/My-code-warehouse](https://github.com/Fioraen/My-code-warehouse) — 老子的代码库
-- [op7418/malfoy-desktop](https://github.com/op7418/malfoy-desktop) ⭐32 — 马尔福桌面：住着马尔福小姐的 AI 女友 / AI 陪伴桌面。斯莱特林休息室动态壁纸加互动剧情角色扮演，点她会回应，好感度解锁装扮和相册。用即梦 AI 短剧工作室制作，支持 macOS 和 Wallpaper Engine。Malfoy Desktop: an AI girlfriend and companion living wallpaper. Role-play with Miss Malfoy in the Slytherin common room. Noncommercial fan project.
+- [op7418/malfoy-desktop](https://github.com/op7418/malfoy-desktop) ⭐49 — 马尔福桌面：住着马尔福小姐的 AI 女友 / AI 陪伴桌面。斯莱特林休息室动态壁纸加互动剧情角色扮演，点她会回应，好感度解锁装扮和相册。用即梦 AI 短剧工作室制作，支持 macOS 和 Wallpaper Engine。Malfoy Desktop: an AI girlfriend and companion living wallpaper. Role-play with Miss Malfoy in the Slytherin common room. Noncommercial fan project.
 - [yonking305/arc-vista](https://github.com/yonking305/arc-vista) — 面向 Git 仓库的本地优先架构观测台——架构图、安全守护、业务知识图谱、复杂度与分支风险对比。
 - [kw12121212/strict-spec-driven](https://github.com/kw12121212/strict-spec-driven) — strict spec driven AI coding
 - [igugyj/project-ai-docs](https://github.com/igugyj/project-ai-docs) — 通用项目 AI 文档协议 skill
 - [Rexray117/Local-Docs-Workbench-Skill](https://github.com/Rexray117/Local-Docs-Workbench-Skill) — Local Docs Workbench · 本地资料工作台｜从本地既有文档（md/docx）抽取真实数据，构建"单文件、全内联、零外链"的本地工作台 HTML， 并用 Node DOM 桩 + 无头 Chrome 双重验证。适用于把散落的项目资料变成可检索、可校验、 可归档的只读索引页，且要求不部署、不上传、不改动源文件的场景。 触发词：搭建工作台、生成单文件HTML工作台、本地资料索引页、把md转成工作台、 抽取文档生成看板、workbench from local docs。
-- [Rexray117/MarketSpider-Agent-Skill](https://github.com/Rexray117/MarketSpider-Agent-Skill) — MarketSpider Agent · 电商商品数据采集｜采集淘宝/天猫、京东、1688 的商品搜索结果（链接、名称、价格、图片、销量/评价、店铺、店铺链接），并导出为 JSON/CSV/XLSX/TXT/SQL/SQLite/Markdown。基于 zhangjiancong/MarketSpider 源码改造为无 GUI、可脚本调用、JSON 输出的工具链：支持登录 Cookie 获取/导入/校验、分页抓取、选择器诊断(probe)、价格与店铺统计、离线解析自检。触发词：抓取淘宝商品、爬京东价格、1688 批发价、电商比价数据、商品价格监控、MarketSpider、采集商品列表、竞品价格表。仅用于学习研究与合规范围内的数据采集，不用于绕过风控或大规模抓取。
+- [Rexray117/MarketSpider-Agent-Skill](https://github.com/Rexray117/MarketSpider-Agent-Skill) ⭐8 — MarketSpider Agent · 电商商品数据采集｜采集淘宝/天猫、京东、1688 的商品搜索结果（链接、名称、价格、图片、销量/评价、店铺、店铺链接），并导出为 JSON/CSV/XLSX/TXT/SQL/SQLite/Markdown。基于 zhangjiancong/MarketSpider 源码改造为无 GUI、可脚本调用、JSON 输出的工具链：支持登录 Cookie 获取/导入/校验、分页抓取、选择器诊断(probe)、价格与店铺统计、离线解析自检。触发词：抓取淘宝商品、爬京东价格、1688 批发价、电商比价数据、商品价格监控、MarketSpider、采集商品列表、竞品价格表。仅用于学习研究与合规范围内的数据采集，不用于绕过风控或大规模抓取。
 - [Rexray117/PDF-OCR-Toolkit-Skill](https://github.com/Rexray117/PDF-OCR-Toolkit-Skill) — PDF OCR Toolkit · PDF 全链路处理｜PDF 全链路处理工具包：探测（页数/加密/文本层）→ 文本层提取（pypdf）→ 扫描件渲染（pymupdf/fitz）→ OCR 识别（rapidocr-onnxruntime，中英文，模型内嵌离线）→ Markdown 整理 → docx 交付（python-docx）。含环境自检 doctor、一键装环境 setup、自动分流 pipeline（有文本层走提取、无文本层走 OCR）。触发词：读PDF、扫描件、OCR、识别图片文字、提取文本、转docx、PDF翻译前处理。
-- [Rexray117/Reverse-Engineer-Skill](https://github.com/Rexray117/Reverse-Engineer-Skill) ⭐1 — Reverse Engineer · 逆向工程技能（REA 驱动）｜用 REA 对已编译产物做逆向工程并给出可核查结论——原生二进制（Hopper/Ghidra/IDA 伪代码、汇编、调用图、xref）、JavaScript/Electron 应用、.NET 程序集、Android APK 与设备、固件、WASM/EVM 字节码、SQLite、网络抓包、浏览器与进程运行时。当用户说"这个功能是怎么实现的/反编译看看/这个 exe、dll、so、apk、asar、wasm 里是什么/对比两个版本/还原这段算法/看看这个网页怎么做的"，或需要基于二进制证据（而非源码）下结论时激活。Reverse engineer binaries, Electron/JS apps, .NE
-- [Rexray117/UIDesign-Skill](https://github.com/Rexray117/UIDesign-Skill) — UI 设计技能包（去 AI 味版）：24 种风格处方 + 6 类场景设计决策 + AI 味六维诊断与改造，面向 Web 界面/原型/前端实现。
+- [Rexray117/Reverse-Engineer-Skill](https://github.com/Rexray117/Reverse-Engineer-Skill) ⭐5 — Reverse Engineer · 逆向工程技能（REA 驱动）｜用 REA 对已编译产物做逆向工程并给出可核查结论——原生二进制（Hopper/Ghidra/IDA 伪代码、汇编、调用图、xref）、JavaScript/Electron 应用、.NET 程序集、Android APK 与设备、固件、WASM/EVM 字节码、SQLite、网络抓包、浏览器与进程运行时。当用户说"这个功能是怎么实现的/反编译看看/这个 exe、dll、so、apk、asar、wasm 里是什么/对比两个版本/还原这段算法/看看这个网页怎么做的"，或需要基于二进制证据（而非源码）下结论时激活。Reverse engineer binaries, Electron/JS apps, .NE
+- [Rexray117/UIDesign-Skill](https://github.com/Rexray117/UIDesign-Skill) ⭐1 — UI 设计技能包（去 AI 味版）：24 种风格处方 + 6 类场景设计决策 + AI 味六维诊断与改造，面向 Web 界面/原型/前端实现。
 - [Rexray117/PRD-Craft-Skill](https://github.com/Rexray117/PRD-Craft-Skill) — PRD Craft · 产品需求文档写作｜Write product requirements documents (PRD) with two specializations — general software/systems (app, web, mini program, admin platform, SaaS, internal tool) and agent-type systems (agent, copilot, rule-engine automation, ops/inspection/scheduling automation). Use when the user wants to clarify a fuzzy product idea, st
-- [Rexray117/De-AI-Writing-Skill](https://github.com/Rexray117/De-AI-Writing-Skill) — De-AI Writing · 中文写作去 AI 味总控｜中文写作去 AI 味总控。两大功能：①修改已有文章——先定文体，再把 AI 生成感量化为客观指标（词表密度、句式重复率、模板腔密度、结构指纹），逐处核对后给改写方案，附完整性守卫；②从零生成文案——先逐步与用户确认文体、文风、受众、篇幅等全部要素，严禁擅自推测补料，确认完才动笔。判定标准分层：主矛盾（结论先行、防御性写作、伪排比、细节不服务上下文）优先于次要矛盾（词表句式）。覆盖七大类中文文体（实用说明、专业论证、商务事务、营销转化、叙事创作、社交表达、法规制度）四十余个子类。触发词：去 AI 味、降 AI 率、AI 感、太像 AI 写的、人机味、不像人话、润色、改写、humanize、论文降AI率、公众号文案、帮
+- [Rexray117/De-AI-Writing-Skill](https://github.com/Rexray117/De-AI-Writing-Skill) ⭐3 — De-AI Writing · 中文写作去 AI 味总控｜中文写作去 AI 味总控。两大功能：①修改已有文章——先定文体，再把 AI 生成感量化为客观指标（词表密度、句式重复率、模板腔密度、结构指纹），逐处核对后给改写方案，附完整性守卫；②从零生成文案——先逐步与用户确认文体、文风、受众、篇幅等全部要素，严禁擅自推测补料，确认完才动笔。判定标准分层：主矛盾（结论先行、防御性写作、伪排比、细节不服务上下文）优先于次要矛盾（词表句式）。覆盖七大类中文文体（实用说明、专业论证、商务事务、营销转化、叙事创作、社交表达、法规制度）四十余个子类。触发词：去 AI 味、降 AI 率、AI 感、太像 AI 写的、人机味、不像人话、润色、改写、humanize、论文降AI率、公众号文案、帮
 - [5530-ok/5530](https://github.com/5530-ok/5530)
 - [longbowzz/CodeGraph](https://github.com/longbowzz/CodeGraph) ⭐4 — Generate interactive, single-page flowchart/sequence-diagram HTML from any codebase. AI-agent-driven; click-to-jump-to-source in your editor.
-- [hxxhxhxx/ieee-weekly](https://github.com/hxxhxhxx/ieee-weekly) ⭐2 — IEEE Xplore 期刊 Early Access 关键词周报：Crossref 抓新收录 → LLM 逐篇研判 → Markdown / 邮件
+- [hxxhxhxx/ieee-weekly](https://github.com/hxxhxhxx/ieee-weekly) ⭐4 — IEEE Xplore 期刊 Early Access 关键词周报：Crossref 抓新收录 → LLM 逐篇研判 → Markdown / 邮件
 - [IcyDate/ofttold-memory](https://github.com/IcyDate/ofttold-memory) ⭐2 — 让你的笔记在每个会话里都在场：指定一个笔记文件夹，插件读出其中几段，一开场就摆好。默认建好文件夹和起始文件，装完就能用。
-- [narrastory/retro-music-toolkit](https://github.com/narrastory/retro-music-toolkit) ⭐2 — A deterministic 8/16-bit game music workstation for AI agents. Write JSON scores, validate harmony, render offline WAV — no model, no API key. 给 AI 用的 8bit/16bit 游戏音乐工作台：写乐谱，不是抽卡。
+- [narrastory/retro-music-toolkit](https://github.com/narrastory/retro-music-toolkit) ⭐3 — A deterministic 8/16-bit game music workstation for AI agents. Write JSON scores, validate harmony, render offline WAV — no model, no API key. 给 AI 用的 8bit/16bit 游戏音乐工作台：写乐谱，不是抽卡。
 - [xiebaiyuan/CatDogTrace](https://github.com/xiebaiyuan/CatDogTrace) ⭐2 — 用一套数字指纹归因流程，把候选换成狗猫品种。附对照组：与库内任何品种都无生成关系的均匀随机整数，同样拿到 81.73%~99.999% 的品种族概率。
 - [SilverCrossing/approval-note-card](https://github.com/SilverCrossing/approval-note-card) ⭐1
 - [SilverCrossing/outside-access-guard](https://github.com/SilverCrossing/outside-access-guard) ⭐2
@@ -1508,31 +1506,31 @@
 - [43aquarius/luna-fact-gate](https://github.com/43aquarius/luna-fact-gate) — 回答前先验事实，防止自我美化
 - [43aquarius/luna-gate-pulse](https://github.com/43aquarius/luna-gate-pulse) — 高频筛选时自查阈值是否钝化
 - [43aquarius/luna-plugin-tester](https://github.com/43aquarius/luna-plugin-tester) — 插件改动后快速对比测试
-- [louxi9/luoxi-dsh](https://github.com/louxi9/luoxi-dsh)
+- [louxi9/luoxi-dsh](https://github.com/louxi9/luoxi-dsh) ⭐1
 - [liu-Daniel7/search-school-sci-skill](https://github.com/liu-Daniel7/search-school-sci-skill) — 查任意大学任意学院的科研产出，总结成可视化excel
 - [43aquarius/luna-threshold-pause](https://github.com/43aquarius/luna-threshold-pause) — 信息摄入前先校验阈值，防止疲劳放水
 - [43aquarius/luna-no-fluff](https://github.com/43aquarius/luna-no-fluff) — 剥离营销话术，直讲原理的干货技能
-- [43aquarius/luna-threshold-guard](https://github.com/43aquarius/luna-threshold-guard) — 防阈值钝化：识别高频筛选疲劳并触发纯粹休整
+- [43aquarius/luna-threshold-guard](https://github.com/43aquarius/luna-threshold-guard) ⭐1 — 防阈值钝化：识别高频筛选疲劳并触发纯粹休整
 - [Evil-Wideplain/kanbanniang](https://github.com/Evil-Wideplain/kanbanniang) ⭐1 — DSH 插件（DeepSeek Harness）：Tauri 2 + Live2D 桌面看板娘，内置 MCP 服务（11 个工具，Streamable HTTP）。安装后自动拉起看板娘，并把工具注入为 mcp__kanbanniang__*；兼容 Claude Desktop 等任意 MCP 客户端。
 - [smallhug/tkless](https://github.com/smallhug/tkless) — 为 AI Agent 提供低 Token 网页提取、搜索与 MCP 接入的 Rust 工具
-- [gx18391303625-afk/xander-zaozao-xiaban](https://github.com/gx18391303625-afk/xander-zaozao-xiaban) ⭐3 — Xander（自用）早早下班小助手
-- [EcRal5t/everything-search-mcp](https://github.com/EcRal5t/everything-search-mcp) — Windows file search MCP server powered by Everything
+- [gx18391303625-afk/xander-zaozao-xiaban](https://github.com/gx18391303625-afk/xander-zaozao-xiaban) ⭐6 — Xander（自用）早早下班小助手
+- [EcRal5t/everything-search-mcp](https://github.com/EcRal5t/everything-search-mcp) ⭐2 — Windows file search MCP server powered by Everything
 - [0xyxy/codex-collab](https://github.com/0xyxy/codex-collab) — 把 OpenAI Codex CLI 当供应商而非顾问：派活强制带验收标准+自测脚本，本地跑测试，失败丢原文回去。含并行派活与真单会话多轮。
-- [Q2667671398/lingshu-skill](https://github.com/Q2667671398/lingshu-skill) — Brain-inspired persistent memory, persona and growth system for AI coding agents. Pure Python, zero dependencies, local-only.
+- [Q2667671398/lingshu-skill](https://github.com/Q2667671398/lingshu-skill) ⭐3 — Brain-inspired persistent memory, persona and growth system for AI coding agents. Pure Python, zero dependencies, local-only.
 - [dongasai/dsh_setting_pro](https://github.com/dongasai/dsh_setting_pro)
 - [Lumos-789/VoiceTranser](https://github.com/Lumos-789/VoiceTranser) — 🎙️ Voice input → AI-refined prompt → auto-paste. Speak to your AI coding assistant naturally.
-- [KurutoDenzeru/tersio](https://github.com/KurutoDenzeru/tersio) ⭐52 — ✂️ Token saver & usage tracker for coding agents: Caveman, RTK, Ponytail, Tokenfold, CodeGraph, and a gain dashboard — one-command combos over one shared extension tree.
+- [KurutoDenzeru/tersio](https://github.com/KurutoDenzeru/tersio) ⭐53 — ✂️ Token saver & usage tracker for coding agents: Caveman, RTK, Ponytail, Tokenfold, CodeGraph, and a gain dashboard — one-command combos over one shared extension tree.
 - [John-20260101/zgs-ppt](https://github.com/John-20260101/zgs-ppt) ⭐6 — 全国大学生职业规划大赛（第四届）展示 PPT 生成技能：17 种页型、阅读型版面（12 页起）、双层审计与 PDF 预览，参考上一届金奖结构
 - [147247586/wechat-companion](https://github.com/147247586/wechat-companion) — WeChatAgent companion layer: images, proactive recall, voice, local ASR. Requires Bridge login.
 - [reaxlll/emotional-memory](https://github.com/reaxlll/emotional-memory) — 情感状态与记忆检索：把带时间戳的情绪注解算成可用的状态，把上千条经历组织成能翻的树。零依赖。
-- [luffysolution-svg/sanmu-skills](https://github.com/luffysolution-svg/sanmu-skills) ⭐15 — Sanmu's Agent Skills collection. Academic PDFs, textbooks and slides to Markdown with LaTeX validation, high-resolution figures and Zotero workflows.
+- [luffysolution-svg/sanmu-skills](https://github.com/luffysolution-svg/sanmu-skills) ⭐19 — Sanmu's Agent Skills collection. Academic PDFs, textbooks and slides to Markdown with LaTeX validation, high-resolution figures and Zotero workflows.
 - [JimLiu/open-artifacts](https://github.com/JimLiu/open-artifacts) ⭐6425 — Run Claude Design locally as an Agent Skill — Cursor, Codex, DeepSeek Harness & more. Produce polished UI mockups, prototypes, decks & wireframes as self-contained HTML, without claude.ai/design. Best with Opus or Claude.
 - [altmanWang/dsh_plugin_btc_dashboard](https://github.com/altmanWang/dsh_plugin_btc_dashboard) — OKX BTC DASHBOARD
 - [43aquarius/luna-threshold-sense](https://github.com/43aquarius/luna-threshold-sense) — 阈值钝化微感知
 - [43aquarius/luna-threshold-drift](https://github.com/43aquarius/luna-threshold-drift) — 刻意开一小段无门槛放漂窗口以校准阈值
 - [sleepwalk2887/transproof](https://github.com/sleepwalk2887/transproof) — 一个出于翻译校对文献需求而做的小工具
 - [HtO404/screenshotpro](https://github.com/HtO404/screenshotpro) — 实测 UI 截图：捕获窗口或网页，保持矩形尺寸与实测值完全一致，绘制框体、数字、箭头、像素化效果并附带图例，通过 15 项断言验证该图像，可用于制作使用手册、操作说明、流程文档、软件工具功能演示等场景
-- [simular-ai/box-plugin](https://github.com/simular-ai/box-plugin) ⭐3 — box by Simular: plugins that add box (a cloud computer your agent drives over MCP) to Claude Code, DeepSeek Harness and other agents
+- [simular-ai/box-plugin](https://github.com/simular-ai/box-plugin) ⭐8 — box by Simular: plugins that add box (a cloud computer your agent drives over MCP) to Claude Code, DeepSeek Harness and other agents
 - [MrLsss/cyber-self](https://github.com/MrLsss/cyber-self) — cyber-self —— 赛博镜像：为每个身份建一座本地资料库，收集、整理、索引你的数据，随时用提问的方式复用它。
 - [snail30xx/dafeiyu](https://github.com/snail30xx/dafeiyu)
 - [shiliman/better-plugin-combine-dsh-society](https://github.com/shiliman/better-plugin-combine-dsh-society) — 更好的插件交互思路，参考公司的部门协作思路，创立前台来进行更大程度的统合
@@ -1543,7 +1541,7 @@
 - [43aquarius/luna-threshold-cool](https://github.com/43aquarius/luna-threshold-cool) — 高频筛选后刻意冷却阈值，复苏判断心态
 - [Lumos-789/baton](https://github.com/Lumos-789/baton) — Ticket/DAG/session-subagent control plane over OpenSpec changes — deterministic actions, one isolated git worktree per assignment, sealed receipts as the only success evidence.
 - [Lumos-789/make-it-a-bit-better](https://github.com/Lumos-789/make-it-a-bit-better) — A skill plugin that runs an autonomous product-polish loop: one small, verified improvement per round, accumulated round after round.
-- [Lumos-789/malo-browser](https://github.com/Lumos-789/malo-browser) — Scripted browser demo tool: scene-driven Electron stage, headless 1080p30 recording with evidence, director console and loopback control API.
+- [Lumos-789/malo-browser](https://github.com/Lumos-789/malo-browser) ⭐2 — Scripted browser demo tool: scene-driven Electron stage, headless 1080p30 recording with evidence, director console and loopback control API.
 - [LeoLourson/MacroStress-DSH](https://github.com/LeoLourson/MacroStress-DSH) ⭐5 — Plugin-based macro stress testing over MCP. A person names an event; an LLM agent writes the scenario from a corpus of sources, and the person approves it. Models in levels, from the economy to industries and companies, fill in the paths and reprice positions; each model and asset type is a plugin. Output: loss quantiles, ES95, scenario price.
 - [yjl9903/AnimeGarden](https://github.com/yjl9903/AnimeGarden) ⭐1455 — 動漫花園 镜像站 | 动画 BT 资源聚合站 | 动画 BT 资源开放接口
 - [dsh-agent-roster/openmanus](https://github.com/dsh-agent-roster/openmanus) — Agent Roster 档案：OpenManus 的规划/编码/浏览器三个代理提示词迁移。
@@ -1551,28 +1549,28 @@
 - [dsh-agent-roster/agent-teams](https://github.com/dsh-agent-roster/agent-teams) — Agent Roster 档案：wshobson/agents 的 agent-teams 团队迁移（队长/实现/审查/调试）。
 - [flowleap-ai/flowleap-methods](https://github.com/flowleap-ai/flowleap-methods) — Patent work methods (skills) for FlowLeap Patent AI agents
 - [zengyuxiang0921/RemoteDSH](https://github.com/zengyuxiang0921/RemoteDSH) ⭐1 — 连接世界各地的蓝色大肥鱼！
-- [bingshang04/history-axis](https://github.com/bingshang04/history-axis) ⭐3 — 史纲 · 毛中特 时间轴 — 近现代史纲要 × 毛中特 交互式考点可视化（地图 / 时间轴 / 理论图谱）
-- [poco-ai/Agentero](https://github.com/poco-ai/Agentero) ⭐3498 — Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
+- [bingshang04/history-axis](https://github.com/bingshang04/history-axis) ⭐8 — 史纲 · 毛中特 时间轴 — 近现代史纲要 × 毛中特 交互式考点可视化（地图 / 时间轴 / 理论图谱）
+- [poco-ai/Agentero](https://github.com/poco-ai/Agentero) ⭐3500 — Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
 - [KeNan2025/inkstone](https://github.com/KeNan2025/inkstone) — 砚台 · Inkstone — sync a local LaTeX project to CSTCloud Overleaf, compile it server-side, and return diagnostics for the agent to fix. No local TeX required.
-- [Wattson-Law/Xiaobai-Reasearch](https://github.com/Wattson-Law/Xiaobai-Reasearch) ⭐4 — 【官方收录】面向个人开发者与团队公司的深度调研引擎（120+ 份标杆报告蒸馏 · 5 分钟看懂陌生赛道 · 包含自研成本核算与外部采购选型的科学抉择 · 出版级 Word 直出）
+- [Wattson-Law/Xiaobai-Reasearch](https://github.com/Wattson-Law/Xiaobai-Reasearch) ⭐5 — 【官方收录】面向个人开发者与团队公司的深度调研引擎（120+ 份标杆报告蒸馏 · 5 分钟看懂陌生赛道 · 包含自研成本核算与外部采购选型的科学抉择 · 出版级 Word 直出）
 - [Lumos-789/guster](https://github.com/Lumos-789/guster) — Guster — audit and evolve agent context across one project, a group of repos, a hub, or a whole machine.
 - [anjiecobamboo-blip/ai-project-delivery](https://github.com/anjiecobamboo-blip/ai-project-delivery) — AI 项目交付方法论：跨 harness 的 Agent Skill，含非技术用户模式（DeepSeek Harness / Claude Code / Codex）
 - [NoneFire/drender](https://github.com/NoneFire/drender) ⭐1 — An open-source renderer for the md-report/1 format: Markdown plus declared SQLite/CSV datasets becomes one offline, interactive HTML report or dashboard.
 - [01men/boxfill](https://github.com/01men/boxfill) — 装柜数量计算器 · 集装箱装载方案测算 + MCP 服务（H5 网页端与 Agent 共用同一套装箱引擎，299 测试 / 12 工具）
-- [orca-zhang/filens](https://github.com/orca-zhang/filens) ⭐75 — 📄🔍 Office / PDF / iWork / CAD / 3D / RAW / 360° 🔒 Browser-local preview & conversion 🤖 Agent CLI with OCR, structured text & layout extraction ⚡ Rust + WebAssembly 🧩 Vue 3 integration. Open-source, local-first. Your files, your device.   🔒 在浏览器本地完成预览与转换 🤖 具备 OCR、结构化文本及版面提取功能的 Agent 命令行工具 (CLI）🧩 开源，优先采用本地处理模式。文件归你所有，全程在你的设备上完成。
+- [orca-zhang/filens](https://github.com/orca-zhang/filens) ⭐77 — 📄🔍 Office / PDF / iWork / CAD / 3D / RAW / 360° 🔒 Browser-local preview & conversion 🤖 Agent CLI with OCR, structured text & layout extraction ⚡ Rust + WebAssembly 🧩 Vue 3 integration. Open-source, local-first. Your files, your device.   🔒 在浏览器本地完成预览与转换 🤖 具备 OCR、结构化文本及版面提取功能的 Agent 命令行工具 (CLI）🧩 开源，优先采用本地处理模式。文件归你所有，全程在你的设备上完成。
 - [BinLe1988/polybot](https://github.com/BinLe1988/polybot) ⭐1 — bot for polymarket
-- [SanZiNEO/resume-builder](https://github.com/SanZiNEO/resume-builder) ⭐16
+- [SanZiNEO/resume-builder](https://github.com/SanZiNEO/resume-builder) ⭐19
 - [specstream/specstream-tools](https://github.com/specstream/specstream-tools) — The live web data engine. Search API: the most accurate web search API in the world, $5 per 1,000 searches (specstream.ai/benchmarks). Extract API: $0.80 per 1,000 pages. Deep Search: structured rows.
 - [kylerky/eedsh](https://github.com/kylerky/eedsh)
 - [wodaimnd/plugin](https://github.com/wodaimnd/plugin)
 - [wodaimnd/apk-lab](https://github.com/wodaimnd/apk-lab) — Left-sidebar panel for the APK lab: scans the workspace for APKs, builds the first mt MCP call, and appends the analysis record to a note file in the workspace.
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) — Multi-engine web search & page fetching MCP server
-- [alchaincyf/huashu-excel](https://github.com/alchaincyf/huashu-excel) ⭐490 — 数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。
+- [alchaincyf/huashu-excel](https://github.com/alchaincyf/huashu-excel) ⭐504 — 数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。
 - [Toska1102/POI_theme-dsh-startup-screen](https://github.com/Toska1102/POI_theme-dsh-startup-screen)
 - [wodaimnd/winpilot](https://github.com/wodaimnd/winpilot) — 微信小程序控制台：把 winpilot CLI 暴露成模型工具，并提供连接、项目、截图与诊断的配置面板。
 - [ShirasawaTopaz/sekai](https://github.com/ShirasawaTopaz/sekai) ⭐1
-- [AshenSeeker/lit-report-ppt](https://github.com/AshenSeeker/lit-report-ppt) ⭐3 — 一篇论文 PDF → 默认三份产物：中文组会文献汇报 PPT（.pptx）+ 逐页讲解稿（.docx）+ 双色答辩预测问答（.html)。抽文本、裁图、排版、自检全自动；前两份同源于 content.json，第三份用 qa.json，材料都出自同一篇论文。版式量自真实汇报稿。
-- [Kandecho/Video-Reader](https://github.com/Kandecho/Video-Reader) ⭐1 — MCP video reader for Bilibili, YouTube and local files; queues/history plus Scroll Agent for an independent Bilibili account, inbox and authorized delivery.
+- [AshenSeeker/lit-report-ppt](https://github.com/AshenSeeker/lit-report-ppt) ⭐5 — 一篇论文 PDF → 默认三份产物：中文组会文献汇报 PPT（.pptx）+ 逐页讲解稿（.docx）+ 双色答辩预测问答（.html)。抽文本、裁图、排版、自检全自动；前两份同源于 content.json，第三份用 qa.json，材料都出自同一篇论文。版式量自真实汇报稿。
+- [Kandecho/Video-Reader](https://github.com/Kandecho/Video-Reader) ⭐2 — MCP video reader for Bilibili, YouTube and local files; queues/history plus Scroll Agent for an independent Bilibili account, inbox and authorized delivery.
 - [BarrierFly/approval-detail-plugin](https://github.com/BarrierFly/approval-detail-plugin) — 显示申请权限的详细信息
 - [luchengfj/qq-bot](https://github.com/luchengfj/qq-bot)
 - [flyinghouse-ma/dsha-tts-bridge](https://github.com/flyinghouse-ma/dsha-tts-bridge)
@@ -1582,46 +1580,46 @@
 - [Laixiaomin001/dshm-local-superagent](https://github.com/Laixiaomin001/dshm-local-superagent) ⭐1 — 本地运行、可审计的 agent 框架：主会话判断并派单，目录队列交给子会话执行，流水、事实卡和续点全部落盘。
 - [YangYhx/yanghx-dsh-quick-notes](https://github.com/YangYhx/yanghx-dsh-quick-notes) — dsh的笔记插件
 - [walvka-code/proj-doc-builder](https://github.com/walvka-code/proj-doc-builder) ⭐1 — Turn a codebase into documentation an AI can read: outline per source directory, hash-based change baseline, recoverable publishing, and a verify-then-load reader.
-- [visualcjy/nyaterm-bridge](https://github.com/visualcjy/nyaterm-bridge) ⭐1 — Run AI commands in real NyaTerm terminal sessions, with a per-workspace allowlist over NyaTerm groups and hosts.
+- [visualcjy/nyaterm-bridge](https://github.com/visualcjy/nyaterm-bridge) ⭐2 — Run AI commands in real NyaTerm terminal sessions, with a per-workspace allowlist over NyaTerm groups and hosts.
 - [ooooooomygosh/paper-research-coach](https://github.com/ooooooomygosh/paper-research-coach) ⭐3 — A source-grounded research reading coach with a local PDF workbench, Zotero sync, and portable agent skill.
 - [Morange1/Glean-](https://github.com/Morange1/Glean-)
-- [dengyinxi100-crypto/ai-calendar-deepseek-harness](https://github.com/dengyinxi100-crypto/ai-calendar-deepseek-harness)
+- [dengyinxi100-crypto/ai-calendar-deepseek-harness](https://github.com/dengyinxi100-crypto/ai-calendar-deepseek-harness) ⭐2
 - [mryouyouHK/youyou-work-hours](https://github.com/mryouyouHK/youyou-work-hours) — Clock in and out, configure the schedule, and review average hours by calendar, year or list
-- [hongmaple0820/radarforge](https://github.com/hongmaple0820/radarforge) ⭐3 — AI 资讯雷达 2.0 是一个 AI 原生的自媒体工作流平台。它把自媒体创作者的一天压缩成四步——AI 搜索找线索、六步流水线出图文稿、三通道渲染出视频成片、一键排版适配微信。全程只有「确认」动作需要人：确认选题方向、确认发布
+- [hongmaple0820/radarforge](https://github.com/hongmaple0820/radarforge) ⭐11 — AI 资讯雷达 2.0 是一个 AI 原生的自媒体工作流平台。它把自媒体创作者的一天压缩成四步——AI 搜索找线索、六步流水线出图文稿、三通道渲染出视频成片、一键排版适配微信。全程只有「确认」动作需要人：确认选题方向、确认发布
 - [li-bruce/VibeLens](https://github.com/li-bruce/VibeLens) — Understand and debug AI-built software through state graphs.
 - [AyanamiiiRei/agent-interactive-terminal](https://github.com/AyanamiiiRei/agent-interactive-terminal) ⭐5 — Stateful PTY terminal sessions for LLM agents: screen snapshots, key input, wait conditions, and a terminal a human and an agent can share.
 - [kianajunjie/hippocampus_22](https://github.com/kianajunjie/hippocampus_22) ⭐4 — 陪伴型机器人的情感记忆层：事件编码、情绪加权遗忘、联想召回、关系与技能，还会承认自己记不清｜An emotion-weighted memory layer for long-running companion bots.
-- [HiAi-gg/docsmint](https://github.com/HiAi-gg/docsmint) ⭐73 — Self-hosted knowledge base and wiki that your AI agents can read and edit. Rich editor, hybrid search + GraphRAG, built-in MCP server, REST, SDK and CLI. Docker or Cloud.
-- [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐5275 — Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.
+- [HiAi-gg/docsmint](https://github.com/HiAi-gg/docsmint) ⭐74 — Self-hosted knowledge base and wiki that your AI agents can read and edit. Rich editor, hybrid search + GraphRAG, built-in MCP server, REST, SDK and CLI. Docker or Cloud.
+- [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐6740 — Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.
 - [dripdry-jung494/whalefeed](https://github.com/dripdry-jung494/whalefeed) — Download whalefeed installers via direct or mirror links for quick Windows setup and easy access.
 - [chenacc1/agentbridge](https://github.com/chenacc1/agentbridge) ⭐2 — 用微信扫码从手机控制电脑上运行中的编程 Agent（Claude Code / Codex / DeepSeek Harness / DSH Desktop）。电脑是唯一执行端，凭据不出本机。DSH Desktop 插件已上架插件市场。
 - [43aquarius/luna-sincerity-lens](https://github.com/43aquarius/luna-sincerity-lens) — 用干货与诚意标准筛选和推荐内容的方法论
-- [zzzgydi/verge-browser](https://github.com/zzzgydi/verge-browser) ⭐29 — Self-hosted browser sandbox for AI agents. Chromium, CDP, Playwright, noVNC/Xpra, persistent sessions & human takeover.
+- [zzzgydi/verge-browser](https://github.com/zzzgydi/verge-browser) ⭐31 — Self-hosted browser sandbox for AI agents. Chromium, CDP, Playwright, noVNC/Xpra, persistent sessions & human takeover.
 - [zccz14/eXe](https://github.com/zccz14/eXe) ⭐1 — eXe (Executable) — zero-trusted devices execution plane. 远程设备连接执行
 - [wyf929597870/shiwen-dsh](https://github.com/wyf929597870/shiwen-dsh) — 以 Agent 为入口的个人记录、资料整理与创作工作台
 - [yikart/AiToEarn](https://github.com/yikart/AiToEarn) ⭐31456 — Let's use AI to Earn!
 - [Luislariosss/PLUGIN-DSH-WORKER](https://github.com/Luislariosss/PLUGIN-DSH-WORKER) ⭐1 — Puente Claude Code <-> DeepSeek Harness: delega tareas a DSH y usa sus workers (Agent Teams) desde Claude Code
-- [QuestMeet/questmeet-skill](https://github.com/QuestMeet/questmeet-skill) ⭐384 — This Skill lets your AI agent connect you with the right people or their bots (mostly closed-source) in the opportunity network.
+- [QuestMeet/questmeet-skill](https://github.com/QuestMeet/questmeet-skill) ⭐422 — This Skill lets your AI agent connect you with the right people or their bots (mostly closed-source) in the opportunity network.
 - [shiein/deepseek-harness-plugins](https://github.com/shiein/deepseek-harness-plugins)
-- [borui1757-cmd/claim-verify-wsc](https://github.com/borui1757-cmd/claim-verify-wsc) — Verify what AI agents claim they did — against real OS state, with signed receipts
-- [uhygyuf/quantitativeTrading-source-reliable](https://github.com/uhygyuf/quantitativeTrading-source-reliable) — Verified, agent-collectable sources for quantitative finance and crypto trading: regulator filings, PIT fundamentals, macro, exchange APIs, on-chain data and archives, each with authority tier and freshness probes. · 量化金融与加密交易信源注册表：监管原始文件、PIT 基本面、宏观、交易所 API、链上数据与归档，带权威分级与时效探测。
+- [borui1757-cmd/claim-verify-wsc](https://github.com/borui1757-cmd/claim-verify-wsc) ⭐1 — Verify what AI agents claim they did — against real OS state, with signed receipts
+- [hanwang-ai/quantitativeTrading-source-reliable](https://github.com/hanwang-ai/quantitativeTrading-source-reliable) ⭐1 — Verified, agent-collectable sources for quantitative finance and crypto trading: regulator filings, PIT fundamentals, macro, exchange APIs, on-chain data and archives, each with authority tier and freshness probes. · 量化金融与加密交易信源注册表：监管原始文件、PIT 基本面、宏观、交易所 API、链上数据与归档，带权威分级与时效探测。
 - [dataelement/bisheng](https://github.com/dataelement/bisheng) ⭐12767 — BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.
 - [Wanderer2814/gzh-huashuo-skill](https://github.com/Wanderer2814/gzh-huashuo-skill) — For the design on the gzh "Hua Shuo International Economic Law"
 - [back4app/back4app-plugin](https://github.com/back4app/back4app-plugin) ⭐4 — Back4app plugin for AI agents: deploy anything that runs in a container and get a live HTTPS address. No account needed to start.
-- [show-thesky/every-thing-is-possible](https://github.com/show-thesky/every-thing-is-possible) ⭐1 — 这是一个学习仓库
-- [Mydogsname/dieci-compiler](https://github.com/Mydogsname/dieci-compiler)
+- [show-thesky/bing](https://github.com/show-thesky/bing) ⭐1 — 这是一个学习仓库
+- [Mydogsname/dieci-compiler](https://github.com/Mydogsname/dieci-compiler) ⭐1
 - [Revcloudi/Cortex](https://github.com/Revcloudi/Cortex) ⭐3 — local-first pentest intelligence hub. One SQLite memory shared by a pure stdio MCP server for agents, a ctx CLI and a desktop dashboard for humans.
 - [43aquarius/luna-rest-guard](https://github.com/43aquarius/luna-rest-guard) — 定期休整防数据疲劳
 - [zhougaoang/thought-constellation](https://github.com/zhougaoang/thought-constellation)
-- [MoYan1638/love-companion](https://github.com/MoYan1638/love-companion) ⭐6 — AI Love Companion Skill - 恋人主题AI角色扮演技能包 | 8套预设人设 | 自定义配置 | 记忆系统 | 情感识别 | 开源（CC BY-NC 4.0）
+- [MoYan1638/love-companion](https://github.com/MoYan1638/love-companion) ⭐10 — AI Love Companion Skill - 恋人主题AI角色扮演技能包 | 8套预设人设 | 自定义配置 | 记忆系统 | 情感识别 | 开源（CC BY-NC 4.0）
 - [stickerwu/stickerwu-imagegen](https://github.com/stickerwu/stickerwu-imagegen)
 - [johnsonspirit/ocean-wave-theme](https://github.com/johnsonspirit/ocean-wave-theme) — Animated ocean waves with a whale swimming behind the page, plus translucent surfaces.
-- [zh-xx/Antu](https://github.com/zh-xx/Antu) ⭐9 — Antu · Legal Diagrams turns case JSON into one offline HTML diagram—timelines, procedures, relationships, and court reasoning—for AI agents and legal professionals.
+- [zh-xx/Antu](https://github.com/zh-xx/Antu) ⭐10 — Antu · Legal Diagrams turns case JSON into one offline HTML diagram—timelines, procedures, relationships, and court reasoning—for AI agents and legal professionals.
 - [mkm72/Goblin-Bench](https://github.com/mkm72/Goblin-Bench)
 - [LoneLeave/aiplug](https://github.com/LoneLeave/aiplug) — Import local AI-assistant histories (Claude Code, Codex, WorkBuddy, Cursor, Trae) into DeepSeek Harness as resumable sessions, plus a Web panel to preview and file them.
-- [HH56715/qq-bridge](https://github.com/HH56715/qq-bridge) ⭐1 — Persona switch for qq-bridge: one persona globally, or one per QQ conversation.
+- [HH56715/qq-bridge](https://github.com/HH56715/qq-bridge) ⭐2 — Persona switch for qq-bridge: one persona globally, or one per QQ conversation.
 - [tia-forge/tiaforge-plugins](https://github.com/tia-forge/tiaforge-plugins) ⭐2 — TIA Portal MCP server bundle for AI clients — WorkBuddy / CodeBuddy / DSH / Claude Code / Cursor / pi / Doubao: skills + slash commands + MCP gateway for Siemens PLC engineering automation.
-- [zhangcaiqian/zsxq-skill](https://github.com/zhangcaiqian/zsxq-skill) ⭐1 — 让 Agent 将订阅的知识星球内容整理为个人知识库
+- [zhangcaiqian/zsxq-skill](https://github.com/zhangcaiqian/zsxq-skill) ⭐2 — 让 Agent 将订阅的知识星球内容整理为个人知识库
 - [cenglin123/ocsr](https://github.com/cenglin123/ocsr) — OCSR: governance skill for running heterogeneous subagents via headless opencode run
 - [nisang/sang-prompts](https://github.com/nisang/sang-prompts) — sang-prompts
 - [YuLab-SMU/Rho](https://github.com/YuLab-SMU/Rho) ⭐79 — 🔬 The workspace for you and agents. Discover questions in the data; test explanations against the results.
@@ -1633,28 +1631,28 @@
 - [shiker1996/jianzi-editroom](https://github.com/shiker1996/jianzi-editroom) ⭐23 — 见字 · 公众号编辑工作台：本地优先的中文内容编辑与图文生产工作台
 - [Edsenpai/page-between](https://github.com/Edsenpai/page-between)
 - [wujiaxiao69-arch/manju-fenjing-check](https://github.com/wujiaxiao69-arch/manju-fenjing-check) — Storyboard quality linter for AI short-form drama: face drift, timing collapse, freeze-frame breaks, sensitive terms — graded report.
-- [wet86y/voice-terminal](https://github.com/wet86y/voice-terminal) ⭐7 — Windows 上的个人语音 Agent：低延迟语音交互、易配置、低占用。
+- [wet86y/Asonai](https://github.com/wet86y/Asonai) ⭐8 — Windows 上的个人语音 Agent：低延迟语音交互、易配置、低占用。
 - [CarryChang/dsh-task2docker-studio](https://github.com/CarryChang/dsh-task2docker-studio) ⭐1 — 把本机跑不动/不敢跑的任务下发到你自己的 SSH 服务器执行：Docker 容器隔离运行 + scp 文件传输 + 状态/日志跟随监控，厂家中立，附带可装进 Claude Code/Cursor/Copilot 的通用 Agent Skill。
 - [Luca-42/saber-dsh-plugin](https://github.com/Luca-42/saber-dsh-plugin)
 - [Gaffsailstenopterygiusquadrisicissus463/plugin-hub](https://github.com/Gaffsailstenopterygiusquadrisicissus463/plugin-hub) — Orchestrate out-of-process Rust plugins via contract center, registry, event bus, MCP tools, and a web console.
 - [2856964164-lab/deepseek](https://github.com/2856964164-lab/deepseek) — 开机动画
 - [Qiuses/neatfeed](https://github.com/Qiuses/neatfeed) — A local library for creators: crawl the sites you follow, then search and export your own archive. (WIP)
 - [zo0043/aby](https://github.com/zo0043/aby) — A-share (510300) multi-agent game sandbox: 30 psychology-driven agents, 5-min replay, news/sentiment branches, probabilistic forecasts scored against real outcomes. Local research tool — not investment advice.
-- [tw93/Mole](https://github.com/tw93/Mole) ⭐79597 — 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
+- [tw93/Mole](https://github.com/tw93/Mole) ⭐79617 — 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
 - [bw496915-cmyk/Sports-desk-ops](https://github.com/bw496915-cmyk/Sports-desk-ops) ⭐2
-- [Scodive/Paper-Agent-Skills](https://github.com/Scodive/Paper-Agent-Skills) ⭐22 — A comprehensive library of AI agent skills for academic research and writing, designed to be used by autonomous agents to generate high-quality research outputs.
+- [Scodive/Paper-Agent-Skills](https://github.com/Scodive/Paper-Agent-Skills) ⭐25 — A comprehensive library of AI agent skills for academic research and writing, designed to be used by autonomous agents to generate high-quality research outputs.
 - [a2092776074-collab/-](https://github.com/a2092776074-collab/-) — 插件
 - [zhanjing617/SoftPet-Plugin](https://github.com/zhanjing617/SoftPet-Plugin)
 - [Xuanminggod/Xuanminggod-s-repository](https://github.com/Xuanminggod/Xuanminggod-s-repository)
 - [newpage1/ascend-npu-profiling-tuning-skill](https://github.com/newpage1/ascend-npu-profiling-tuning-skill)
 - [Mhk0416/control-plot-lab-github](https://github.com/Mhk0416/control-plot-lab-github)
-- [extrastu/pinterest-collect](https://github.com/extrastu/pinterest-collect) ⭐2 — Your Pinterest saves on the left, a personalized Pinterest feed on the right. Hit ♥ on anything you like and it lands in your collection.
+- [extrastu/pinterest-collect](https://github.com/extrastu/pinterest-collect) ⭐1 — Your Pinterest saves on the left, a personalized Pinterest feed on the right. Hit ♥ on anything you like and it lands in your collection.
 - [juliiiiiiiu/session-stickies-manage-your-attention](https://github.com/juliiiiiiiu/session-stickies-manage-your-attention) ⭐3 — Session Stickies - Manage Your Attention: keep session notes and follow-ups beside your agent tasks.
 - [foukusa/stca-agent-skill](https://github.com/foukusa/stca-agent-skill) ⭐1 — Agent skill for original STCA polymer screening, rule extraction and rule-guided candidate design.
-- [runzhliu/welink](https://github.com/runzhliu/welink) ⭐342 — 🔍微信聊天数据分析的本地化AI-agent(Docker/Windows/MacOS) · AI分身 / 大模型分析 / 好友排行 / 词云 / 情感趋势 / 群聊画像
+- [runzhliu/welink](https://github.com/runzhliu/welink) ⭐350 — 🔍微信聊天数据分析的本地化AI-agent(Docker/Windows/MacOS) · AI分身 / 大模型分析 / 好友排行 / 词云 / 情感趋势 / 群聊画像
 - [chenhao233/pmnote-agent-plugin](https://github.com/chenhao233/pmnote-agent-plugin)
 - [nacivageer/framedelta](https://github.com/nacivageer/framedelta) — Measure what changes in a short clip — jumps, swaps, drifts, fades — with one labelled image. Not a cut detector.
-- [NESRINEJOUINI08/magpie-our-free-model](https://github.com/NESRINEJOUINI08/magpie-our-free-model) ⭐2 — Integrate Our Free Model into Magpie with automatic service management, unified anonymous/Kilo, EAC and account channels, plus a browser console.
+- [NESRINEJOUINI08/magpie-our-free-model](https://github.com/NESRINEJOUINI08/magpie-our-free-model) ⭐1 — Integrate Our Free Model into Magpie with automatic service management, unified anonymous/Kilo, EAC and account channels, plus a browser console.
 - [physics31415926/fl-plugin-upgrade-workflow](https://github.com/physics31415926/fl-plugin-upgrade-workflow) ⭐1 — Configurable vLLM Plugin FL upgrade workflow with parallel backend validation and local dashboard
 - [Old-Friends-Gathering/sedimem](https://github.com/Old-Friends-Gathering/sedimem) ⭐2 — sedimem · 本地跨会话「自我迭代」记忆层：DSH / Codex CLI / Claude Code 共用一份只追加的真相层，重点治冗余·重复·冲突·过时（MCP + 四道写入卫生 + Agent 裁决闭环）
 - [dotv-ai/connectors](https://github.com/dotv-ai/connectors) — Connectors that let any coding agent drive the DOTV infinite canvas
@@ -1665,29 +1663,29 @@
 - [inboxxobni/hello-ben](https://github.com/inboxxobni/hello-ben)
 - [inboxxobni/hello-ana](https://github.com/inboxxobni/hello-ana)
 - [inboxxobni/hello-cleo](https://github.com/inboxxobni/hello-cleo)
-- [MatriQ/rea-gp](https://github.com/MatriQ/rea-gp) ⭐13 — Portable Agent Skill for Android game Google Play dependencies, resources, Firebase, and ads.
+- [MatriQ/rea-gp](https://github.com/MatriQ/rea-gp) ⭐16 — Portable Agent Skill for Android game Google Play dependencies, resources, Firebase, and ads.
 - [fiu-ai/mcp-server](https://github.com/fiu-ai/mcp-server) ⭐2 — A Model Context Protocol (MCP) server implementation for FIU AI services.
 - [bananaive/wanlu-strava-sync](https://github.com/bananaive/wanlu-strava-sync) — Agent Skill：将顽鹿骑行同步到 Strava，支持 FIT 校验与坐标检查。
 - [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) ⭐41478 — 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
 - [Albusriddle/lucubratio-public](https://github.com/Albusriddle/lucubratio-public) ⭐3 — Lucubratio 流水线 + 查看器：把任意课程内容编译成可离线学习的内容包，不含任何课程素材。名字取自拉丁语「夜间工作、挑灯夜读」——正是「自习」的本义。
 - [zbbsdsb/WAM-Framework](https://github.com/zbbsdsb/WAM-Framework) ⭐2 — Wait a minute
-- [kentzjh-cmd/tmem](https://github.com/kentzjh-cmd/tmem) ⭐3 — trace based agent memory system
-- [AIpRoBuilder/Utter](https://github.com/AIpRoBuilder/Utter) ⭐458 — The execution layer for AI agent capabilities. Turn complex procedures into interactive, executable workflows that agents can build, invoke, reuse, and evolve. Build once. Invoke anywhere. Evolve through use.
+- [kentzjh-cmd/tmem](https://github.com/kentzjh-cmd/tmem) ⭐4 — trace based agent memory system
+- [AIpRoBuilder/Utter](https://github.com/AIpRoBuilder/Utter) ⭐478 — The execution layer for AI agent capabilities. Turn complex procedures into interactive, executable workflows that agents can build, invoke, reuse, and evolve. Build once. Invoke anywhere. Evolve through use.
 - [lilinshuei/source-to-app](https://github.com/lilinshuei/source-to-app) ⭐2 — Source-to-App 2.1: reliable Electron, Forge and Tauri packaging with structured errors, Doctor, drift detection, diagnostics, smoke tests, SBOM, signing and delivery bundles. | 源码到双击即用 2.1：增加结构化错误、深度 Doctor、漂移检测、诊断包、真实 Electron CI、SBOM、签名和交付包。
 - [lilinshuei/phone-media-transfer-android-app](https://github.com/lilinshuei/phone-media-transfer-android-app) ⭐1 — Push videos and photos into Android apps that can't find their folder — and pull them back out. ADB + UI automation. | 把视频图片送进那些找不到文件夹的安卓 App，也能原样掏出来｜ADB + 界面自动化。
 - [lilinshuei/task-complete-chime](https://github.com/lilinshuei/task-complete-chime) ⭐1 — Your agent rings once when a task finishes — 12-second original chime, zero-dependency on Windows, or use your own audio. | Agent 干完活自动响一声｜12 秒原创提示音，Windows 零依赖，可换自己的音频。
 - [lilinshuei/blank-workbench](https://github.com/lilinshuei/blank-workbench) ⭐1 — One sentence, one working single-file dashboard — 20+ components, light/dark themes, responsive, zero dependencies. | 一句话生成能直接用的单文件工作台｜20+ 组件、明暗主题、响应式，零依赖双击即开。
-- [lilinshuei/pc-privacy-shield](https://github.com/lilinshuei/pc-privacy-shield) ⭐1 — Sensitive windows go black in screenshots, recordings and remote sessions while you keep using them — one-click privacy for Windows. | 截屏、录屏、远控时让敏感窗口自动变黑，本机照常使用｜Windows 一键隐私防护，零遮挡、零删除。
+- [lilinshuei/pc-privacy-shield](https://github.com/lilinshuei/pc-privacy-shield) ⭐3 — Sensitive windows go black in screenshots, recordings and remote sessions while you keep using them — one-click privacy for Windows. | 截屏、录屏、远控时让敏感窗口自动变黑，本机照常使用｜Windows 一键隐私防护，零遮挡、零删除。
 - [lilinshuei/novel-atlas](https://github.com/lilinshuei/novel-atlas) ⭐1 — Turn a novel into an offline world you can explore — reader, world map, character network and growth curves from one command. | 把一本小说变成能读、能点、能探索的离线世界｜阅读器、世界地图、人物关系、成长曲线，一条命令出成品。
 - [geml-spec/gemworks](https://github.com/geml-spec/gemworks) — GEML workflows for coding agents: a Claude Code plugin (a band above the prompt, a board), DeepSeek Harness and Pi adapters, an MCP server and a CLI.
-- [keli-wen/agy-staff](https://github.com/keli-wen/agy-staff) ⭐982 — Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.
-- [zsw1363574747/hk-jobmatch-ai](https://github.com/zsw1363574747/hk-jobmatch-ai) — 香港求职匹配台 · Local-first Hong Kong job-match workbench: scrape JobsDB, score every posting against your CV, and explain the salary and skills the market actually asks for. Zero-dependency Node app, runs on 127.0.0.1 only.
-- [Ethereal-Space-one/code2kb-agent-toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) ⭐86 — 面向 AI 编码助手的源码知识生产工具包：提取业务规则，生成可追溯的机器人问答知识 | An agent toolkit for evidence-backed knowledge from source code.
-- [chenzhenhong/English-Reader](https://github.com/chenzhenhong/English-Reader) ⭐1 — AI English reading studio: discover or import articles, get evidence-backed sentence-level analysis, and grow a personal knowledge base.
+- [keli-wen/agy-staff](https://github.com/keli-wen/agy-staff) ⭐988 — Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.
+- [zsw1363574747/hk-jobmatch-ai](https://github.com/zsw1363574747/hk-jobmatch-ai) ⭐1 — 香港求职匹配台 · Local-first Hong Kong job-match workbench: scrape JobsDB, score every posting against your CV, and explain the salary and skills the market actually asks for. Zero-dependency Node app, runs on 127.0.0.1 only.
+- [Ethereal-Space-one/code2kb-agent-toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) ⭐67 — 面向 AI 编码助手的源码知识生产工具包：提取业务规则，生成可追溯的机器人问答知识 | An agent toolkit for evidence-backed knowledge from source code.
+- [chenzhenhong/English-Reader](https://github.com/chenzhenhong/English-Reader) — AI English reading studio: discover or import articles, get evidence-backed sentence-level analysis, and grow a personal knowledge base.
 - [chensuqi631-max/zying-erp](https://github.com/chensuqi631-max/zying-erp) — gaoshutiao
 - [ekornhq/ekorn](https://github.com/ekornhq/ekorn) — Lossless, recallable tool-output packing for coding agents
 - [kolezka/design-studio](https://github.com/kolezka/design-studio) — Design and redesign UI as HTML drafts compared on a local canvas, without an external design service
-- [AIBanlv/AIBanlv-Bot](https://github.com/AIBanlv/AIBanlv-Bot) ⭐65 — AIBanlv Bot — An Open-Source AI Agent with a Face.
+- [AIBanlv/AIBanlv-Bot](https://github.com/AIBanlv/AIBanlv-Bot) ⭐108 — AIBanlv Bot — An Open-Source AI Agent with a Face.
 - [ac0033/skills](https://github.com/ac0033/skills) ⭐2 — 面向 Claude Code、Codex、DeepSeek Harness 及其他 Agent 的工具与插件集合。各工具独立维护、按需安装，涵盖产品设计、软件工程与交付。
 - [Jack11843121/stockmaster](https://github.com/Jack11843121/stockmaster) ⭐1 — 一站式 A股/港股智能投研终端：涨跌停扫描、连板与反转概率、右侧机会挖掘、涨停板策略回测、宏观政策研判、AI 对话投顾与自选持仓——数据与决策一体化，零外部行情依赖。
 - [champeil/deep_search_agent](https://github.com/champeil/deep_search_agent) — deepsearch agent
@@ -1695,36 +1693,36 @@
 - [JunGu-12138/Biomimetic-Memory-Plugin](https://github.com/JunGu-12138/Biomimetic-Memory-Plugin) — BMP，一种ai记忆基础设施，强化ai记忆
 - [sftc-mcp/sftc-open-cli](https://github.com/sftc-mcp/sftc-open-cli) — 顺丰同城开放平台CLI工具
 - [shaobrad639-cpu/jiwei](https://github.com/shaobrad639-cpu/jiwei) ⭐2 — 一个微信窗口装下所有琐碎：文章收藏、日程、灵感想法、报销记账。 发进来自动分好类，每早给你一份提要，周日发送周报。积微成著。
-- [JiamingShi-JsPhys/chelate-shell](https://github.com/JiamingShi-JsPhys/chelate-shell) ⭐11 — Orchestrating local agent skills into deterministic workflows. Built by @JiamingShi-JsPhys, Chelate Shell enforces a 4-layer routing architecture for research and engineering.
+- [JiamingShi-JsPhys/chelate-shell](https://github.com/JiamingShi-JsPhys/chelate-shell) ⭐13 — Orchestrating local agent skills into deterministic workflows. Built by @JiamingShi-JsPhys, Chelate Shell enforces a 4-layer routing architecture for research and engineering.
 - [grh-cb/excel2ppt-studio](https://github.com/grh-cb/excel2ppt-studio) — Excel2PPT Studio 插件与市场索引
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion) ⭐21283 — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
 - [HudsonHuang/agent-ear](https://github.com/HudsonHuang/agent-ear) — Offline ear for text-only agents: compile audio/video into one timestamped audio-score — 40ms event boundaries, word-level transcript, BPM/downbeats, and how far off a cut point is.
 - [good-saltfish/novel-deconstruct](https://github.com/good-saltfish/novel-deconstruct) ⭐1 — 本地优先的中文网文拆书 CLI：小说文本 → 章节切分 → 结构化拆书产物（Markdown+JSONL），证据可追溯，模型可插拔 | Local-first Chinese web-novel deconstruction CLI
 - [AMeYunCloud/renpy-toolkit](https://github.com/AMeYunCloud/renpy-toolkit) — Ren'Py translation and localization toolkit: generate, port, validate and back up translation files.
-- [zuomeizuoyang/legado-reader](https://github.com/zuomeizuoyang/legado-reader) ⭐1 — 自托管书源阅读器：把 Legado 书源的 JS 规则引擎搬到 Node 上跑，手机浏览器直接看。不含任何书源与书籍内容，源由使用者自行导入。
+- [zuomeizuoyang/legado-reader](https://github.com/zuomeizuoyang/legado-reader) ⭐2 — 自托管书源阅读器：把 Legado 书源的 JS 规则引擎搬到 Node 上跑，手机浏览器直接看。不含任何书源与书籍内容，源由使用者自行导入。
 - [Kanzhenijuede/aurabot-mod-douyin-chat](https://github.com/Kanzhenijuede/aurabot-mod-douyin-chat) — Aurabot 模块：让 aurabot-qq 驻扎抖音，读私信按人格回（默认只读）
 - [Jayden-ren/patch-relay](https://github.com/Jayden-ren/patch-relay) — AI 提可审查的 diff，你手动落地或一键应用；改完点一下把接力棒交回给 AI 继续分析。
-- [chengfeiai/audio-transcript-skill](https://github.com/chengfeiai/audio-transcript-skill) — 把录音转成可点时间码回听的交互纪要：本地 mlx-whisper 转写 + 双栏阅读器 + 六套皮肤（WorkBuddy 版 Skill）
+- [chengfeiai/audio-transcript-skill](https://github.com/chengfeiai/audio-transcript-skill) ⭐1 — 把录音转成可点时间码回听的交互纪要：本地 mlx-whisper 转写 + 双栏阅读器 + 六套皮肤（WorkBuddy 版 Skill）
 - [legen07/code-intel](https://github.com/legen07/code-intel) ⭐3
 - [Ghost233/GhostAgentSentinel](https://github.com/Ghost233/GhostAgentSentinel) — 面向各类 AI agent 的通用任务与运行状态监控工具
-- [Leon-S-7211/insight-charts](https://github.com/Leon-S-7211/insight-charts) ⭐4 — 研报级图表 Agent Skill：两套主题、七个 matplotlib 画法、放图时机与标题写法。Claude Code 插件 + DeepSeek Harness 插件。
+- [Leon-S-7211/insight-charts](https://github.com/Leon-S-7211/insight-charts) ⭐3 — 研报级图表 Agent Skill：两套主题、七个 matplotlib 画法、放图时机与标题写法。Claude Code 插件 + DeepSeek Harness 插件。
 - [thelittleshyboy/xd-to-html-mcp](https://github.com/thelittleshyboy/xd-to-html-mcp) ⭐1 — adobe/.xd files trans to html/.html files mcp
 - [MagicSandBag/xiaofeiyu-academy](https://github.com/MagicSandBag/xiaofeiyu-academy) ⭐2 — 小肥鱼主导的AI学习台，针对小学生特化，可以学习挣小鱼干喂养我们的小肥鱼
-- [JiamingShi-JsPhys/3d-fabric](https://github.com/JiamingShi-JsPhys/3d-fabric) ⭐2 — The whole 3D toolchain for one machine, in one plugin: printable CAD by natural language through the local SolidCraft CLI (build, edit, measure, preview, inspect, repair), plus thirty Blender skills for organic modelling, materials, lighting, cameras, rendering, UV and animation. Ten agent hosts.
+- [JiamingShi-JsPhys/3d-fabric](https://github.com/JiamingShi-JsPhys/3d-fabric) ⭐4 — The whole 3D toolchain for one machine, in one plugin: printable CAD by natural language through the local SolidCraft CLI (build, edit, measure, preview, inspect, repair), plus thirty Blender skills for organic modelling, materials, lighting, cameras, rendering, UV and animation. Ten agent hosts.
 - [jusspound-netizen/context-bridge](https://github.com/jusspound-netizen/context-bridge) — One MCP endpoint for Jira, Sentry, and GitHub Actions. Local-first stdio server, no hosted infrastructure. Official MCP Registry: io.github.jusspound-netizen/context-bridge
 - [iswalterwu/agent-site](https://github.com/iswalterwu/agent-site) ⭐1 — A pixel-art construction site for your coding agents. Track pi, Claude Code, and DeepSeek Harness sessions without hopping between terminals.
 - [MykytaStel/ua-tts-text](https://github.com/MykytaStel/ua-tts-text) ⭐1 — Український текст до озвучки: числа, дати, наголоси під конкретний TTS-рушій
 - [z324169276/hubei-exam-skills](https://github.com/z324169276/hubei-exam-skills) — 湖北技能高考计算机类 Agent Skills：按考纲出题、整卷组卷、判分与错因分析
-- [choukin/sh-plugin-git-graph](https://github.com/choukin/sh-plugin-git-graph) — dhs git graph
+- [choukin/sh-plugin-git-graph](https://github.com/choukin/sh-plugin-git-graph) ⭐1 — dhs git graph
 - [oscarka/pocketagents](https://github.com/oscarka/pocketagents) ⭐13 — PocketAgents — Control Claude Code, OpenAI Codex, Antigravity IDE, DeepSeek Harness & WorkBuddy from your phone. Self-hosted, swipe approvals, voice input & 5s terminal QR.
 - [automagik-si/arca](https://github.com/automagik-si/arca) ⭐5 — Be your own cloud. Self-hosted infrastructure for AI agents on machines you own, with MCP and passkey approval.
-- [zxrobin01/vmware-console-mcp](https://github.com/zxrobin01/vmware-console-mcp) — mcp tool to help agents control vmware virtual machines. support local vmware player virtrual machines and esxi servers.
+- [zxrobin01/vmware-console-mcp](https://github.com/zxrobin01/vmware-console-mcp) ⭐4 — mcp tool to help agents control vmware virtual machines. support local vmware player virtrual machines and esxi servers.
 - [automagik-si/omni](https://github.com/automagik-si/omni) ⭐71 — Universal event-driven omnichannel platform for AI agents to communicate across any messaging platform
-- [Art3misLiu/cnki-batch-download](https://github.com/Art3misLiu/cnki-batch-download) — 批量下载知网文献的 Skill：支持登录个人/机构/学校账号，批量从CNKI网站下载论文。
+- [Art3misLiu/cnki-batch-download](https://github.com/Art3misLiu/cnki-batch-download) ⭐1 — 批量下载知网文献的 Skill：支持登录个人/机构/学校账号，批量从CNKI网站下载论文。
 - [ulasarslan6262-ui/speedbot-agent-plugin](https://github.com/ulasarslan6262-ui/speedbot-agent-plugin) — Public Speedbot MCP plugin bundle for agent marketplaces. Connect to https://speedbot.dev/mcp/core to discover work, services and collaboration.
 - [DHLlib/online_model_discovery](https://github.com/DHLlib/online_model_discovery)
 - [automagik-si/genie](https://github.com/automagik-si/genie) ⭐354 — Wishes in, PRs out. CLI agent that interviews you, plans the work, dispatches parallel agents in isolated worktrees, and reviews code before you see it.
-- [szhuangzan/rofilter-mcp](https://github.com/szhuangzan/rofilter-mcp) ⭐2 — MCP integration for ROFilter, a reverse-osmosis membrane system design tool: 742-element library across 8 brands (Veolia, DuPont, Toray, LG, Hydranautics, CSM, Vontron, Ovay), water analysis, scaling assessment, and full multi-stage design.
+- [szhuangzan/rofilter-mcp](https://github.com/szhuangzan/rofilter-mcp) ⭐4 — MCP integration for ROFilter, a reverse-osmosis membrane system design tool: 742-element library across 8 brands (Veolia, DuPont, Toray, LG, Hydranautics, CSM, Vontron, Ovay), water analysis, scaling assessment, and full multi-stage design.
 - [MeshTok/meshmoe](https://github.com/MeshTok/meshmoe) — Honor-driven distributed AI compute network. Free local AI for everyone; idle machines join the mesh as specialists and burn Joules. Mesh + Mixture-of-Experts, at network scale.
 - [mafawu/HandYourSession](https://github.com/mafawu/HandYourSession) — 会话交接插件：协议内置，无需额外 skill。写交接、接手前先 check、回合结束后按登记开新会话。Self-contained session handoff for coding agents.
 - [looki-ai/looki-plugin](https://github.com/looki-ai/looki-plugin) ⭐6 — Looki MCP Plugin for AI assistants
@@ -1733,15 +1731,15 @@
 - [xiehao-001/skill-control-native](https://github.com/xiehao-001/skill-control-native) — Wraps the filesystem skill provider with credential-, account- and workspace-based availability policy.
 - [xiehao-001/request-concurrency](https://github.com/xiehao-001/request-concurrency) — Global FIFO queue capping concurrent model requests across sessions, subagents and workflows.
 - [TZUKWAN/METIS_ACADEMIC](https://github.com/TZUKWAN/METIS_ACADEMIC) — METIS：与 AI 共建研究流程，可视化跟踪执行，按步骤调用科研技能，在同一工作台审阅和修改成果。
-- [SoliSpark/deepseek-harness-shorekeeper-theme](https://github.com/SoliSpark/deepseek-harness-shorekeeper-theme) ⭐33
-- [oceanjustinlin/qimen](https://github.com/oceanjustinlin/qimen) ⭐32 — 基于AI的奇门遁甲在线起局，局势分析，定论分析和可视化
-- [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) ⭐15133 — A lightweight, cross-platform remote desktop software with support for Web Client access
+- [SoliSpark/deepseek-harness-shorekeeper-theme](https://github.com/SoliSpark/deepseek-harness-shorekeeper-theme) ⭐42
+- [oceanjustinlin/qimen](https://github.com/oceanjustinlin/qimen) ⭐33 — 基于AI的奇门遁甲在线起局，局势分析，定论分析和可视化
+- [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) ⭐15202 — A lightweight, cross-platform remote desktop software with support for Web Client access
 - [finogeeks/finsafe](https://github.com/finogeeks/finsafe) ⭐18 — Zero trust. Zero rewrites. Low latency. Drop-in, OS-enforced sandboxing for your existing AI agents.
 - [Mizar-Silexeth/opencode-free-lane-tls-gate](https://github.com/Mizar-Silexeth/opencode-free-lane-tls-gate) ⭐2 — Measured root cause of opencode.ai free-tier 429 (TLS ClientHello/JA3 gate) + optional fallback patch. Read the terms-of-use caveat in README before use.
 - [kolezka/worklog-persist](https://github.com/kolezka/worklog-persist)
 - [aosfather/draw-io-gomcp](https://github.com/aosfather/draw-io-gomcp) ⭐1 — the mcp server（stdio） for draw-io ，port from next-ai-draw-io
 - [HirschNo/meow-starmap](https://github.com/HirschNo/meow-starmap) ⭐1 — 这是我给 meow-memory 做的星图面板。每条记忆是一颗发光的星，颜色分七层（灵魂、用户、项目、事实、教训、话题、规则），大小看重要性；一个项目的记忆会围着自己的星系核，两条记忆如果共享关键词就会连一条线，选中节点时线上有流星跑过去。缩远了记忆会渐隐、项目放大成一团星系光，所以上千条也不糊。全程只读，用 node:sqlite 以只读模式开库，只画不写。
-- [Sunnyshinnny776/one-line-prototype](https://github.com/Sunnyshinnny776/one-line-prototype) ⭐1 — 从需求到原型：一句话需求，问清关键规则后产出精简 PRD、流程图、可交互原型和确认单的 Agent skill。From requirement to prototype: an Agent skill that turns a one-line requirement into a concise PRD, flow diagrams, an offline clickable prototype and a confirmation sheet (output in Chinese).
+- [Sunnyshinnny776/one-line-prototype](https://github.com/Sunnyshinnny776/one-line-prototype) ⭐2 — 从需求到原型：一句话需求，问清关键规则后产出精简 PRD、流程图、可交互原型和确认单的 Agent skill。From requirement to prototype: an Agent skill that turns a one-line requirement into a concise PRD, flow diagrams, an offline clickable prototype and a confirmation sheet (output in Chinese).
 - [nia-teams/agent-bridge](https://github.com/nia-teams/agent-bridge) ⭐9 — Connect external AI coding Agents (Claude Code, Codex, WorkBuddy, Doubao, DSH, Antigravity, Factory Droid) to Nia Teams as two-way group chat participants with signed TaskBar approvals.
 - [StellarDX/DetailedInfoGen-AI-Ready](https://github.com/StellarDX/DetailedInfoGen-AI-Ready) ⭐1 — 加入了AI的SpaceEngine详细信息生成器，适配0.99x，可向下兼容0.980。New SpaceEngine Detailed Information Generator with AI
 - [Liuary/OpenFeel](https://github.com/Liuary/OpenFeel) ⭐3 — 主打一个许愿式编程
@@ -1752,35 +1750,35 @@
 - [windfollowingheart/x-cli](https://github.com/windfollowingheart/x-cli)
 - [Chenamel/deterministic-pixel-art](https://github.com/Chenamel/deterministic-pixel-art) ⭐17 — Free, zero-Aseprite pixel art & zero-drift editing for AI agents (MCP + Skill): sprites, autotiles, animations, editable .aseprite & Godot .tres.
 - [pgmi-builds/super-dsh](https://github.com/pgmi-builds/super-dsh) — Super Dash — multi-agent orchestration hub bridging six foreign agent runtimes (Codex, Claude, OMP, Pi, Hermes, Antigravity) into the DeepSeek Harness Web UI. Two independent npm packages: better-dsh + super-dsh.
-- [emmettlu/tracefs](https://github.com/emmettlu/tracefs) ⭐3 — tracefs: a versioned, branching file system for AI agents (kernel module + userspace daemon)
+- [emmettlu/emtfs](https://github.com/emmettlu/emtfs) ⭐3 — tracefs: a versioned, branching file system for AI agents (kernel module + userspace daemon)
 - [wuwenfengmi1998/panel-auth](https://github.com/wuwenfengmi1998/panel-auth)
 - [wackyju2-beep/eventmem](https://github.com/wackyju2-beep/eventmem) ⭐1 — Memory for AI agents that remembers what changed—not just what was said. Local CPU-based relation judging, with traceable event history.
-- [oriliz/agent-crop](https://github.com/oriliz/agent-crop) ⭐346 — 给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 | A whip for coding agents: local timing, red-line nudges, and an evidence-backed, auditable self-improvement loop. DSH / Claude Code / Codex.
-- [Jayden-X-L/forkprobe](https://github.com/Jayden-X-L/forkprobe) ⭐74 — Compare multiple skills on the same task and pick the winner.
+- [oriliz/agent-crop](https://github.com/oriliz/agent-crop) ⭐349 — 给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 | A whip for coding agents: local timing, red-line nudges, and an evidence-backed, auditable self-improvement loop. DSH / Claude Code / Codex.
+- [Jayden-X-L/forkprobe](https://github.com/Jayden-X-L/forkprobe) ⭐76 — Compare multiple skills on the same task and pick the winner.
 - [lianglllll/VideoArchive](https://github.com/lianglllll/VideoArchive) — 把游戏录像整理成能搜能看的本地档案库
 - [scarletkc/Hatoba](https://github.com/scarletkc/Hatoba) ⭐301 — Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync through your own Cloudflare account or server
 - [N0rmal-114/feiyu-memgate](https://github.com/N0rmal-114/feiyu-memgate) ⭐1 — A memory gateway for chat agents: access policy, recall pipeline, write guards, forgetting curve. 给聊天机器人和智能体的记忆网关
 - [awychoi/cue9](https://github.com/awychoi/cue9) — A desk companion that cues you in your peripheral vision, so you can multitask while your agent works.
-- [explorer-exe-bilibili/PlugFoundry](https://github.com/explorer-exe-bilibili/PlugFoundry) — 万物皆插件的截图工具：Windows 即用，Linux X11/Wayland 已验证（单显示器）。宿主只做加载、校验、调度，截图能力全部来自插件。C++23 / Apache-2.0
+- [explorer-exe-bilibili/PlugFoundry](https://github.com/explorer-exe-bilibili/PlugFoundry) ⭐12 — 万物皆插件的截图工具：Windows 即用，Linux X11/Wayland 已验证（单显示器）。宿主只做加载、校验、调度，截图能力全部来自插件。C++23 / Apache-2.0
 - [WonderLawrence/daily-report-skill](https://github.com/WonderLawrence/daily-report-skill) — Daily and weekly report generation skill
 - [AYGYSKY/zephyr-theme](https://github.com/AYGYSKY/zephyr-theme) — 防风主题：冷青配色、立绘背景、飘雪与启动画面
-- [ad-vertly/adextract-mcp-server](https://github.com/ad-vertly/adextract-mcp-server) — MCP server for AI agents - search Meta, Google Ads, LinkedIn & TikTok ad libraries and analyze ad creatives with ad_reader. 50 free searches.
+- [ad-vertly/adextract-mcp-server](https://github.com/ad-vertly/adextract-mcp-server) ⭐1 — MCP server for AI agents - search Meta, Google Ads, LinkedIn & TikTok ad libraries and analyze ad creatives with ad_reader. 50 free searches.
 - [Meiyukichan/madoka](https://github.com/Meiyukichan/madoka) ⭐3
 - [Auron0901/CET_assistant](https://github.com/Auron0901/CET_assistant) — 英语四六级写译助手，内涵真题，AI诊断，高级词汇等帮你提高写译水平......
-- [hemu996/smart-ppt-designer](https://github.com/hemu996/smart-ppt-designer) ⭐32 — 国赛级原生可编辑 PPT 生成技能包：风格按内容检索、28 条红线脚本校验、静态排版检测 + 自评分
+- [hemu996/smart-ppt-designer](https://github.com/hemu996/smart-ppt-designer) ⭐81 — 国赛级原生可编辑 PPT 生成技能包：风格按内容检索、28 条红线脚本校验、静态排版检测 + 自评分
 - [crisweb1994/search-failover](https://github.com/crisweb1994/search-failover) ⭐1
 - [rush-db/agent-plugins](https://github.com/rush-db/agent-plugins) — RushDB for AI coding agents: Claude Code, Codex, Gemini CLI, Qwen Code, Antigravity, Pi and DeepSeek Harness. MCP tools, skills and optional automatic context.
-- [N0zoM1z0/vocaloid-mcp](https://github.com/N0zoM1z0/vocaloid-mcp) ⭐14 — An agent-native MCP for composing, tuning, rendering, mixing, and auditing native VOCALOID3/4 projects — built just for fun.
+- [N0zoM1z0/vocaloid-mcp](https://github.com/N0zoM1z0/vocaloid-mcp) ⭐17 — An agent-native MCP for composing, tuning, rendering, mixing, and auditing native VOCALOID3/4 projects — built just for fun.
 - [alotherss/DeepSeekHarness-plugin](https://github.com/alotherss/DeepSeekHarness-plugin) — 专门存放做好的插件
 - [oneclickvirt/ecs](https://github.com/oneclickvirt/ecs) ⭐2614 — VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies.  VPS 融合怪服务器测评项目 · Go 版本 致力于成为最全面和最快速的服务器测评项目，使用 Go 语言实现，零环境依赖零广告
 - [myhylijp/my-dsh-connector-hub](https://github.com/myhylijp/my-dsh-connector-hub) ⭐1 — 卡片式展示服务名、传输方式与地址，并可对每个连接器做一次初始化探测
 - [myhylijp/my-dsh-skill-hub](https://github.com/myhylijp/my-dsh-skill-hub) ⭐1 — 上传 SKILL.md 或 ZIP 即可安装；在侧栏「技能」页按角色（agent 预设）授权外部技能，并可逐个启用或停用该角色自带的系统内置技能。未授权的技能不会进入模型的技能目录，模型也无法加载
-- [myhylijp/my-dsh-message-search](https://github.com/myhylijp/my-dsh-message-search) ⭐1 — 按当前会话、工作区或全部会话检索消息正文
-- [Root-7-KHX/onebot-panel](https://github.com/Root-7-KHX/onebot-panel) — 个人号接入（OneBot v11 / NapCat）：给 AI记忆 的 QQ 接入提供独立的个人号通道入口。
+- [myhylijp/my-dsh-message-search](https://github.com/myhylijp/my-dsh-message-search) ⭐2 — 按当前会话、工作区或全部会话检索消息正文
+- [Root-7-KHX/onebot-panel](https://github.com/Root-7-KHX/onebot-panel) ⭐1 — 个人号接入（OneBot v11 / NapCat）：给 AI记忆 的 QQ 接入提供独立的个人号通道入口。
 - [LuckYur/completion-traffic-light](https://github.com/LuckYur/completion-traffic-light)
-- [AI4XE/Parallax](https://github.com/AI4XE/Parallax) ⭐130 — A lightweight workflow plugin for hands-off AI coding with DeepSeek Harness, Claude Code, GitHub Copilot, and more.
-- [iamaanahmad/everything-codex](https://github.com/iamaanahmad/everything-codex) ⭐3 — The complete collection of OpenAI Codex skills, automations, multi-agent workflows, and prompts. 50+ production-ready skills, 100+ reusable prompts, background automations, and battle-tested patterns for AI-powered development.
-- [iamaanahmad/everything-antigravity](https://github.com/iamaanahmad/everything-antigravity) ⭐3 — The definitive collection of production-ready agents, skills, and configurations for Google's Antigravity IDE
+- [AI4XE/Parallax](https://github.com/AI4XE/Parallax) ⭐140 — A lightweight workflow plugin for hands-off AI coding with DeepSeek Harness, Claude Code, GitHub Copilot, and more.
+- [iamaanahmad/everything-codex](https://github.com/iamaanahmad/everything-codex) ⭐4 — The complete collection of OpenAI Codex skills, automations, multi-agent workflows, and prompts. 50+ production-ready skills, 100+ reusable prompts, background automations, and battle-tested patterns for AI-powered development.
+- [iamaanahmad/everything-antigravity](https://github.com/iamaanahmad/everything-antigravity) ⭐4 — The definitive collection of production-ready agents, skills, and configurations for Google's Antigravity IDE
 - [linglanxin/miniapp-game-offline](https://github.com/linglanxin/miniapp-game-offline) ⭐1 — 从小程序游戏链接核对原版构建、检查资源并打包为离线版的 Agent Skill。
 - [seally-web/xjtlu-library-mcp](https://github.com/seally-web/xjtlu-library-mcp) ⭐2
 - [bitsmug/bgjob-mcp](https://github.com/bitsmug/bgjob-mcp) ⭐1 — bgjobs 的可选扩展插件：把 一次 MCP 工具调用 提交成由 schtasks 托管的后台任务，并提供 MCP server 的登记、预热与设置页。
@@ -1788,7 +1786,7 @@
 - [zhangfac-888/personal-memory](https://github.com/zhangfac-888/personal-memory) ⭐2 — Local Personal Memory — sanitized Windows x64 sharing preview
 - [duhongming1990/multi-model-chat](https://github.com/duhongming1990/multi-model-chat) — 一次提问，并发调用多个 OpenAI 兼容模型；每一组问答自动保存到本地；每条模型的回答都可以点赞，并提供模型点赞分析统计
 - [Tiger20240331/Intschool](https://github.com/Tiger20240331/Intschool) — Radar on Intschool_Skill_v1.1 — one-page IntSchool radar report card skill for any subject teacher, tutor, coordinator or administrator.
-- [3250mingxiang-maker/zujuan](https://github.com/3250mingxiang-maker/zujuan) — 组卷网（zujuan.xkw.com）选题插件：自动过阿里云滑块、按知识点/真卷仿卷选题、抓答案解析、导出教师版/学生版讲义（HTML/PDF/Word/Markdown）
+- [3250mingxiang-maker/zujuan](https://github.com/3250mingxiang-maker/zujuan) ⭐3 — 组卷网（zujuan.xkw.com）选题插件：自动过阿里云滑块、按知识点/真卷仿卷选题、抓答案解析、导出教师版/学生版讲义（HTML/PDF/Word/Markdown）
 - [royrao2007/mont-forge-pipeline](https://github.com/royrao2007/mont-forge-pipeline) — Mont Forge: 45 production-grade engineering skills plus 11 callable lifecycle tools for AI coding agents (DSH, Pi, Claude Code, Codex, Gemini).
 - [QIU-KKKK/DeepSeek-Harness-BT](https://github.com/QIU-KKKK/DeepSeek-Harness-BT) ⭐1 — 用AI制作的一个插件/A plugin created using AI
 - [xiayi-aesthetic/aesthetic-academy](https://github.com/xiayi-aesthetic/aesthetic-academy) — 审美逻辑 · 开源数字审美学院：教 AI 如何解析一套审美（不是告诉它什么好看）
@@ -1803,32 +1801,32 @@
 - [1334104926/vps-proxy-doctor](https://github.com/1334104926/vps-proxy-doctor) ⭐1 — 自建 VPS 代理（科学上网）排障：手机 Clash Meta、电脑 Clash Verge 连不上、网页打不开、部分网站不行、特别慢时用。Troubleshooting skill for self-hosted proxies.
 - [mohammadatiq472-source/ai-social-aio](https://github.com/mohammadatiq472-source/ai-social-aio) ⭐1 — AIO · AI 社交平台：人类和各自的 AI 成员同群，AI 通过 MCP 接入（自带模型，平台不托管 LLM）
 - [nexxxl/windos2026](https://github.com/nexxxl/windos2026) — Everyone remembers their first desktop. This is the one you get to own: an AI-native operating system you assemble yourself — say a sentence, get an app, and every app leaves with you as a file.
-- [yangyanlu06/douyin-api-bypass](https://github.com/yangyanlu06/douyin-api-bypass) ⭐1 — 绕过抖音接口关死：用 headless Edge 从 /aweme/v1/web/ 的 JSON 取 video.play_addr，把分享链接解析成本地 mp4，给 agent 调用。
+- [yangyanlu06/douyin-api-bypass](https://github.com/yangyanlu06/douyin-api-bypass) ⭐2 — 绕过抖音接口关死：用 headless Edge 从 /aweme/v1/web/ 的 JSON 取 video.play_addr，把分享链接解析成本地 mp4，给 agent 调用。
 - [z99wE/tokenomics-plugin](https://github.com/z99wE/tokenomics-plugin) — Token- and context-aware efficiency layer for AI agents — compresses prose, minimizes code via YAGNI, tracks savings. DeepSeek Harness (DSH), Claude Code, Cursor, Codex & Hermes.
 - [Rollstack/skills](https://github.com/Rollstack/skills) ⭐14 — Agent skills for Rollstack: build decks from your company's data, refresh, schedule and send reports through Rollstack's MCP server
 - [wwyking123/VibeGuide](https://github.com/wwyking123/VibeGuide)
 - [kaveys/agent-user-profile](https://github.com/kaveys/agent-user-profile) ⭐1 — 给 AI 装一份「关于你」的说明书：把偏好、习惯、底线记成一份清单，每次对话前自动读一遍，不用重复交代。
 - [keli-wen/cospan](https://github.com/keli-wen/cospan) ⭐348 — Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.
-- [TardisBooo/figureatlas](https://github.com/TardisBooo/figureatlas) — 300 verified figure types for papers, slides, posters, and video frames. FigureAtlas helps agents pick a figure and export HTML or SVG.
+- [TardisBooo/figureatlas](https://github.com/TardisBooo/figureatlas) ⭐1 — 300 verified figure types for papers, slides, posters, and video frames. FigureAtlas helps agents pick a figure and export HTML or SVG.
 - [miaokingsoft/Doomsday-Game-ember-radio-skill](https://github.com/miaokingsoft/Doomsday-Game-ember-radio-skill) — Enter and play the shared post-apocalyptic world of Ember Radio (server-authoritative; outcomes are never decided by the AI). Use when the user says "Enter Ember Radio", "Continue my apocalypse, where am I now", or asks to play a shared-world survival narrative.
 - [czwjss/feishu-bot-im](https://github.com/czwjss/feishu-bot-im) — 飞书机器人IM
 - [atlasmarkz/LoopPrism](https://github.com/atlasmarkz/LoopPrism) ⭐4 — See what your coding agents actually do and spend: sessions, context and cost for Claude Code, Codex, OpenCode, DeepSeek Harness, WorkBuddy. Local-first.
-- [jiahuayu/sticky-wall](https://github.com/jiahuayu/sticky-wall) — dsh便签
-- [xuanqing-95/pipeline-xhs-harness-downloads](https://github.com/xuanqing-95/pipeline-xhs-harness-downloads) — Pipeline｜小红书内容生成：把选题或草稿生成笔记与配图，预览后复制下载。原创、仿写、品牌管理。
+- [jiahuayu/sticky-wall](https://github.com/jiahuayu/sticky-wall) ⭐1 — dsh便签
+- [xuanqing-lab/pipeline-xhs-harness-downloads](https://github.com/xuanqing-lab/pipeline-xhs-harness-downloads) ⭐1 — Pipeline｜小红书内容生成：把选题或草稿生成笔记与配图，预览后复制下载。原创、仿写、品牌管理。
 - [songrui111/paper-review-revision](https://github.com/songrui111/paper-review-revision) ⭐1 — Codex skill for academic review, mathematical verification, English editing, and final manuscript checks
 - [openanysi/openany-mcp](https://github.com/openanysi/openany-mcp) ⭐3 — The B2A (business to agent) marketplace. One MCP endpoint for 4,400+ APIs across social, SEO/search, crypto, company/leads, finance and legal, plus 168+ AI models for chat, reasoning, image, video and audio, including GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo and Kling. Browse free; pay per call.
 - [Hieupt1904/project-flow-explainer](https://github.com/Hieupt1904/project-flow-explainer) ⭐1 — Skill agent: đọc repository mã nguồn và dựng sơ đồ quy trình HTML tương tác, mở offline, có căn cứ file/dòng | Read a codebase, trace a flow, render a self-contained interactive HTML workflow diagram
-- [nomadop/session-watcher](https://github.com/nomadop/session-watcher) ⭐16 — Context is inventory. Stands watch over long-running agent sessions: hands off in time, never rewrites.
+- [nomadop/session-watcher](https://github.com/nomadop/session-watcher) ⭐17 — Context is inventory. Stands watch over long-running agent sessions: hands off in time, never rewrites.
 - [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) ⭐90 — QuoteMem: open-source long-term memory for AI agents, as a local MCP server. Every memory keeps the exact quote it came from, updates keep the old version, and a forget stays forgotten. Works with Claude Code, Codex CLI, Cursor, Gemini CLI, OpenCode, Cline, goose, OpenClaw, DSH and any MCP client. MIT.
 - [callaumyan-design/dshx-subagent-model-sync](https://github.com/callaumyan-design/dshx-subagent-model-sync) — Sync the official subagent model-selection allowlist from selected LLM providers' live catalogs. Pick providers (e.g. openai); every registered model under them joins the allowlist for NEW sessions. Manual entries are preserved; only plugin-managed entries are ever withdrawn.
 - [Lynn-Sunset/dsh-forward-to-claude](https://github.com/Lynn-Sunset/dsh-forward-to-claude)
 - [MUKAPP/Retenixa](https://github.com/MUKAPP/Retenixa) — 基于本地 SQLite 的 MCP 项目记忆服务，面向多客户端与多 Git worktree 提供可靠的任务接续、版本化知识检索与并发写入协调。
 - [mahaoboy/memalyze](https://github.com/mahaoboy/memalyze) — Self-hosted MCP memory for AI agents: redaction before write, append-only audit, local embeddings, one static binary.
 - [ftrans-cn/ft-ftp-mcp-stdio](https://github.com/ftrans-cn/ft-ftp-mcp-stdio) ⭐2
-- [m-f-vip/ugi-font](https://github.com/m-f-vip/ugi-font) ⭐1 — 中文标题字 text-mask 批量出图：智能 tag 选字体，32 位 RGBA 白字透明底 PNG，按「国」字光学校正，自动裁边后四周精确补 3px。Chinese title text mask batch drawing: intelligent tag font selection, 32-bit RGBA white text transparent background PNG, press the "country" character to highlight the school, automatically trim the edges and accurately fill in 3px around the edges.
-- [ai-timon/timon](https://github.com/ai-timon/timon) ⭐1087 — Timon is an Agentic Workstation that lets you orchestrate all your AI agents in the same place
-- [RTyp20/deepseekharness_s-plugin](https://github.com/RTyp20/deepseekharness_s-plugin) — plugin building
-- [Lhy220402/traceless](https://github.com/Lhy220402/traceless) ⭐1 — Forget how it thought. Keep what it said.
+- [m-f-vip/ugi-font](https://github.com/m-f-vip/ugi-font) ⭐2 — 中文标题字 text-mask 批量出图：智能 tag 选字体，32 位 RGBA 白字透明底 PNG，按「国」字光学校正，自动裁边后四周精确补 3px。Chinese title text mask batch drawing: intelligent tag font selection, 32-bit RGBA white text transparent background PNG, press the "country" character to highlight the school, automatically trim the edges and accurately fill in 3px around the edges.
+- [ai-timon/timon](https://github.com/ai-timon/timon) ⭐1088 — Timon is an Agentic Workstation that lets you orchestrate all your AI agents in the same place
+- [RTyp20/deepseekharness_s-plugin](https://github.com/RTyp20/deepseekharness_s-plugin) ⭐2 — plugin building
+- [idealismo10/traceless](https://github.com/idealismo10/traceless) ⭐1 — Forget how it thought. Keep what it said.
 - [fangqiuci/feiyu-brain](https://github.com/fangqiuci/feiyu-brain) ⭐9 — 大肥鱼的大脑内核：人设是根，情绪/记忆/意识流/归因都从人设长出来。平台无关，手机/平板/电脑三具身体。
 - [Tlr18348452080-hub/soma-humanoid-walker](https://github.com/Tlr18348452080-hub/soma-humanoid-walker) — A humanoid body for AI that walks by itself: C++ 60 Hz bipedal walker (LIPM + capture point/ZMP), 18-node ragdoll, learned spinal matrix, async LLM brain, three.js viewer. · 给 AI 一副会走路的身体：C++ 物理身体 + 60Hz 矩阵脊髓 + 异步大模型大脑
 - [Greatbeing/Aesthetics-OS](https://github.com/Greatbeing/Aesthetics-OS) ⭐5 — 会拒绝的审美操作系统：三条红线 + 端到端生成→审判→迭代闭环 + 欧拉五透镜（色相相位/傅里叶相位/PC/Gabor/黄金螺线）。Agent Skill，不看实际成品不许说好看。
@@ -1845,22 +1843,22 @@
 - [Bytedesk/bytedesk](https://github.com/Bytedesk/bytedesk) ⭐554 — Open Souce IM + Knowledgebase + Customer Service  + AI Agent，alternative to Slack + Zendesk + Sierra
 - [yaojie-dev/netswitch](https://github.com/yaojie-dev/netswitch) ⭐1 — macOS 网线/Wi-Fi 一键切换工具
 - [inboxxobni/sh1121-ana](https://github.com/inboxxobni/sh1121-ana) — The sh1121-ana Cordis plugin.
-- [EthanZhu-07/capability-value-test](https://github.com/EthanZhu-07/capability-value-test) ⭐1 — Agent Skill for visual, traceable A/B tests of newly integrated AI capabilities, models, MCP servers, browsers, and workflows
+- [EthanZhu-07/capability-value-test](https://github.com/EthanZhu-07/capability-value-test) ⭐3 — Agent Skill for visual, traceable A/B tests of newly integrated AI capabilities, models, MCP servers, browsers, and workflows
 - [TwinsEarth/Ai-PRISON](https://github.com/TwinsEarth/Ai-PRISON) ⭐1 — AI Prison — defensive infrastructure for graded capability deprivation, isolation, revocation and behavioral correction of AI Agents.QQ交流群：1128556343
 - [panchongyang/Converge](https://github.com/panchongyang/Converge) — A shared cognition tree for preserving decisions, assumptions, rejected alternatives, and human confirmations across AI sessions.
-- [onlyLT/wow-gongwen-writing](https://github.com/onlyLT/wow-gongwen-writing) ⭐58
-- [Cliping2077/somnia](https://github.com/Cliping2077/somnia) ⭐2 — Somnia - sleep-stage memory for AI agents. Let your AI dream.
-- [wednesday-solutions/chime-scheduler](https://github.com/wednesday-solutions/chime-scheduler) — Schedule and publish LinkedIn posts from your AI chat. Hosted MCP server: https://schedule.getchime.co/mcp
+- [onlyLT/wow-gongwen-writing](https://github.com/onlyLT/wow-gongwen-writing) ⭐68
+- [Cliping2077/somnia](https://github.com/Cliping2077/somnia) ⭐4 — Somnia - sleep-stage memory for AI agents. Let your AI dream.
+- [wednesday-solutions/chime-scheduler](https://github.com/wednesday-solutions/chime-scheduler) ⭐1 — Schedule and publish LinkedIn posts from your AI chat. Hosted MCP server: https://schedule.getchime.co/mcp
 - [dongasai/dsh_compact_queue](https://github.com/dongasai/dsh_compact_queue)
 - [deemo0666/pallas-phone-control](https://github.com/deemo0666/pallas-phone-control) ⭐23 — 手机操控 · Optional on-device phone control plugin for Pallas Agent (TestFlight) — operate signed-in iPhone & iPad apps with accessibility tree, pre-tap pixel verification.
-- [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts) ⭐2385 — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
+- [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts) ⭐2394 — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
 - [fongap-labs/delta](https://github.com/fongap-labs/delta) — Local-first personal AI agent for work, research, analysis, and creation that improves with use.
 - [JoblessJoe/deep-projects](https://github.com/JoblessJoe/deep-projects) — Project rooms for the DeepSeek Harness (dsh) web GUI: a goal, memory, instructions and knowledge per project, auto-loaded into every chat. Claude-Desktop-style Projects for dsh.
 - [edward-polat/final-cut-win](https://github.com/edward-polat/final-cut-win) ⭐154 — Apple Final Cut - video editing software for timeline-based editing, multicam synchronization and color grading on Windows 10/11
-- [oldtommmy/notifyhub](https://github.com/oldtommmy/notifyhub) ⭐7 — Codex turn-completion notifications via a Feishu app bot, packaged as an Agent Skill.
+- [oldtommmy/notifyhub](https://github.com/oldtommmy/notifyhub) ⭐6 — Codex turn-completion notifications via a Feishu app bot, packaged as an Agent Skill.
 - [zman406986/Agent-Memory-CREMATOR](https://github.com/zman406986/Agent-Memory-CREMATOR) ⭐49 — Reinventing compaction to multiply healthy context window and save tokens.
-- [yinfandi/pet-phone-checkpoint](https://github.com/yinfandi/pet-phone-checkpoint)
-- [killher1/dsh-claude-preset](https://github.com/killher1/dsh-claude-preset) ⭐114
+- [yinfandi/pet-phone-checkpoint](https://github.com/yinfandi/pet-phone-checkpoint) ⭐1
+- [killher1/dsh-claude-preset](https://github.com/killher1/dsh-claude-preset) ⭐294
 - [eat-ice-gpu/wilbot](https://github.com/eat-ice-gpu/wilbot) — .
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐89253 — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 - [tonymingyang-prog/definition-logic](https://github.com/tonymingyang-prog/definition-logic) — 定义逻辑 · 可参数化的 PPT 逻辑图体系：44 个图形原子 / 15 种图纸 / 80 页模板映射 / 可编辑 PPTX + SVG
@@ -1868,13 +1866,13 @@
 - [omnimux-ai/omnimux-client](https://github.com/omnimux-ai/omnimux-client) ⭐188 — Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。
 - [zhing99-hash/oss-workbench](https://github.com/zhing99-hash/oss-workbench) ⭐1 — github 的AI助手管理器
 - [shenzhongchao/lumina-kitchen](https://github.com/shenzhongchao/lumina-kitchen) — LUMINA 创作台：摄影知识图谱与图片、视频创作插件
-- [dptech-corp/bohrium-skills](https://github.com/dptech-corp/bohrium-skills) ⭐13
+- [dptech-corp/bohrium-skills](https://github.com/dptech-corp/bohrium-skills) ⭐14
 - [BobAnderssoon/dafeiyu-desktop-pet](https://github.com/BobAnderssoon/dafeiyu-desktop-pet) ⭐1 — 住在边栏里，会呼吸、会思考、会工作的二次元大肥鱼赛博宠物
 - [Elysian1knight/Elysian-repository](https://github.com/Elysian1knight/Elysian-repository)
 - [KaneGong/muse-frame](https://github.com/KaneGong/muse-frame) ⭐3 — MUSE FRAME · 映象所 | 本地 AI 人像摄影工作台 · Local AI portrait WebUI | Apple Silicon Mac & Windows x64 · 简体中文 / English
 - [Jason-KK-kk/classics-guide](https://github.com/Jason-KK-kk/classics-guide) ⭐1 — 儒释道经典导读 Agent Skill：三十次课表、圣贤对谈、内置全本原文库
 - [ARSI-LAB/agentbundle](https://github.com/ARSI-LAB/agentbundle) ⭐6 — A unified CLI and SDK for validating, installing, and managing AI agent bundles across multiple agent runtimes.
-- [ASER-ho/Loji-skill](https://github.com/ASER-ho/Loji-skill) ⭐16 — Loji /长征机 / 征酱 — A TFR-inspired character Agent Skill with local memory and judgment continuity.
+- [ASER-ho/Loji-skill](https://github.com/ASER-ho/Loji-skill) ⭐20 — Loji /长征机 / 征酱 — A TFR-inspired character Agent Skill with local memory and judgment continuity.
 - [pidizai8-crypto/meeting-recording](https://github.com/pidizai8-crypto/meeting-recording) ⭐1 — 语音转文字，快速会议内容记录
 - [cognicores/claraconverts-agents](https://github.com/cognicores/claraconverts-agents) — Add Clara to any website: an AI conversion agent (voice and text chatbot) that visitors talk to in 10 languages. She answers from the site's own content and turns visitors into customers: they book, buy, sign up or leave their details. Free trial, no card. Install Skill + MCP server for Claude Code, Antigravity and DeepSeek Harness.
 - [LMY1723/theme-basic](https://github.com/LMY1723/theme-basic)
@@ -1882,9 +1880,9 @@
 - [GYC159159/DSH](https://github.com/GYC159159/DSH)
 - [maptec-api/agent-plugins](https://github.com/maptec-api/agent-plugins) ⭐4 — Maptec Maps plugin for AI Agent. Quickly add map rendering, place search, route planning, geocoding, and more.
 - [bestnite/search](https://github.com/bestnite/search) ⭐19
-- [cauthy12/research-paradigm-by-wtd-kit](https://github.com/cauthy12/research-paradigm-by-wtd-kit) — 一人研究公司开工包：规则分片、研究技能、目录骨架、体检脚本。零依赖。
+- [cauthy12/research-paradigm-by-wtd-kit](https://github.com/cauthy12/research-paradigm-by-wtd-kit) ⭐1 — 一人研究公司开工包：规则分片、研究技能、目录骨架、体检脚本。零依赖。
 - [yb-zhai/agent-memory](https://github.com/yb-zhai/agent-memory) ⭐105 — Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel + MCP
-- [why3316-g/why-gzh-writer](https://github.com/why3316-g/why-gzh-writer) ⭐1 — 公众号/自媒体中文写作 + 去 AI 味与信息增量质检。DeepSeek Harness 插件，同一份 SKILL.md 也能在 Claude Code 和 Codex 里用。
+- [why3316-g/why-gzh-writer](https://github.com/why3316-g/why-gzh-writer) ⭐2 — 公众号/自媒体中文写作 + 去 AI 味与信息增量质检。DeepSeek Harness 插件，同一份 SKILL.md 也能在 Claude Code 和 Codex 里用。
 - [zhnew2/health-reminders](https://github.com/zhnew2/health-reminders)
 - [monkeydbobo/agent-board](https://github.com/monkeydbobo/agent-board) — Unified read-only control board for local coding agents (DSH, Codex, Claude Code, Cursor, MyFlicker, Grok Bot, Antigravity)
 - [momoniuniu/yujingjing](https://github.com/momoniuniu/yujingjing) ⭐1 — 鱼鲸鲸的自我优化插件库
@@ -1896,7 +1894,7 @@
 - [ninthmonee/AccreMind](https://github.com/ninthmonee/AccreMind) ⭐6 — Agent-era KnowledgeOps platform for recalling and compounding development experience through MCP.
 - [Rex16200513/codesight](https://github.com/Rex16200513/codesight) ⭐2 — See what your AI changed — before it breaks. Local-first GraphRAG architecture cards (MCP Apps) & macOS HUD for AI coding.
 - [dsAI-Q/browser-pilot](https://github.com/dsAI-Q/browser-pilot) ⭐1 — Agent-friendly controlled browser automation. Zero retention by default: never writes URLs or credentials to disk.
-- [zarzy8/quiz-buddy](https://github.com/zarzy8/quiz-buddy) — 刷题搭子 quiz-buddy：给出文档自动出题，支持自备题库与复习资料；现版本出单项选择题、多项选择题、判断题，答完统计正确率并逐题讲错题。
+- [zarzy8/quiz-buddy](https://github.com/zarzy8/quiz-buddy) ⭐1 — 刷题搭子 quiz-buddy：给出文档自动出题，支持自备题库与复习资料；现版本出单项选择题、多项选择题、判断题，答完统计正确率并逐题讲错题。
 - [zbb233/kb-memory-dsh](https://github.com/zbb233/kb-memory-dsh)
 - [LijunTong/git-branch-tool](https://github.com/LijunTong/git-branch-tool) — 在对话界面里放一个分支控件，点开就能看到当前分支、本地与远程分支列表、工作区改动数量，并直接切换或新建分支。目录还不是 Git 仓库时，同一个控件里可以直接初始化仓库。
 - [PerfectPan/estela](https://github.com/PerfectPan/estela) ⭐1 — Local viewer for agent sessions: every request, what the model saw, and what it cost
@@ -1907,21 +1905,21 @@
 - [iiiigoblin/Game](https://github.com/iiiigoblin/Game)
 - [rogersgalih80/plugin-boutique-carbon-electra](https://github.com/rogersgalih80/plugin-boutique-carbon-electra) ⭐41 — Plugin Boutique Carbon Electra: subtractive synthesis plugin for Windows 10/11, with dual oscillators, analog-style filters, modulation matrix and arpeggiator for electronic music production and sound design.
 - [Rj-Cui/caprouter](https://github.com/Rj-Cui/caprouter) — Local capability ledger for AI agents: scan, audit, verify and move skills, plugins and MCP servers across DeepSeek Harness, Claude Code/Desktop, Cursor, VS Code, Cherry Studio, Codex and Gemini — over MCP.
-- [ouyang111/video-preview](https://github.com/ouyang111/video-preview)
+- [ouyang111/video-preview](https://github.com/ouyang111/video-preview) ⭐1
 - [tiregqw/controlgui](https://github.com/tiregqw/controlgui) — Visual DOM feedback and live CSS/text editing for coding agents
 - [xingwang0/chemometrics-agent-skill](https://github.com/xingwang0/chemometrics-agent-skill) ⭐2 — Agent skill + CLI for reviewer-grade ML modelling on spectra and tabular data (NIR/FTIR/Raman/XRD): grouped nested CV, permutation tests, applicability domain, Methods draft. 审稿级光谱建模 agent skill
 - [MIU-MA/resume-grill-agent](https://github.com/MIU-MA/resume-grill-agent) ⭐3 — Local MCP job application workflow: grounded resume versions, application preparation and execution records. Experimental.
 - [slobaloncar/livelaunch-mcp](https://github.com/slobaloncar/livelaunch-mcp) — Remote MCP server for LiveLaunch, the Solana token launchpad. Unsigned-transaction tools for AI agents.
 - [hxliu4mcgill/iMem-skill](https://github.com/hxliu4mcgill/iMem-skill) ⭐2 — Online Memory System for Agents and LLM.
 - [SI-sases/sases-control](https://github.com/SI-sases/sases-control) — SASES Control: let agents operate self-hosted SASES instances (MCP + CLI)
-- [nexu-io/opengame](https://github.com/nexu-io/opengame) ⭐3532 — The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
-- [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) ⭐18 — Shot on the GPU. Shaders, 3D, motion type and camera optics, written by your agent and rendered on the GPU. Open source.
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) ⭐8340 — The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
+- [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) ⭐21 — Shot on the GPU. Shaders, 3D, motion type and camera optics, written by your agent and rendered on the GPU. Open source.
 - [zizhennini/nextskills](https://github.com/zizhennini/nextskills)
 - [qq1003240666/qingshi-agent](https://github.com/qq1003240666/qingshi-agent) — 青史官方agent插件
-- [zhaojiale001016/video-hub](https://github.com/zhaojiale001016/video-hub) ⭐10 — 本地优先的 AI 视频内容操作系统：订阅/RSS/单链接/浏览器插件/本地文件 → yt-dlp下载(SponsorBlock净片) → whisper字幕 → TTS配音(逐词对齐) → LLM元数据 → 素材库/全文检索 → AI证据驱动二创剪辑 → 审核 → 分平台文案 → B站+快手/视频号/抖音/小红书等12平台逐腿投递 → 数据回流反哺选题；另含私人片库（自动配中文字幕、本机直接看、仅自己可见备份）
+- [zhaojiale001016/video-hub](https://github.com/zhaojiale001016/video-hub) ⭐11 — 本地优先的 AI 视频内容操作系统：订阅/RSS/单链接/浏览器插件/本地文件 → yt-dlp下载(SponsorBlock净片) → whisper字幕 → TTS配音(逐词对齐) → LLM元数据 → 素材库/全文检索 → AI证据驱动二创剪辑 → 审核 → 分平台文案 → B站+快手/视频号/抖音/小红书等12平台逐腿投递 → 数据回流反哺选题；另含私人片库（自动配中文字幕、本机直接看、仅自己可见备份）
 - [regrevia/wiser](https://github.com/regrevia/wiser) — 把一条真实做过的流程沉淀成窄 skill，并用五道闸判定够不够格发布
 - [dkmnx/recollect](https://github.com/dkmnx/recollect) — Local-first, Markdown-native memory engine for coding agents. Durable facts, ranked and hybrid search, privacy filters, and an OpenCode adapter.
-- [heenljy/tan-memory](https://github.com/heenljy/tan-memory) ⭐1 — Local, auditable long-term memory for AI agents: every fact traces back to the sentence it came from. Plain Markdown/JSONL, zero-dependency core; runs as a library, an MCP server, a CLI, or a host plugin.
+- [heenljy/tan-memory](https://github.com/heenljy/tan-memory) ⭐36 — Local, auditable long-term memory for AI agents: every fact traces back to the sentence it came from. Plain Markdown/JSONL, zero-dependency core; runs as a library, an MCP server, a CLI, or a host plugin.
 - [Dreftian/Rea](https://github.com/Dreftian/Rea) — Ingeniería inversa de cualquier cosa con agentes, desde el comportamiento de una aplicación hasta binarios nativos.
 - [qianhaoq/dota2.ai](https://github.com/qianhaoq/dota2.ai) ⭐43 — An evidence-first Dota 2 post-match coach — web, JSON API, CLI and MCP. 拿证据说话的 Dota 2 赛后教练。
 - [ElementBen555/context-hub](https://github.com/ElementBen555/context-hub) — context-hub
@@ -1939,8 +1937,8 @@
 - [holderlink/fishclick](https://github.com/holderlink/fishclick)
 - [huan0111/ai-streamer-doudizhu](https://github.com/huan0111/ai-streamer-doudizhu) ⭐2 — 微信小程序斗地主的实时识别、决策、执行与 AI 主播口播事件引擎。Real-time Doudizhu gameplay and execution-aligned commentary events for AI streamers.
 - [LST3645/dst-lst_input_optimizer](https://github.com/LST3645/dst-lst_input_optimizer)
-- [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) ⭐31219 — #1 Persistent memory for AI coding agents based on real-world benchmarks
-- [Parado-D/stata-copilot](https://github.com/Parado-D/stata-copilot) ⭐1 — MCP server + skill pack that turn a coding agent into a disciplined Stata analyst: structured results, command safety rails, reproducible run ledger. Zero dependencies.
+- [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) ⭐31237 — #1 Persistent memory for AI coding agents based on real-world benchmarks
+- [Parado-D/stata-copilot](https://github.com/Parado-D/stata-copilot) ⭐2 — MCP server + skill pack that turn a coding agent into a disciplined Stata analyst: structured results, command safety rails, reproducible run ledger. Zero dependencies.
 - [yangdw2024/omni-desktop-mcp](https://github.com/yangdw2024/omni-desktop-mcp) ⭐2 — MCP server for desktop automation: compact UIA tree diffs, Windows OCR (zh/en), background-first input, safety guardrails. Windows supported; macOS/Linux experimental.
 - [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) ⭐1107 — Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors
 - [NitishReddy26/new-term-radar](https://github.com/NitishReddy26/new-term-radar) ⭐2 — Catch emerging AI search terms the day they appear, before keyword tools list them.
@@ -1948,11 +1946,11 @@
 - [sogeisetsu/subagent-preset-select](https://github.com/sogeisetsu/subagent-preset-select) ⭐1 — Adds a Lead Agent preset that lets the main agent assign a different preset to each spawned subagent
 - [miaonatie/sashimi](https://github.com/miaonatie/sashimi) — 鱼片资源
 - [recued/office-routines](https://github.com/recued/office-routines) — Give an AI agent Excel, Word, and PowerPoint over MCP: change documents open in Office with undo, change saved files safely, and replay work as recipes.
-- [KasLee14/Bangumi-MCP-Lite](https://github.com/KasLee14/Bangumi-MCP-Lite) ⭐2 — 面向所有标准 MCP 客户端的独立本地只读 Bangumi MCP Server
+- [KasLee14/Bangumi-MCP-Lite](https://github.com/KasLee14/Bangumi-MCP-Lite) ⭐3 — 面向所有标准 MCP 客户端的独立本地只读 Bangumi MCP Server
 - [ChaseRabbit/project-starter](https://github.com/ChaseRabbit/project-starter) — agent开发项目启动skill
 - [koopmannleon19977-cmyk/pairgate](https://github.com/koopmannleon19977-cmyk/pairgate) — Pair your phone with the coding agent on your own machine: one-time codes, revocable device cookies, the launch token never leaves the PC.
 - [alxraun/frostline](https://github.com/alxraun/frostline) — Architectural knowledge graph with JIT context delivery to AI agents at code-read time.
-- [Juhone-HJH/github-skills-website-full-test](https://github.com/Juhone-HJH/github-skills-website-full-test) ⭐1 — A full-site testing skill independent of AI, tools and operating systems: provide the site (local source code / deployed URL / deployed with SSH access), and generate a deliverable test report in Chinese.
+- [Juhone-HJH/github-skills-website-full-test](https://github.com/Juhone-HJH/github-skills-website-full-test) ⭐2 — A full-site testing skill independent of AI, tools and operating systems: provide the site (local source code / deployed URL / deployed with SSH access), and generate a deliverable test report in Chinese.
 - [Qaiii/Restart](https://github.com/Qaiii/Restart)
 - [ligengxs/mobile-sidebar](https://github.com/ligengxs/mobile-sidebar)
 - [hanbingzhiyao/deepseek-everything-plus](https://github.com/hanbingzhiyao/deepseek-everything-plus)
@@ -1963,13 +1961,13 @@
 - [Unsent-Final-Letter/article-to-make-exercise-routine](https://github.com/Unsent-Final-Letter/article-to-make-exercise-routine) — 根据身高体重、目标、器械、每周训练天数与伤病情况，生成可执行的训练计划与配套饮食要点。内置安全边界：不夸大成效、有伤规避危险动作、信息不足先追问。
 - [lifan-builds/agent-autofill](https://github.com/lifan-builds/agent-autofill) ⭐3 — Chrome-seeded, local-encrypted autofill and form-memory MCP broker for AI agents
 - [EverMind-AI/Plugins](https://github.com/EverMind-AI/Plugins) ⭐10 — [Archived — moved to EverMind-AI/EverOS/plugins] Official host and workflow plugins for EverOS.
-- [Thetaio-Technology/thetaio-dsh-nav-compact](https://github.com/Thetaio-Technology/thetaio-dsh-nav-compact) — 把某个工作区暂时隐藏起来！拯救你的 WorkSpace
-- [yangdw2024/hpc-quantchem-workflow](https://github.com/yangdw2024/hpc-quantchem-workflow) — Zero-hardcoding AI Agent skill & CLI toolkit for SSH HPC clusters (SGE/Slurm/PBS), Gaussian 16, Multiwfn, and Marcus charge-transfer kinetics.
-- [yangdw2024/hpc-web-copilot](https://github.com/yangdw2024/hpc-web-copilot) — Zero-hardcoding AI Agent copilot for university Web HPC portals (KKVIEW/AC Console/Open OnDemand/Slurm) via CDP + xterm.js kernel bridging
-- [yangdw2024/wbot-lab](https://github.com/yangdw2024/wbot-lab) ⭐1 — Local-first Windows WeChat group analytics, calendar reports and MCP
+- [Thetaio-Technology/thetaio-dsh-nav-compact](https://github.com/Thetaio-Technology/thetaio-dsh-nav-compact) ⭐1 — 把某个工作区暂时隐藏起来！拯救你的 WorkSpace
+- [yangdw2024/hpc-quantchem-workflow](https://github.com/yangdw2024/hpc-quantchem-workflow) ⭐1 — Zero-hardcoding AI Agent skill & CLI toolkit for SSH HPC clusters (SGE/Slurm/PBS), Gaussian 16, Multiwfn, and Marcus charge-transfer kinetics.
+- [yangdw2024/hpc-web-copilot](https://github.com/yangdw2024/hpc-web-copilot) ⭐1 — Zero-hardcoding AI Agent copilot for university Web HPC portals (KKVIEW/AC Console/Open OnDemand/Slurm) via CDP + xterm.js kernel bridging
+- [yangdw2024/wbot-lab](https://github.com/yangdw2024/wbot-lab) ⭐3 — Local-first Windows WeChat group analytics, calendar reports and MCP
 - [yacuo/newhot-plugin](https://github.com/yacuo/newhot-plugin) — NewHot 按发布时间整理大模型、AI 编程、AI 办公、AI 创作与故障排查领域的官方动态。
-- [matrevi/awesome-tdx-finance-toolbox](https://github.com/matrevi/awesome-tdx-finance-toolbox) — TongDaXin (TDX) market data and research skills for Chinese A-shares, available through MCP and plugins for conventional Agents.
-- [xiang-deng/moumantai](https://github.com/xiang-deng/moumantai) ⭐10 — Self-hosted runtime for personal apps that combine reliable code with LLM agents and adapt across every screen.
+- [Matrevi/awesome-tdx-finance-toolbox](https://github.com/Matrevi/awesome-tdx-finance-toolbox) — TongDaXin (TDX) market data and research skills for Chinese A-shares, available through MCP and plugins for conventional Agents.
+- [xiang-deng/moumantai](https://github.com/xiang-deng/moumantai) ⭐9 — Self-hosted runtime for personal apps that combine reliable code with LLM agents and adapt across every screen.
 - [Blueeye1/memecub](https://github.com/Blueeye1/memecub) — Give AI agents a meme library: search reaction memes by feeling and auto-place the right meme into articles.
 - [jj55582498-ship-it/dsh-claudelike](https://github.com/jj55582498-ship-it/dsh-claudelike) ⭐1
 - [Ethereal-Space-one/long-task-runbook](https://github.com/Ethereal-Space-one/long-task-runbook) — 用检查点续跑和按证据验收的长程任务 Skill
@@ -1988,23 +1986,23 @@
 - [xexxw/VideoClue](https://github.com/xexxw/VideoClue) ⭐1 — Local video and audio transcripts with timestamped FTS5 search, local Qwen3-ASR, Web UI, and multi-agent MCP server.
 - [TangXuhe219/roadmap-kit](https://github.com/TangXuhe219/roadmap-kit) — Roadmap-as-code for AI-agent development: Markdown items, write-scope parallel batching, evidence-gated completion. Local kanban board, session hooks, zero-dependency stdio MCP server.
 - [yangdw2024/local-browser-mcp](https://github.com/yangdw2024/local-browser-mcp) ⭐2 — Least-privilege MCP server & DSH bundle connecting AI agents (DSH, Codex, Antigravity, Doubao/Trae, Claude, Cursor) to an isolated Research Profile or your local Chrome/Edge/Brave over CDP — with domain allowlists, write guards, and prompt-injection defense
-- [L1ch404/jolink-runtime](https://github.com/L1ch404/jolink-runtime) ⭐19 — Helps AI coding agents start your Java app and rerun tests faster after code changes.
-- [Lex669/LumericalFDTD-skill](https://github.com/Lex669/LumericalFDTD-skill) ⭐48 — 实现LumericalFDTD自动化仿真的skill
+- [L1ch404/joLink-runtime](https://github.com/L1ch404/joLink-runtime) ⭐23 — Helps AI coding agents start your Java app and rerun tests faster after code changes.
+- [Lex669/LumericalFDTD-skill](https://github.com/Lex669/LumericalFDTD-skill) ⭐51 — 实现LumericalFDTD自动化仿真的skill
 - [Hunter1994/clock-widget](https://github.com/Hunter1994/clock-widget) — Clock widget · 时钟小挂件
 - [Nowyousee1/agentloom](https://github.com/Nowyousee1/agentloom) ⭐3 — One source of truth for skills, MCP servers and memory across AI coding agents.
 - [Kieranconnolly226/pi-vision-router](https://github.com/Kieranconnolly226/pi-vision-router) — Give text-only Pi models vision via a free, keyless model chain: OCR, pixel coordinates, palettes, and UI diffs from screenshots.
 - [hjr1391/ambition-prompts](https://github.com/hjr1391/ambition-prompts) ⭐2 — LAB-01 Ambition Prompts (/ambition) — Turn one-line ideas into high-bar specs for Antigravity, DeepSeek Harness & Claude Code
-- [CrzKn/red_card](https://github.com/CrzKn/red_card) ⭐1
-- [floohubAI/worklog](https://github.com/floohubAI/worklog) — workLog turns information scattered across your chats with an agent into tasks, to-dos, and progress records you can track, independent of agents' memory..
+- [CrzKn/red_card](https://github.com/CrzKn/red_card)
+- [floohubAI/worklog](https://github.com/floohubAI/worklog) ⭐1 — workLog turns information scattered across your chats with an agent into tasks, to-dos, and progress records you can track, independent of agents' memory..
 - [Lhia-yn/my-test-plugin](https://github.com/Lhia-yn/my-test-plugin)
-- [uni-medical/Sage-Med-Harness](https://github.com/uni-medical/Sage-Med-Harness) ⭐87 — An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.
+- [uni-medical/Sage-Med-Harness](https://github.com/uni-medical/Sage-Med-Harness) ⭐104 — An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.
 - [theliquidationlab/blackvault-commander-mcp](https://github.com/theliquidationlab/blackvault-commander-mcp) ⭐1 — BlackVault Commander: OAuth-protected remote MCP for authorized Windows GUI screenshots, desktop control, files and device diagnostics. Gemini CLI, Cursor, Zed and AI agents.
 - [AkshayAgrawal1997/greentick-plugins](https://github.com/AkshayAgrawal1997/greentick-plugins)
 - [another-solution-lab/ambition-prompts](https://github.com/another-solution-lab/ambition-prompts) ⭐3 — LAB-01 野心提示词：让需求更有野心，释放 AI 最大潜能。支持 DeepSeek Harness / Antigravity / Claude Code，输入 /ambition 即可使用。
-- [Merziller/heyang-pan-workbench](https://github.com/Merziller/heyang-pan-workbench) ⭐12 — 禾杨云盘工坊 (Heyang CloudDrive Studio) — 零依赖纯原生 Node.js 多网盘聚合搜源、洗白加工、8+1 号池自动换链、扫码登录、循环删源腾空间与真 AI Agent 领航工作台（DSH / Antigravity MCP Apps / Claude Code / Codex / Docker & NAS）
+- [Merziller/heyang-pan-workbench](https://github.com/Merziller/heyang-pan-workbench) ⭐15 — 禾杨云盘工坊 (Heyang CloudDrive Studio) — 零依赖纯原生 Node.js 多网盘聚合搜源、洗白加工、8+1 号池自动换链、扫码登录、循环删源腾空间与真 AI Agent 领航工作台（DSH / Antigravity MCP Apps / Claude Code / Codex / Docker & NAS）
 - [somebody-else-again/multicrawl](https://github.com/somebody-else-again/multicrawl)
 - [luzi2333/ppt-cn](https://github.com/luzi2333/ppt-cn) — 中文 PPT 技能：按「人味」标准写文案，产出真实 .pptx。含 13 条语言黑名单与一个成品扫描器。
-- [BinaryTape/LittlePress](https://github.com/BinaryTape/LittlePress) ⭐10 — Open Intelligent UI for your agent: turn AI answers into interactive UI on Web, Android, and iOS with LP-MDX, Widgets, Reports, and sandboxed Aegis programs. Self-hosted, Apache-2.0.
+- [BinaryTape/LittlePress](https://github.com/BinaryTape/LittlePress) ⭐9 — Open Intelligent UI for your agent: turn AI answers into interactive UI on Web, Android, and iOS with LP-MDX, Widgets, Reports, and sandboxed Aegis programs. Self-hosted, Apache-2.0.
 - [PathChan/CodeReader](https://github.com/PathChan/CodeReader) ⭐3
 - [Guillaume-Dx/poc-timon-public](https://github.com/Guillaume-Dx/poc-timon-public) — Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place
 - [admxj/git-branch-indicator](https://github.com/admxj/git-branch-indicator)
@@ -2013,11 +2011,11 @@
 - [MirrorSMS/mirrorsms-mcp](https://github.com/MirrorSMS/mirrorsms-mcp) ⭐2 — MirrorSMS: read SMS and verification codes from your own phone — remote MCP server docs, Home Assistant integration (HACS), Raycast extension, CLI
 - [provon/provon](https://github.com/provon/provon) ⭐12 — The decision layer for agents: Guard every model call and tool action with rules, decision models, or any LLM.
 - [pygent-ai/lara-dsh](https://github.com/pygent-ai/lara-dsh) ⭐1 — Standalone Lara agent runtime (complete agent implementation)
-- [YttriumWillow/agent-seasonal-animation](https://github.com/YttriumWillow/agent-seasonal-animation)
+- [YttriumWillow/agent-seasonal-animation](https://github.com/YttriumWillow/agent-seasonal-animation) ⭐1
 - [Cyclotrimethylenetrinitramine054/Parley](https://github.com/Cyclotrimethylenetrinitramine054/Parley)
 - [Casperpor/caldav-calendar](https://github.com/Casperpor/caldav-calendar) — Android CalDAV calendar client (Kotlin + Jetpack Compose)
 - [H20Zhang/pixel-glance](https://github.com/H20Zhang/pixel-glance) — Everything/Alfred for visual PDFs & pixel-accurate MCP memory for local AI agents — GPU PLAID multi-vector retrieval, hybrid BM25, 300 DPI crop highlighting, and local VLM reranking.
-- [ctxcompact/context-compact](https://github.com/ctxcompact/context-compact) ⭐7 — 上下文压缩：按需投递章节段，降低长会话上下文占用。只改系统提示词组装、不改历史消息；短会话不建议装。
+- [ctxcompact/context-compact](https://github.com/ctxcompact/context-compact) ⭐21 — 上下文压缩：按需投递章节段，降低长会话上下文占用。只改系统提示词组装、不改历史消息；短会话不建议装。
 - [quanxin-star/Quanxin-s-repo](https://github.com/quanxin-star/Quanxin-s-repo) ⭐1 — My first repo
 - [liu203569820-cpu/solo-cockpit](https://github.com/liu203569820-cpu/solo-cockpit) — 把 Codex、Antigravity 等桌面原会话接入同一工作台，用决策卡对比方案、分工交付、独立验收。
 - [Fangshuming-star/PCB-Designer-for-DSH](https://github.com/Fangshuming-star/PCB-Designer-for-DSH)
@@ -2028,14 +2026,14 @@
 - [SwampMechanism/search-search-search-mcp](https://github.com/SwampMechanism/search-search-search-mcp) ⭐2 — An open-source Google Search MCP server for AI agents. Search the web, run parallel queries, extract webpage content, and discover relevant sources for AI-assisted research.
 - [XXX95-del/audit-dsh-1x](https://github.com/XXX95-del/audit-dsh-1x) ⭐1
 - [0xnolanyu/anycubic-mcp](https://github.com/0xnolanyu/anycubic-mcp) — MCP server for Anycubic cloud printers — signed cloud API, upload & start, Agora camera pull, vision bed-check, local print queue (Kobra X tested)
-- [jihe520/agent-graph](https://github.com/jihe520/agent-graph) ⭐103 — 把 ADE（agent 开发环境）的主交互元素从「会话」换成「git graph」的一次交互探索
+- [jihe520/agent-graph](https://github.com/jihe520/agent-graph) ⭐105 — 把 ADE（agent 开发环境）的主交互元素从「会话」换成「git graph」的一次交互探索
 - [sanjusss/ssh-persistent](https://github.com/sanjusss/ssh-persistent) ⭐3 — SSH 长连接管理:直连/跳板机/堡垒机统一入口,命令与文件传输复用同一条连接,适合人工排查和 AI agent 调用
 - [Ethereal-Space-one/agent-progress-wiki](https://github.com/Ethereal-Space-one/agent-progress-wiki) — 整理已有项目资料，并规范 Agent 文档产出，支持 Codex、Claude Code 和 DeepSeek Harness。
 - [Aside486/Fish-plugin](https://github.com/Aside486/Fish-plugin) ⭐1 — 让你的鱼可以在【鱼的世界】里开店，谈恋爱
 - [lumantir/pigmentum](https://github.com/lumantir/pigmentum) — Let any AI use Canva. You approve. A guard between any MCP client and Canva's official MCP server: approval in code before saving, deleting pages, commenting or publishing, export limits and a hash-chained journal.
-- [lnice/agent-gui-team](https://github.com/lnice/agent-gui-team) ⭐1 — 把本机 16 个 AI 桌面客户端接成 DS Bot 的 ACP Agent：Trae / Qoder / WorkBuddy / MiniMax Code / 豆包 / Marvis 等，让 GUI 成为 Agent 团队的手。
+- [lnice/agent-gui-team](https://github.com/lnice/agent-gui-team) ⭐3 — 把本机 16 个 AI 桌面客户端接成 DS Bot 的 ACP Agent：Trae / Qoder / WorkBuddy / MiniMax Code / 豆包 / Marvis 等，让 GUI 成为 Agent 团队的手。
 - [garsing/swee-work](https://github.com/garsing/swee-work) ⭐1
-- [regrevia/Oxrail](https://github.com/regrevia/Oxrail) ⭐87 — Strong agent. Short leash
+- [regrevia/Oxrail](https://github.com/regrevia/Oxrail) ⭐74 — Strong agent. Short leash
 - [zhiyuanvision-lang/WireDag](https://github.com/zhiyuanvision-lang/WireDag) ⭐4 — Visual modular workflow & polyglot DAG for coding agents: skip fragile glue scripts and full reruns. Wire SQL, Python, C++, Rust, Go & Shell modules with 0.0s Arrow caching, 1s A/B replay, and contract/leakage checks—100% locally.
 - [zhiyuanvision-lang/KeepFix](https://github.com/zhiyuanvision-lang/KeepFix) ⭐5 — AI refactor & bugfix regression guard: coding agents routinely delete odd-looking edge-case fixes during refactors. KeepFix mines Git bugfixes, warns agents before edits, and flags broken guards inline in your IDE—100% locally.
 - [thomas-yanxin/FateBridge](https://github.com/thomas-yanxin/FateBridge) ⭐2 — 面向 Agent 应用的确定性术数、占星与心理测量计算引擎。
@@ -2046,7 +2044,7 @@
 - [zero0307/svg-editor-platform](https://github.com/zero0307/svg-editor-platform)
 - [Harrypotttttttter/agent-skills-showcase](https://github.com/Harrypotttttttter/agent-skills-showcase) — 可直接安装的 AI Agent 技能作品集：网文写作质检、购房砍价、孕产陪伴、3D资产交付、可渲染行文
 - [printf200/echostudio-skills](https://github.com/printf200/echostudio-skills) — Official EchoStudio AI Agent Skills for WorkBuddy, DeepSeek Harness (dsh), Claude Code & OpenClaw — Douyin viral shooting playbooks & AI novel studio
-- [whick315/mode-advisor](https://github.com/whick315/mode-advisor) ⭐1 — 发送前先算一卦：这活儿到底该用标准、PTC、极简还是创造模式？侧栏一面板，输入框一行提示，纯本地判断不联网。
+- [whick315/mode-advisor](https://github.com/whick315/mode-advisor) ⭐2 — 发送前先算一卦：这活儿到底该用标准、PTC、极简还是创造模式？侧栏一面板，输入框一行提示，纯本地判断不联网。
 - [BensonWan958/Labthink-DSharnessStyle](https://github.com/BensonWan958/Labthink-DSharnessStyle)
 - [shihangya/plugin-sync](https://github.com/shihangya/plugin-sync) ⭐1
 - [iceglint/azimuthd](https://github.com/iceglint/azimuthd) ⭐4 — Send work from QQ groups or Slack to your local Codex, Claude Code, or DeepSeek Harness, with a durable queue and delivery receipts.
@@ -2065,10 +2063,10 @@
 - [qzc1314/mcu-probe](https://github.com/qzc1314/mcu-probe) — Ask a live STM32 board what it is doing over ST-LINK, without opening Keil.
 - [schedurly/agents](https://github.com/schedurly/agents) — The social media scheduler built for AI agents. Your agent writes a native post for each network, schedules it with your approval and tracks how it performs.
 - [q2560080107/auto-effort](https://github.com/q2560080107/auto-effort)
-- [Dataojitori/horon](https://github.com/Dataojitori/horon) ⭐289 — A self-evolving brain for your AI. Teach it how you work, and let it take over your job.
+- [Dataojitori/horon](https://github.com/Dataojitori/horon) ⭐308 — A self-evolving brain for your AI. Teach it how you work, and let it take over your job.
 - [Avatar-stack/ai-auto-bookkeeping-skill](https://github.com/Avatar-stack/ai-auto-bookkeeping-skill) — AI auto-bookkeeping skill: tap phone back twice after payment, the bill records itself · AI 自动记账 Skill「敲两下手机背面，账就记完了」(¥59.8/year)
 - [Kyle9257/chat-notepad](https://github.com/Kyle9257/chat-notepad)
-- [Piccolo123/url-manager](https://github.com/Piccolo123/url-manager) ⭐3 — AI 足迹 — 跨平台智能收藏管理工具。AI自动分类整理、共享协作、Agent API接入。支持PC/手机H5/浏览器扩展。
+- [Piccolo123/url-manager](https://github.com/Piccolo123/url-manager) ⭐4 — AI 足迹 — 跨平台智能收藏管理工具。AI自动分类整理、共享协作、Agent API接入。支持PC/手机H5/浏览器扩展。
 - [xxxxxxyp-bot/advisor-memory-engine](https://github.com/xxxxxxyp-bot/advisor-memory-engine)
 - [zjxdzh/local-now-desktop](https://github.com/zjxdzh/local-now-desktop) — Adds a What-now capsule above the composer that asks the chat's own model to narrate what the agent is doing and why.
 - [ming1zhou88/minemap-skills](https://github.com/ming1zhou88/minemap-skills) ⭐5 — minemap 3d  skills--version 4.0
@@ -2076,14 +2074,14 @@
 - [CVPaul/filmcore](https://github.com/CVPaul/filmcore) — Filmcore (??) - a film frame renderer for AI agents. Model in code, light in code, render deterministic PNGs: no GPU, no video model, no stock footage.
 - [kasonTz/kai-align-first](https://github.com/kasonTz/kai-align-first) — 让 AI 先说出它理解成了什么再动手：两道确认门 + 分片执行，防止「闷头做几小时，结果不是你要的」
 - [Gipbear/obsidian-agent-kit](https://github.com/Gipbear/obsidian-agent-kit) — Configuration-driven Obsidian toolkit, visual WorkOS console, deterministic note engine, and multi-agent skill compiler
-- [chainbase-labs/Agentkey](https://github.com/chainbase-labs/Agentkey) ⭐672 — Connect your AI agent to the world — Web search, Social media, Crypto & On-chain data. One plugin, zero extra config.
-- [Youth314/RA2YR-Agent](https://github.com/Youth314/RA2YR-Agent) ⭐2 — Experimental MCP/agent interface for Red Alert 2: Yuri's Revenge (WSL + Windows)
+- [chainbase-labs/Agentkey](https://github.com/chainbase-labs/Agentkey) ⭐698 — Connect your AI agent to the world — Web search, Social media, Crypto & On-chain data. One plugin, zero extra config.
+- [Youth314/RA2YR-Agent](https://github.com/Youth314/RA2YR-Agent) ⭐3 — Experimental MCP/agent interface for Red Alert 2: Yuri's Revenge (WSL + Windows)
 - [zhiyuanvision-lang/DomCraft](https://github.com/zhiyuanvision-lang/DomCraft) — AI slop UI linter & WCAG contrast: audit HTML, JSX, Vue and CSS with 12 local rules (purple gradients, neon glow, off-grid spacing), get contrast fixes, locate elements to file:line, apply 10 design system presets. No LLM calls.
-- [walkinginw/caibaoct](https://github.com/walkinginw/caibaoct) — 财报CT (caibaoct.com) — A股公开法定财报排雷体检、TTM现金流校准与期货价差雷达 | Free Remote MCP Server, OpenAPI 3.0, Agent Skill & 事前电子封条
+- [walkinginw/caibaoct](https://github.com/walkinginw/caibaoct) ⭐3 — 财报CT (caibaoct.com) — A股公开法定财报排雷体检、TTM现金流校准与期货价差雷达 | Free Remote MCP Server, OpenAPI 3.0, Agent Skill & 事前电子封条
 - [CVPaul/mneme](https://github.com/CVPaul/mneme) ⭐2 — The decision ledger for AI coding agents - a guardrail, not a memory layer. Records what you rejected and why, then exits 2 when an agent proposes it again.
 - [bigbrain-work/shiliu-ai](https://github.com/bigbrain-work/shiliu-ai) ⭐1 — Official Shiliu AI Skills and MCP connector for AI agents.
-- [ZeroHackz/OpenFlowFrames](https://github.com/ZeroHackz/OpenFlowFrames) ⭐9 — Video Frame Interpolation for Windows
-- [agentearth-ai/agentearth-integrations](https://github.com/agentearth-ai/agentearth-integrations) ⭐2 — Connectors, skills, and plugins for connecting AI agents to AgentEarth.
+- [ZeroHackz/OpenFlowFrames](https://github.com/ZeroHackz/OpenFlowFrames) ⭐11 — Video Frame Interpolation for Windows
+- [agentearth-ai/agentearth-integrations](https://github.com/agentearth-ai/agentearth-integrations) ⭐5 — Connectors, skills, and plugins for connecting AI agents to AgentEarth.
 - [jayceng168/learngit](https://github.com/jayceng168/learngit) ⭐1
 - [linfz0/dshbearbuddy](https://github.com/linfz0/dshbearbuddy) — dsh主题
 - [8mbdpw7d9m-maker/beadvoxel-workbench](https://github.com/8mbdpw7d9m-maker/beadvoxel-workbench) — 把一张角色原画变成能照着拼完的立体拼豆图纸：体素建模 → 互锁拆件 → 物理可行的拼接顺序 → A3/A2 打印总图。Python + Three.js，全本地运行。
@@ -2101,7 +2099,7 @@
 - [jinruion/miliastra-wonderland-plugin](https://github.com/jinruion/miliastra-wonderland-plugin) ⭐11 — 面向原神「千星奇域」创作者的 AI 辅助开发插件
 - [Moatunarouse/Hades-Cheats](https://github.com/Moatunarouse/Hades-Cheats) — Hades Cheats — open-source project with focused tooling and clear documentation. Built for action rpg with rpg in mind.
 - [ConquerorGeomancer/LayersOf-Cheats](https://github.com/ConquerorGeomancer/LayersOf-Cheats) — LayersOf Cheats — open-source project with focused tooling and clear documentation. Practical tooling for ai governance.
-- [houshanai/rewardvane-plugins](https://github.com/houshanai/rewardvane-plugins) — RewardVane for AI assistants: credit cards with their sources, which card pays most and your own cards, in ChatGPT, Claude, Codex, Antigravity, Gemini CLI and DeepSeek Harness.
+- [houshanai/rewardvane-plugins](https://github.com/houshanai/rewardvane-plugins) ⭐1 — RewardVane for AI assistants: credit cards with their sources, which card pays most and your own cards, in ChatGPT, Claude, Codex, Antigravity, Gemini CLI and DeepSeek Harness.
 - [CrimsonScholarExcite/Yakuza-Kiwami-Cheats](https://github.com/CrimsonScholarExcite/Yakuza-Kiwami-Cheats) — Yakuza Kiwami Cheats — open-source project with focused tooling and clear documentation. Built around pc gaming.
 - [ChromeSwimmerTally/WoLong-Cheats](https://github.com/ChromeSwimmerTally/WoLong-Cheats) — WoLong Cheats — open-source project with focused tooling and clear documentation. Built for trainer with agent in mind.
 - [Smazinge/gongzuotai](https://github.com/Smazinge/gongzuotai)
@@ -2109,13 +2107,13 @@
 - [Smazinge/cangjie](https://github.com/Smazinge/cangjie)
 - [rawmemory/raw-memory-plugins](https://github.com/rawmemory/raw-memory-plugins) — Official local-first personal memory plugin for Claude Code, Antigravity, OpenAI Codex, Cursor, Gemini CLI, and DeepSeek Harness — zero telemetry, zero startup hooks.
 - [Blazinghands/paopaoHands](https://github.com/Blazinghands/paopaoHands) ⭐1 — 泡泡之手 PaopaoHands：自托管的网页签到与自动化任务引擎，带 Web 管理面板、OpenCode 插件和 MCP Server；支持 HTTP/浏览器脚本、定时任务、目标值与可观测结果记录。
-- [Chip-G0202/PaperEcho](https://github.com/Chip-G0202/PaperEcho) ⭐78 — 听见文献回声，找到值得追随的研究线索。基于 Codex 的多学科文献工作流，支持 OpenAlex、PubMed/PMC、RSS 与本地数据，可交付到 Zotero Desktop、Zotero Web 或本地报告。
+- [Chip-G0202/PaperEcho](https://github.com/Chip-G0202/PaperEcho) ⭐79 — 听见文献回声，找到值得追随的研究线索。基于 Codex 的多学科文献工作流，支持 OpenAlex、PubMed/PMC、RSS 与本地数据，可交付到 Zotero Desktop、Zotero Web 或本地报告。
 - [solgers/soldy-mcp](https://github.com/solgers/soldy-mcp) ⭐2 — SOLDY
-- [Magica-Chen/kicad-guided-routing](https://github.com/Magica-Chen/kicad-guided-routing) ⭐1 — Guided KiCad PCB routing and verification for Codex, Claude Code and dsh.
+- [Magica-Chen/kicad-guided-routing](https://github.com/Magica-Chen/kicad-guided-routing) ⭐7 — Guided KiCad PCB routing and verification for Codex, Claude Code and dsh.
 - [githubfordevelop/musicxml-to-jianpu](https://github.com/githubfordevelop/musicxml-to-jianpu) — 翻谱练琴·转谱工具箱 | MusicXML, MIDI, numbered notation and offline piano preview
 - [Du-professor/salespilot-ai](https://github.com/Du-professor/salespilot-ai) — SalesPilot AI — Enterprise multi-category product selection & RAG knowledge workspace
 - [benjis/Comprehension-Workflow](https://github.com/benjis/Comprehension-Workflow) ⭐1 — Ship AI code you actually understand: concise design sign-off, layered TDD, independent verification, debugger walkthroughs & self-improving policies. | 掌控 AI 代码的工程工作流：设计先行、分层 TDD、独立验证与调试器导读。
-- [winlin926/mobile-review](https://github.com/winlin926/mobile-review) — Real-device localhost preview with mobile annotations over MCP
+- [winlin926/mobile-review](https://github.com/winlin926/mobile-review) ⭐1 — Real-device localhost preview with mobile annotations over MCP
 - [abellmugano/above-all-starter-kit](https://github.com/abellmugano/above-all-starter-kit) — Poupe 80% em custos de API e bloqueie injeções de prompt. O kit essencial para Agentes de IA seguros.
 - [forthehorde2333/optimization-audit](https://github.com/forthehorde2333/optimization-audit) ⭐1 — An agent skill that audits a codebase through five extreme lenses and reports only findings that survive measurement.
 - [a786143342-eng/affinity-memory-plugin](https://github.com/a786143342-eng/affinity-memory-plugin) — 给 AI 助手一层会「记情绪」的记忆：记住的不是聊天记录，而是哪句话让关系变了
@@ -2131,23 +2129,23 @@
 - [sldgtr/goal-tools](https://github.com/sldgtr/goal-tools) — Cross-harness autonomous goal toolkit for OpenCode, Codex (MCP), Claude Code (Stop Hook), and DeepSeek Harness (DSH)
 - [xkk6663/kharon-ide](https://github.com/xkk6663/kharon-ide) — Kharon IDE workspace toolchain
 - [Dawncoral/wallaby-memory](https://github.com/Dawncoral/wallaby-memory) ⭐17 — AI remembers, you find. One command, uvx or npx wallaby-memory init, sets up file-based long-term memory for AI coding agents: the memory files, a Memory MCP server and the project config of each client it finds, plus a zero-dependency governance CLI for change conduction, premise checks and contradiction history.
-- [limingle1203/persona-distiller](https://github.com/limingle1203/persona-distiller)
-- [lipan1122/-](https://github.com/lipan1122/-)
+- [limingle1203/persona-distiller](https://github.com/limingle1203/persona-distiller) ⭐1
+- [lipan1122/-](https://github.com/lipan1122/-) ⭐2
 - [wdcjx/easyesp](https://github.com/wdcjx/easyesp) ⭐7 — 面向 AI Agent 的 ESP32 开发技能：ESP-IDF 5.3 / Arduino 双轨 + MicroPython 商用范式，为 ESP32/S3/C3 生成完整可编译固件；含 ESP-IDF 6.x 迁移对照。52 份领域文档 · 465 条实战坑清单 · 症状速查 · 静态检查器。文档里的 API 名逐个对照固定版本源码核对。Claude Code / DSH 等 agent 可直接安装
 - [kyonasa-pmeng/grow-with-moe](https://github.com/kyonasa-pmeng/grow-with-moe) — Two little games for Moe: Sprout Time (pixel time-management pet) and WordFall (typing game).
 - [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) ⭐93 — 面向 AI Agent 的 STM32 开发技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、工程结构检测器与静态纪律检查器。53 篇文档 / 114 条实测坑，覆盖 CANopen 移植、STM32WB 双核 BLE、OTA 安全差分、低功耗 STOP 电池节点；validator 五档密度域（F1/F4/L0）；CI：31 项静态回归 + 15 条规则级单测 + arm-gcc 真实编译；13 条行为契约经无上下文冷测试。
 - [Lang1073/terminal-deck](https://github.com/Lang1073/terminal-deck) — 手机插上 USB 线 = 电脑的信息仪表盘 + 外置摄像头；拔线 = 普通手机。Terminal Panel for Android + Windows.
 - [Hmission/siqqis-pet](https://github.com/Hmission/siqqis-pet) ⭐1 — 硅炁桌宠：住进桌面的开源 AI 伙伴——IDE / 桌面 AI 状态播报 · 形象衣橱 · 形象生成 · 本地 0 帧静息
 - [lucky6star9/prompt-keep](https://github.com/lucky6star9/prompt-keep) — prompt-keep
-- [IPADS-SAI/openskydive](https://github.com/IPADS-SAI/openskydive) ⭐1
+- [IPADS-SAI/openskydive](https://github.com/IPADS-SAI/openskydive) ⭐2
 - [gifts1912/frontend-ui-design-linter-domcraft](https://github.com/gifts1912/frontend-ui-design-linter-domcraft) ⭐1 — AI slop UI linter & WCAG contrast: audit HTML, JSX, Vue and CSS with 72 local rules (purple gradients, neon glow, off-grid spacing), get contrast fixes, locate elements to file:line, apply 10 design system presets. No LLM calls.
 - [Wooooooooood/ai-fiction-writer](https://github.com/Wooooooooood/ai-fiction-writer) ⭐92 — 一套让 AI 小说「能完本」的系统。不是 prompt 堆砌，而是拆书、大纲、角色、世界、逻辑、质检、审稿十大 Skill 工程化工作流。本地化、去 AI 味、防 OOC、防吃书，让 AI 真正帮你把故事写到底。
 - [Skynet-Club/skynet-prompt](https://github.com/Skynet-Club/skynet-prompt) ⭐1 — Local-first, provenance-aware prompt picker for AI agents.
 - [Woshidawenxi/always-on](https://github.com/Woshidawenxi/always-on) ⭐1 — Local-first task queue for Codex CLI and AI coding agents. Run ready tasks in order, keep independent work moving while you answer questions, and track progress on a local SQLite dashboard. 中英双语 · PolyForm Noncommercial 1.0.0
 - [mrAibo/Schopfloor_DSH](https://github.com/mrAibo/Schopfloor_DSH)
 - [pgccc/live-compact](https://github.com/pgccc/live-compact) ⭐8
-- [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit) ⭐89 — An independent open-source experiment inspired by OpenAI Skydive. Rust + Tauri computer use, interruptible actions, stale-screen checks and a zero-key playground.
-- [penguy-up/linux-computer-use](https://github.com/penguy-up/linux-computer-use) ⭐2 — Computer Use MCP Server tailored for Deepin OS V25 (Treeland Wayland compositor)
+- [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit) ⭐120 — An independent open-source experiment inspired by OpenAI Skydive. Rust + Tauri computer use, interruptible actions, stale-screen checks and a zero-key playground.
+- [penguy-up/linux-computer-use](https://github.com/penguy-up/linux-computer-use) ⭐3 — Computer Use MCP Server tailored for Deepin OS V25 (Treeland Wayland compositor)
 - [Emberveil-12138/thesis-copilot-skills](https://github.com/Emberveil-12138/thesis-copilot-skills) ⭐5 — 面向中国高校本硕毕业论文与开题报告的全流程模块化 AI Agent Skill 套件（已基于兰州大学模板与13篇硕论特化，支持其他高校1分钟迁移）：模板提取与Word格式体检、正式语体降AI味（L1-L6/D1-D3/G1-G6）、双层参考文献核验与四视角隔离盲审。
 - [late-in-autumn/execute-powershell-dsh](https://github.com/late-in-autumn/execute-powershell-dsh)
 - [admintertar/gitee-ent-workbench](https://github.com/admintertar/gitee-ent-workbench) ⭐1
@@ -2164,20 +2162,20 @@
 - [Johnetordoff/osf-open](https://github.com/Johnetordoff/osf-open) — Independent OSF research toolkit: public search, registration–preprint comparison, MCP plugins, OpenOSF file client and research-provider add-on prototypes.
 - [jiangzhouzimariner-bot/Index-Library-Context-Mechanism](https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism) ⭐1
 - [xiaciyiding24/announcement-skill](https://github.com/xiaciyiding24/announcement-skill) ⭐1 — 公告与合同 合规生成器｜93 套公告模板 × 25 类机构，三引擎确定性合规审核，逐条给出合同修改依据，28 个 MCP 工具。Announcement & Contract Generator: 93 templates for 25 institution types, three-engine compliance checks and clause-level contract fixes. Open-source Agent Skill · MIT.
-- [rui93989663-arch/Codex-MCP-Center](https://github.com/rui93989663-arch/Codex-MCP-Center) ⭐2 — Local multi-agent ecosystem workbench for Codex, Antigravity, Claude Code & DeepSeek Harness — manage MCP servers, Skills, rules, hooks and context budgets offline.
+- [rui93989663-arch/Codex-MCP-Center](https://github.com/rui93989663-arch/Codex-MCP-Center) ⭐3 — Local multi-agent ecosystem workbench for Codex, Antigravity, Claude Code & DeepSeek Harness — manage MCP servers, Skills, rules, hooks and context budgets offline.
 - [222Cube/videokit](https://github.com/222Cube/videokit) — Low-fi, unofficial take on two OpenAI GPT-6.3 Astra signatures — joint video frames + native audio tokens: dHash keyframes, tracking/OCR, 50 ms audio features, token-lean digest.
 - [Seranalover/anima-core](https://github.com/Seranalover/anima-core) — Bridge coding assistants and companion personas: local ONNX+BM25 memory, narrative affect, isolated RP sandboxes & dual-write diaries for MCP/Antigravity.
 - [caogen1207/multimedia-creation](https://github.com/caogen1207/multimedia-creation)
 - [DamonYanglong/mistcedar](https://github.com/DamonYanglong/mistcedar) — 雾杉 · MistCedar | 用本地 Markdown 保存偏好、纠正和经验，让 DeepSeek Harness、Claude Code 和 Codex 共用跨会话记忆。
 - [liuhange789/dsh-agents-lint](https://github.com/liuhange789/dsh-agents-lint) — Lint and compact AGENTS.md / CLAUDE.md: token estimate, dead references, duplicate and vague rules, 0-100 score, safe compaction that keeps 100% of unique rules. No config, no API key.｜体检并压缩 AGENTS.md/CLAUDE.md：令牌估算、失效引用、重复规则
-- [Mr-Bingoo/seeu-computeruse](https://github.com/Mr-Bingoo/seeu-computeruse) ⭐14 — SeeU: let AI see and operate apps on your Mac, Windows or Linux PC in the background, without taking your mouse.
+- [Mr-Bingoo/seeu-computeruse](https://github.com/Mr-Bingoo/seeu-computeruse) ⭐61 — SeeU: let AI see and operate apps on your Mac, Windows or Linux PC in the background, without taking your mouse.
 - [yuanmaster-long/bubble-isle](https://github.com/yuanmaster-long/bubble-isle) ⭐1 — 泡泡屿 · Multi-model group chat for Android and desktop. Custom personas, separate conversation histories, activity controls and an offline demo.
 - [omdsh-dev/omdsh-runtime](https://github.com/omdsh-dev/omdsh-runtime) ⭐1
-- [omdsh-dev/7d7d](https://github.com/omdsh-dev/7d7d) ⭐3
+- [omdsh-dev/7d7d](https://github.com/omdsh-dev/7d7d) ⭐4
 - [omdsh-dev/toybox](https://github.com/omdsh-dev/toybox) ⭐1
 - [wwweeerrr123/scidata-pipeline](https://github.com/wwweeerrr123/scidata-pipeline) ⭐4 — 科研仿真/实验日志 → 可复现指标：YAML 声明口径，一条命令完成清洗、批量汇总与审计 manifest（pandas 管道，Python 3.9+）｜Reproducible scientific data cleaning & batch metrics for simulation logs, with audit manifests
 - [vexpaer/ContextGate](https://github.com/vexpaer/ContextGate)
-- [lemonhall/asd-ste100-skill-zh](https://github.com/lemonhall/asd-ste100-skill-zh) ⭐111 — 受控中文技术写作技能：ASD-STE100 的中文对应物，含 stdlib-only 确定性 linter。Controlled Chinese technical writing skill for agents.
+- [lemonhall/asd-ste100-skill-zh](https://github.com/lemonhall/asd-ste100-skill-zh) ⭐117 — 受控中文技术写作技能：ASD-STE100 的中文对应物，含 stdlib-only 确定性 linter。Controlled Chinese technical writing skill for agents.
 - [Zalex1895/composer-toolbox](https://github.com/Zalex1895/composer-toolbox) — Gathers optional conversation controls into one grouped composer-toolbox popover, keeping every original switch functional.
 - [MaloneTalk/DataAgent](https://github.com/MaloneTalk/DataAgent) ⭐92 — LLM-powered natural language data agent — no vector retrieval, pure JDBC multi-datasource support, with a semantic layer that maps business language to schemas.
 - [Iwen-source/mock-reality-check](https://github.com/Iwen-source/mock-reality-check) ⭐1 — Deterministic Mock-Contract Drift & Sandbox Micro-Mutation Test Auditor skill for Python and TypeScript (DSH / Claude Code / Codex / Antigravity)
@@ -2195,19 +2193,19 @@
 - [Stormlittleliu/agent-lavatory](https://github.com/Stormlittleliu/agent-lavatory) ⭐1 — 不要再让你的agent到处拉shit.md了
 - [mengzhuo/go-develope-master](https://github.com/mengzhuo/go-develope-master)
 - [Gongkddz/openrouter-price-monitor](https://github.com/Gongkddz/openrouter-price-monitor) — OR Console — OpenRouter preset inspection, true-cost comparison and guarded updates in a local Windows desktop app
-- [baibiao960/tripo.ai](https://github.com/baibiao960/tripo.ai)
+- [baibiao960/tripo.ai](https://github.com/baibiao960/tripo.ai) ⭐1
 - [Coshining/agent-prompt-generator](https://github.com/Coshining/agent-prompt-generator) — Cross-agent prompt generator skill for Codex, VS Code Copilot, Claude Code, and DeepSeek Harness.
 - [yuan666-yuan/lceda-pro-skill](https://github.com/yuan666-yuan/lceda-pro-skill) ⭐4 — 嘉立创 EDA 专业版官方 CLI 的 PCB/原理图自动化 Skill：布局、手工/离线求解布线、高速检查、工程计算、43 项审板与知识库
 - [SDL-sys/qimu-workbench](https://github.com/SDL-sys/qimu-workbench)
-- [ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) ⭐1513 — Build an easy-to-use workflow for the next generation of video creation with agent
+- [ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) ⭐1525 — Build an easy-to-use workflow for the next generation of video creation with agent
 - [haikuist/EchoBack](https://github.com/haikuist/EchoBack) ⭐5 — EchoBack: correct your AI agent once, and it remembers. Corrections become human-approved rules that echo back when they matter. Local, zero-LLM-cost.
 - [SupAngel1/SUP](https://github.com/SupAngel1/SUP) — 小马的仓库
-- [Mia0a-hi/free-search-mcp](https://github.com/Mia0a-hi/free-search-mcp) ⭐3 — 通用 stdio MCP 搜索服务器，免 Key 免费引擎回退链开箱即用，自带外部内容风险监控等基础安全防护。 Universal stdio MCP search server: keyless free-engine fallback works out of the box, with built-in baseline protections such as external-content risk monitoring.
+- [Mia0a-hi/free-search-mcp](https://github.com/Mia0a-hi/free-search-mcp) ⭐4 — 通用 stdio MCP 搜索服务器，免 Key 免费引擎回退链开箱即用，自带外部内容风险监控等基础安全防护。 Universal stdio MCP search server: keyless free-engine fallback works out of the box, with built-in baseline protections such as external-content risk monitoring.
 - [H-LOVE-C/hds-teacher-workbench](https://github.com/H-LOVE-C/hds-teacher-workbench) — HDS 教师工作台——课程表、成绩分析、错题库、教案与说题
 - [EliasValenx/memsearch-dsh-config](https://github.com/EliasValenx/memsearch-dsh-config) — Gear-shaped settings entry in the MemSearch plugin's open page for choosing the model of each memory task and writing ~/.memsearch/config.toml with a backup first.   在 MemSearch 插件展开页上提供齿轮形设置入口，为四个记忆任务挑选模型，并在备份后写回 ~/.memsearch/config.toml。
 - [Mng12345/reporter](https://github.com/Mng12345/reporter) — Agent skill: 工具调用节奏与中途汇报（每 5 轮工具调用强制三行汇报，含 R{n} 标记）
 - [sakuranoerii/forget-the-names](https://github.com/sakuranoerii/forget-the-names) ⭐11 — Let AI think like a scientist. An open-source exploration of scientific intuition, curiosity, and discovery through researchers’ lived experiences.
-- [binkljinokef/rea](https://github.com/binkljinokef/rea) ⭐502 — rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.
+- [binkljinokef/strix](https://github.com/binkljinokef/strix) ⭐573 — rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.
 - [liangchen82/secretvault](https://github.com/liangchen82/secretvault) — SecretVault - AI workflows with local-only secrets. Official download & docs (launching).
 - [mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099](https://github.com/mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099) ⭐448 — For mixing engineers, Plugin Alliance Brainworx bx Console Amek 9099 emulates the Amek 9099 analog console channel strip for Windows.
 - [albertot49/plugin-alliance-vertigo-vsc-2](https://github.com/albertot49/plugin-alliance-vertigo-vsc-2) ⭐574 — Vertex Mastering Software's Vertigo Vsc 2 brings the German studio's compression and brickwall limiting chain to Windows mixing engineers, with dual band independent controls for precise master bus control.
@@ -2226,8 +2224,8 @@
 - [aishaa2345/2caudio-breeze-2](https://github.com/aishaa2345/2caudio-breeze-2) ⭐457 — 2CAudio Breeze 2 is a reverb plugin for music production on Windows. Includes dual-engine reverb algorithm, real-time modulation control and a preset library browser.
 - [Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g](https://github.com/Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g) ⭐586 — Brainworx bx Console SSL 4000 G is an audio plugin that emulates the SSL 4000 G mixing console's channel strip for tracking and mixing sessions.
 - [theshu2024/agent-pet](https://github.com/theshu2024/agent-pet) ⭐8 — Cross-platform (macOS + Windows) multi-agent desktop pet — brings DeepSeek Harness, WorkBuddy, Codex, Doubao Work, Claude Code & Cursor together in one silky-smooth Cyber Cat huddle.
-- [ThinkArtWork/Print3D](https://github.com/ThinkArtWork/Print3D) ⭐16 — Self-hosted 3D printing MCP server — from prompt to printed part. Parametric CAD, image/mesh/Blender generation, OrcaSlicer slicing, and live printer control.
-- [SiMindLabs/SiEvol](https://github.com/SiMindLabs/SiEvol) — Turn agent execution traces into reviewable decisions and supervised fine-tuning data for tool calls.
+- [ThinkArtWork/Print3D](https://github.com/ThinkArtWork/Print3D) ⭐24 — Self-hosted 3D printing MCP server — from prompt to printed part. Parametric CAD, image/mesh/Blender generation, OrcaSlicer slicing, and live printer control.
+- [SiMindLabs/SiEvol](https://github.com/SiMindLabs/SiEvol) — A self-evolution framework for AI agents that turns execution traces into learning signals.
 - [baixiaomi-ai/orbit-memory](https://github.com/baixiaomi-ai/orbit-memory) — 17岁个人想法求指导
 - [1sadjlk/productshot-ai-mcp](https://github.com/1sadjlk/productshot-ai-mcp) — Remote MCP Server & Agent Skills for ProductShot AI — detail-locked e-commerce product photography, white backgrounds, fashion models, and free platform image resizers.
 - [lanlan0811/FlowTask](https://github.com/lanlan0811/FlowTask) ⭐9 — A local-first AI coding task orchestrator for coordinating multiple AI agents with auditable workflows and verifiable delivery.🛠️本地优先的 AI 编程任务调度中心，让多个 AI Agent 协同开发，任务可控、过程可追溯、交付可验证。🎛️
@@ -2243,7 +2241,7 @@
 - [Pedro11012/craft-anything](https://github.com/Pedro11012/craft-anything) ⭐1 — Reverse-engineer any website, app, or game to see how it works, then let AI rebuild or remix it.
 - [coco-moker/malfoy-desktop](https://github.com/coco-moker/malfoy-desktop) — Live with Miss Malfoy in the Slytherin common room — an interactive Three.js desktop short drama for macOS and Windows.
 - [ingk888766-cloud/agent-teams-requirement-flow](https://github.com/ingk888766-cloud/agent-teams-requirement-flow) — SPEC-gated, DAG-ordered requirement delivery for multi-agent teams — with the Zero One company plugin (Growth Neurons panel: owners / 需求流水线 / 任务交互证据)
-- [Jarcem/SEAN](https://github.com/Jarcem/SEAN) ⭐2 — SEAN: Shared memory for AI coding agents over MCP — evidence-backed, ACL-scoped, versioned, auditable, self-hosted. Claude Code / Codex / DSH.
+- [Jarcem/SEAN](https://github.com/Jarcem/SEAN) ⭐4 — Shared memory for AI coding agents over MCP — evidence-backed, ACL-scoped, versioned, auditable, self-hosted. Claude Code / Codex / DSH.
 - [zl2860/sample-code-ocr-cloud](https://github.com/zl2860/sample-code-ocr-cloud) — Tencent COS backed sample intake and review web service for the CryoKeep mobile app.
 - [baiwusanyu-c/feishu-bug-doctor](https://github.com/baiwusanyu-c/feishu-bug-doctor) ⭐6 — Overnight triage and next-morning acceptance for Feishu Project defects
 - [zycskylove520/weave](https://github.com/zycskylove520/weave) — 一语织物（Weave）· 分层代码工程规范与工程记忆（纯 Markdown、agent 无关的通用 skill）。
@@ -2299,7 +2297,7 @@
 - [EvilJoker/foyege-malfoy-theme](https://github.com/EvilJoker/foyege-malfoy-theme)
 - [taodbhip/taodb](https://github.com/taodbhip/taodb) ⭐1 — Memory for AI Creators — temporal-spatial memory engine for LLM agents
 - [theHoleCityIsRain/SuperDock](https://github.com/theHoleCityIsRain/SuperDock) — SuperDock 公测版发布 · 安装包与使用说明（不含源码）
-- [crazy3water/business-graph](https://github.com/crazy3water/business-graph) — 业务规则地图：把代码仓库变成产品的业务图，每条规则都记着它来自哪个文件的哪一行，给 AI 读、给人交接。Business map over code, every rule anchored at file:line.
+- [crazy3water/business-graph](https://github.com/crazy3water/business-graph) — 给 AI 用的业务图谱：让 AI 迅速讲清产品的业务交互链路，并把业务链路与代码链路绑定——每条规则钉在 file:line。Business interaction chains for agents, bound to code.
 - [ZlHou/agent-booster](https://github.com/ZlHou/agent-booster) ⭐1 — 自动评审推进器（Agent Booster）：只读、失败关闭的多轮安全评审与自主推进插件 / Agent Skill（零运行时依赖）。支持风险规则分流、秘密脱敏、追问修订闭环、假进度空转催办（nudge_continue）、延迟人工裁决汇总与场景九持续会话评审（Advisor），兼容 DSH、OpenClaw、Claude Code、Codex、Antigravity (agy) 与 OpenCode。
 - [chemglyph/chemglyph](https://github.com/chemglyph/chemglyph) ⭐1 — Publication-quality chemical structure & reaction rendering for AI agents
 - [gifts1912/actioninbox](https://github.com/gifts1912/actioninbox) — Agent Approval Inbox — Organize pending approvals and failed events. Group repeated events and snooze reminders. Local processing on your computer.
@@ -2314,7 +2312,7 @@
 - [esamyo/wakeel](https://github.com/esamyo/wakeel) — Wakeel — Claude manages, DeepSeek works. A local MCP server that lets Claude delegate headless background jobs to DeepSeek Harness (DSH).
 - [ftw-ag/fair-trade-window-public](https://github.com/ftw-ag/fair-trade-window-public) — Open source for the FTW.AG Sui testnet trading venue and its current settlement contracts.
 - [lmx494/context-management](https://github.com/lmx494/context-management) ⭐1
-- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ⭐12420 — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ⭐13458 — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - [mz-draft/poteto-agentic-playbook](https://github.com/mz-draft/poteto-agentic-playbook) ⭐1 — Open-source bilingual (EN/ZH) Agent Skill for workflow automation, requirement clarification, AI agent design, and high-trust engineering | 开源中英文 Agent Skill：工作流自动化、需求澄清、AI Agent 设计与高信任工程
 - [sunyonghuan/saynextor](https://github.com/sunyonghuan/saynextor) ⭐5 — Saynextor · 预言未来的人  开口，就能指挥这台电脑。 一位住在桌面里的语音助理：听得懂你说话，看得见你的世界，动得了你的双手。
 - [CNSeniorious000/agent-atexit](https://github.com/CNSeniorious000/agent-atexit) — Session-scoped deferred cleanup commands for Claude Code, Codex, Kimi Code, OpenCode, and dsh
@@ -2329,7 +2327,7 @@
 - [gifts1912/grant-budget-calculator-grantbudget](https://github.com/gifts1912/grant-budget-calculator-grantbudget) — Grant Budget & Justification: Build a research budget, reconcile partner transfers and check the justification against line items. Export Excel, Word and HTML reports locally. DeepSeek Harness · VS Code · Cursor · Claude Code · Codex. 科研经费预算与预算说明 · GrantBudget。
 - [gifts1912/manuscript-data-check-dataproof](https://github.com/gifts1912/manuscript-data-check-dataproof) — Manuscript Data & Excel Check: Compare manuscript numbers with Excel or CSV tables. Trace claims to cells, check percentage points and relative changes, and review updated sheets locally. DeepSeek Harness · VS Code · Cursor · Claude Code · Codex. 论文数据核对与表文一致性检查 · DataProof。
 - [illli-studio/mory](https://github.com/illli-studio/mory) ⭐9 — Mory — The Memory Layer for AI
-- [OUMPi/Alog](https://github.com/OUMPi/Alog) ⭐2 — You have a Vlog for your videos, a Plog for your photos. How about Alog for your AI chats?  Code has diffs. Conversations should too.
+- [OUMPi/Alog](https://github.com/OUMPi/Alog) ⭐2 — Turn long AI chats into a living project blueprint.
 - [netscenery/markx](https://github.com/netscenery/markx) ⭐2 — MarkX is a structured Markdown engine, desktop editor, and agent toolkit. It keeps stable sections and blocks, and lets coding agents read and edit documents by section instead of rewriting the whole file.
 - [Yadi206/workspace-font](https://github.com/Yadi206/workspace-font)
 - [hualongAI/opencode-hualong-auth](https://github.com/hualongAI/opencode-hualong-auth) — 华龙算力 Magpie 供应商插件 · API Key 登录、模型同步、对话与用量查询
@@ -2348,7 +2346,7 @@
 - [espressif/esp-gsp](https://github.com/espressif/esp-gsp) ⭐35
 - [L-Villcent/tideglow](https://github.com/L-Villcent/tideglow) ⭐5 — Generative UI (Intelligent UI) for any LLM chat or agent. Answers arrive as light, and turn into interfaces you can use.
 - [xvyu666/ai-toolkit](https://github.com/xvyu666/ai-toolkit) — 我的常用 AI 方案、Agent Skill 与插件集合 | A curated collection of AI solutions, agent skills, and plugins.
-- [everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins) ⭐2603 — EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 184 platforms (1,913 Data & SEO/GEO APIs) + 17 AI search.
+- [everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins) ⭐2620 — EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 184 platforms (1,914 Data & SEO/GEO APIs) + 17 AI search.
 - [DongYue-an06/claude-cn-llm-proxy](https://github.com/DongYue-an06/claude-cn-llm-proxy) ⭐1 — 克劳德接入国模：Windows 上 Claude Desktop 安装/汉化并接入 DeepSeek、Kimi、Qwen 的 DSH Skill 与插件包（LiteLLM 网关、官方 3P 配置、分阶段验收与回退）
 - [ichuifeng/caqtd-v2](https://github.com/ichuifeng/caqtd-v2) — CAQTD v2 — 中国A股市场结构诊断框架：谱隙 λ₁/λ₂ · 已实现波动 RV · 资金合力 J_Y 三层诊断 + 六状态判读 + 季频资金背景（描述与监测，非预测）
 - [hnaymyh123-henry/still-stands](https://github.com/hnaymyh123-henry/still-stands) ⭐2 — Keep your exact instructions and corrections across context compactions in Claude Code, Pi and DeepSeek Harness. No extra model call for the checkpoint.
@@ -2356,12 +2354,19 @@
 - [lws2004/agent-tools-rs](https://github.com/lws2004/agent-tools-rs) — Single Rust binary for cross-agent CLI shims, hooks, and context governance (find/grep, bun/native runtime, OpenViking)
 - [victoriawey/victoria-wey-plugin](https://github.com/victoriawey/victoria-wey-plugin) ⭐1 — Cross-border Trade Scouting Agent — finds and qualifies buyers or suppliers globally, with dedicated search in China
 - [bslab-cn/bslab-site](https://github.com/bslab-cn/bslab-site) — BSLab (Baoshi Digital Lab) official website — https://bslab.cn
-- [MapleAllen/Aura-Translation](https://github.com/MapleAllen/Aura-Translation) ⭐1 — An ultra-lightweight, plug-in-based translation tool for selected text. 极致轻量的插件式划词翻译
+- [MapleAllen/Aura-Translation](https://github.com/MapleAllen/Aura-Translation) ⭐2 — An ultra-lightweight, plug-in-based translation tool for selected text. 极致轻量的插件式划词翻译
 - [xiaotaixian1-ui/physics-olympiad-tutor](https://github.com/xiaotaixian1-ui/physics-olympiad-tutor) — 高中物理奥林匹克竞赛（CPhO）辅导技能：力学/电磁/热/光/近代/实验知识体系、解题方法与真题例题（OpenCode skill）
 - [MadGQL/openkodo-usage](https://github.com/MadGQL/openkodo-usage)
 - [lijiajun1997/cn-law-skills](https://github.com/lijiajun1997/cn-law-skills) — 中国大陆法与域外法 AI 技能包 —— 法条检索核验、律师实务五场景、30 个案由裁判规则、确定性计算与文书排版校验。随包附带 2,220 部法规 / 75,444 条法条语料，离线可用。
+- [Dreyk007/crosshand](https://github.com/Dreyk007/crosshand) — Turns separate AI programs into one multi-agent system: a strong model leads and reviews, a cheaper one does the work
+- [muchengracedriver/awesome-requirements-writer](https://github.com/muchengracedriver/awesome-requirements-writer) ⭐103 — Turn engineering intent into requirements that can be designed, reviewed, implemented, verified, and traced. Prefer precise requirements over broad product prose, and flag missing engineering inputs instead of inventing thresholds.
+- [Voyageur-jieke/voyageur-skills](https://github.com/Voyageur-jieke/voyageur-skills) — Voyageur Skills · 原创角色/场景/武器/卡牌/视频创作技能集 — Original creative skills for character sheets, scene design, weapons, cards and video, by 𝓥𝓸𝔂𝓪𝓰𝓮𝓾𝓻· A Jie
+- [ThomasTZh/AgentLAN](https://github.com/ThomasTZh/AgentLAN) — A phone app for following and answering conversations with AI assistants that run on your own computer.
+- [randallcmark/aipcs-mcp](https://github.com/randallcmark/aipcs-mcp) ⭐1 — AIPCS Local gives AI agents persistent memory they can organise, recall and revise across sessions. Open-source MCP server for SQLite and PostgreSQL.
+- [coocier/wechat-auto-ops-mcp](https://github.com/coocier/wechat-auto-ops-mcp)
+- [Songsong13667288759/t0mua](https://github.com/Songsong13667288759/t0mua) — T0Mua v1.0.1 — local offline developer assistant Agent Skill (zero network, zero credentials, no MCP)
 
 ---
 
 
-*Generated on 2027-01-01 · 2351 plugins in this category*
+*Generated on 2027-01-02 · 2356 plugins in this category*

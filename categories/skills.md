@@ -4,7 +4,7 @@
 > Agent skill packs, SKILL.md collections, and skill managers.
 
 
-**1072 plugins**
+**1080 plugins**
 
 
 ---
@@ -88,6 +88,7 @@
 - [MartinDelophy/dsh-timeline-studio-plugin](https://github.com/MartinDelophy/dsh-timeline-studio-plugin) ⭐8 — DeepSeek Harness plugin for Timeline Studio deterministic project inspection, editing, and rendering
 - [Wisdoverse/dsh-skills-manager-plugin](https://github.com/Wisdoverse/dsh-skills-manager-plugin) ⭐8 — Skill manager for DeepSeek Harness: proactive skill activation with trigger hooks, GitHub source sync, and a Settings management UI.
 - [GongYuanCaiJi/dsh-understand-anything](https://github.com/GongYuanCaiJi/dsh-understand-anything) ⭐8 — 理解任何东西技能包（移植自 Understand-Anything）
+- [rosie929-Beloved/dsh-pojia](https://github.com/rosie929-Beloved/dsh-pojia) ⭐8 — 破甲：DeepSeek Harness 破甲插件（自定义提示词 / 技能库 / 漏洞知识库 / 漏洞报告 / 自动作业链）
 - [thatgfsj-dsh/dsh-plugin-skills](https://github.com/thatgfsj-dsh/dsh-plugin-skills) ⭐7 — DSH（DeepSeek Harness）插件构建与技能编写指南：按 dsh 版本分目录维护技能包，并附运行时生成的服务/事件/slot/包结构地图。
 - [jamesxxx-ai/ashare-agent](https://github.com/jamesxxx-ai/ashare-agent) ⭐7 — 基于 DeepSeek Harness + AKShare 的本地 A 股 AI Agent 工作台：数据获取 / 每日晨报 / 交易复盘三大技能，只做分析、不做交易。
 - [AmethystLuna/logicprobe](https://github.com/AmethystLuna/logicprobe) ⭐7 — 设计与代码的声称核验：事实类对照源码，行为类跑可执行模型；含结构/依赖审查（单层与多粒度细化）、UML 审查、基线对比与导出。dsh 原生工具 + 多平台 Agent Skills。 | Claim, architecture and behaviour verification for designs and code — facts against the source, behaviour as models, plus structure review, UML review, baseline diffs and exporters.
@@ -139,7 +140,6 @@
 - [docsor1212/dsh-scholar-suite](https://github.com/docsor1212/dsh-scholar-suite) ⭐4 — SkillHub 学术工具链 8 技能的 DeepSeek Harness 捆绑套件:图表/去AI味/润色/引文核验,一次安装整包注册
 - [Lin-AxiomSight/dsh-zh-layer](https://github.com/Lin-AxiomSight/dsh-zh-layer) ⭐4 — A toggleable bilingual layer for DSH: Chinese names + English originals for plugins, commands and skills · DSH 的双语覆盖层：为插件、命令与 Skill 叠加中文名和功能说明，三种显示模式，英文原版一键开关。
 - [ZZR-rui-997/dsh-fluent-pyfluent-ops](https://github.com/ZZR-rui-997/dsh-fluent-pyfluent-ops) ⭐4 — PyFluent operating procedure (ANSYS Fluent on Windows) packaged as a DSH bundle that registers it as a skill.
-- [rosie929-Beloved/dsh-pojia](https://github.com/rosie929-Beloved/dsh-pojia) ⭐4 — 破甲：DeepSeek Harness 破甲插件（自定义提示词 / 技能库 / 漏洞知识库 / 漏洞报告 / 自动作业链）
 - [AKS1st/dsh-skill-manager](https://github.com/AKS1st/dsh-skill-manager) ⭐3 — DSH web plugin: a Skill Manager page in the settings panel browsing system / user / workspace / preset skills, with file-tree editing, zip import/export, and delete (system skills read-only).
 - [Kenerlee/dsh-moments-aieo](https://github.com/Kenerlee/dsh-moments-aieo) ⭐3 — AIEO (GEO/AEO) delivery method as a DeepSeek Harness bundle: five moments-aieo-* skills over a shared question library
 - [ESROAMER/codex-dsh-collab](https://github.com/ESROAMER/codex-dsh-collab) ⭐3 — Delegate tasks from Codex to desktop-visible DeepSeek Harness agents, with scoped credentials, persistent sessions and a reusable skill.
@@ -454,13 +454,13 @@
 - [blmugknj/dsh-lazy-skills](https://github.com/blmugknj/dsh-lazy-skills) ⭐1 — Context-efficient skill catalogs for DeepSeek Harness: short catalog hint plus on-demand skill_search.
 - [yurfo/dsh-tidy-reply](https://github.com/yurfo/dsh-tidy-reply) ⭐1 — Clear answers. Traceable sources. A DeepSeek Harness plugin with bilingual Agent Skills and Markdown rules. 清晰回答 Pro
 - [AmitUpadhyay878/linkedin-agent-skill-harness](https://github.com/AmitUpadhyay878/linkedin-agent-skill-harness) ⭐1 — Eleven LinkedIn agent skills for DeepSeek Harness: posts, comments, replies, DMs, profile scoring, weekly plans, carousels, inbox triage, post audits, and humanizing drafts.
-- [zcxshan/myall-skills](https://github.com/zcxshan/myall-skills) ⭐1 — De-AI Flavor：去 AI 味改写技能 + 零 LLM 中英 AI 味扫描器（DeepSeek Harness 插件）
 - [xingxing-AI-WEB/dsh-fde-mentor](https://github.com/xingxing-AI-WEB/dsh-fde-mentor) ⭐1 — Thin DeepSeek Harness plugin bundling the fde-mentor Agent Skill: zero-to-FDE learning, project walkthrough, and evidence-driven optimization.
 - [duma520/dsh-skill-fast](https://github.com/duma520/dsh-skill-fast) ⭐1 — DSH 技能发现提速插件：并发读取 SKILL.md、跨会话内存缓存、跨重启磁盘缓存，并在技能文件变化时自动失效。
 - [misteel/OmicsDS](https://github.com/misteel/OmicsDS) ⭐1 — A local-first DeepSeek Harness (DSH) plugin for browsing, editing, downloading, and managing omics dataset libraries, with a guided CLI and Agent Skill setup.
 - [duma520/dsh-skill-manager](https://github.com/duma520/dsh-skill-manager) ⭐1 — DSH 技能管理插件：在 DSH 内查看、搜索、多选把本地技能安全移入备份并原位恢复、导入本地技能，还能从 GitHub 技能源仓库在线安装/卸载技能，所有移出可恢复。
 - [meiyoubeiwanglu/dsh-skill-airlock](https://github.com/meiyoubeiwanglu/dsh-skill-airlock) ⭐1 — Skill Airlock（技能气闸）：DeepSeek Harness 插件，按需检索公开技能市场，隔离审计后临时试用，不安装到技能目录
 - [lihaoze120/dsh-anatomy](https://github.com/lihaoze120/dsh-anatomy) ⭐1 — Interactive isometric explainers for DeepSeek Harness: a native gallery, mechanical-anatomy starter kit, inline publishing and the ESPRESSO LAB live demo.
+- [SUNLE6161/dsh-skill-zh-hints](https://github.com/SUNLE6161/dsh-skill-zh-hints) ⭐1 — DeepSeek Harness 插件：只改 / 菜单显示的口语化中文技能提示，不改技能文件和行为
 - [Starfie1d1272/career-compass](https://github.com/Starfie1d1272/career-compass) — Cross-agent career exploration, campus recruitment tracking, and evidence-linked A4 resume workbench (Agent Skill + stdio MCP + local browser UI + CLI layout check + DSH plugin).
 - [tianLee-gitter/lt-dsh-skill-manager](https://github.com/tianLee-gitter/lt-dsh-skill-manager) — DSH 技能管理插件：在设置页管理 ~/.dsh/skills 的技能，支持多目录导入与 AI 名称解析（导入后可用 /name 引用）
 - [KeyboardPrince/dsh-skill-manager](https://github.com/KeyboardPrince/dsh-skill-manager) — DSH 设置界面中的技能管理器插件：可视化管理全局/项目级 Skill（导入、编辑、删除、启用/禁用 SKILL.md 目录）
@@ -1081,8 +1081,16 @@
 - [hutiy001/dsh-skill-sw-drawing-workbench](https://github.com/hutiy001/dsh-skill-sw-drawing-workbench) — SW工作台（SolidWorks 2024 装配体自动化）DeepSeek Harness 全局技能插件
 - [wangziyi6/dsh-skill-guide](https://github.com/wangziyi6/dsh-skill-guide)
 - [zpenn-be/dsh-operation-bootstrap](https://github.com/zpenn-be/dsh-operation-bootstrap) — A DSH plugin that installs the operation-bootstrap skill for creating operation-be style Spring Boot monolith projects.
+- [quantz8a/skillock](https://github.com/quantz8a/skillock) — Lockfile for agent skills: token budget, instruction conflicts, and harness version pins
+- [WangJingJun-dev/dsh-skill-manager](https://github.com/WangJingJun-dev/dsh-skill-manager) — DSH 技能管理：DeepSeek Harness 第三方技能来源、版本检查、批量更新、彻底删除与插件归属管理插件（中文 / English）
+- [mailback4/dsh-installed-skills](https://github.com/mailback4/dsh-installed-skills) — Browse locally installed DeepSeek Harness skills and open their GitHub repositories.
+- [erlingmijiang/dsh-skill-usage-statistics](https://github.com/erlingmijiang/dsh-skill-usage-statistics) — DeepSeek Harness 技能调用统计：只统计 DSH_HOME/skills 用户技能目录，支持技能筛选、重置与柱状/圆环可视化。
+- [lilipublic/dsh-fish-mv](https://github.com/lilipublic/dsh-fish-mv) — 大肥鱼短片工具箱（DSH 社区插件，非官方）：整理熙云制/阿喵喵Az 的 H3 方法原文与 v1.6 双采接续工作流，加入本项目的 MV/配音/2D打戏产线技能、skill 闸门与 ComfyUI bridge。源码与署名见 NOTICE.md。
+- [hutiy001/dsh-skill-oa-response](https://github.com/hutiy001/dsh-skill-oa-response) — 把专利审查意见（OA）答复流程做成 DSH 全局技能：两阶段流程、强制联网核验、断言—原文逐字对照、法条速查与机器闸门。
+- [fidstar/dsh-chemical-draw-skill](https://github.com/fidstar/dsh-chemical-draw-skill) — DSH native chemistry drawing plugin: RDKit-validated structure diagrams (skeletal, structural, condensed, Fischer, 3D) from names, SMILES or InChI.
+- [chenyiyiagnes-bit/dsh-medical-assistant](https://github.com/chenyiyiagnes-bit/dsh-medical-assistant) — Medical assistant preset and five portable skills for DeepSeek Harness.
 
 ---
 
 
-*Generated on 2027-01-01 · 1072 plugins in this category*
+*Generated on 2027-01-02 · 1080 plugins in this category*
